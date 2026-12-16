@@ -1,0 +1,44 @@
+{
+  "animal": {
+    "nav": "Animal brains",
+    "title": "Animal circuits and emulation",
+    "intro": "Connectomes specify who connects to whom. Neural recordings constrain how activity changes in a living circuit. Models can combine both kinds of evidence and test a prediction by comparing it with behavior or neural activity after an intervention.",
+    "boundary": "Whole-brain coverage is a statement about scope. Emulation fidelity depends on what the model reproduces, including cell dynamics, behavioral state and sensorimotor feedback. Fly models and the MICrONS mouse cortical volume offer different scales and kinds of validation."
+  },
+  "foundation": {
+    "nav": "Brain models",
+    "title": "Brain encoding and foundation models",
+    "intro": "Encoding predicts a measured neural response from a stimulus. Foundation models learn from many recordings or tasks and can be adapted to a new subject, task or measurement. TRIBE v2 represents a stimulus-to-response route. Brain-JEPA learns directly from fMRI time series. Meta’s Universal Brain Model learns from five recording modalities and supplies representations for downstream tasks, including the Brain Perception Decoder.",
+    "boundary": "Cross-subject results depend on the amount of calibration and on which people, scanners and stimuli were held out. Cross-species tests require a defined correspondence between signals, cell types, areas or tasks."
+  },
+  "convergence": {
+    "nav": "Convergence",
+    "title": "Representational convergence",
+    "intro": "Brains and artificial networks can be compared by asking whether the same images, words or time windows occupy similar positions in their representations. Studies compare local neighbors, global geometry, predictable components and transferable dimensions.",
+    "boundary": "A convergence result depends on the stimulus set, layer, comparison metric and baseline. The Platonic Brain illustrates why local and global measures can tell different stories for the same recordings. Its movie-viewing dataset contains six participants. Local EEG alignment with video and language models was only modestly above time-shifted controls, and the study leaves the effect of scale open."
+  },
+  "transfer": {
+    "nav": "Model transfer",
+    "title": "Large-to-small model transfer",
+    "intro": "Distillation transfers behavior during training. Stitching connects part of one network to part of another. Activation and KV-cache handoffs reuse prompt computation at inference time. Learned translators address differences in layers, channel dimensions and tokenization.",
+    "boundary": "Compare the same task against native receiver performance, standalone sender performance and a text-mediated handoff when available. A result near the receiver baseline can establish efficient reuse while leaving the sender’s advantage unmeasured."
+  },
+  "decode": {
+    "nav": "Human decoding",
+    "title": "Reading human neural activity",
+    "intro": "Decoding estimates a stimulus, action or state from neural activity. fMRI measures an indirect blood-oxygen signal. EEG and MEG capture fast aggregate dynamics. Implanted arrays measure more local signals and can support continuous control.",
+    "boundary": "Read outputs in the context of their experiments. Image generators supply visual priors, semantic decoders recover gist, sleep-onset studies classify reported content, and clinical command-following tests look for responses to specific tasks. fMRI, EEG and MEG are noninvasive. Surface and penetrating intracranial electrodes are invasive and are studied under specific clinical research protocols."
+  },
+  "writing": {
+    "nav": "Brain writing",
+    "title": "Stimulation and feedback",
+    "intro": "Prostheses deliver sensory feedback through patterned stimulation. Adaptive stimulation changes treatment based on sensed signals. Neurofeedback changes a task’s reward based on decoded activity, and dream incubation uses cues around sleep onset.",
+    "boundary": "Experimental success is measured by a specific outcome such as detecting a touch, recognizing a letter, changing a symptom or reporting a cued theme. Delivery methods, populations and evidence levels vary across studies."
+  },
+  "biological": {
+    "nav": "Biocomputing",
+    "title": "Biological and neuromorphic computing",
+    "intro": "Living cultures and organoids can supply dynamics for a computational readout. Predictive models of organoid activity address a separate question about how those dynamics unfold. Neuromorphic chips implement event-driven computation in silicon.",
+    "boundary": "Compare the task, training protocol, stability and baselines. Reservoir computing, forecasting neural activity and building programmable spiking hardware each call for different measures of progress."
+  }
+}

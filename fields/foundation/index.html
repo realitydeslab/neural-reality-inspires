@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Encoding predicts a measured neural response from a stimulus. Foundation models learn from many recordings or tasks and can be adapted to a new subject, task or measurement. TRIBE v2 represents a stimulus-to-response route. Brain-JEPA learns directly from fMRI time series. Meta’s Universal Brain Model learns from five recording modalities and supplies representations for downstream tasks, including the Brain Perception Decoder.">
+<title>Brain encoding and foundation models · Reality Design Lab</title>
+<link rel="stylesheet" href="../../assets/app.css">
+<script src="../../assets/app.js" defer></script>
+</head>
+<body>
+<header class="masthead">
+<div class="masthead__top">
+<a class="brand" href="https://reality.design"><span class="brand__name">reality design lab</span><span class="brand__tag">design new realities</span></a>
+<button class="theme-toggle" id="theme" type="button" aria-label="Dark theme" hidden>◐</button>
+</div>
+<h1 class="title">Brain encoding and foundation models<em>.</em></h1>
+<p class="lede">Encoding predicts a measured neural response from a stimulus. Foundation models learn from many recordings or tasks and can be adapted to a new subject, task or measurement. TRIBE v2 represents a stimulus-to-response route. Brain-JEPA learns directly from fMRI time series. Meta’s Universal Brain Model learns from five recording modalities and supplies representations for downstream tasks, including the Brain Perception Decoder.</p>
+
+</header>
+<nav class="tabs" aria-label="Research fields"><a class="tab" href="../../index.html">Research map</a><a class="tab" href="../../fields/animal/">Animal brains</a><a class="tab" href="../../fields/foundation/" aria-current="page">Brain models</a><a class="tab" href="../../fields/convergence/">Convergence</a><a class="tab" href="../../fields/transfer/">Model transfer</a><a class="tab" href="../../fields/decode/">Human decoding</a><a class="tab" href="../../fields/writing/">Brain writing</a><a class="tab" href="../../fields/biological/">Biocomputing</a><a class="tab" href="../../groups/">Groups</a></nav>
+<main><p class="intro">Cross-subject results depend on the amount of calibration and on which people, scanners and stimuli were held out. Cross-species tests require a defined correspondence between signals, cell types, areas or tasks.</p>
+<form class="filters" hidden>
+<label>Search cases <input id="query" type="search" autocomplete="off"></label>
+<label>Subfield <select id="subfield"><option value="">All subfields</option><option value="Brain Dynamics Foundation Models">Brain Dynamics Foundation Models</option><option value="Cross-Subject Decoding">Cross-Subject Decoding</option><option value="Cross-species decoding">Cross-species decoding</option><option value="Cross-species encoding">Cross-species encoding</option><option value="Multimodal Brain Response Prediction">Multimodal Brain Response Prediction</option></select></label>
+</form>
+<p class="meta mono" id="status" role="status">7 cases</p>
+<section class="subfield" data-subfield="Brain Dynamics Foundation Models"><h3>Brain Dynamics Foundation Models</h3><div class="grid"><article class="card">
+<p class="tag mono">2026 · Meta FAIR manuscript</p>
+<h3><a href="https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf">Universal Brain Model: a unified architecture to scale with human brain activity ↗</a></h3>
+<p>The authors trained one architecture across EEG, MEG, iEEG, fMRI and fNIRS and report top-three performance on 73% of evaluated task–device pairs in NeuralBench.</p>
+<p class="meta mono">Hubert Banville et al. · Abstract only</p>
+</article><article class="card">
+<p class="tag mono">2024 · NeurIPS 2024</p>
+<h3><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/9c3828adf1500f5de3c56f6550dfe43c-Abstract-Conference.html">Brain-JEPA: Brain Dynamics Foundation Model with Gradient Positioning and Spatiotemporal Masking ↗</a></h3>
+<p>Brain-JEPA combines functional brain gradients with spatiotemporal masking to learn transferable fMRI representations that improve demographic, clinical and individual-trait prediction.</p>
+<p class="meta mono">Zijian Dong et al. · Abstract only</p>
+</article></div></section><section class="subfield" data-subfield="Cross-Subject Decoding"><h3>Cross-Subject Decoding</h3><div class="grid"><article class="card">
+<p class="tag mono">2024 · ICML 2024</p>
+<h3><a href="https://proceedings.mlr.press/v235/scotti24a.html">MindEye2: Shared-Subject Models Enable fMRI-To-Image With 1 Hour of Data ↗</a></h3>
+<p>Pretraining a shared visual decoding model across participants enabled reconstruction of viewed images after adaptation with approximately one hour of fMRI data from a new participant.</p>
+<p class="meta mono">Paul S. Scotti et al. · Full text</p>
+</article></div></section><section class="subfield" data-subfield="Cross-species decoding"><h3>Cross-species decoding</h3><div class="grid"><article class="card">
+<p class="tag mono">2026 · Imaging Neuroscience</p>
+<h3><a href="https://pubmed.ncbi.nlm.nih.gov/42948243/">Somatotopic functional connectivity gradients in the monkey and human striatum ↗</a></h3>
+<p>A cross-species decoder using an anatomically aligned macaque somatotopic map accurately predicted the organization of body-part representations in the human posterior putamen.</p>
+<p class="meta mono">Naokazu Goda et al. · Abstract only</p>
+</article><article class="card">
+<p class="tag mono">2026 · bioRxiv preprint</p>
+<h3><a href="https://pubmed.ncbi.nlm.nih.gov/42856378/">Translating functional brain activity between humans and monkeys ↗</a></h3>
+<p>Spatiotemporal alignment and between-species decoding of human and macaque fMRI revealed a broadly conserved visual hierarchy alongside stimulus-dependent differences in higher-order cortical correspondence.</p>
+<p class="meta mono">K. Braunlich et al. · Abstract only</p>
+</article></div></section><section class="subfield" data-subfield="Cross-species encoding"><h3>Cross-species encoding</h3><div class="grid"><article class="card">
+<p class="tag mono">2026 · arXiv preprint</p>
+<h3><a href="https://arxiv.org/abs/2612.24909">A foundation model of visual brain activity across modalities and species ↗</a></h3>
+<p>NeuroPlato predicted neuronal responses in two held-out macaques using human neural recordings, electrode descriptors and unlabelled target responses without fitting a separate readout to either target animal.</p>
+<p class="meta mono">Dongyang Li et al. · Abstract only</p>
+</article></div></section><section class="subfield" data-subfield="Multimodal Brain Response Prediction"><h3>Multimodal Brain Response Prediction</h3><div class="grid"><article class="card">
+<p class="tag mono">2026 · arXiv / Meta AI Research</p>
+<h3><a href="https://ai.meta.com/research/publications/a-foundation-model-of-vision-audition-and-language-for-in-silico-neuroscience/">A foundation model of vision, audition, and language for in-silico neuroscience ↗</a></h3>
+<p>TRIBE v2, trained using over 1,000 hours of fMRI from 720 participants, predicts human brain responses to previously unseen audiovisual and linguistic stimuli, tasks and participants more accurately than conventional linear encoding models.</p>
+<p class="meta mono">Stéphane d&#x27;Ascoli et al. · Abstract only</p>
+</article></div></section></main>
+<footer class="foot mono"><a href="../../data/entries.json">Case data (JSON)</a><a href="../../catalog.md">Full catalog (Markdown)</a></footer>
+</body>
+</html>

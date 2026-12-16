@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Distillation transfers behavior during training. Stitching connects part of one network to part of another. Activation and KV-cache handoffs reuse prompt computation at inference time. Learned translators address differences in layers, channel dimensions and tokenization.">
+<title>Large-to-small model transfer · Reality Design Lab</title>
+<link rel="stylesheet" href="../../assets/app.css">
+<script src="../../assets/app.js" defer></script>
+</head>
+<body>
+<header class="masthead">
+<div class="masthead__top">
+<a class="brand" href="https://reality.design"><span class="brand__name">reality design lab</span><span class="brand__tag">design new realities</span></a>
+<button class="theme-toggle" id="theme" type="button" aria-label="Dark theme" hidden>◐</button>
+</div>
+<h1 class="title">Large-to-small model transfer<em>.</em></h1>
+<p class="lede">Distillation transfers behavior during training. Stitching connects part of one network to part of another. Activation and KV-cache handoffs reuse prompt computation at inference time. Learned translators address differences in layers, channel dimensions and tokenization.</p>
+
+</header>
+<nav class="tabs" aria-label="Research fields"><a class="tab" href="../../index.html">Research map</a><a class="tab" href="../../fields/animal/">Animal brains</a><a class="tab" href="../../fields/foundation/">Brain models</a><a class="tab" href="../../fields/convergence/">Convergence</a><a class="tab" href="../../fields/transfer/" aria-current="page">Model transfer</a><a class="tab" href="../../fields/decode/">Human decoding</a><a class="tab" href="../../fields/writing/">Brain writing</a><a class="tab" href="../../fields/biological/">Biocomputing</a><a class="tab" href="../../groups/">Groups</a></nav>
+<main><p class="intro">Compare the same task against native receiver performance, standalone sender performance and a text-mediated handoff when available. A result near the receiver baseline can establish efficient reuse while leaving the sender’s advantage unmeasured.</p>
+<form class="filters" hidden>
+<label>Search cases <input id="query" type="search" autocomplete="off"></label>
+<label>Subfield <select id="subfield"><option value="">All subfields</option><option value="Cross-model translators">Cross-model translators</option><option value="Distillation">Distillation</option><option value="Large-to-small activation handoff">Large-to-small activation handoff</option><option value="Large-to-small prefill handoff">Large-to-small prefill handoff</option><option value="Model stitching">Model stitching</option></select></label>
+</form>
+<p class="meta mono" id="status" role="status">13 cases</p>
+<section class="subfield" data-subfield="Cross-model translators"><h3>Cross-model translators</h3><div class="grid"><article class="card">
+<p class="tag mono">2026 · arXiv</p>
+<h3><a href="https://arxiv.org/abs/2609.32259">Prefill-Free Cross-Family KV Cache Transfer for Heterogeneous Multi-Agent LLMs ↗</a></h3>
+<p>HeteroFold translated caches between frozen models with different tokenizers and architectures, achieving a 10.7-fold speedup over native receiver prefill for Llama-3.1-8B to Ministral-3-14B transfer at 32K context length.</p>
+<p class="meta mono">Vincent-Daniel Yun et al. · Abstract only</p>
+</article><article class="card">
+<p class="tag mono">2026 · arXiv</p>
+<h3><a href="https://arxiv.org/abs/2608.04893">When Does Latent Communication Pay? A Causal Audit of Relayed KV Caches in Multi-Agent LLMs ↗</a></h3>
+<p>Controlled cache substitutions showed that substantial performance gains can persist when receivers obtain another example&#x27;s cache, demonstrating that benchmark improvements alone cannot establish example-specific information transfer.</p>
+<p class="meta mono">Jiaming Cheng, Subhransu Das and Rajiv Ramnath · Abstract only</p>
+</article><article class="card">
+<p class="tag mono">2025 · arXiv</p>
+<h3><a href="https://arxiv.org/abs/2505.12540">Harnessing the Universal Geometry of Embeddings ↗</a></h3>
+<p>The vec2vec method learned to translate text embeddings between independently trained encoders without paired examples or encoder access, achieving high cosine similarity across heterogeneous model pairs.</p>
+<p class="meta mono">Rishi Jha, Collin Zhang, Vitaly Shmatikov and John X. Morris · Abstract only</p>
+</article><article class="card">
+<p class="tag mono">2024 · arXiv</p>
+<h3><a href="https://arxiv.org/abs/2406.15057">Latent Space Translation via Inverse Relative Projection ↗</a></h3>
+<p>Using an invertible relative representation as an intermediary enabled direct translation between independently trained latent spaces and zero-shot stitching of pretrained encoders and classifiers across modalities.</p>
+<p class="meta mono">Valentino Maiorca et al. · Abstract only</p>
+</article></div></section><section class="subfield" data-subfield="Distillation"><h3>Distillation</h3><div class="grid"><article class="card">
+<p class="tag mono">2023 · Findings of ACL 2023</p>
+<h3><a href="https://aclanthology.org/2023.findings-acl.507/">Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes ↗</a></h3>
+<p>Using teacher-generated rationales as additional supervision enabled a 770-million-parameter T5 student trained on 80% of the ANLI dataset to outperform a few-shot 540-billion-parameter PaLM teacher.</p>
+<p class="meta mono">Cheng-Yu Hsieh et al. · Abstract only</p>
+</article><article class="card">
+<p class="tag mono">2020 · Findings of EMNLP 2020</p>
+<h3><a href="https://aclanthology.org/2020.findings-emnlp.372/">TinyBERT: Distilling BERT for Natural Language Understanding ↗</a></h3>
+<p>Distillation during both pretraining and task-specific learning produced a four-layer student retaining more than 96.8% of BERT-Base&#x27;s GLUE performance with a 7.5-fold reduction in model size and 9.4-fold faster inference.</p>
+<p class="meta mono">Xiaoqi Jiao et al. · Abstract only</p>
+</article><article class="card">
+<p class="tag mono">2019 · EMNLP-IJCNLP 2019</p>
+<h3><a href="https://aclanthology.org/D19-1441/">Patient Knowledge Distillation for BERT Model Compression ↗</a></h3>
+<p>Training shallow BERT students to imitate multiple intermediate teacher layers improved performance across several language tasks while increasing training efficiency.</p>
+<p class="meta mono">Siqi Sun et al. · Abstract only</p>
+</article></div></section><section class="subfield" data-subfield="Large-to-small activation handoff"><h3>Large-to-small activation handoff</h3><div class="grid"><article class="card">
+<p class="tag mono">2026 · arXiv</p>
+<h3><a href="https://arxiv.org/abs/2611.21301">Latent Bridge: Asking for Help Without Words ↗</a></h3>
+<p>A learned bridge converting large-model prefill activations into additional attention keys and values raised Qwen3.5-4B&#x27;s macro-average across five mathematics and coding benchmarks from 63.94% to 66.74% with GLM-5.3 and 66.20% with DeepSeek-V4-Flash, while Qwen generated every output token.</p>
+<p class="meta mono">Qichao Wang et al. · Full text</p>
+</article></div></section><section class="subfield" data-subfield="Large-to-small prefill handoff"><h3>Large-to-small prefill handoff</h3><div class="grid"><article class="card">
+<p class="tag mono">2026 · arXiv</p>
+<h3><a href="https://arxiv.org/abs/2608.30963">A Universal Context-Reuse Layer for Cross-Model KV Sharing ↗</a></h3>
+<p>Translating Llama-3.1-70B&#x27;s cache for Qwen2.5-7B achieved 44.0% accuracy against native Qwen&#x27;s 45.7% while reducing measured latency from 899 to 138 milliseconds.</p>
+<p class="meta mono">Yi Li et al. · Abstract only</p>
+</article><article class="card">
+<p class="tag mono">2026 · arXiv</p>
+<h3><a href="https://arxiv.org/abs/2611.11761">BridgeKV: Large-Model Prefill and Small-Model Decoding for LLM Inference via KV Cache Translation ↗</a></h3>
+<p>Translating a larger model&#x27;s prompt cache for a smaller decoder from the same family outperformed matched fine-tuned small-model baselines in all 30 evaluated settings and closed up to 80% of the quality gap to the larger model.</p>
+<p class="meta mono">Payman Behnam et al. · Abstract only</p>
+</article></div></section><section class="subfield" data-subfield="Model stitching"><h3>Model stitching</h3><div class="grid"><article class="card">
+<p class="tag mono">2026 · arXiv</p>
+<h3><a href="https://arxiv.org/abs/2603.12433">Revisiting Model Stitching In the Foundation Model Era ↗</a></h3>
+<p>Matching features at the target network&#x27;s penultimate layer improved stitching across heterogeneous vision foundation models, with some deeply stitched combinations outperforming both constituent models.</p>
+<p class="meta mono">Zheda Mai et al. · Abstract only</p>
+</article><article class="card">
+<p class="tag mono">2025 · arXiv</p>
+<h3><a href="https://arxiv.org/abs/2506.06609">Transferring Linear Features Across Language Models With Model Stitching ↗</a></h3>
+<p>Affine mappings between language-model residual streams transferred probes and steering vectors across models and enabled up to 50% cheaper sparse-autoencoder training through small-to-large initialization.</p>
+<p class="meta mono">Alan Chen et al. · Abstract only</p>
+</article><article class="card">
+<p class="tag mono">2021 · NeurIPS 2021</p>
+<h3><a href="https://proceedings.neurips.cc/paper_files/paper/2021/hash/01ded4259d101feb739b06c399e9cd9c-Abstract.html">Revisiting Model Stitching to Compare Neural Representations ↗</a></h3>
+<p>A simple trainable connector allowed independently trained supervised and self-supervised networks of the same architecture to exchange intermediate representations with negligible performance loss.</p>
+<p class="meta mono">Yamini Bansal, Preetum Nakkiran and Boaz Barak · Abstract only</p>
+</article></div></section></main>
+<footer class="foot mono"><a href="../../data/entries.json">Case data (JSON)</a><a href="../../catalog.md">Full catalog (Markdown)</a></footer>
+</body>
+</html>

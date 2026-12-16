@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Yukiyasu Kamitani · Kamitani Lab",
+    "link": "https://kamitani-lab.ist.i.kyoto-u.ac.jp/about/",
+    "summary": "Visual decoding, imagery, and sleep-onset dream reports."
+  },
+  {
+    "name": "Tomoyasu Horikawa · NTT",
+    "link": "https://www.kecl.ntt.co.jp/people/tomoyasu.horikawa.hp/",
+    "summary": "Mind Captioning and semantic representations of perceived and recalled scenes."
+  },
+  {
+    "name": "Alexander Huth and Jerry Tang · HuthLab",
+    "link": "https://huthlab.github.io/people.html",
+    "summary": "Natural language encoding, semantic reconstruction, and mapping across participants."
+  },
+  {
+    "name": "Jean-Rémi King · Meta FAIR Brain & AI",
+    "link": "https://kingjr.github.io/",
+    "summary": "Brain foundation models and multimodal neural encoding and decoding."
+  },
+  {
+    "name": "Phillip Isola · MIT CSAIL",
+    "link": "https://www.csail.mit.edu/person/phillip-john-isola",
+    "summary": "Representation learning and the Platonic Representation Hypothesis."
+  },
+  {
+    "name": "Shinji Nishimoto and Yu Takagi · Visual reconstruction",
+    "link": "https://nishimotolab.org/",
+    "summary": "Visual brain encoding and image reconstruction, including the diffusion-decoding collaboration."
+  },
+  {
+    "name": "Frank Willett · Stanford",
+    "link": "https://biox.stanford.edu/people/frank-willett",
+    "summary": "Intracortical interfaces for handwriting, speech and inner speech."
+  },
+  {
+    "name": "Edward Chang · UCSF Chang Lab",
+    "link": "https://changlab.ucsf.edu/",
+    "summary": "Neural speech mechanisms, real-time decoding and avatar control."
+  },
+  {
+    "name": "Sergey Stavisky · UC Davis Neuroprosthetics Lab",
+    "link": "https://health.ucdavis.edu/neurological-surgery/research/labs/",
+    "summary": "Speech neuroprostheses and fast calibration for assistive communication."
+  },
+  {
+    "name": "Grégoire Courtine · EPFL",
+    "link": "https://www.epfl.ch/labs/courtine-lab/",
+    "summary": "Brain–spine interfaces and restoration of locomotion."
+  },
+  {
+    "name": "MICrONS Consortium",
+    "link": "https://www.microns-explorer.org/",
+    "summary": "Joint functional imaging and electron microscopy of mouse visual cortex."
+  },
+  {
+    "name": "Michael Bonner · Johns Hopkins",
+    "link": "https://www.bonnerlab.org/",
+    "summary": "How visual dimensions recur across neural networks and predict visual cortex."
+  },
+  {
+    "name": "Uri Hasson and Ariel Goldstein · Hasson Lab research",
+    "link": "https://hassonlab.princeton.edu/people/ariel-goldstein",
+    "summary": "Naturalistic language processing and comparisons between intracranial signals and language models."
+  },
+  {
+    "name": "Adam Haar Horowitz and Pattie Maes · MIT Media Lab",
+    "link": "https://www.media.mit.edu/posts/mas-s63-engineering-sleep-and-dreams/",
+    "summary": "Sleep-onset interaction, dream engineering and targeted dream incubation."
+  },
+  {
+    "name": "Mariya Toneva · NeuroAI",
+    "link": "https://mtoneva.com/index.html",
+    "summary": "Relationships between language-model representations and neural recordings, including brain-tuning."
+  }
+]
