@@ -2,28 +2,91 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="A research atlas of neural representation across animal brains, human neuroscience, and large language and multimodal models.">
-<title>Neural Reality Inspires · Reality Design Lab</title>
-<link rel="stylesheet" href="assets/app.css">
-<script src="assets/app.js" defer></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neural Reality Inspire</title>
+<meta name="description" content="A map of neural representation across animal brains, human neuroscience and AI models: connectomes and whole-brain emulation, neural codes, brain–model alignment, representational convergence, brain foundation models, representation transfer, brain decoding, BCIs, brain stimulation, interpretability and organoid computing. Verified works with images, videos and paper links. By Reality Design Lab.">
+<meta property="og:title" content="Neural Reality Inspire">
+<meta property="og:description" content="Representations, in neurons and in weights: a bilingual, illustrated map of neural representation across brains and AI models, by Reality Design Lab.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/markdown" href="catalog.md" title="Full catalog for AI (Markdown)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css?v=1797485945">
 </head>
 <body>
+
 <header class="masthead">
-<div class="masthead__top">
-<a class="brand" href="https://reality.design"><span class="brand__name">reality design lab</span><span class="brand__tag">design new realities</span></a>
-<button class="theme-toggle" id="theme" type="button" aria-label="Dark theme" hidden>◐</button>
-</div>
-<h1 class="title">Neural Reality Inspires<em>.</em></h1>
-<p class="lede">A research atlas of neural representation across animal brains, human neuroscience, and large language and multimodal models.</p>
-<dl class="stats mono"><div><dt>Cases</dt><dd>90</dd></div><div><dt>Fields</dt><dd>7</dd></div><div><dt>Research groups</dt><dd>15</dd></div></dl>
+  <div class="masthead__top">
+    <a class="brand" href="https://reality.design" target="_blank" rel="noopener" aria-label="reality design lab">
+      <span class="brand__name">reality design lab</span>
+      <span class="brand__tag">design new realities</span>
+    </a>
+    <div class="masthead__tools">
+      <button class="lang-toggle mono" id="langToggle" type="button" aria-label="Switch language"></button>
+      <button class="theme-toggle mono" id="themeToggle" type="button" aria-label="Toggle light or dark theme">◐</button>
+    </div>
+  </div>
+  <h1 class="title" data-i18n-html="title"></h1>
+  <p class="lede" data-i18n="lede"></p>
+  <dl class="stats mono" id="stats"></dl>
 </header>
-<nav class="tabs" aria-label="Research fields"><a class="tab" href="index.html" aria-current="page">Research map</a><a class="tab" href="fields/animal/">Animal brains</a><a class="tab" href="fields/foundation/">Brain models</a><a class="tab" href="fields/convergence/">Convergence</a><a class="tab" href="fields/transfer/">Model transfer</a><a class="tab" href="fields/decode/">Human decoding</a><a class="tab" href="fields/writing/">Brain writing</a><a class="tab" href="fields/biological/">Biocomputing</a><a class="tab" href="groups/">Groups</a></nav>
-<main><a class="card feature" href="fields/convergence/#the-platonic-brain">
-<p class="tag mono">Featured paper · 2026 · arXiv preprint</p>
-<h3>The Platonic Brain: Representational Convergence in EEG Foundation Models ↗</h3>
-<p>Across 14 EEG models and six participants, better EEG-marker decoding tracked stronger agreement among model families and stronger global alignment with language representations. Vision and local cross-modal alignment varied with the metric.</p>
-</a><h2>Explore the fields</h2><div class="grid"><article class="card"><p class="tag mono">6 cases</p><h3><a href="fields/animal/">Animal circuits and emulation ↗</a></h3><p>Connectomes specify who connects to whom. Neural recordings constrain how activity changes in a living circuit. Models can combine both kinds of evidence and test a prediction by comparing it with behavior or neural activity after an intervention.</p></article><article class="card"><p class="tag mono">7 cases</p><h3><a href="fields/foundation/">Brain encoding and foundation models ↗</a></h3><p>Encoding predicts a measured neural response from a stimulus. Foundation models learn from many recordings or tasks and can be adapted to a new subject, task or measurement. TRIBE v2 represents a stimulus-to-response route. Brain-JEPA learns directly from fMRI time series. Meta’s Universal Brain Model learns from five recording modalities and supplies representations for downstream tasks, including the Brain Perception Decoder.</p></article><article class="card"><p class="tag mono">11 cases</p><h3><a href="fields/convergence/">Representational convergence ↗</a></h3><p>Brains and artificial networks can be compared by asking whether the same images, words or time windows occupy similar positions in their representations. Studies compare local neighbors, global geometry, predictable components and transferable dimensions.</p></article><article class="card"><p class="tag mono">13 cases</p><h3><a href="fields/transfer/">Large-to-small model transfer ↗</a></h3><p>Distillation transfers behavior during training. Stitching connects part of one network to part of another. Activation and KV-cache handoffs reuse prompt computation at inference time. Learned translators address differences in layers, channel dimensions and tokenization.</p></article><article class="card"><p class="tag mono">35 cases</p><h3><a href="fields/decode/">Reading human neural activity ↗</a></h3><p>Decoding estimates a stimulus, action or state from neural activity. fMRI measures an indirect blood-oxygen signal. EEG and MEG capture fast aggregate dynamics. Implanted arrays measure more local signals and can support continuous control.</p></article><article class="card"><p class="tag mono">9 cases</p><h3><a href="fields/writing/">Stimulation and feedback ↗</a></h3><p>Prostheses deliver sensory feedback through patterned stimulation. Adaptive stimulation changes treatment based on sensed signals. Neurofeedback changes a task’s reward based on decoded activity, and dream incubation uses cues around sleep onset.</p></article><article class="card"><p class="tag mono">9 cases</p><h3><a href="fields/biological/">Biological and neuromorphic computing ↗</a></h3><p>Living cultures and organoids can supply dynamics for a computational readout. Predictive models of organoid activity address a separate question about how those dynamics unfold. Neuromorphic chips implement event-driven computation in silicon.</p></article></div></main>
-<footer class="foot mono"><a href="data/entries.json">Case data (JSON)</a><a href="catalog.md">Full catalog (Markdown)</a></footer>
+
+<nav class="tabs" id="tabs" role="tablist" aria-label="Views"></nav>
+
+<section class="filters" id="filters" aria-label="Filters">
+  <div class="filters__row">
+    <label class="search">
+      <span class="visually-hidden" data-i18n="search_label"></span>
+      <input id="q" type="search" autocomplete="off">
+    </label>
+    <div class="chips" id="eraChips"></div>
+    <select id="sort" class="mono" aria-label="Sort">
+      <option value="new" data-i18n="sort_new"></option>
+      <option value="old" data-i18n="sort_old"></option>
+      <option value="title" data-i18n="sort_title"></option>
+    </select>
+    <button id="hasVideo" class="chip" type="button" aria-pressed="false" data-i18n="has_video"></button>
+    <button id="hasPaper" class="chip" type="button" aria-pressed="false" data-i18n="has_paper"></button>
+    <button id="clear" class="mono clear" type="button" data-i18n="clear"></button>
+  </div>
+  <div class="facets" id="facetChips"></div>
+  <div class="active-creator mono" id="activeCreator" hidden></div>
+</section>
+
+<main id="main">
+  <div id="view-atlas" class="view"><div id="atlas"></div></div>
+  <div id="view-new" class="view"><div id="newHead"></div><div class="grid" id="newGrid"></div><div id="newFoot"></div></div>
+  <div id="view-field" class="view"><div id="fieldHead"></div><div id="fieldGrid"></div></div>
+  <div id="view-orgs" class="view"><div id="orgHead"></div><div id="orgList"></div></div>
+  <div id="view-works" class="view"><p class="count mono" id="worksCount"></p><div class="grid" id="grid"></div></div>
+  <div id="view-papers" class="view"><div id="papersHead"></div><div id="paperTable"></div></div>
+  <div id="view-starred" class="view"><div id="starredHead"></div><div class="grid" id="starGrid"></div></div>
+  <p class="empty" id="empty" hidden></p>
+</main>
+
+<footer class="foot mono">
+  <button id="generated" class="foot__link" type="button" data-go="new"></button>
+  <span data-i18n-html="foot_ai"></span>
+  <span data-i18n="foot_rights"></span>
+</footer>
+
+<dialog id="player" class="player" aria-label="Work details">
+  <div class="player__inner">
+    <div class="player__media" id="playerMedia"></div>
+    <aside class="player__info" id="playerInfo"></aside>
+    <button class="player__close mono" id="playerClose" type="button" aria-label="Close">ESC ✕</button>
+    <button class="player__nav player__nav--prev" id="prev" type="button" aria-label="Previous">←</button>
+    <button class="player__nav player__nav--next" id="next" type="button" aria-label="Next">→</button>
+  </div>
+</dialog>
+
+<div class="toast mono" id="toast" role="status" hidden></div>
+
+<script src="data/entries.js?v=1797485945"></script>
+<script src="assets/i18n.js?v=1797485945"></script>
+<script src="assets/export.js?v=1797485945"></script>
+<script src="assets/app.js?v=1797485945"></script>
 </body>
 </html>
