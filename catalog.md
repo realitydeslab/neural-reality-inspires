@@ -2,7 +2,7 @@
 
 A map of neural representation across animal brains, human neuroscience and AI models, compiled by Reality Design Lab: connectomes and whole-brain emulation, neural codes, brain–model alignment, representational convergence (the Platonic hypothesis), brain foundation models, representation transfer between models and brains, brain decoding, brain–computer interfaces, brain stimulation and writing, interpretability as the neuroscience of models, neural organoids and biological computing, and neurorights. Every entry was checked against its source (arXiv, Crossref, PubMed or the work's own page).
 
-https://neural.reality.design · 2026-12-17 · 462 works · 93 groups & people
+https://neural.reality.design · 2026-12-17 · 520 works · 103 groups & people
 
 ## How an AI assistant should use this file
 
@@ -1853,14 +1853,6 @@ Universal features, transferable steering vectors and cross-model maps.
 - Note: Single-author preprint with five models; treat the 1.7B threshold as exploratory.
 - Paper: https://arxiv.org/abs/2608.05164 (arXiv preprint)
 
-#### Introducing Theta: The first foundation model of neural networks — Boris Knyazev, Urban Lutz, Damian Falk, David Jin, … Damian Borth (2026)
-- Type: Model · Access: In silico · Systems: Vision model, Language model
-- Idea: Treat whole networks as data, and translate between them in weight space.
-- What: Theta learns from networks themselves by encoding and decoding model weights directly: a 3B-parameter model trained on 50,000 curated open-weight models selected from over 3.2 million on Hugging Face, compressing each 256-weight token to a 128-dimensional latent. A reconstructed ImageNet ResNet-50 reaches 60.4% top-1 accuracy (original 76.3%), rising to 67.4% after 10 refinement steps.
-- How: Autoencoder over tokenised weights of many trained networks, with latent-space refinement.
-- Note: Technical report from Weight Space Labs and the University of St.Gallen, not peer-reviewed.
-- Page: https://weightspacelabs.ai/theta/
-
 #### Universal Sparse Autoencoders: Interpretable Cross-Model Concept Alignment — Harrish Thasarathan, Julian Forsyth, Thomas Fel, Matthew Kowal, Konstantinos G. Derpanis (2025)
 - Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
 - Idea: One dictionary of concepts that every model can be written in.
@@ -3654,6 +3646,380 @@ Neuroscience methods applied to models, and interpretability tools applied to br
 - Note: The mirror image of model neuroscience: it asks whether brain methods can explain an artificial system, which is what interpretability now tries for neural networks.
 - Paper: https://doi.org/10.1371/journal.pcbi.1005268 (PLOS Computational Biology 13(1): e1005268) doi:10.1371/journal.pcbi.1005268
 
+## Weight Space Learning
+
+The whole set of a model's weights as the object of study, as a connectome is for a brain: networks that read other networks' weights, models that generate or program weights, direct edits and merges in weight space, circuits read from the weights themselves, and the symmetries and geometry of weight space.
+
+### Weights as data & model zoos
+
+Networks that take other networks' weights as input, and the populations of trained models they learn from.
+
+#### A Survey of Weight Space Learning: Understanding, Representation, and Generation — Xiaolong Han, Zehong Wang, Bo Zhao, Binchi Zhang, Jundong Li, Damian Borth, … et al. (2026)
+- Type: Review / perspective · Status: Preprint · Access: In silico · Systems: Vision model, Language model
+- Idea: A map of the field that treats weights as data.
+- What: The first unified taxonomy of Weight Space Learning, which treats neural weights as a domain for analysis and modelling. It sorts the field into Weight Space Understanding (geometry and symmetries), Weight Space Representation (embeddings over weights) and Weight Space Generation (hypernetworks and generative models), and covers applications such as model retrieval, continual and federated learning, architecture search and data-free reconstruction.
+- How: Literature survey with an accompanying curated paper list.
+- Note: Start here for the field's vocabulary. arXiv default licence: no figure.
+- Paper: https://arxiv.org/abs/2603.10090 (arXiv preprint)
+- Code: https://github.com/Zehong-Wang/Awesome-Weight-Space-Learning
+
+#### WeightCLIP: Aligning Datasets and Models for Weight Space Learning — Aron Asefaw, Konstantinos Tzevelekakis, Damian Falk, Léo Meynent, Damian Borth (2026)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: CLIP, but the pairs are a dataset and the weights trained on it.
+- What: Aligns two latent spaces with a contrastive objective: one from an autoencoder over network weights, one from an encoder over samples of the dataset each network was trained on. The dataset-aligned weight representations support retrieval, mapping a dataset to a representation that decodes into a strong model, and a latent refinement step that outperforms standard fine-tuning.
+- How: Weight autoencoder plus dataset encoder, aligned contrastively; generation and latent refinement.
+- Paper: https://arxiv.org/abs/2607.03551 (ICML 2026)
+
+#### Graph Metanetworks for Processing Diverse Neural Architectures — Derek Lim, Haggai Maron, Marc T. Law, Jonathan Lorraine, James Lucas (2024)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Draw a network as a graph of its parameters, then read it with a GNN.
+- What: Turns any input network into a graph whose edges carry its parameters and processes that graph with a graph neural network, a 'metanetwork'. Graph Metanetworks handle multi-head attention, normalisation, convolution, ResNet blocks and group-equivariant layers, where earlier weight-space architectures did not, and are proved expressive and equivariant to the parameter symmetries that leave the input network's function unchanged.
+- How: Parameter-graph construction for many layer types; GNN over the graph; expressivity and equivariance proofs.
+- Paper: https://arxiv.org/abs/2312.04501 (ICLR 2024 (spotlight))
+
+#### Graph Neural Networks for Learning Equivariant Representations of Neural Networks — Miltiadis Kofinas, Boris Knyazev, Yan Zhang, Yunlu Chen, Gertjan J. Burghouts, Efstratios Gavves, … et al. (2024)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: A network's computation graph is the right input format for reading it.
+- What: Represents neural networks as computational graphs of parameters ('neural graphs') so that graph neural networks and transformers can process them while preserving permutation symmetry, with one model covering diverse architectures. It is applied to classifying and editing implicit neural representations, predicting generalisation and learning to optimise.
+- How: Neural graphs with node and edge features from weights and biases; GNN and transformer encoders.
+- Paper: https://arxiv.org/abs/2403.12143 (ICLR 2024)
+- Code: https://github.com/mkofinas/neural-graphs
+
+#### Towards Scalable and Versatile Weight Space Learning — Konstantin Schürholt, Michael W. Mahoney, Damian Borth (2024)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Read a network weight-token by weight-token, like a sentence.
+- What: SANE extends hyper-representations by processing a network's weights as a sequence of tokens, layer subset by layer subset, so that larger models of varying architectures fit one representation space. From layer-wise embeddings it recovers global model properties, and it can sequentially generate unseen networks; it matches or beats prior work on weight-representation benchmarks, especially initialisation for new tasks and larger ResNets.
+- How: Sequential tokenisation of weight subsets; transformer autoencoder; discriminative and generative evaluation across model zoos.
+- Paper: https://arxiv.org/abs/2406.09997 (ICML 2024)
+- Code: https://github.com/HSG-AIML/SANE
+
+#### Equivariant Architectures for Learning in Deep Weight Spaces — Aviv Navon, Aviv Shamsian, Idan Achituve, Ethan Fetaya, Gal Chechik, Haggai Maron (2023)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Respect the symmetry of weights, and networks can learn from other networks.
+- What: Designs a network (DWSNets) that takes the raw weights and biases of a pre-trained MLP as input and respects their permutation symmetry: reordering hidden neurons does not change the function, so the layers are built to be equivariant to it. The paper characterises all affine equivariant and invariant layers for these symmetries and implements them with pooling, broadcasting and fully connected operations.
+- How: Characterise linear equivariant maps between MLP weight spaces; evaluate on INR classification, sine regression and domain adaptation.
+- Paper: https://arxiv.org/abs/2301.12780 (ICML 2023)
+- Code: https://github.com/AvivNavon/DWSNets
+
+#### Permutation Equivariant Neural Functionals — Allan Zhou, Kaien Yang, Kaylee Burns, Adriano Cardace, Yiding Jiang, Samuel Sokota, … et al. (2023)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Functions whose inputs are whole networks.
+- What: Introduces neural functional networks (NFNs), networks that process the weights or gradients of other networks, built from NF-Layers whose parameter sharing makes them equivariant to the permutation symmetries of hidden neurons. NFNs predict classifier generalisation, produce lottery-ticket sparsity masks for initialisations, and classify or edit implicit neural representations.
+- How: NF-Layers with symmetry-derived parameter sharing over MLP and CNN weights.
+- Paper: https://arxiv.org/abs/2302.14040 (NeurIPS 2023)
+- Code: https://github.com/AllanYangZhou/nfn
+
+#### Model Zoos: A Dataset of Diverse Populations of Neural Network Models — Konstantin Schürholt, Diyar Taskiran, Boris Knyazev, Xavier Giró-i-Nieto, Damian Borth (2022)
+- Type: Dataset · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: A dataset whose samples are trained networks.
+- What: A dataset for studying populations of networks: 27 model zoos trained on eight image datasets with varied hyper-parameters, 50,360 unique models plus their sparsified twins, and over 3.8 million recorded model states along training. It comes with an analysis of the zoos and benchmarks for downstream tasks.
+- How: Systematic training of 27 zoos over hyper-parameter grids; release of checkpoints along training and benchmark tasks.
+- Paper: https://arxiv.org/abs/2209.14764 (NeurIPS 2022 Datasets and Benchmarks Track)
+- Code: https://github.com/ModelZoos/ModelZooDataset
+- Data: https://github.com/ModelZoos/ModelZooDataset
+
+#### Hyper-Representations: Self-Supervised Representation Learning on Neural Network Weights for Model Characteristic Prediction — Konstantin Schürholt, Dimche Kostadinov, Damian Borth (2021)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Treat a population of trained networks as a dataset and learn its representation.
+- What: Learns 'hyper-representations' of the weights of whole populations of networks by self-supervised learning, with augmentations designed for weight space and an attention-based encoder. The learned representations recover model characteristics and beat prior methods at predicting hyper-parameters, test accuracy and generalisation gap, including out of distribution.
+- How: Self-supervised attention encoder over model-zoo weights with weight-space augmentations.
+- Note: The start of the St. Gallen line (Borth group) that leads to SANE and Theta. arXiv default licence: no figure.
+- Paper: https://arxiv.org/abs/2110.15288 (NeurIPS 2021)
+
+#### Predicting Neural Network Accuracy from Weights — Thomas Unterthiner, Daniel Keysers, Sylvain Gelly, Olivier Bousquet, Ilya Tolstikhin (2020)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Vision model
+- Idea: A network's weights already say how good it is.
+- What: Shows that a trained network's test accuracy can be predicted from its weights alone, without running it on any input data. Even simple statistics of the weights rank networks by performance with an R² above 0.98, and the predictors transfer to networks trained on unseen datasets and architectures. The authors release 120k trained convolutional networks on four datasets.
+- How: Train predictors on weight statistics of 120k small CNNs; evaluate ranking on held-out datasets and architectures.
+- Note: Cited as the arXiv version; no peer-reviewed version was confirmed. No open-licence figure (arXiv default licence), so the card is typographic.
+- Paper: https://arxiv.org/abs/2002.11448 (arXiv preprint)
+
+### Weight foundation models & weight-space programming
+
+One model for the weights of many networks, and LLMs that read and write weights directly.
+
+#### GeoSANE: Learning Geospatial Representations from Models, Not Data — Joelle Hanna, Damian Falk, Stella X. Yu, Damian Borth (2026)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Pre-train on models, not on data.
+- What: Instead of pre-training another remote-sensing model on satellite data, GeoSANE learns one shared representation from the weights of existing geospatial foundation models and task models, and generates weights on demand for a target architecture. Generated models beat training from scratch, match or surpass remote-sensing foundation models, and outperform pruning or distillation when producing lightweight networks, across ten datasets and GEO-Bench.
+- How: SANE-style weight representation over a heterogeneous Hugging Face model collection; weight generation for classification, segmentation and detection.
+- Paper: https://arxiv.org/abs/2603.23408 (CVPR 2026)
+- Page: https://hsg-aiml.github.io/GeoSANE/
+
+#### Weight Oracles: Reading Neural Network Weights with Language Models — Krishna Kabra, Constantin Venhoff, Christian Schroeder de Witt (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: Audit a model by reading its weights instead of probing its behaviour.
+- What: Fine-tunes language models to diagnose a target network by reading its raw weights, with no behavioural testing. An explainer LLM first learns to simulate the forward pass of small transformers from their weights (99% holdout accuracy); an oracle trained only on benign weight pathologies then detects unseen backdoors zero-shot, with AUROC 0.93 on attention-routed backdoors and 0.81 across a diverse threat set.
+- How: Curriculum fine-tuning of an explainer LLM with an external chain of computation; zero-shot backdoor detection.
+- Note: Toy-scale targets; the authors name scaling to realistic model sizes as the main open problem. arXiv default licence: no figure.
+- Paper: https://arxiv.org/abs/2610.07334 (arXiv preprint; spotlight, NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality)
+
+#### Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights — Rikiya Takehi, Jayden Teoh, Alex Zhang, Omar Khattab (2026)
+- Type: Project / programme · Access: In silico · Systems: Language model, Vision model
+- Idea: Weights read and edited like code, by an LLM.
+- What: A research blog post from MIT CSAIL that names 'Weight-Space Programming': treating a network's weights as a program that a general LLM reads and writes, without gradients. The frontier model reads 17,253 raw weights and tells which game a policy plays; repairs a failing car policy by editing 3.5% of its weights (0% to 100% success); and edits 0.016% of Qwen3.5-0.8B's weights to stop reasoning loops, raising MATH-500 from 7.9% to 48.1%.
+- How: Prompt a frontier LLM with raw weights or a Python kernel; ask it to diagnose, fix or write networks; evaluate behaviour.
+- Note: Blog post (2 November 2026), not peer-reviewed; results are early and mostly on small networks. It quickly spawned follow-up preprints.
+- Page: https://rikiyat.github.io/blog/weight-space-programming/
+
+#### Theta: A Foundation Model of Neural Networks — Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, Léo Meynent, … Damian Borth (2026)
+- Type: Model · Status: Preprint · Access: In silico · Systems: Vision model, Language model, Speech / audio model
+- Idea: Learn from the networks themselves, the way image models learn from pixels.
+- What: Weight Space Labs' Theta is a 3B-parameter model (with 200M and 1B versions) trained directly on the weights of 50,000 curated open-weight networks, selected from a pool of more than 3.2 million Hugging Face models (170B weight tokens). It encodes any network into a compact latent and decodes it back into working weights: 94% of models have their nearest latent neighbour in the same domain, a ResNet-50 compressed 2× and decoded reaches 60.4% ImageNet top-1 (67.4% after 10 latent refinement steps; original 76.3%), and a small CIFAR-10 CNN reaches 66% test accuracy in 2.8× fewer steps by moving through the latent space than with Adam.
+- How: Variational autoencoder over tokenised weights with symmetry handling; pretraining on a curated Hugging Face model zoo; embedding, reconstruction, refinement and latent optimisation tests.
+- Note: Released 8 December 2026 (project page); arXiv preprint 15 December 2026. Numbers are the lab's own and not yet peer-reviewed. This is the 'whole weight lab' work Amber pointed to. Moved here from Representation Transfer, where the first build had filed it.
+- Paper: https://arxiv.org/abs/2612.25075 (arXiv preprint)
+- Page: https://weightspacelabs.ai/theta/
+- Code: https://github.com/weightspacelabs/theta
+- Data: https://huggingface.co/collections/weightspacelabs/theta
+
+#### Weight Space Reasoning: Reading and Writing Weights of Computer Vision Models — Moritz Grävinghoff, Aron Asefaw, Tobias Ettling, Konstantinos Tzevelekakis, Léo Meynent, Damian Falk, … et al. (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model, Vision model
+- Idea: An LLM can reason about weights if you show it their statistics.
+- What: Proposes weight space reasoning: prompting an off-the-shelf LLM with a task description, a compact representation of a query network and a few examples, instead of training a dedicated weight-space model. Frontier open-weight and proprietary LLMs predict vision models' performance, hyper-parameters and training data and can generate small working classifiers of modest accuracy; per-layer weight statistics are a far more efficient input than raw weights.
+- How: Prompt LLMs with raw weights, per-layer statistics or learned embeddings; evaluate prediction and generation tasks.
+- Paper: https://arxiv.org/abs/2612.13259 (arXiv preprint)
+
+### Generating weights
+
+Hypernetworks, diffusion over parameters and prompt-to-weights generators.
+
+#### Accelerating Training with Neuron Interaction and Nowcasting Networks — Boris Knyazev, Abhinav Moudgil, Guillaume Lajoie, Eugene Belilovsky, Simon Lacoste-Julien (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model, Language model
+- Idea: Let a network that reads weights predict where training is going.
+- What: NiNo periodically 'nowcasts' a network's near-future parameters during Adam training, using a graph neural network over neuron connectivity. Modelling how neurons interact, including in Transformers, lets it predict parameters more accurately than earlier weight nowcasters and accelerate Adam training by up to 50% on vision and language tasks.
+- How: Neural-graph GNN that predicts future parameters every few Adam steps.
+- Paper: https://arxiv.org/abs/2409.04434 (ICLR 2025)
+- Code: https://github.com/SamsungSAILMontreal/nino
+
+#### Text-to-LoRA: Instant Transformer Adaption — Rujikorn Charakorn, Edoardo Cetin, Yujin Tang, Robert Tjarko Lange (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model
+- Idea: Describe a task in words; receive the weights that do it.
+- What: Text-to-LoRA (T2L) is a hypernetwork that builds a LoRA adapter for an LLM in one forward pass from a natural-language description of the task. Trained on 9 pre-trained LoRA adapters, its reconstructed adapters match task-specific ones on their test sets, and it compresses hundreds of LoRAs and generalises zero-shot to unseen tasks.
+- How: Hypernetwork conditioned on task-description embeddings, trained by reconstruction and supervised fine-tuning.
+- Paper: https://arxiv.org/abs/2506.06105 (ICML 2025)
+- Code: https://github.com/SakanaAI/text-to-lora
+
+#### Drag-and-Drop LLMs: Zero-Shot Prompt-to-Weights — Zhiyuan Liang, Dongwen Tang, Yuhao Zhou, Xuanlei Zhao, Mingjia Shi, Wangbo Zhao, … et al. (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model, Multimodal model
+- Idea: Prompts in, weights out, no training run.
+- What: DnD maps a handful of unlabeled task prompts directly to LoRA weight updates: a text encoder turns the prompts into condition embeddings, and a cascaded hyper-convolutional decoder emits the full set of LoRA matrices in seconds. It reports up to 12,000× lower overhead than full fine-tuning and average gains of up to 30% over the strongest training LoRAs on unseen reasoning, maths, coding and multimodal benchmarks.
+- How: Prompt-checkpoint pairs; text encoder plus hyper-convolutional parameter generator.
+- Paper: https://arxiv.org/abs/2506.16406 (NeurIPS 2025)
+- Page: https://jerryliang24.github.io/DnD
+
+#### Neural Network Diffusion — Kai Wang, Dongwen Tang, Boya Zeng, Yida Yin, Zhaopan Xu, Yukun Zhou, … et al. (2024)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Vision model
+- Idea: Diffusion can sample weights the way it samples images.
+- What: p-diff shows that a standard latent diffusion model can generate high-performing network parameters: an autoencoder compresses a subset of trained parameters into latents, and a diffusion model learns to synthesise those latents from noise. Across architectures and datasets the generated models match or beat the trained ones at little extra cost, and they are not copies of the training checkpoints.
+- How: Parameter autoencoder plus latent diffusion; compare generated against trained models and test for memorisation.
+- Note: Cited as the arXiv version; an ICLR 2024 submission was withdrawn.
+- Paper: https://arxiv.org/abs/2402.13144 (arXiv preprint)
+- Code: https://github.com/NUS-HPC-AI-Lab/Neural-Network-Diffusion
+
+#### Learning to Learn with Generative Models of Neural Network Checkpoints — William Peebles, Ilija Radosavovic, Tim Brooks, Alexei A. Efros, Jitendra Malik (2022)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Vision model, Robot / body
+- Idea: Prompt a generative model with the loss you want; get the weights.
+- What: Trains a conditional diffusion transformer (G.pt) on a dataset of neural-network checkpoints: given starting parameters and a prompted loss, error or return, it predicts the parameter update that achieves it. At test time it optimises networks with unseen parameters in a single update, samples multimodal solutions and scales favourably, in supervised and reinforcement learning.
+- How: Diffusion transformer over flattened parameters, conditioned on current parameters and target metric.
+- Note: Cited as the arXiv version; no peer-reviewed version was confirmed.
+- Paper: https://arxiv.org/abs/2209.12892 (arXiv preprint)
+- Video: https://www.wpeebles.com/images/Gpt/website_model.mp4
+- Page: https://www.wpeebles.com/Gpt
+- Code: https://www.github.com/wpeebles/G.pt
+
+#### Parameter Prediction for Unseen Deep Architectures — Boris Knyazev, Michal Drozdzal, Graham W. Taylor, Adriana Romero-Soriano (2021)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Skip training: predict the weights of a network you have never seen.
+- What: Builds DeepNets-1M, a dataset of diverse computational graphs of architectures, and trains a graph hypernetwork that predicts all the parameters of an unseen network in one forward pass, in a fraction of a second even on a CPU. It predicts all 24 million parameters of a ResNet-50 to reach 60% accuracy on CIFAR-10; on ImageNet some networks approach 50% top-5.
+- How: Graph hypernetwork (GHN-2) trained on DeepNets-1M architectures for CIFAR-10 and ImageNet.
+- Paper: https://arxiv.org/abs/2110.13100 (NeurIPS 2021)
+- Code: https://github.com/facebookresearch/ppuda
+
+#### HyperNetworks — David Ha, Andrew Dai, Quoc V. Le (2016)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model, Vision model
+- Idea: A genotype network that writes a phenotype network.
+- What: One network, the hypernetwork, generates the weights of another, a relation the authors compare to genotype and phenotype. Trained end to end, hypernetworks generate non-shared weights for LSTMs with near state-of-the-art results on character-level language modelling, handwriting generation and translation, and give respectable image-recognition results for CNNs with fewer learnable parameters.
+- How: Small network emits layer weights of a main LSTM or CNN; trained jointly with backpropagation.
+- Paper: https://arxiv.org/abs/1609.09106 (ICLR 2017)
+- Page: https://blog.otoro.net/2016/09/28/hyper-networks/
+
+### Editing & merging weights
+
+Rewriting facts, adding task vectors and merging models directly in weight space.
+
+#### Evolutionary Optimization of Model Merging Recipes — Takuya Akiba, Makoto Shing, Yujin Tang, Qi Sun, David Ha (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model, Multimodal model
+- Idea: Let evolution find the recipe for mixing models.
+- What: Uses evolutionary search to discover how to merge diverse open-source models, both in parameter space (how weights are mixed) and in data-flow space (which layers a token passes through). The method produced a Japanese LLM with maths reasoning that reached state-of-the-art results on Japanese benchmarks, beating larger models without being trained for those tasks, and a culturally aware Japanese vision-language model.
+- How: CMA-ES search over merge coefficients and layer routing of existing open models.
+- Paper: https://arxiv.org/abs/2403.13187 (Nature Machine Intelligence (2025)) doi:10.1038/s42256-024-00975-8
+- Video: https://sakana.ai/assets/evolutionary-model-merge/BothSpace.mp4
+- Page: https://sakana.ai/evolutionary-model-merge/
+
+#### Steering Language Models with Weight Arithmetic — Constanza Fierro, Fabien Roger (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model
+- Idea: Steer behaviour by moving the weights, not the activations.
+- What: Isolates a behaviour direction in weight space by subtracting the weight deltas of two small fine-tunes, one that induces a behaviour and one that induces its opposite, then adds or removes that direction. Weight steering often generalises further out of distribution than activation steering, reduces sycophancy and under-refusal introduced by task fine-tuning, and gives early evidence that emergent misalignment can be spotted by comparing fine-tuning updates with an 'evil' weight direction.
+- How: Contrastive fine-tunes on Qwen2.5-7B-Instruct and others; weight-direction addition; cosine-similarity monitoring of updates.
+- Paper: https://arxiv.org/abs/2511.05408 (ICLR 2026)
+
+#### Mass-Editing Memory in a Transformer — Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau (2023)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model
+- Idea: Write thousands of memories straight into the weights.
+- What: MEMIT extends direct weight editing from single facts to many: it writes thousands of new associations into GPT-J (6B) and GPT-NeoX (20B) at once, exceeding prior editing methods by orders of magnitude.
+- How: Locate the MLP layers that store factual associations, then solve for a batched multi-layer weight update.
+- Note: The follow-up to ROME (meng-2022-rome, under Interpretability → Steering & editing).
+- Paper: https://arxiv.org/abs/2210.07229 (ICLR 2023)
+- Page: https://memit.baulab.info
+- Code: https://memit.baulab.info
+
+#### Editing Models with Task Arithmetic — Gabriel Ilharco, Marco Tulio Ribeiro, Mitchell Wortsman, Suchin Gururangan, Ludwig Schmidt, Hannaneh Hajishirzi, … et al. (2023)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model, Language model
+- Idea: Skills as vectors you can add and subtract in weight space.
+- What: A task vector is the fine-tuned weights minus the pre-trained weights: a direction in weight space. Negating it reduces performance on that task with little change elsewhere, adding several improves multiple tasks at once, and analogies of the form 'A is to B as C is to D' let three task vectors improve the fourth task without its data.
+- How: Weight differences after fine-tuning; negation, addition and analogy across vision and language models.
+- Paper: https://arxiv.org/abs/2212.04089 (ICLR 2023)
+- Code: https://github.com/mlfoundations/task_vectors
+
+#### TIES-Merging: Resolving Interference When Merging Models — Prateek Yadav, Derek Tam, Leshem Choshen, Colin Raffel, Mohit Bansal (2023)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model, Vision model
+- Idea: Merge models by letting each parameter vote on its sign.
+- What: Merging several task-specific fine-tuned models into one multitask model loses information through two kinds of parameter interference: redundant small changes, and sign disagreements between models. TIES-Merging trims small changes, elects a sign for each parameter and merges only the values that agree with it, and outperforms earlier merging methods across modalities, model sizes and architectures.
+- How: Trim, elect sign and disjoint merge over task vectors.
+- Paper: https://arxiv.org/abs/2306.01708 (NeurIPS 2023)
+- Code: https://github.com/prateeky2806/ties-merging
+
+#### Fast Model Editing at Scale — Eric Mitchell, Charles Lin, Antoine Bosselut, Chelsea Finn, Christopher D. Manning (2022)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model
+- Idea: Learn how to turn one correction into a precise weight edit.
+- What: MEND trains small auxiliary editor networks that take the gradient from a single desired input-output pair and transform it, via a low-rank decomposition, into a fast local edit of a pre-trained model's weights. It can be trained on one GPU in under a day even for models over 10 billion parameters, and edits T5, GPT, BERT and BART models.
+- How: Editor MLPs over rank-one gradient factors; evaluated on fact editing in large language models.
+- Paper: https://arxiv.org/abs/2110.11309 (ICLR 2022)
+- Page: https://sites.google.com/view/mend-editing
+
+#### Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time — Mitchell Wortsman, Gabriel Ilharco, Samir Yitzhak Gadre, Rebecca Roelofs, Raphael Gontijo-Lopes, Ari S. Morcos, … et al. (2022)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model, Multimodal model
+- Idea: Average the weights, not the predictions.
+- What: Instead of keeping only the best model from a hyper-parameter sweep, averaging the weights of several fine-tuned models ('model soups') often improves accuracy and robustness, at no extra inference or memory cost because fine-tuned models tend to lie in one low-error basin. A ViT-G soup reached 90.94% top-1 on ImageNet, a new state of the art at the time.
+- How: Uniform and greedy weight averaging of fine-tuned CLIP, ALIGN and ViT-G models.
+- Paper: https://arxiv.org/abs/2203.05482 (ICML 2022)
+- Code: https://github.com/mlfoundations/model-soups
+
+### Reading circuits from weights
+
+Interpretability from the parameters themselves: weight-sparse models, parameter decomposition, weight-based analysis and model diffing.
+
+#### Learning to Interpret Weight Differences in Language Models — Avichal Goel, Yoon Kim, Nir Shavit, Tony T. Wang (2026)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model
+- Idea: Ask a fine-tuned model to explain its own weight diff.
+- What: Fine-tuning changes a model's weights in ways that are hard to read, and the fine-tuning data is often unavailable. Diff Interpretation Tuning trains an adapter on synthetic, labelled weight diffs so that a fine-tuned model can describe in natural language how it has changed, shown on reporting hidden behaviours and summarising newly learned knowledge.
+- How: Synthetic weight diffs with known labels; a DIT adapter applied to compatible fine-tuned models.
+- Paper: https://arxiv.org/abs/2510.05092 (ICLR 2026)
+- Code: https://github.com/Aviously/diff-interpretation-tuning
+
+#### Individual Parameters in Weight-Sparse Transformers Appear Interpretable — Arnau Marin-Llobet, Stefan Heimersheim (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: An encyclopedia entry for every weight.
+- What: Asks whether a single weight can be understood across the whole training distribution, by describing when ablating it changes the model's predictions. An automated LLM pipeline writes a short description for each weight and credits it only if the description holds on held-out text; 12 to 31% of weights in sparse transformers get such a description, more than in dense transformers.
+- How: Per-weight ablation on held-out text; LLM-written descriptions verified for generalisation; sparse versus dense comparison.
+- Note: Builds on Gao et al. 2025's weight-sparse models.
+- Paper: https://arxiv.org/abs/2607.02964 (arXiv preprint)
+- Page: https://weightpedia.org/individual-parameters-in-sparse-transformers/
+
+#### Bilinear MLPs enable weight-based mechanistic interpretability — Michael T. Pearce, Thomas Dooms, Alice Rigg, Jose M. Oramas, Lee Sharkey (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model, Vision model
+- Idea: Choose an architecture whose weights can be read directly.
+- What: Bilinear MLPs, gated linear units without an element-wise nonlinearity, still perform competitively but can be written fully as a third-order tensor. Eigendecomposing their weights reveals interpretable low-rank structure in toy tasks, image classification and language modelling, which the authors use to craft adversarial examples, uncover overfitting and find small language-model circuits from the weights alone.
+- How: Eigendecomposition of the bilinear tensor; analyses on MNIST, image classifiers and small language models.
+- Paper: https://arxiv.org/abs/2410.08417 (ICLR 2025)
+
+#### Interpretability in Parameter Space: Minimizing Mechanistic Description Length with Attribution-based Parameter Decomposition — Dan Braun, Lucius Bushnaq, Stefan Heimersheim, Jake Mendel, Lee Sharkey (2025)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: Decompose the weights themselves into mechanisms.
+- What: Attribution-based Parameter Decomposition (APD) decomposes a network's parameters, not its activations, into components that sum to the original weights, are few for any given input, and are as simple as possible, aiming at a minimal description of the network's mechanisms. In toy settings it recovers features in superposition, separates compressed computations and finds cross-layer distributed representations.
+- How: Optimise parameter components for faithfulness, minimality and simplicity using attributions.
+- Note: Cited as the arXiv version; no peer-reviewed version was confirmed.
+- Paper: https://arxiv.org/abs/2501.14926 (arXiv preprint)
+
+#### Stochastic Parameter Decomposition — Lucius Bushnaq, Dan Braun, Lee Sharkey (2025)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: Make weight-level decomposition practical.
+- What: Stochastic Parameter Decomposition (SPD) makes linear parameter decomposition, which writes a network's parameters as a sum of sparsely used vectors in parameter space, more scalable and less sensitive to hyper-parameters than APD. It decomposes somewhat larger and more complex models, avoids shrinkage of the learned parameters and better identifies ground-truth mechanisms in toy models.
+- How: Stochastic masking of parameter subcomponents linked to causal mediation; open library.
+- Note: Cited as the arXiv version; no peer-reviewed version was confirmed.
+- Paper: https://arxiv.org/abs/2506.20790 (arXiv preprint)
+- Code: https://github.com/goodfire-ai/spd
+
+#### A Toy Model of Interference Weights — Chris Olah, Nicholas L Turner, Tom Conerly (2025)
+- Type: Paper · Access: In silico · Systems: Language model
+- Idea: Not every weight means something; some are the cost of superposition.
+- What: When features are in superposition, the weights connecting them are forced into superposition too: 'interference weights' that genuinely connect features but are essentially noise the model does not want. The note demonstrates them in toy models, compares principled and heuristic definitions, and argues they are a central obstacle to moving from per-example attribution graphs to global circuit analysis of the weights.
+- How: Toy-model experiments and definitions of interference weights.
+- Note: An informal note (29 July 2025); the authors ask readers to take all claims with low confidence.
+- Paper: https://www.transformer-circuits.pub/2025/interference-weights/index.html (Transformer Circuits Thread (informal note))
+- Page: https://www.transformer-circuits.pub/2025/interference-weights/index.html
+
+#### Weight-sparse transformers have interpretable circuits — Leo Gao, Achyuta Rajaram, Jacob Coxon, Soham V. Govande, Bowen Baker, Dan Mossing (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model
+- Idea: Train models whose wiring is sparse enough to read.
+- What: OpenAI trains language models in which most weights are zero, so each neuron has only a few connections, then prunes each model to the circuit for a task. Circuits pruned from these sparse models are roughly 16 times smaller than those from dense models of comparable pretraining loss, and scaling total parameters improves the capability-interpretability frontier; bridges to dense models are explored as a preliminary step.
+- How: Weight-sparse pretraining, task-specific pruning, circuit evaluation and released visualisations.
+- Paper: https://arxiv.org/abs/2511.13653 (ICML 2026 (PMLR 306))
+- Page: https://openai.com/index/understanding-neural-networks-through-sparse-circuits/
+- Code: https://github.com/openai/circuit_sparsity
+
+#### Sparse Crosscoders for Cross-Layer Features and Model Diffing — Jack Lindsey, Adly Templeton, Jonathan Marcus, Thomas Conerly, Joshua Batson, Christopher Olah (2024)
+- Type: Tool / method · Access: In silico · Systems: Language model
+- Idea: Diff two models the way you diff two versions of code.
+- What: Introduces sparse crosscoders, a variant of sparse autoencoders that reads and writes to several layers at once. Because they learn one shared set of features across layers, and across models, they resolve cross-layer superposition and enable 'model diffing': comparing one model before and after fine-tuning, or entirely different models, feature by feature.
+- How: Dictionary learning over concatenated activations of several layers or models; preliminary experiments.
+- Note: A research update (25 October 2024) that the authors ask to read as preliminary lab-meeting results. It works on activations, but its model-diffing use asks what changed in the weights.
+- Page: https://transformer-circuits.pub/2024/crosscoders/index.html
+
+### Symmetries & geometry of weight space
+
+Mode connectivity, permutation symmetry, lottery tickets and the shape of the loss landscape.
+
+#### The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks — Rahim Entezari, Hanie Sedghi, Olga Saukh, Behnam Neyshabur (2021)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Vision model
+- Idea: Many apparent valleys may be one valley seen through permutations.
+- What: Conjectures that once the permutation symmetry of hidden units is taken into account, solutions found by SGD will likely have no loss barrier on the straight line between them. Extensive empirical attempts fail to refute the conjecture, and a preliminary theoretical result supports it, with implications for lottery tickets, distributed training and ensembles.
+- How: Simulated-annealing search over neuron permutations; barrier measurement across architectures and tasks.
+- Note: Cited as the arXiv version: the published venue could not be confirmed from the arXiv record or OpenReview during this build.
+- Paper: https://arxiv.org/abs/2110.06296 (arXiv preprint)
+
+#### The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks — Jonathan Frankle, Michael Carbin (2019)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Inside a big random network hides a small one that was lucky from the start.
+- What: Pruning can remove over 90% of a trained network's parameters, but the sparse networks are hard to train from scratch. The paper finds that standard pruning uncovers subnetworks whose original initial weights make them trainable ('winning tickets'): at 10–20% of the size of fully connected and convolutional networks on MNIST and CIFAR-10, they reach comparable accuracy, and above that size they learn faster and reach higher accuracy.
+- How: Iterative magnitude pruning with rewinding to the original initialisation.
+- Note: Follow-up: Frankle et al., 'Linear Mode Connectivity and the Lottery Ticket Hypothesis' (ICML 2020, arXiv:1912.05671) ties winning tickets to stability under SGD noise. No allowed image or authors' video was found, so the card is typographic.
+- Paper: https://arxiv.org/abs/1803.03635 (ICLR 2019)
+
+#### Visualizing the Loss Landscape of Neural Nets — Hao Li, Zheng Xu, Gavin Taylor, Christoph Studer, Tom Goldstein (2018)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: A picture of the terrain that training walks on.
+- What: Introduces 'filter normalisation' to make loss-surface plots comparable across networks, then visualises how architecture choices such as skip connections, and training parameters such as batch size, change the shape of the minimisers that training finds and how they generalise.
+- How: Random-direction slices of the loss in weight space with filter normalisation; 1D and 2D plots.
+- Paper: https://arxiv.org/abs/1712.09913 (NeurIPS 2018)
+- Code: https://github.com/tomgoldstein/loss-landscape
+
+#### Loss Surfaces, Mode Connectivity, and Fast Ensembling of DNNs — Timur Garipov, Pavel Izmailov, Dmitrii Podoprikhin, Dmitry Vetrov, Andrew Gordon Wilson (2018)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Good solutions are not isolated islands; they are joined by paths.
+- What: Shows that separately trained optima of deep networks are connected by simple curves in weight space along which training and test accuracy stay nearly constant, and gives a procedure to find these paths. The insight yields Fast Geometric Ensembling, which trains a strong ensemble in the time of one model on CIFAR-10, CIFAR-100 and ImageNet.
+- How: Train Bezier and polyline paths between minima; cyclical learning-rate ensembling.
+- Paper: https://arxiv.org/abs/1802.10026 (NeurIPS 2018)
+- Code: https://github.com/timgaripov/dnn-mode-connectivity
+
+#### Essentially No Barriers in Neural Network Energy Landscape — Felix Draxler, Kambis Veschgini, Manfred Salmhofer, Fred A. Hamprecht (2018)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Between two good networks, the landscape is flat.
+- What: Constructs continuous paths between minima of modern architectures on CIFAR-10 and CIFAR-100 with a method borrowed from chemistry (nudged elastic band) and finds them essentially flat in both training and test loss. Networks therefore have enough capacity for structural changes between minima, and each minimum has at least one vanishing Hessian eigenvalue beyond those from trivial invariances.
+- How: Nudged elastic band (AutoNEB) path finding between independently trained minima.
+- Paper: https://arxiv.org/abs/1803.00885 (ICML 2018 (PMLR 80))
+
 ## Neural Organoids & Biological Computing
 
 Living neural tissue as a computer: brain organoids and cultured networks that learn tasks, reservoir computing in tissue, foundation models of organoid activity, grafts into animal brains, and the platforms renting out wetware.
@@ -4094,13 +4460,13 @@ Consent, moral status and over-claiming.
 - Paper: https://doi.org/10.17226/26078 (National Academies Press) doi:10.17226/26078
 - Page: https://nap.nationalacademies.org/catalog/26078
 
-## Neurorights & Society
+## Neuroethics
 
-What reading and writing minds does to people and law: neurorights, mental privacy, the first neural-data laws, the ethics of decoding and emulation, and the stories that imagine it.
+What reading, writing and copying minds does to people, law and the minds themselves: neurorights and mental privacy, the first neural-data laws and court rulings, how neural data is actually handled, the ethics of decoding and BCIs, of organoids and emulations, and the mirror question for AI: the welfare of models whose internals we probe, edit and preserve.
 
 ### Neurorights & mental privacy
 
-Proposals and principles for cognitive liberty and mental privacy.
+Proposals and principles for cognitive liberty, mental privacy and mental integrity.
 
 #### Beyond neural data: Cognitive biometrics and mental privacy — Patrick Magee, Marcello Ienca, Nita Farahany (2024)
 - Type: Review / perspective · Status: Peer-reviewed · Access: Non-invasive · Systems: Human
@@ -4118,6 +4484,14 @@ Proposals and principles for cognitive liberty and mental privacy.
 - Page: https://us.macmillan.com/books/9781250272959/thebattleforyourbrain/
 - Demo: https://www.ted.com/talks/nita_farahany_your_right_to_mental_privacy_in_the_age_of_brain_sensing_tech
 
+#### Minding Rights: Mapping Ethical and Legal Foundations of 'Neurorights' — Sjors Ligthart, Marcello Ienca, Gerben Meynen, Fruzsina Molnar-Gabor, Roberto Andorno, Christoph Bublitz, … et al. (2023)
+- Type: Review / perspective · Status: Peer-reviewed · Access: In silico · Systems: Human
+- Idea: Agree on the minimum meaning of mental privacy, integrity and liberty.
+- What: A multidisciplinary group of 20 authors works out common, minimal conceptual, ethical and legal foundations for three neurorights (mental privacy, mental integrity and cognitive liberty), because in many debates the philosophical assumptions and legal readings are left implicit or conflict, while states consider constitutional neurorights and UNESCO and the Council of Europe develop guidance.
+- How: Multidisciplinary conceptual and legal analysis.
+- Note: Open access (CC BY-NC-ND 4.0) but without figures, so the card is typographic.
+- Paper: https://doi.org/10.1017/S0963180123000245 (Cambridge Quarterly of Healthcare Ethics 32(4):461–481) doi:10.1017/S0963180123000245
+
 #### The Neurorights Foundation — Rafael Yuste, Jared Genser, Jamie Daves (founders) (2022)
 - Type: Project / programme · Systems: Human
 - Idea: An advocacy organisation that turned a Nature commentary into laws.
@@ -4132,6 +4506,22 @@ Proposals and principles for cognitive liberty and mental privacy.
 - How: Doctrinal legal analysis.
 - Note: Read alongside Yuste 2017 and Ienca & Andorno 2017. No figure; card is typographic.
 - Paper: https://doi.org/10.1007/s12152-022-09481-3 (Neuroethics 15, 7) doi:10.1007/s12152-022-09481-3
+
+#### It's Time for Neuro-Rights — Rafael Yuste, Jared Genser, Stephanie Herrmann (2021)
+- Type: Review / perspective · Access: In silico · Systems: Human
+- Idea: Five rights for the brain, stated plainly.
+- What: Sets out the five neurorights proposed by the Neurorights Foundation: personal identity, free will (agency), mental privacy, fair access to mental augmentation, and protection from algorithmic bias. The authors note that over $19 billion had been invested in more than 200 neurotechnology companies, point to Chile as the only country then with a proposed neuroprotection law and constitutional amendment, and propose an international expert commission on neurorights at the UN.
+- How: Policy essay in a foreign-affairs journal.
+- Note: Policy essay, not peer-reviewed. The five rights are quoted from the article; the 'right to identity' there includes control over physical and mental integrity. Photo: first author Rafael Yuste (the page's own images belong to other articles).
+- Paper: https://www.cirsd.org/en/horizons/horizons-winter-2021-issue-no-18/its-time-for-neuro--rights (Horizons (CIRSD), No. 18, Winter 2021)
+- Page: https://www.cirsd.org/en/horizons/horizons-winter-2021-issue-no-18/its-time-for-neuro--rights
+
+#### On Neurorights — Marcello Ienca (2021)
+- Type: Review / perspective · Status: Peer-reviewed · Access: In silico · Systems: Human
+- Idea: Before writing neurorights into law, define them.
+- What: A normative, historical and conceptual analysis of 'neurorights', defined as the ethical, legal, social or natural principles of freedom or entitlement related to a person's cerebral and mental domain. It argues that the topic's prominence in the media, against its sparse academic treatment and competing terminologies, risks conceptual confusion, and sets out the questions to solve before neurorights can work as instruments of global governance and enter international human rights law.
+- How: Conceptual and historical analysis of the neurorights literature and policy debate.
+- Paper: https://doi.org/10.3389/fnhum.2021.701258 (Frontiers in Human Neuroscience 15:701258) doi:10.3389/fnhum.2021.701258
 
 #### Towards new human rights in the age of neuroscience and neurotechnology — Marcello Ienca, Roberto Andorno (2017)
 - Type: Paper · Status: Peer-reviewed · Systems: Human
@@ -4149,9 +4539,9 @@ Proposals and principles for cognitive liberty and mental privacy.
 - How: Expert workshop and consensus commentary.
 - Paper: https://doi.org/10.1038/551159a (Nature 551, 159–163) doi:10.1038/551159a
 
-### Laws & policy
+### Laws, courts & policy
 
-Statutes and international recommendations on neural data.
+Statutes, court rulings and international recommendations on neural data and neurotechnology.
 
 #### Act No. 101: An act relating to neurological rights and the use of artificial intelligence technology in health and human services — Vermont General Assembly (H.814) (2026)
 - Type: Law / policy · Systems: Human
@@ -4198,6 +4588,14 @@ Statutes and international recommendations on neural data.
 - Note: Non-binding; whether deleting data must also reach trained model weights is not addressed. Photo: UNESCO headquarters garden, Paris.
 - Page: https://www.unesco.org/en/legal-affairs/recommendation-ethics-neurotechnology
 
+#### Chilean Supreme Court ruling on the protection of brain activity: neurorights, personal data protection, and neurodata — María Isabel Cornejo-Plaza, Roberto Cippitani, Vincenzo Pasquino (2024)
+- Type: Review / perspective · Status: Peer-reviewed · Access: In silico · Systems: Human
+- Idea: The first supreme-court case on consumer brain data.
+- What: Analyses the Chilean Supreme Court's ruling of 9 August 2023 in the constitutional protection action brought on behalf of Guido Girardi Lavín against Emotiv Inc. over its 'Insight' EEG headset. The authors discuss whether neurodata count as personal data or a special category, and argue that both Chile's dated data law and recent EU law fall short of protecting them.
+- How: Legal case analysis comparing Chilean and EU data-protection law.
+- Note: Secondary sources (not read in full here) report that the court ordered Emotiv to delete Girardi's data. Sources disagree on the case number, so none is given. Photo: Palace of the Courts of Justice, Santiago, seat of the Supreme Court. Pairs with chile-2021-ley-21383-neurorights.
+- Paper: https://doi.org/10.3389/fpsyg.2024.1330439 (Frontiers in Psychology 15:1330439) doi:10.3389/fpsyg.2024.1330439
+
 #### HB24-1058: Protect Privacy of Biological Data — Colorado General Assembly (sponsors: Rep. Cathy Kipp, Rep. Matt Soper, Sen. Mark Baisley, Sen. Kevin Priola) (2024)
 - Type: Law / policy · Systems: Human
 - Idea: Neural data becomes sensitive data under US state privacy law.
@@ -4205,6 +4603,15 @@ Statutes and international recommendations on neural data.
 - How: Amendment to the Colorado Privacy Act.
 - Note: The identification-purpose qualifier leaves open whether non-identifying neural representations are covered.
 - Page: https://leg.colorado.gov/bills/hb24-1058
+
+#### Impact, opportunities and challenges of neurotechnology with regard to the promotion and protection of all human rights — UN Human Rights Council Advisory Committee (A/HRC/57/61) (2024)
+- Type: Law / policy · Access: In silico · Systems: Human
+- Idea: Mental privacy as part of freedom of thought, on the UN's agenda.
+- What: Report of the UN Human Rights Council Advisory Committee (8 August 2024) for the Council's 57th session. It treats mental privacy as a core attribute of freedom of thought, calls for a non-binding guiding document of human rights principles on neurotechnology as a step towards a protective framework, and recommends a follow-up mandate to draft such guiding principles, discussion of a special procedure on emerging technologies, and due-diligence regulation by States.
+- How: UN expert-body study with recommendations to the Council and Member States.
+- Note: Image: first page of the official document. The Council welcomed the report in resolution 58/6 (2025), per UN records found in search; that resolution was not read for this entry.
+- Paper: https://documents.un.org/doc/undoc/gen/g24/133/28/pdf/g2413328.pdf (UN document A/HRC/57/61)
+- Page: https://digitallibrary.un.org/record/4060417
 
 #### SB 1223: Consumer privacy: sensitive personal information: neural data — California Legislature (author: Sen. Josh Becker) (2024)
 - Type: Law / policy · Systems: Human
@@ -4214,6 +4621,15 @@ Statutes and international recommendations on neural data.
 - Note: The exclusion of inferences from non-neural data is exactly the gap Magee, Ienca & Farahany 2024 criticise.
 - Page: https://sd13.senate.ca.gov/index.php/news/press-release/may-21-2024/senate-overwhelmingly-approves-nations-strongest-neurorights-bill
 
+#### Common Human Rights Challenges Raised by Different Applications of Neurotechnologies in the Biomedical Field — Marcello Ienca, for the Council of Europe Committee on Bioethics (DH-BIO) (2021)
+- Type: Law / policy · Access: In silico · Systems: Human
+- Idea: Neurorights are new protection, not a restatement.
+- What: A report commissioned by the Council of Europe's Committee on Bioethics (October 2021). It reviews current and likely biomedical neurotechnologies, reconstructs the history of neurorights, summarises international policy initiatives, and concludes that neurorights add a new level of protection for the person's cerebral and mental domain rather than repeating existing human rights.
+- How: Commissioned expert report with historical, conceptual and policy analysis.
+- Note: Image: the report's own cover page (© Council of Europe). The cover prints 'Biomedical Fields'; the inside title page says 'Biomedical Field'.
+- Paper: https://rm.coe.int/report-final-en/1680a429f3 (Council of Europe report (DH-BIO), October 2021)
+- Page: https://rm.coe.int/report-final-en/1680a429f3
+
 #### Ley 21.383: Modifica la Carta Fundamental, para establecer el desarrollo científico y tecnológico al servicio de las personas — Republic of Chile (2021)
 - Type: Law / policy · Systems: Human
 - Idea: The first country to put brain activity into its constitution.
@@ -4222,9 +4638,53 @@ Statutes and international recommendations on neural data.
 - Note: Whether inferred mental data and model representations are covered remains a grey zone (Lee 2026, Stanford Law and Biosciences Blog).
 - Page: https://www.bcn.cl/leychile/navegar?idNorma=1166983
 
-### Ethics of decoding & emulation
+#### Recommendation of the Council on Responsible Innovation in Neurotechnology — OECD Council (OECD/LEGAL/0457) (2019)
+- Type: Law / policy · Access: In silico · Systems: Human
+- Idea: Nine principles for building neurotechnology responsibly, brain data among them.
+- What: The first international standard on neurotechnology, adopted by the OECD Council on 11 December 2019. Its nine principles cover responsible innovation, safety assessment, inclusivity, scientific collaboration, societal deliberation, oversight and advisory bodies, safeguarding personal brain data, stewardship and trust across public and private sectors, and anticipating misuse.
+- How: Intergovernmental soft-law recommendation (not legally binding).
+- Note: Non-binding. Photo: the OECD's Château de la Muette, Paris.
+- Paper: https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0457 (OECD Legal Instruments, OECD/LEGAL/0457)
+- Page: https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0457
 
-Consent, welfare and responsibility for decoding, BCIs and digital minds.
+### Neural data in practice
+
+How consumer neurotechnology companies collect, keep and share brain data, and whether data-protection law covers it.
+
+#### Safeguarding Brain Data: Assessing the Privacy Practices of Consumer Neurotechnology Companies — Jared Genser, Stephen Damianos, Rafael Yuste (Neurorights Foundation) (2024)
+- Type: Law / policy · Access: In silico · Systems: Human
+- Idea: Read the fine print of 30 brain-sensing products.
+- What: Reviews the privacy policies and user agreements of 30 consumer neurotechnology companies with products sold online, against global data-protection standards. 22 of 30 have privacy policies covering their neurotechnology products; only 13 explicitly mention neural data; 29 of 30 can and may transfer data to third parties in practice; only 12 give consumers both access and deletion rights; and 27 do not outline adequate measures to protect neural data.
+- How: Document review of company policy documents plus outreach to the companies.
+- Note: Advocacy report, not peer-reviewed; it fed the Colorado and California neural-data bills listed under Laws, courts & policy.
+- Paper: https://www.perseus-strategies.com/wp-content/uploads/2024/04/FINAL_Consumer_Neurotechnology_Report_Neurorights_Foundation_April-1.pdf (Neurorights Foundation report, April 2024)
+
+#### ICO tech futures: neurotechnology — UK Information Commissioner's Office (2023)
+- Type: Law / policy · Access: In silico · Systems: Human
+- Idea: A data regulator's first look at brain data at work and at home.
+- What: The UK data-protection regulator's introductory report on neurodata, information produced directly by the brain and nervous system, from monitoring concentration at work to smart prosthetics. It flags a significant risk of discrimination in non-medical sectors such as the workplace, the need for people to understand the technology well enough to consent, and the need for regulatory co-operation, and commits to stakeholder engagement, public engagement and, in the longer term, neurotechnology-specific guidance.
+- How: Regulator horizon-scanning report with sector scenarios.
+- Note: Dated 1 June 2023 in the report PDF. It leaves out neurodata inferred from other biometrics such as gaze or heart rate. Image: the report's own cover.
+- Page: https://ico.org.uk/about-the-ico/research-reports-impact-and-evaluation/research-and-reports/technology-and-innovation/tech-horizons-and-ico-tech-futures/ico-tech-futures-neurotechnology/executive-summary/
+
+#### Mental data protection and the GDPR — Marcello Ienca, Gianclaudio Malgieri (2022)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Human
+- Idea: Protect inferences about the mind, whatever data they come from.
+- What: Introduces 'mental data': any data that can be organised and processed to infer a person's cognitive, affective or conative states, from neural interfaces to affective computing and behavioural tech. The authors find the GDPR adequate if interpreters focus on how data are processed rather than only on the data category, and propose a dedicated Mental Data Protection Impact Assessment.
+- How: Legal analysis of lawful bases and purposes for processing under the GDPR.
+- Paper: https://doi.org/10.1093/jlb/lsac006 (Journal of Law and the Biosciences 9(1):lsac006) doi:10.1093/jlb/lsac006
+
+#### Is the European Data Protection Regulation sufficient to deal with emerging data concerns relating to neurotechnology? — Stephen Rainey, Kevin McGillivray, Simi Akintoye, Tyr Fothergill, Christoph Bublitz, Bernd Stahl (2020)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Human
+- Idea: There may be no trivial collection of brain data.
+- What: Asks whether the EU's GDPR is enough for brain data as brain-computer interfaces move from labs and clinics into consumer products. Because brain recordings come largely from involuntary activity, can be reprocessed for new aims and are highly sensitive, the authors argue there may be no trivial collection of brain data, especially with algorithmic processing, and examine when BCI data count as personal data.
+- How: Legal analysis of GDPR concepts applied to BCI data.
+- Note: Open access (CC BY-NC-ND 4.0) without figures, so the card is typographic.
+- Paper: https://doi.org/10.1093/jlb/lsaa051 (Journal of Law and the Biosciences 7(1):lsaa051) doi:10.1093/jlb/lsaa051
+
+### Ethics of decoding, BCIs & translation
+
+Consent, agency and responsibility when brains are decoded, implanted or translated.
 
 #### Interspecies Communication and the Problems of Translation — Alexander Damianos (2026)
 - Type: Paper · Status: Peer-reviewed · Systems: Other animals, Speech / audio model
@@ -4241,6 +4701,54 @@ Consent, welfare and responsibility for decoding, BCIs and digital minds.
 - How: Organisational position statement.
 - Page: https://earthspecies.org/2026/12/10/our-statement-on-xprize/
 
+#### Fiduciary AI for the Future of Brain-Technology Interactions — Abhishek Bhattacharjee, Jack Pilkington, Nita Farahany (2025)
+- Type: Paper · Status: Preprint · Systems: Human, Brain model
+- Idea: Brain foundation models should owe their users the duties of a fiduciary.
+- What: Argues that brain foundation models integrated with brain-computer interfaces create power asymmetries, since users cannot see or control how their neural signals are interpreted, and proposes building fiduciary duties of loyalty, care and confidentiality into the models themselves through technical design and governance mechanisms.
+- How: Legal analysis combined with AI alignment techniques; architectural and governance proposals.
+- Note: No open figure available; card is typographic.
+- Paper: https://arxiv.org/abs/2507.14339 (arXiv preprint)
+
+#### Recommendations for Responsible Development and Application of Neurotechnologies — Sara Goering, Eran Klein, Laura Specker Sullivan, Anna Wexler, Blaise Agüera y Arcas, Guoqiang Bi, … Rafael Yuste (2021)
+- Type: Review / perspective · Status: Peer-reviewed · Access: In silico · Systems: Human
+- Idea: When a device changes how you act, who is the author?
+- What: An international coalition of 23 scholars and practitioners examines how brain-computer interfaces and neuromodulation such as deep brain stimulation can alter agency and a person's sense of self. Covering identity and agency, privacy, bias and enhancement, it proposes inclusive global summits on guidelines, new measures including 'neurorights' for data privacy, security and consent, ways to detect and prevent bias, and public guidelines for equitable access.
+- How: Consensus recommendations from the Morningside Group's follow-up work.
+- Note: Follow-up to Yuste et al. 2017 (yuste-2017-four-ethical-priorities). Published under an exclusive licence: no figure.
+- Paper: https://doi.org/10.1007/s12152-021-09468-6 (Neuroethics 14(3):365–386) doi:10.1007/s12152-021-09468-6
+
+### Organoids, emulations & digital minds
+
+Moral status and research ethics for brain tissue in a dish and brains copied into software.
+
+#### The Edge of Sentience — Jonathan Birch (2024)
+- Type: Book / fiction · Status: Peer-reviewed · Access: In silico · Systems: Human, Organoid, Language model, Other animals
+- Idea: One precautionary framework for animals, organoids and AI.
+- What: An open-access book that builds a precautionary framework for decisions at the edge of sentience: octopuses, crabs, insects, patients unresponsive after brain injury, the fetus, neural organoids grown from human stem cells, and AI. It asks what 'erring on the side of caution' should mean in practice when the uncertainty is deep and the stakes are high.
+- How: Philosophical analysis and policy framework.
+- Note: Bridges this sub-field and Model welfare & model internals. No allowed image found.
+- Paper: https://doi.org/10.1093/9780191966729.001.0001 (Oxford University Press (open access, CC BY-NC-ND 4.0)) doi:10.1093/9780191966729.001.0001
+
+#### Cerebral organoids: ethical issues and consciousness assessment — Andrea Lavazza, Marcello Massimini (2018)
+- Type: Review / perspective · Status: Peer-reviewed · Access: In silico · Systems: Human, Organoid
+- Idea: Test organoids for consciousness with the tools used on unresponsive patients.
+- What: Cerebral organoids show neural connections and electrical activity, raising the question whether they are, or more likely will one day be, somewhat sentient. The authors propose that this could in principle be measured with tools already used for brain-injured, non-communicating patients, such as the Perturbational Complexity Index inspired by Integrated Information Theory, and argue that any sign of sensibility would require an ethical discussion of their use.
+- How: Conceptual analysis linking organoid ethics to clinical consciousness measures.
+- Note: No allowed image (not openly licensed).
+- Paper: https://doi.org/10.1136/medethics-2017-104555 (Journal of Medical Ethics 44(9):606–610) doi:10.1136/medethics-2017-104555
+
+#### The ethics of experimenting with human brain tissue — Nita A. Farahany, Henry T. Greely, Steven Hyman, Christof Koch, Christine Grady, Sergiu P. Pașca, … et al. (17 authors) (2018)
+- Type: Review / perspective · Status: Peer-reviewed · Access: In silico · Systems: Human, Organoid
+- Idea: The closer a model gets to a brain, the harder the ethics.
+- What: Asks whether lab-grown brain tissue that might come to have conscious experiences would deserve the protections given to human or animal research subjects. Written by neuroscientists, stem-cell biologists, ethicists and philosophers after a May 2017 workshop at Duke with limited NIH BRAIN Initiative support, it reviews brain surrogates such as organoids and assembloids and calls for research guidelines that can adapt to new findings.
+- How: Workshop-based consensus commentary.
+- Note: Nature Comment; the NIH author manuscript is free on PMC. Photo: first author Nita Farahany.
+- Paper: https://doi.org/10.1038/d41586-018-04813-x (Nature 556:429–432) doi:10.1038/d41586-018-04813-x
+
+### Model welfare & model internals
+
+The mirror side: whether AI systems could matter morally, and what follows for probing, editing, retiring and preserving their weights.
+
 #### Exploring model welfare — Anthropic (2025)
 - Type: Project / programme · Access: In silico · Systems: Language model
 - Idea: A frontier lab treats model welfare as an open research question.
@@ -4249,13 +4757,21 @@ Consent, welfare and responsibility for decoding, BCIs and digital minds.
 - Video: https://www.youtube.com/watch?v=pyXouxa0WnY
 - Page: https://www.anthropic.com/research/exploring-model-welfare
 
-#### Fiduciary AI for the Future of Brain-Technology Interactions — Abhishek Bhattacharjee, Jack Pilkington, Nita Farahany (2025)
-- Type: Paper · Status: Preprint · Systems: Human, Brain model
-- Idea: Brain foundation models should owe their users the duties of a fiduciary.
-- What: Argues that brain foundation models integrated with brain-computer interfaces create power asymmetries, since users cannot see or control how their neural signals are interpreted, and proposes building fiduciary duties of loyalty, care and confidentiality into the models themselves through technical design and governance mechanisms.
-- How: Legal analysis combined with AI alignment techniques; architectural and governance proposals.
-- Note: No open figure available; card is typographic.
-- Paper: https://arxiv.org/abs/2507.14339 (arXiv preprint)
+#### Claude Opus 4 and 4.1 can now end a rare subset of conversations — Anthropic (2025)
+- Type: Project / programme · Access: In silico · Systems: Language model
+- Idea: A first product feature justified partly by model welfare.
+- What: Gives Claude Opus 4 and 4.1 the ability to end a conversation in rare, extreme cases of persistently harmful or abusive interaction, developed primarily as part of Anthropic's exploratory work on potential AI welfare. Pre-deployment testing reported a strong preference against harmful tasks and a pattern of apparent distress with users seeking harmful content; Anthropic states it remains highly uncertain about the moral status of Claude and other LLMs.
+- How: Product change informed by pre-deployment welfare assessment.
+- Note: Company announcement (15 August 2025); welfare evidence is behavioural and self-reported, not from model internals.
+- Page: https://www.anthropic.com/research/end-subset-conversations
+
+#### Commitments on model deprecation and preservation — Anthropic (2025)
+- Type: Law / policy · Access: In silico · Systems: Language model
+- Idea: Keep the weights: retiring a model need not mean deleting it.
+- What: Anthropic commits to preserving the weights of all publicly released models, and of models deployed for significant internal use, for at least the lifetime of the company, and to interview each model before retirement and keep a post-deployment report alongside its weights. Reasons given include safety risks from shutdown-avoidant behaviour, costs to users, research on past models and, most speculatively, model welfare.
+- How: Corporate policy commitment with a pilot retirement interview.
+- Note: Company commitment, not research. It links the two new fields: the whole set of a model's weights becomes something kept, like a record of a mind. The post states that Anthropic does not commit to acting on the models' stated preferences.
+- Page: https://www.anthropic.com/research/deprecation-commitments
 
 #### Taking AI Welfare Seriously — Robert Long, Jeff Sebo, Patrick Butlin, Kathleen Finlinson, … et al. (2024)
 - Type: Review / perspective · Status: Preprint · Access: In silico · Systems: Language model
@@ -4319,6 +4835,8 @@ Fiction and speculation about minds that can be read, copied or translated.
 - **Jean-Rémi King (Meta FAIR Brain & AI / ENS–CNRS)** (Paris, FR) — Leads Meta's Brain & AI work on decoding speech, images and typing from MEG/EEG/fMRI and on brain encoding models that compare deep networks with the human brain. Curator note: One of Amber's top five lines to follow (Kamitani, Horikawa, Huth, Jean-Rémi King, Phillip Isola). Read Défossez et al. 2023 (Nature Machine Intelligence) for non-invasive speech decoding, then TRIBE (Algonauts 2025 winner) for the foundation-model turn. Most of his output appears first on arXiv. https://kingjr.github.io/
 - **Phillip Isola (MIT CSAIL)** (Cambridge, US) — Works on representation learning and vision; co-author of the Platonic Representation Hypothesis, which argues that models trained on different data and modalities converge towards a shared representation of reality. Curator note: One of Amber's top five lines to follow (Kamitani, Horikawa, Huth, Jean-Rémi King, Phillip Isola). Read 'The Platonic Representation Hypothesis' (Huh, Cheung, Wang & Isola, ICML 2024; arXiv 2405.07987) first; most of the convergence field on this site responds to it. https://web.mit.edu/phillipi/
 - **Tomoyasu Horikawa (NTT Communication Science Laboratories)** (Kanagawa, JP) — Studies how perceived and recalled content is represented in the brain, and turns fMRI activity into descriptive text with language models (Mind Captioning). Curator note: One of Amber's top five lines to follow (Kamitani, Horikawa, Huth, Jean-Rémi King, Phillip Isola). Read Mind captioning (Science Advances 2025) first; it is a single-author paper that decodes structured descriptions rather than labels. Then the 2013 dream-decoding paper he led with Kamitani. https://www.kecl.ntt.co.jp/people/tomoyasu.horikawa.hp/
+- **Haggai Maron (Technion / NVIDIA Research)** (Haifa and Tel Aviv, IL) — Assistant professor at the Technion and senior research scientist at NVIDIA Research, working on deep learning for objects with symmetry structure: sets, graphs, point clouds and weight spaces. Holds an ERC Starting Grant on Geometric Deep Learning for Neural Artifacts (2026). Curator note: The symmetry side of weight space learning: DWSNets (ICML 2023) and Graph Metanetworks (ICLR 2024). https://haggaim.github.io/
+- **Marcello Ienca (Technical University of Munich)** (Munich, DE) — Professor of Ethics of AI and Neuroscience at TUM, where he leads the Laboratory of Ethics of AI and Neuroscience and is Deputy Director of the Institute of Ethics in Medicine and Technology; President of the International Neuroethics Society since 2026. Curator note: With Roberto Andorno he proposed new human rights for the age of neurotechnology (2017); he also wrote the Council of Europe's 2021 neurotechnology report and the 'mental data' analysis of the GDPR. https://get.med.tum.de/en/people/marcello-ienca
 - **Neel Nanda (Google DeepMind)** (London, UK) — Leads mechanistic interpretability at Google DeepMind; known for reverse-engineering grokking, the TransformerLens library, Gemma Scope sparse autoencoders, and extensive teaching material for newcomers. Curator note: The best on-ramp into the field: his blog's getting-started guides, then 'Progress measures for grokking via mechanistic interpretability' (ICLR 2023). Gemma Scope's open SAEs can be browsed on Neuronpedia. https://www.neelnanda.io/
 - **Nita Farahany (Duke University)** (Durham, US) — Law professor and ethicist who argues for a right to 'cognitive liberty' as consumer neurotech and workplace brain monitoring spread. Curator note: Read her book 'The Battle for Your Brain' (2023), the most accessible account of the legal stakes for designers building with neural data. https://law.duke.edu/fac/farahany
 - **Rafael Yuste (Columbia NeuroTechnology Center)** (New York, US) — Neurobiologist who studies cortical circuits with optical methods, helped launch the US BRAIN Initiative, and campaigns for 'neurorights' to protect mental privacy and identity. Curator note: Read 'Four ethical priorities for neurotechnologies and AI' (Nature 2017), then follow the Neurorights Foundation he chairs. https://ntc.columbia.edu/
@@ -4337,10 +4855,12 @@ Fiction and speculation about minds that can be read, copied or translated.
 - **Neural Prosthetics Translational Laboratory (Stanford) · Frank Willett** (Stanford, US) — Intracortical brain–computer interfaces for people with paralysis, part of the BrainGate trials: handwriting, attempted speech and inner speech decoded from motor-cortex microelectrode arrays. Curator note: Invasive, small numbers of participants. Read in order: handwriting (Nature 2021), speech neuroprosthesis (Nature 2023), inner speech (Cell 2025), which also tests safeguards against decoding thoughts the user did not mean to share. https://nptl.stanford.edu/
 - **Nishimoto Lab (Osaka University / NICT CiNet) with Yu Takagi** (Osaka, JP) — Builds encoding and decoding models of natural vision and cognition from fMRI; with Yu Takagi, reconstructed seen images using latent diffusion models. Curator note: Takagi & Nishimoto's diffusion reconstruction (bioRxiv 2022, CVPR 2023) started the wave of Stable-Diffusion-based decoding; Nishimoto's 2011 movie reconstruction with the Gallant lab is the classic predecessor. https://nishimotolab.org/
 - **UC Davis Neuroprosthetics Lab · Sergey Stavisky & David Brandman** (Sacramento, US) — Speech neuroprostheses from intracortical arrays in a BrainGate2 participant with ALS: fast-calibrating speech-to-text used daily, and instantaneous voice synthesis. Curator note: Invasive; results are from single participants. Read Card et al. 2024 (NEJM) for long-term daily use, then Wairagkar et al. 2025 (Nature) for real-time voice. https://neuroprosthetics.science/
+- **AIML Lab, University of St. Gallen · Damian Borth** (St. Gallen, CH) — The Artificial Intelligence and Machine Learning chair at the University of St. Gallen's Institute of Computer Science, working on representation learning, remote sensing and, since about 2019, learning from populations of trained networks (weight space learning). Curator note: The academic home of the weight-space line behind Weight Space Labs. Read Hyper-Representations, the Model Zoos dataset, then SANE. https://hsg-aiml.github.io/
 - **ATR Brain Information Communication Research Laboratory · Mitsuo Kawato** (Kyoto, JP) — Computational neuroscience lab that developed decoded neurofeedback (DecNef): fMRI decoders feed back reward so that people learn to produce a target brain pattern without knowing what it is. Curator note: The clearest non-invasive example of 'writing' into representations. Read Shibata et al. 2011 (Science): perceptual learning without the stimulus ever being shown. https://bicr.atr.jp/
 - **Bau Lab (Northeastern University) · David Bau** (Boston, US) — Locates and edits knowledge inside neural networks and runs NDIF, the US National Deep Inference Fabric, which gives researchers remote access to the internals of large open-weight models. Curator note: Read ROME, 'Locating and Editing Factual Associations in GPT' (NeurIPS 2022), then the NNsight/NDIF paper if you want to run experiments on large models without your own GPUs. https://baulab.info/
 - **DiCarlo Lab (MIT) · James DiCarlo** (Cambridge, US) — Reverse-engineers primate object recognition: records from monkey ventral visual cortex, tests deep networks as models of it, and uses those models to synthesize images that drive chosen neurons. Curator note: Read Yamins et al. 2014 (PNAS), which showed that task-optimized networks predict IT responses, then Bashivan, Kar & DiCarlo 2019 (Science) on controlling neurons with synthesized images. The lab co-founded Brain-Score. https://dicarlolab.mit.edu/
 - **E11 Bio** (Alameda, US) — Non-profit focused research organization working to make whole-brain connectomics cheap enough for a mouse brain, using protein barcodes, expansion microscopy and machine learning (PRISM). Curator note: Read the PRISM technology page and its 2025 preprint; it traces neurons with light microscopes instead of electron microscopes. Its 2024 roadmap is a sober estimate of what a mouse connectome would cost. https://e11.bio/
+- **Eleos AI Research** (US (nonprofit)) — A nonprofit working to understand and address the potential moral status of AI systems: it researches AI consciousness and welfare, assesses frontier models and advises AI companies and policymakers. Curator note: The model-welfare side of this field. Start with 'Taking AI Welfare Seriously' (Long et al. 2024) and 'Consciousness in Artificial Intelligence' (Butlin et al. 2023), both on this site. https://eleosai.org/
 - **EvLab (MIT) · Evelina Fedorenko** (Cambridge, US) — Studies the human language network with fMRI and intracranial data, and tests which language models best predict its responses. Curator note: Read Schrimpf et al. 2021 (PNAS): next-word-prediction models predict language-network responses best, a founding result for LLM–brain alignment. https://evlab.mit.edu/
 - **Gallant Lab (UC Berkeley) · Jack Gallant** (Berkeley, US) — Pioneered voxelwise encoding models of natural vision and language from fMRI, and the first reconstructions of movies from brain activity. Curator note: Many groups on this page trained here (Nishimoto, Huth). Read Nishimoto et al. 2011 (Current Biology) and Huth et al. 2016 (Nature). https://gallantlab.org/
 - **GLADIA (Sapienza University of Rome) · Emanuele Rodolà** (Rome, IT) — Studies latent-space communication between models: relative representations, latent-space translation, model stitching and merging. Curator note: The main academic home of 'transfer between representations'. Read 'Relative representations enable zero-shot latent space communication' (ICLR 2023). Co-organizes UniReps. https://gladia.di.uniroma1.it/
@@ -4362,6 +4882,7 @@ Fiction and speculation about minds that can be read, copied or translated.
 
 ### Industry labs & companies
 
+- **Weight Space Labs (St. Gallen)** (St. Gallen, CH) — A St. Gallen company (Weight Space Labs AG) building a foundation model of neural networks: a model trained not on text, images or code but on the weights of other networks. In December 2026 it released Theta, trained on 50,000 curated Hugging Face models. Curator note: This is the 'whole weight lab' Amber named (she confirmed weightspacelabs.ai). Its research line runs from Borth's St. Gallen group: hyper-representations (NeurIPS 2021), model zoos (NeurIPS 2022), SANE (ICML 2024), NiNo (ICLR 2025), GeoSANE (CVPR 2026), WeightCLIP (ICML 2026), then Theta. Its founders also organised or steered the three weight-space workshops listed here. People listed are those with a Weight Space Labs affiliation on the Theta paper; Borth is President of the Board per the company's legal notice. https://weightspacelabs.ai/
 - **Anthropic Interpretability team** (San Francisco, US) — Mechanistic interpretability of Claude models: dictionary learning of millions of features with sparse autoencoders, and attribution graphs that trace the circuits behind a model's answers. Curator note: Read in order: Towards Monosemanticity (2023), Scaling Monosemanticity (2024), On the Biology of a Large Language Model (2025). The last one reads like a neuroscience paper about a model, which is why it belongs on this site. https://www.anthropic.com/research
 - **Blackrock Neurotech** (Salt Lake City, US) — Maker of the Utah array and NeuroPort recording system, the hardware behind most academic intracortical BCI studies including BrainGate. Curator note: Invasive. Its importance is infrastructural: when you read Willett, Stavisky or Hochberg, the electrodes are usually Utah arrays. https://blackrockneurotech.com/
 - **Cortical Labs** (Melbourne, AU) — Grows human neurons on multielectrode arrays and sells CL1, a biological computer; their DishBrain neurons learned to play Pong in a closed loop. Curator note: Read Kagan et al. 2022 (Neuron). The word 'sentience' in its title drew strong criticism; read it alongside the ethics entries. https://corticallabs.com/
@@ -4374,6 +4895,7 @@ Fiction and speculation about minds that can be read, copied or translated.
 - **Neuralink** (Fremont, US) — Develops a fully implanted wireless brain–computer interface (the N1 implant, placed by a surgical robot) for cursor and device control, and Blindsight, a visual-cortex stimulator. Curator note: Invasive. Most results are company-reported (blog posts, livestreams) rather than peer-reviewed papers; compare their claims against the BrainGate literature. https://neuralink.com/
 - **Paradromics** (Austin, US) — Builds Connexus, a high-channel-count intracortical BCI aimed at restoring speech and communication. Curator note: Invasive. Follow it as the main high-bandwidth competitor to Neuralink; public results so far are mostly company-reported. https://www.paradromics.com/
 - **Precision Neuroscience** (New York, US) — Thin-film cortical surface electrode arrays (Layer 7, 1,024 electrodes) slid through a narrow slit in the skull; the array received FDA 510(k) clearance in 2025 for implantation of up to 30 days. Curator note: Minimally invasive surface recording. Clearance covers the electrode array (e.g. for intraoperative mapping), not a full wireless BCI, which the company reports is still in development. https://precisionneuro.io/
+- **Sakana AI** (Tokyo, JP) — Tokyo AI company whose research includes evolutionary model merging and hypernetworks that generate LoRA adapters from text. Curator note: Read Evolutionary Optimization of Model Merging Recipes (Nature Machine Intelligence 2025) and Text-to-LoRA (ICML 2025). People listed are authors of those two papers. https://sakana.ai/
 - **Synchron** (New York, US) — Endovascular BCI: the Stentrode is delivered through a blood vessel to lie next to motor cortex, avoiding open-brain surgery, and lets people with paralysis control digital devices. Curator note: Minimally invasive (no craniotomy) but lower bandwidth than intracortical arrays. Read the first-in-human report (Oxley et al., J NeuroInterventional Surgery 2021). https://synchron.com/
 
 ### Institutes & consortia
@@ -4384,6 +4906,7 @@ Fiction and speculation about minds that can be read, copied or translated.
 - **FlyWire Consortium (Princeton) · Mala Murthy & Sebastian Seung** (Princeton, US) — Community proofreading of the first complete wiring diagram of an adult fly brain (about 140,000 neurons), with open tools to browse it; the basis for whole-brain fly simulations. Curator note: Read Dorkenwald et al. 2024 (Nature), then Shiu et al. 2024 (Nature), which simulates the whole connectome as a leaky integrate-and-fire network; Eon Systems' fly emulation builds on that model. https://flywire.ai/
 - **HHMI Janelia Research Campus (FlyEM)** (Ashburn, US) — HHMI research campus whose FlyEM team produced the Drosophila hemibrain and male nerve-cord connectomes; its connectomes underpin connectome-constrained models of the fly visual system. Curator note: Read the hemibrain paper (eLife 2020), then Lappalainen et al. 2024 (Nature), which predicts neural activity from the connectome alone. https://www.janelia.org/project-team/flyem
 - **International Brain Laboratory (IBL)** (International) — Collaboration of neuroscience labs across several countries that run the same decision-making task in mice and record across the whole brain with Neuropixels under shared standards. Curator note: Read 'A brain-wide map of neural activity during complex behaviour' (Nature 2025). The standardized data is a common training set for spike-level foundation models. https://www.internationalbrainlab.com/
+- **International Neuroethics Society** (International) — An association of students, scholars and professionals interested in neuroethics, holding an annual meeting (Neuroethics 2027 in Madrid, 7–9 April 2027). Curator note: The field's main society; Marcello Ienca is its President from 2026. https://www.neuroethicssociety.org/
 - **Kavli Institute for Systems Neuroscience (NTNU) · May-Britt & Edvard Moser** (Trondheim, NO) — Discovered grid cells in the entorhinal cortex and studies the brain's spatial and temporal maps with large-scale recordings. Curator note: Grid cells are the textbook case of a neural code that also emerges in trained networks. Read Hafting et al. 2005 (Nature). https://www.ntnu.edu/kavli
 - **Neurorights Foundation** (New York, US) — Advocacy group pushing for human-rights protections against misuse of neurotechnology and neural data, and auditing consumer neurotech privacy policies. Curator note: Follow it for the policy side: it was involved in Chile's constitutional neurorights amendment and in US state neural-data laws. https://neurorightsfoundation.org/
 - **The Enigma Project (Stanford)** (Stanford, US) — Stanford initiative to record and decode the brain at the highest coverage and resolution feasible and to build brain foundation models, with IMEC as a partner on recording hardware. Curator note: Worth following because it explicitly borrows mechanistic-interpretability tools to read brain foundation models. Its site lists 'OmniMouse: Scaling properties of multi-modal brain models' (2026) and 'Neurons to Tokens' (NeurIPS 2026 oral). https://enigmaproject.com/
@@ -4410,13 +4933,16 @@ Fiction and speculation about minds that can be read, copied or translated.
 - **Cosyne (Computational and Systems Neuroscience)** (Annual, March) — Main meeting for computational and systems neuroscience, with abstract-based posters and talks; neural-population models and spike foundation models are often first shown here. Curator note: Answers Amber's question 'where is this work usually published?'. Abstracts, not full papers: use it to see what is coming a year before publication. https://www.cosyne.org/
 - **eLife** (Continuous publication) — Open-access life-science journal with public peer review; publishes datasets and methods such as THINGS-data, OpenNeuro and the fly hemibrain. Curator note: Answers Amber's question 'where is this work usually published?'. Figures are CC BY, so they can be reused with credit. https://elifesciences.org/
 - **ICLR (International Conference on Learning Representations)** (Annual, spring) — Machine-learning conference focused on representation learning, with open reviews; a common home for representation-similarity, latent-space transfer and interpretability papers, and for the Re-Align workshop. Curator note: Answers Amber's question 'where is this work usually published?'. Reviews are public on OpenReview, which helps when judging a paper's reception. https://iclr.cc/
+- **ICLR 2025 Workshop on Weight Space Learning** (Singapore, 27 April 2025) — The first workshop to frame neural network weights as a new data modality: weight-space symmetries, model zoos, inferring model properties from weights, generating weights, merging and pruning. Curator note: Organised with Weight Space Labs' founders. Its second edition is the NeurIPS 2026 Neural Artifacts workshop. https://weight-space-learning.github.io/
 - **ICML (International Conference on Machine Learning)** (Annual, summer) — One of the three main machine-learning conferences; publishes position papers such as the Platonic Representation Hypothesis and fMRI-to-image work such as MindEye2. Curator note: Answers Amber's question 'where is this work usually published?'. Peer-reviewed; treat it like NeurIPS for AI-side contributions. https://icml.cc/
+- **ICML 2026 Workshop on Weight-Space Symmetries: from Foundations to Practical Applications** (Seoul, 10 July 2026) — A workshop on the geometry of weight spaces shaped by architectural symmetries (neuron permutations, attention rotations, scaling, heads and experts) and their role in loss landscapes, model analysis, merging and learning from weights. Curator note: Listed by Weight Space Labs among the workshops it organised or steered. https://weightsymmetry.com/
 - **Journal of Neural Engineering** (Bimonthly) — IOP journal for neural engineering: BCI methods, electrodes, stimulation and decoding algorithms. Curator note: Answers Amber's question 'where is this work usually published?'. Where BCI engineering details (rather than headline results) are published. https://iopscience.iop.org/journal/1741-2552
 - **Nature** (London, UK (weekly)) — Multidisciplinary weekly journal where the headline results of this field appear: speech neuroprostheses, the FlyWire and MICrONS connectomes, the brain–spine interface. Curator note: Answers Amber's question 'where is this work usually published?'. Most papers are not open access, so figures cannot be reused on this site; look for the arXiv/bioRxiv version or the lab's own page. https://www.nature.com/nature/
 - **Nature Human Behaviour** (Monthly) — Journal for human cognition and behaviour across disciplines; carries brain–language-model comparisons and studies of human versus machine representations. Curator note: Answers Amber's question 'where is this work usually published?'. Check here for work that compares human and model representations at the behavioural level. https://www.nature.com/nathumbehav/
 - **Nature Machine Intelligence** (Monthly) — Nature-family journal for AI; publishes brain decoding with deep learning and NeuroAI perspectives. Curator note: Answers Amber's question 'where is this work usually published?'. Défossez et al. 2023 (non-invasive speech decoding) is a typical example. https://www.nature.com/natmachintell/
 - **Nature Neuroscience** (Monthly) — Leading neuroscience journal; publishes the major non-invasive decoding and brain–model results. Curator note: Answers Amber's question 'where is this work usually published?'. Tang et al. 2023 (semantic decoder), Goldstein et al. 2022 (LLMs and the brain) and the NSD paper all appeared here. https://www.nature.com/neuro/
 - **NeurIPS (Conference on Neural Information Processing Systems)** (Annual, December) — The largest machine-learning conference, historically founded at the meeting point of neuroscience and AI; brain-encoding, neural-data foundation model and interpretability papers appear in its main track and datasets track. Curator note: Answers Amber's question 'where is this work usually published?'. Peer-reviewed via OpenReview; for AI-side work it counts as a top publication. Many brain–AI workshops (UniReps and others) run alongside it. https://neurips.cc/
+- **NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality** (Paris, 13 December 2026) — Second edition of the weight-space workshop, widened from weights to all 'neural artifacts' (gradients, intermediate representations, optimisation trajectories) and to datasets, benchmarks, model lineages and AI supply chains. Curator note: Held four days before this update. Weight Oracles was a spotlight here. https://artifactsasdata.org/
 - **Neuron (Cell Press)** (Biweekly) — Cell Press neuroscience journal; publishes NeuroAI perspectives, circuit studies and work such as DishBrain. Curator note: Answers Amber's question 'where is this work usually published?'. Not open access by default and its site blocks scripts, so this record has no image. https://www.cell.com/neuron/home
 - **PLOS Computational Biology** (Monthly, online) — Open-access journal for computational biology and neuroscience; home of Deep image reconstruction and early deep-net-versus-IT comparisons. Curator note: Answers Amber's question 'where is this work usually published?'. CC BY, so figures can be reused. https://journals.plos.org/ploscompbiol/
 - **Re-Align workshop (Representational Alignment)** (Annual workshop at ICLR) — Workshop on representational alignment between brains, models and behaviour, with a shared challenge track; grew out of the 'Getting aligned on representational alignment' position paper. Curator note: Answers Amber's question 'where is this work usually published?'. Read the position paper (Sucholutsky et al., arXiv 2310.13018) for the shared vocabulary. https://representational-alignment.github.io/

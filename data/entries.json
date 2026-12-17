@@ -513,6 +513,57 @@
     ]
    },
    {
+    "id": "weights",
+    "en": "Weight Space Learning",
+    "zh": "权重空间学习",
+    "desc_en": "The whole set of a model's weights as the object of study, as a connectome is for a brain: networks that read other networks' weights, models that generate or program weights, direct edits and merges in weight space, circuits read from the weights themselves, and the symmetries and geometry of weight space.",
+    "desc_zh": "把一个模型的全部权重当作研究对象，就像连接组之于大脑：读取其他网络权重的网络、生成或“编程”权重的模型、在权重空间里直接编辑与合并、直接从权重里读出回路，以及权重空间的对称性与几何。",
+    "subs": [
+     {
+      "id": "zoo",
+      "en": "Weights as data & model zoos",
+      "zh": "权重即数据与模型动物园",
+      "desc_en": "Networks that take other networks' weights as input, and the populations of trained models they learn from.",
+      "desc_zh": "以其他网络的权重为输入的网络，以及供它们学习的已训练模型群体。"
+     },
+     {
+      "id": "foundation",
+      "en": "Weight foundation models & weight-space programming",
+      "zh": "权重基础模型与权重空间编程",
+      "desc_en": "One model for the weights of many networks, and LLMs that read and write weights directly.",
+      "desc_zh": "面向众多网络权重的单一模型，以及直接读写权重的大语言模型。"
+     },
+     {
+      "id": "generate",
+      "en": "Generating weights",
+      "zh": "生成权重",
+      "desc_en": "Hypernetworks, diffusion over parameters and prompt-to-weights generators.",
+      "desc_zh": "超网络、参数扩散，以及从提示直接生成权重的生成器。"
+     },
+     {
+      "id": "edit",
+      "en": "Editing & merging weights",
+      "zh": "编辑与合并权重",
+      "desc_en": "Rewriting facts, adding task vectors and merging models directly in weight space.",
+      "desc_zh": "直接在权重空间中改写事实、叠加任务向量与合并模型。"
+     },
+     {
+      "id": "read",
+      "en": "Reading circuits from weights",
+      "zh": "从权重中读出回路",
+      "desc_en": "Interpretability from the parameters themselves: weight-sparse models, parameter decomposition, weight-based analysis and model diffing.",
+      "desc_zh": "从参数本身做可解释性：权重稀疏模型、参数分解、基于权重的分析与模型差异比较。"
+     },
+     {
+      "id": "geometry",
+      "en": "Symmetries & geometry of weight space",
+      "zh": "权重空间的对称性与几何",
+      "desc_en": "Mode connectivity, permutation symmetry, lottery tickets and the shape of the loss landscape.",
+      "desc_zh": "模式连通、置换对称、彩票假说与损失地形的形状。"
+     }
+    ]
+   },
+   {
     "id": "organoid",
     "en": "Neural Organoids & Biological Computing",
     "zh": "神经类器官与生物计算",
@@ -572,31 +623,52 @@
    },
    {
     "id": "society",
-    "en": "Neurorights & Society",
-    "zh": "神经权利与社会",
-    "desc_en": "What reading and writing minds does to people and law: neurorights, mental privacy, the first neural-data laws, the ethics of decoding and emulation, and the stories that imagine it.",
-    "desc_zh": "读写心智会对人与法律带来什么：神经权利、精神隐私、最早的神经数据法律、解码与仿真的伦理，以及想象这一切的故事。",
+    "en": "Neuroethics",
+    "zh": "神经伦理",
+    "desc_en": "What reading, writing and copying minds does to people, law and the minds themselves: neurorights and mental privacy, the first neural-data laws and court rulings, how neural data is actually handled, the ethics of decoding and BCIs, of organoids and emulations, and the mirror question for AI: the welfare of models whose internals we probe, edit and preserve.",
+    "desc_zh": "读取、写入和复制心智会对人、法律以及心智本身带来什么：神经权利与精神隐私、最早的神经数据法律与判例、神经数据在现实中如何被处理、解码与脑机接口的伦理、类器官与仿真的伦理，以及 AI 一侧的镜像问题：那些被我们探查、编辑和保存内部状态的模型，其福利如何对待。",
     "subs": [
      {
       "id": "rights",
       "en": "Neurorights & mental privacy",
       "zh": "神经权利与精神隐私",
-      "desc_en": "Proposals and principles for cognitive liberty and mental privacy.",
-      "desc_zh": "关于认知自由与精神隐私的提议和原则。"
+      "desc_en": "Proposals and principles for cognitive liberty, mental privacy and mental integrity.",
+      "desc_zh": "关于认知自由、精神隐私与精神完整性的提议和原则。"
      },
      {
       "id": "law",
-      "en": "Laws & policy",
-      "zh": "法律与政策",
-      "desc_en": "Statutes and international recommendations on neural data.",
-      "desc_zh": "关于神经数据的法规与国际建议。"
+      "en": "Laws, courts & policy",
+      "zh": "法律、判例与政策",
+      "desc_en": "Statutes, court rulings and international recommendations on neural data and neurotechnology.",
+      "desc_zh": "关于神经数据与神经技术的法规、法院判决和国际建议。"
+     },
+     {
+      "id": "data",
+      "en": "Neural data in practice",
+      "zh": "现实中的神经数据",
+      "desc_en": "How consumer neurotechnology companies collect, keep and share brain data, and whether data-protection law covers it.",
+      "desc_zh": "消费级神经技术公司如何收集、保存和共享脑数据，以及数据保护法能否覆盖它。"
      },
      {
       "id": "ethics",
-      "en": "Ethics of decoding & emulation",
-      "zh": "解码与仿真的伦理",
-      "desc_en": "Consent, welfare and responsibility for decoding, BCIs and digital minds.",
-      "desc_zh": "解码、脑机接口与数字心智的知情同意、福利与责任。"
+      "en": "Ethics of decoding, BCIs & translation",
+      "zh": "解码、脑机接口与翻译的伦理",
+      "desc_en": "Consent, agency and responsibility when brains are decoded, implanted or translated.",
+      "desc_zh": "当大脑被解码、植入或“翻译”时的知情同意、能动性与责任。"
+     },
+     {
+      "id": "minds",
+      "en": "Organoids, emulations & digital minds",
+      "zh": "类器官、仿真与数字心智",
+      "desc_en": "Moral status and research ethics for brain tissue in a dish and brains copied into software.",
+      "desc_zh": "培养皿中的脑组织与被复制进软件的大脑的道德地位与研究伦理。"
+     },
+     {
+      "id": "models",
+      "en": "Model welfare & model internals",
+      "zh": "模型福利与模型内部",
+      "desc_en": "The mirror side: whether AI systems could matter morally, and what follows for probing, editing, retiring and preserving their weights.",
+      "desc_zh": "镜像的一面：AI 系统是否可能具有道德意义，以及这对探查、编辑、退役与保存其权重意味着什么。"
      },
      {
       "id": "culture",
@@ -645,6 +717,7 @@
     "zh": "作为大脑的机器与活组织",
     "fields": [
      "interp",
+     "weights",
      "organoid",
      "society"
     ]
@@ -802,6 +875,11 @@
     "activations",
     "Model activations",
     "模型激活"
+   ],
+   [
+    "weights",
+    "Model weights",
+    "模型权重"
    ],
    [
     "behaviour",
@@ -996,7 +1074,7 @@
    "zh": "从头重建",
    "note_en": "The whole map rebuilt by Claude Opus 5.5: twelve fields, every entry re-verified against its source, images or videos on almost every work, Amber's link list and the Digital Neural Transfer literature brought in.",
    "note_zh": "整张地图由 Claude Opus 5.5 从头重建：十二个领域，每一项都重新对照来源核实，几乎每项都有图片或视频，并收入 Amber 的链接清单和 Digital Neural Transfer 的文献。",
-   "n": 462
+   "n": 520
   }
  ],
  "works": [
@@ -1937,6 +2015,67 @@
    "added": "2026-12-17"
   },
   {
+   "id": "goel-2026-diff-interpretation-tuning",
+   "title": "Learning to Interpret Weight Differences in Language Models",
+   "year": 2026,
+   "authors": "Avichal Goel, Yoon Kim, Nir Shavit, Tony T. Wang",
+   "field": "weights",
+   "sub": "read",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [
+    "interp"
+   ],
+   "description": "Fine-tuning changes a model's weights in ways that are hard to read, and the fine-tuning data is often unavailable. Diff Interpretation Tuning trains an adapter on synthetic, labelled weight diffs so that a fine-tuned model can describe in natural language how it has changed, shown on reporting hidden behaviours and summarising newly learned knowledge.",
+   "description_zh": "微调对模型权重的改变很难读懂，而微调数据又往往拿不到。差异解释微调（Diff Interpretation Tuning）在人工合成、带标签的权重差上训练一个适配器，让微调后的模型能用自然语言说出自己是怎样被改变的；在报告隐藏行为和总结新学到的知识两个场景中做了演示。",
+   "idea_en": "Ask a fine-tuned model to explain its own weight diff.",
+   "idea_zh": "让一个微调过的模型解释它自己的权重差。",
+   "method": "Synthetic weight diffs with known labels; a DIT adapter applied to compatible fine-tuned models.",
+   "method_zh": "已知标签的合成权重差；把 DIT 适配器应用到兼容的微调模型上。",
+   "keywords": [
+    "weight diffs",
+    "model diffing",
+    "self-description"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/Aviously/diff-interpretation-tuning",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn-uploads.huggingface.co/production/uploads/637bc0902d2d9c4f248736e8/JoleMfukliT7gY-jZAGd2.png",
+     "kind": "og",
+     "credit": "Avichal Goel / diff-interpretation-tuning repository",
+     "licence": "© Avichal Goel / diff-interpretation-tuning repository, from the project page",
+     "source": "https://github.com/Aviously/diff-interpretation-tuning",
+     "src": "assets/img/c1820f9fc22f076b.webp",
+     "w": 800,
+     "h": 332
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs + openreview (ICLR 2026 poster) 2026-12-17",
+   "date": "2025-10-06",
+   "paper": {
+    "url": "https://arxiv.org/abs/2510.05092",
+    "arxiv": "2510.05092",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2026",
+    "title": "Learning to Interpret Weight Differences in Language Models"
+   },
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
    "also": [],
    "signals": [
     "activations",
@@ -2385,6 +2524,59 @@
    "added": "2026-12-17"
   },
   {
+   "id": "han-2026-weight-space-learning-survey",
+   "title": "A Survey of Weight Space Learning: Understanding, Representation, and Generation",
+   "year": 2026,
+   "authors": "Xiaolong Han, Zehong Wang, Bo Zhao, Binchi Zhang, Jundong Li, Damian Borth, … et al.",
+   "field": "weights",
+   "sub": "zoo",
+   "kind": "review",
+   "status": "preprint",
+   "systems": [
+    "vision-model",
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "The first unified taxonomy of Weight Space Learning, which treats neural weights as a domain for analysis and modelling. It sorts the field into Weight Space Understanding (geometry and symmetries), Weight Space Representation (embeddings over weights) and Weight Space Generation (hypernetworks and generative models), and covers applications such as model retrieval, continual and federated learning, architecture search and data-free reconstruction.",
+   "description_zh": "第一份统一的“权重空间学习”分类综述：把神经网络权重当作可分析、可建模的领域。它把这一领域分成权重空间理解（几何与对称性）、权重空间表征（基于权重的嵌入）和权重空间生成（超网络与生成模型）三部分，并涵盖模型检索、持续学习与联邦学习、架构搜索和无数据重建等应用。",
+   "idea_en": "A map of the field that treats weights as data.",
+   "idea_zh": "一张把权重当作数据的领域地图。",
+   "method": "Literature survey with an accompanying curated paper list.",
+   "method_zh": "文献综述，附带整理好的论文清单。",
+   "keywords": [
+    "survey",
+    "Weight Space Learning",
+    "taxonomy"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/Zehong-Wang/Awesome-Weight-Space-Learning",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "start"
+   ],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2026-03-10",
+   "paper": {
+    "url": "https://arxiv.org/abs/2603.10090",
+    "arxiv": "2603.10090",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "A Survey of Weight Space Learning: Understanding, Representation, and Generation"
+   },
+   "note": "Start here for the field's vocabulary. arXiv default licence: no figure.",
+   "note_zh": "想了解这一领域的术语，可以从这里开始。论文为 arXiv 默认许可，没有配图。",
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
    "signals": [
     "em",
     "behaviour"
@@ -2576,6 +2768,68 @@
    "dnt": "stitch2026",
    "verified": "arxiv abs page 2026-12-17",
    "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "hanna-2026-geosane",
+   "title": "GeoSANE: Learning Geospatial Representations from Models, Not Data",
+   "year": 2026,
+   "authors": "Joelle Hanna, Damian Falk, Stella X. Yu, Damian Borth",
+   "field": "weights",
+   "sub": "foundation",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Instead of pre-training another remote-sensing model on satellite data, GeoSANE learns one shared representation from the weights of existing geospatial foundation models and task models, and generates weights on demand for a target architecture. Generated models beat training from scratch, match or surpass remote-sensing foundation models, and outperform pruning or distillation when producing lightweight networks, across ten datasets and GEO-Bench.",
+   "description_zh": "GeoSANE 不再用卫星数据预训练又一个遥感模型，而是从现有地理空间基础模型和任务模型的权重中学习一个共享表征，并按需为目标架构生成权重。在十个数据集和 GEO-Bench 上，生成的模型优于从头训练，达到或超过遥感基础模型，在生成轻量网络时也优于剪枝或蒸馏。",
+   "idea_en": "Pre-train on models, not on data.",
+   "idea_zh": "在模型上预训练，而不是在数据上。",
+   "method": "SANE-style weight representation over a heterogeneous Hugging Face model collection; weight generation for classification, segmentation and detection.",
+   "method_zh": "在多样的 Hugging Face 模型集合上做 SANE 式权重表征；为分类、分割与检测生成权重。",
+   "keywords": [
+    "GeoSANE",
+    "model foundry",
+    "remote sensing"
+   ],
+   "source_url": "https://hsg-aiml.github.io/GeoSANE/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2603.23408v1/figures/geoSANE_high-level_v8.png",
+     "kind": "figure",
+     "credit": "Hanna et al. 2026, arXiv:2603.23408, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2603.23408",
+     "src": "assets/img/ecebf33cf6adfa79.webp",
+     "w": 800,
+     "h": 633
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs + CVPR 2026 open access listing 2026-12-17",
+   "date": "2026-03-24",
+   "paper": {
+    "url": "https://arxiv.org/abs/2603.23408",
+    "arxiv": "2603.23408",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "CVPR 2026",
+    "title": "GeoSANE: Learning Geospatial Representations from Models, Not Data"
+   },
+   "groups": [
+    "weight-space-labs",
+    "hsg-aiml"
+   ],
    "added": "2026-12-17"
   },
   {
@@ -3957,6 +4211,131 @@
    "added": "2026-12-17"
   },
   {
+   "id": "marin-llobet-2026-individual-parameters",
+   "title": "Individual Parameters in Weight-Sparse Transformers Appear Interpretable",
+   "year": 2026,
+   "authors": "Arnau Marin-Llobet, Stefan Heimersheim",
+   "field": "weights",
+   "sub": "read",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [
+    "interp"
+   ],
+   "description": "Asks whether a single weight can be understood across the whole training distribution, by describing when ablating it changes the model's predictions. An automated LLM pipeline writes a short description for each weight and credits it only if the description holds on held-out text; 12 to 31% of weights in sparse transformers get such a description, more than in dense transformers.",
+   "description_zh": "追问单个权重能否在整个训练分布上被理解：描述在哪些输入上消融这个权重会改变模型的预测。一个自动化的大语言模型流程为每个权重写一句简短描述，只有当描述在留出文本上依然成立时才算数；稀疏 Transformer 中有 12% 到 31% 的权重得到了这样的描述，多于稠密 Transformer。",
+   "idea_en": "An encyclopedia entry for every weight.",
+   "idea_zh": "为每一个权重写一条百科词条。",
+   "method": "Per-weight ablation on held-out text; LLM-written descriptions verified for generalisation; sparse versus dense comparison.",
+   "method_zh": "在留出文本上逐个消融权重；由大语言模型撰写描述并检验其泛化；比较稀疏与稠密模型。",
+   "keywords": [
+    "Weightpedia",
+    "per-weight interpretability",
+    "sparse transformers"
+   ],
+   "source_url": "https://weightpedia.org/individual-parameters-in-sparse-transformers/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2607.02964v1/figures/fig1.png",
+     "kind": "figure",
+     "credit": "Marin-Llobet & Heimersheim 2026, arXiv:2607.02964, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2607.02964",
+     "src": "assets/img/474794fd6e02ace3.webp",
+     "w": 800,
+     "h": 113
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2026-07-03",
+   "paper": {
+    "url": "https://arxiv.org/abs/2607.02964",
+    "arxiv": "2607.02964",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Individual Parameters in Weight-Sparse Transformers Appear Interpretable"
+   },
+   "note": "Builds on Gao et al. 2025's weight-sparse models.",
+   "note_zh": "建立在 Gao 等人 2025 年的权重稀疏模型之上。",
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "asefaw-2026-weightclip",
+   "title": "WeightCLIP: Aligning Datasets and Models for Weight Space Learning",
+   "year": 2026,
+   "authors": "Aron Asefaw, Konstantinos Tzevelekakis, Damian Falk, Léo Meynent, Damian Borth",
+   "field": "weights",
+   "sub": "zoo",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Aligns two latent spaces with a contrastive objective: one from an autoencoder over network weights, one from an encoder over samples of the dataset each network was trained on. The dataset-aligned weight representations support retrieval, mapping a dataset to a representation that decodes into a strong model, and a latent refinement step that outperforms standard fine-tuning.",
+   "description_zh": "用对比学习目标对齐两个潜空间：一个来自网络权重的自编码器，另一个来自该网络训练所用数据集样本的编码器。与数据集对齐的权重表征可用于检索、把数据集映射到能解码出强模型的表征，以及一种优于常规微调的潜空间精修步骤。",
+   "idea_en": "CLIP, but the pairs are a dataset and the weights trained on it.",
+   "idea_zh": "像 CLIP，只不过配对的是一个数据集和在它上面训练出的权重。",
+   "method": "Weight autoencoder plus dataset encoder, aligned contrastively; generation and latent refinement.",
+   "method_zh": "权重自编码器加数据集编码器，用对比学习对齐；生成与潜空间精修。",
+   "keywords": [
+    "WeightCLIP",
+    "contrastive learning",
+    "dataset-aware weight representations"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2607.03551v1/figures/concept_img_v4.png",
+     "kind": "figure",
+     "credit": "Asefaw et al. 2026, arXiv:2607.03551, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2607.03551",
+     "src": "assets/img/3a397b11de8b12f2.webp",
+     "w": 800,
+     "h": 609
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2026-07-03",
+   "paper": {
+    "url": "https://arxiv.org/abs/2607.03551",
+    "arxiv": "2607.03551",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2026",
+    "title": "WeightCLIP: Aligning Datasets and Models for Weight Space Learning"
+   },
+   "groups": [
+    "weight-space-labs",
+    "hsg-aiml"
+   ],
+   "added": "2026-12-17"
+  },
+  {
    "groups": [],
    "also": [],
    "signals": [
@@ -5301,6 +5680,56 @@
    "added": "2026-12-17"
   },
   {
+   "id": "kabra-2026-weight-oracles",
+   "title": "Weight Oracles: Reading Neural Network Weights with Language Models",
+   "year": 2026,
+   "authors": "Krishna Kabra, Constantin Venhoff, Christian Schroeder de Witt",
+   "field": "weights",
+   "sub": "foundation",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Fine-tunes language models to diagnose a target network by reading its raw weights, with no behavioural testing. An explainer LLM first learns to simulate the forward pass of small transformers from their weights (99% holdout accuracy); an oracle trained only on benign weight pathologies then detects unseen backdoors zero-shot, with AUROC 0.93 on attention-routed backdoors and 0.81 across a diverse threat set.",
+   "description_zh": "微调语言模型，让它只读目标网络的原始权重就能诊断网络，无需行为测试。解释用的大语言模型先学会根据权重模拟小型 Transformer 的前向计算（留出集准确率 99%）；随后一个只用良性权重病理训练的“预言机”可以零样本检测未见过的后门：对注意力路由型后门 AUROC 为 0.93，在多样的威胁集合上为 0.81。",
+   "idea_en": "Audit a model by reading its weights instead of probing its behaviour.",
+   "idea_zh": "通过读权重而不是试探行为来审计模型。",
+   "method": "Curriculum fine-tuning of an explainer LLM with an external chain of computation; zero-shot backdoor detection.",
+   "method_zh": "用分阶段课程和外部计算链微调解释用大语言模型；零样本后门检测。",
+   "keywords": [
+    "weight oracles",
+    "backdoor detection",
+    "reading weights"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2026-10-05",
+   "paper": {
+    "url": "https://arxiv.org/abs/2610.07334",
+    "arxiv": "2610.07334",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint; spotlight, NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality",
+    "title": "Weight Oracles: Reading Neural Network Weights with Language Models"
+   },
+   "note": "Toy-scale targets; the authors name scaling to realistic model sizes as the main open problem. arXiv default licence: no figure.",
+   "note_zh": "目标网络是玩具规模；作者指出扩展到真实模型规模是主要的未解问题。论文为 arXiv 默认许可，没有配图。",
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
    "id": "schweiger-2026-pulse",
    "title": "A foundation model for brain organoid network dynamics uncovers intrinsic computation and convergent disease phenotypes",
    "year": 2026,
@@ -5883,6 +6312,61 @@
    "added": "2026-12-17"
   },
   {
+   "id": "takehi-2026-weight-space-programming",
+   "title": "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights",
+   "year": 2026,
+   "authors": "Rikiya Takehi, Jayden Teoh, Alex Zhang, Omar Khattab",
+   "field": "weights",
+   "sub": "foundation",
+   "kind": "project",
+   "status": "other",
+   "systems": [
+    "llm",
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "A research blog post from MIT CSAIL that names 'Weight-Space Programming': treating a network's weights as a program that a general LLM reads and writes, without gradients. The frontier model reads 17,253 raw weights and tells which game a policy plays; repairs a failing car policy by editing 3.5% of its weights (0% to 100% success); and edits 0.016% of Qwen3.5-0.8B's weights to stop reasoning loops, raising MATH-500 from 7.9% to 48.1%.",
+   "description_zh": "MIT CSAIL 的一篇研究博客，提出“权重空间编程”（Weight-Space Programming）：把网络权重当作程序，由通用大语言模型直接读写，不用梯度。文中的前沿模型读 17,253 个原始权重就能判断一个策略在玩哪款游戏；只改动 3.5% 的权重就修好一个失败的驾车策略（成功率从 0% 到 100%）；改动 Qwen3.5-0.8B 0.016% 的权重来消除推理循环，使 MATH-500 从 7.9% 升到 48.1%。",
+   "idea_en": "Weights read and edited like code, by an LLM.",
+   "idea_zh": "让大语言模型像读写代码一样读写权重。",
+   "method": "Prompt a frontier LLM with raw weights or a Python kernel; ask it to diagnose, fix or write networks; evaluate behaviour.",
+   "method_zh": "向前沿大语言模型提供原始权重或 Python 环境，让它诊断、修复或从零写出网络，再评估其行为。",
+   "keywords": [
+    "Weight-Space Programming",
+    "LLM reads weights",
+    "gradient-free editing",
+    "MIT CSAIL"
+   ],
+   "source_url": "https://rikiyat.github.io/blog/weight-space-programming/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://rikiyat.github.io/images/blog/weight-space-programming.png",
+     "kind": "og",
+     "credit": "Rikiya Takehi",
+     "licence": "© Rikiya Takehi, from the project page",
+     "source": "https://rikiyat.github.io/blog/weight-space-programming/",
+     "src": "assets/img/c1753543eb2db00d.webp",
+     "w": 800,
+     "h": 474
+    }
+   ],
+   "collections": [],
+   "verified": "page 2026-12-17",
+   "date": "2026-11-02",
+   "note": "Blog post (2 November 2026), not peer-reviewed; results are early and mostly on small networks. It quickly spawned follow-up preprints.",
+   "note_zh": "博客文章（2026 年 11 月 2 日），未经同行评审；结果尚早，大多在小网络上。发表后很快催生了一批后续预印本。",
+   "paper": {},
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
    "id": "xing-2026-organoid-benchmark",
    "title": "A benchmarking framework for organoid computing",
    "year": 2026,
@@ -6329,62 +6813,140 @@
    "added": "2026-12-17"
   },
   {
-   "also": [],
+   "also": [
+    "transfer"
+   ],
    "signals": [
-    "activations"
+    "weights"
    ],
    "access": "in-silico",
-   "note": "Technical report from Weight Space Labs and the University of St.Gallen, not peer-reviewed.",
-   "note_zh": "Weight Space Labs 与圣加仑大学的技术报告，未经同行评审。",
+   "note": "Released 8 December 2026 (project page); arXiv preprint 15 December 2026. Numbers are the lab's own and not yet peer-reviewed. This is the 'whole weight lab' work Amber pointed to. Moved here from Representation Transfer, where the first build had filed it.",
+   "note_zh": "2026 年 12 月 8 日发布（项目页），arXiv 预印本于 12 月 15 日上线。数字来自该实验室自己的报告，尚未经同行评审。这就是 Amber 所说的 “whole weight lab” 的工作。 首版构建曾把它放在“表征迁移”下，现移到这里。",
    "keywords": [
     "Theta",
-    "weight space",
-    "hyper-representations",
-    "model of models"
+    "Weight Space Labs",
+    "foundation model of weights",
+    "latent optimisation"
    ],
    "source_url": "https://weightspacelabs.ai/theta/",
+   "code_url": "https://github.com/weightspacelabs/theta",
+   "demo_url": "",
+   "data_url": "https://huggingface.co/collections/weightspacelabs/theta",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.25075v1/teaser.png",
+     "kind": "figure",
+     "credit": "Knyazev et al. 2026, arXiv:2612.25075, Fig. 1",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2612.25075",
+     "src": "assets/img/69ed6ae1d56b86e0.webp",
+     "w": 720,
+     "h": 258
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ],
+   "featured": false,
+   "id": "knyazev-2026-theta",
+   "title": "Theta: A Foundation Model of Neural Networks",
+   "year": 2026,
+   "date": "2026-12-08",
+   "authors": "Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, Léo Meynent, … Damian Borth",
+   "field": "weights",
+   "sub": "foundation",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "vision-model",
+    "llm",
+    "audio-model"
+   ],
+   "description": "Weight Space Labs' Theta is a 3B-parameter model (with 200M and 1B versions) trained directly on the weights of 50,000 curated open-weight networks, selected from a pool of more than 3.2 million Hugging Face models (170B weight tokens). It encodes any network into a compact latent and decodes it back into working weights: 94% of models have their nearest latent neighbour in the same domain, a ResNet-50 compressed 2× and decoded reaches 60.4% ImageNet top-1 (67.4% after 10 latent refinement steps; original 76.3%), and a small CIFAR-10 CNN reaches 66% test accuracy in 2.8× fewer steps by moving through the latent space than with Adam.",
+   "description_zh": "Weight Space Labs 的 Theta 是一个 30 亿参数的模型（另有 2 亿和 10 亿参数版本），直接在 5 万个精选开放权重网络的权重上训练，这些网络选自 Hugging Face 上超过 320 万个模型（共 1700 亿个权重 token）。它把任意网络编码成紧凑的潜表示，再解码回可用的权重：94% 的模型在潜空间中的最近邻来自同一领域；ResNet-50 压缩 2 倍后解码，ImageNet top-1 为 60.4%，在潜空间精修 10 步后为 67.4%（原模型 76.3%）；一个小型 CIFAR-10 CNN 在潜空间中移动，达到 66% 测试准确率所需步数比在权重上用 Adam 少 2.8 倍。",
+   "idea_en": "Learn from the networks themselves, the way image models learn from pixels.",
+   "idea_zh": "像图像模型从像素中学习一样，从网络本身学习。",
+   "method": "Variational autoencoder over tokenised weights with symmetry handling; pretraining on a curated Hugging Face model zoo; embedding, reconstruction, refinement and latent optimisation tests.",
+   "method_zh": "在切分为 token 的权重上训练变分自编码器，并处理权重对称性；在精选的 Hugging Face 模型动物园上预训练；测试嵌入、重建、精修与潜空间优化。",
+   "dnt": "knyazev2026",
+   "verified": "arxiv abs + project page 2026-12-17",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.25075",
+    "arxiv": "2612.25075",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Theta: A Foundation Model of Neural Networks"
+   },
+   "groups": [
+    "weight-space-labs",
+    "hsg-aiml"
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "gravinghoff-2026-weight-space-reasoning",
+   "title": "Weight Space Reasoning: Reading and Writing Weights of Computer Vision Models",
+   "year": 2026,
+   "authors": "Moritz Grävinghoff, Aron Asefaw, Tobias Ettling, Konstantinos Tzevelekakis, Léo Meynent, Damian Falk, … et al.",
+   "field": "weights",
+   "sub": "foundation",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm",
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Proposes weight space reasoning: prompting an off-the-shelf LLM with a task description, a compact representation of a query network and a few examples, instead of training a dedicated weight-space model. Frontier open-weight and proprietary LLMs predict vision models' performance, hyper-parameters and training data and can generate small working classifiers of modest accuracy; per-layer weight statistics are a far more efficient input than raw weights.",
+   "description_zh": "提出“权重空间推理”：不训练专门的权重空间模型，而是给现成的大语言模型一段任务描述、查询网络的紧凑表示和几个示例。前沿开放权重和闭源大语言模型能预测视觉模型的性能、超参数和训练数据，还能从零生成准确率一般但能工作的小分类器；逐层权重统计量作为输入比原始权重高效得多。",
+   "idea_en": "An LLM can reason about weights if you show it their statistics.",
+   "idea_zh": "给大语言模型看权重的统计量，它就能对权重进行推理。",
+   "method": "Prompt LLMs with raw weights, per-layer statistics or learned embeddings; evaluate prediction and generation tasks.",
+   "method_zh": "用原始权重、逐层统计量或学到的嵌入提示大语言模型；评估预测与生成任务。",
+   "keywords": [
+    "weight space reasoning",
+    "LLM",
+    "weight statistics"
+   ],
+   "source_url": "",
    "code_url": "",
    "demo_url": "",
    "data_url": "",
    "images": [
     {
-     "url": "local:data/shots/foundation-transfer-theta.png",
-     "kind": "screenshot",
-     "credit": "https://weightspacelabs.ai/theta/",
-     "licence": "Screenshot of https://weightspacelabs.ai/theta/",
-     "source": "https://weightspacelabs.ai/theta/",
-     "src": "assets/img/3f09d3d319844ff6.webp",
+     "url": "https://arxiv.org/html/2612.13259v1/method_figure.png",
+     "kind": "figure",
+     "credit": "Grävinghoff et al. 2026, arXiv:2612.13259, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.13259",
+     "src": "assets/img/7e2dae2b2618f571.webp",
      "w": 800,
-     "h": 500
+     "h": 565
     }
    ],
-   "collections": [
-    "dnt"
-   ],
-   "featured": false,
-   "id": "knyazev-2026-theta",
-   "title": "Introducing Theta: The first foundation model of neural networks",
-   "year": 2026,
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
    "date": "2026-12-08",
-   "authors": "Boris Knyazev, Urban Lutz, Damian Falk, David Jin, … Damian Borth",
-   "field": "transfer",
-   "sub": "features",
-   "kind": "model",
-   "status": "other",
-   "systems": [
-    "vision-model",
-    "llm"
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.13259",
+    "arxiv": "2612.13259",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Weight Space Reasoning: Reading and Writing Weights of Computer Vision Models"
+   },
+   "groups": [
+    "hsg-aiml"
    ],
-   "description": "Theta learns from networks themselves by encoding and decoding model weights directly: a 3B-parameter model trained on 50,000 curated open-weight models selected from over 3.2 million on Hugging Face, compressing each 256-weight token to a 128-dimensional latent. A reconstructed ImageNet ResNet-50 reaches 60.4% top-1 accuracy (original 76.3%), rising to 67.4% after 10 refinement steps.",
-   "description_zh": "Theta 直接从网络本身学习，对模型权重进行编码和解码：这是一个 30 亿参数的模型，训练数据是从 Hugging Face 上 320 多万个模型中精选的 5 万个开源权重模型，每个 256 维权重 token 被压缩成 128 维潜向量。重建后的 ImageNet ResNet-50 top-1 准确率为 60.4%（原模型 76.3%），经过 10 步细化后升到 67.4%。",
-   "idea_en": "Treat whole networks as data, and translate between them in weight space.",
-   "idea_zh": "把整个网络当作数据，在权重空间里在网络之间做翻译。",
-   "method": "Autoencoder over tokenised weights of many trained networks, with latent-space refinement.",
-   "method_zh": "在大量已训练网络的分词化权重上训练自编码器，并在潜空间中细化。",
-   "dnt": "knyazev2026",
-   "verified": "project page 2026-12-17",
-   "paper": {},
-   "groups": [],
    "added": "2026-12-17"
   },
   {
@@ -8000,6 +8562,76 @@
    "added": "2026-12-17"
   },
   {
+   "id": "akiba-2025-evolutionary-model-merge",
+   "title": "Evolutionary Optimization of Model Merging Recipes",
+   "year": 2025,
+   "authors": "Takuya Akiba, Makoto Shing, Yujin Tang, Qi Sun, David Ha",
+   "field": "weights",
+   "sub": "edit",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm",
+    "multimodal-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Uses evolutionary search to discover how to merge diverse open-source models, both in parameter space (how weights are mixed) and in data-flow space (which layers a token passes through). The method produced a Japanese LLM with maths reasoning that reached state-of-the-art results on Japanese benchmarks, beating larger models without being trained for those tasks, and a culturally aware Japanese vision-language model.",
+   "description_zh": "用进化搜索来发现如何合并多样的开源模型，既在参数空间里（权重如何混合），也在数据流空间里（token 经过哪些层）。该方法得到了一个会数学推理的日语大语言模型，在日语基准上达到当时最好的结果，在没有针对这些任务训练的情况下超过了更大的模型；还得到一个能理解日本文化的视觉语言模型。",
+   "idea_en": "Let evolution find the recipe for mixing models.",
+   "idea_zh": "让进化去寻找混合模型的配方。",
+   "method": "CMA-ES search over merge coefficients and layer routing of existing open models.",
+   "method_zh": "用 CMA-ES 搜索现有开放模型的合并系数与层路由。",
+   "keywords": [
+    "evolutionary model merge",
+    "Sakana AI",
+    "EvoLLM-JP"
+   ],
+   "source_url": "https://sakana.ai/evolutionary-model-merge/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://sakana.ai/assets/evolutionary-model-merge/model_merging_explained.jpeg",
+     "kind": "og",
+     "credit": "Sakana AI",
+     "licence": "© Sakana AI, from the project page",
+     "source": "https://sakana.ai/evolutionary-model-merge/",
+     "src": "assets/img/5ab80f595abddd06.webp",
+     "w": 800,
+     "h": 699
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2024-03-19",
+   "paper": {
+    "url": "https://arxiv.org/abs/2403.13187",
+    "arxiv": "2403.13187",
+    "doi": "10.1038/s42256-024-00975-8",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature Machine Intelligence (2025)",
+    "title": "Evolutionary Optimization of Model Merging Recipes"
+   },
+   "video": {
+    "url": "https://sakana.ai/assets/evolutionary-model-merge/BothSpace.mp4",
+    "credit": "Sakana AI, project page",
+    "platform": "mp4",
+    "id": "https://sakana.ai/assets/evolutionary-model-merge/BothSpace.mp4",
+    "embeddable": true,
+    "_poster": ""
+   },
+   "groups": [
+    "sakana-ai"
+   ],
+   "added": "2026-12-17"
+  },
+  {
    "id": "shirakawa-2025-spurious-reconstruction",
    "title": "Spurious reconstruction from brain activity",
    "year": 2025,
@@ -8060,6 +8692,130 @@
    "status": "peer-reviewed",
    "collections": [],
    "field": "decoding",
+   "added": "2026-12-17"
+  },
+  {
+   "id": "knyazev-2025-nino",
+   "title": "Accelerating Training with Neuron Interaction and Nowcasting Networks",
+   "year": 2025,
+   "authors": "Boris Knyazev, Abhinav Moudgil, Guillaume Lajoie, Eugene Belilovsky, Simon Lacoste-Julien",
+   "field": "weights",
+   "sub": "generate",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model",
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "NiNo periodically 'nowcasts' a network's near-future parameters during Adam training, using a graph neural network over neuron connectivity. Modelling how neurons interact, including in Transformers, lets it predict parameters more accurately than earlier weight nowcasters and accelerate Adam training by up to 50% on vision and language tasks.",
+   "description_zh": "NiNo 在 Adam 训练过程中定期“临近预测”网络在不远未来的参数，用的是基于神经元连接关系的图神经网络。通过建模神经元之间（包括 Transformer 中）的相互作用，它比早期的权重临近预测网络更准确，在视觉和语言任务上把 Adam 训练加速最多 50%。",
+   "idea_en": "Let a network that reads weights predict where training is going.",
+   "idea_zh": "让一个读权重的网络预测训练将走向哪里。",
+   "method": "Neural-graph GNN that predicts future parameters every few Adam steps.",
+   "method_zh": "每隔几步 Adam 更新，用神经图上的 GNN 预测未来参数。",
+   "keywords": [
+    "NiNo",
+    "weight nowcasting",
+    "learned optimisation"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/SamsungSAILMontreal/nino",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2409.04434v3/pca.png",
+     "kind": "figure",
+     "credit": "Knyazev et al. 2025, arXiv:2409.04434, Fig. 7",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2409.04434",
+     "src": "assets/img/610d4d40ed4ceb45.webp",
+     "w": 800,
+     "h": 457
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2024-09-06",
+   "paper": {
+    "url": "https://arxiv.org/abs/2409.04434",
+    "arxiv": "2409.04434",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2025",
+    "title": "Accelerating Training with Neuron Interaction and Nowcasting Networks"
+   },
+   "groups": [
+    "weight-space-labs"
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "pearce-2025-bilinear-mlps",
+   "title": "Bilinear MLPs enable weight-based mechanistic interpretability",
+   "year": 2025,
+   "authors": "Michael T. Pearce, Thomas Dooms, Alice Rigg, Jose M. Oramas, Lee Sharkey",
+   "field": "weights",
+   "sub": "read",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm",
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [
+    "interp"
+   ],
+   "description": "Bilinear MLPs, gated linear units without an element-wise nonlinearity, still perform competitively but can be written fully as a third-order tensor. Eigendecomposing their weights reveals interpretable low-rank structure in toy tasks, image classification and language modelling, which the authors use to craft adversarial examples, uncover overfitting and find small language-model circuits from the weights alone.",
+   "description_zh": "双线性 MLP 是去掉逐元素非线性的门控线性单元，性能依然有竞争力，却可以完整地写成一个三阶张量。对其权重做特征分解，能在玩具任务、图像分类和语言建模中发现可解释的低秩结构；作者据此构造对抗样本、发现过拟合，并且仅凭权重就找出小语言模型中的回路。",
+   "idea_en": "Choose an architecture whose weights can be read directly.",
+   "idea_zh": "选择一种权重可以被直接读懂的架构。",
+   "method": "Eigendecomposition of the bilinear tensor; analyses on MNIST, image classifiers and small language models.",
+   "method_zh": "对双线性张量做特征分解；在 MNIST、图像分类器和小语言模型上分析。",
+   "keywords": [
+    "bilinear MLPs",
+    "weight-based interpretability",
+    "eigendecomposition"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2410.08417v2/eigendecomposition_iclr.png",
+     "kind": "figure",
+     "credit": "Pearce et al. 2025, arXiv:2410.08417, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2410.08417",
+     "src": "assets/img/875c42dff5b61124.webp",
+     "w": 800,
+     "h": 200
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2024-10-10",
+   "paper": {
+    "url": "https://arxiv.org/abs/2410.08417",
+    "arxiv": "2410.08417",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2025",
+    "title": "Bilinear MLPs enable weight-based mechanistic interpretability"
+   },
+   "groups": [],
    "added": "2026-12-17"
   },
   {
@@ -8259,6 +9015,71 @@
    "dnt": "robinson2025naturelm",
    "verified": "arxiv abs + ICLR 2025 proceedings (DNT kb) 2026-12-17",
    "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "braun-2025-apd",
+   "title": "Interpretability in Parameter Space: Minimizing Mechanistic Description Length with Attribution-based Parameter Decomposition",
+   "year": 2025,
+   "authors": "Dan Braun, Lucius Bushnaq, Stefan Heimersheim, Jake Mendel, Lee Sharkey",
+   "field": "weights",
+   "sub": "read",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [
+    "interp"
+   ],
+   "description": "Attribution-based Parameter Decomposition (APD) decomposes a network's parameters, not its activations, into components that sum to the original weights, are few for any given input, and are as simple as possible, aiming at a minimal description of the network's mechanisms. In toy settings it recovers features in superposition, separates compressed computations and finds cross-layer distributed representations.",
+   "description_zh": "基于归因的参数分解（APD）分解的是网络的参数而不是激活：分解出的成分加起来等于原始权重，对任一输入只需要少数几个，而且尽可能简单，目标是给出网络机制的最短描述。在玩具设置中，它还原了叠加中的特征、分离了被压缩的计算，并找到了跨层分布的表征。",
+   "idea_en": "Decompose the weights themselves into mechanisms.",
+   "idea_zh": "把权重本身分解为一个个机制。",
+   "method": "Optimise parameter components for faithfulness, minimality and simplicity using attributions.",
+   "method_zh": "利用归因，对参数成分做忠实性、最小性与简单性的联合优化。",
+   "keywords": [
+    "APD",
+    "parameter decomposition",
+    "mechanistic description length"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2501.14926v4/figures/tms_combined_diagram.png",
+     "kind": "figure",
+     "credit": "Braun et al. 2025, arXiv:2501.14926, Fig. 3",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2501.14926",
+     "src": "assets/img/7f2f559412f6a421.webp",
+     "w": 800,
+     "h": 239
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2025-01-24",
+   "paper": {
+    "url": "https://arxiv.org/abs/2501.14926",
+    "arxiv": "2501.14926",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Interpretability in Parameter Space: Minimizing Mechanistic Description Length with Attribution-based Parameter Decomposition"
+   },
+   "note": "Cited as the arXiv version; no peer-reviewed version was confirmed.",
+   "note_zh": "引用的是 arXiv 版本，未确认有同行评审版本。",
+   "groups": [
+    "goodfire"
+   ],
    "added": "2026-12-17"
   },
   {
@@ -9309,7 +10130,7 @@
    "date": "2025-04-24",
    "authors": "Anthropic",
    "field": "society",
-   "sub": "ethics",
+   "sub": "models",
    "kind": "project",
    "status": "other",
    "systems": [
@@ -9585,6 +10406,67 @@
    "verified": "anthropic.com page 2026-12-17",
    "paper": {},
    "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "charakorn-2025-text-to-lora",
+   "title": "Text-to-LoRA: Instant Transformer Adaption",
+   "year": 2025,
+   "authors": "Rujikorn Charakorn, Edoardo Cetin, Yujin Tang, Robert Tjarko Lange",
+   "field": "weights",
+   "sub": "generate",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Text-to-LoRA (T2L) is a hypernetwork that builds a LoRA adapter for an LLM in one forward pass from a natural-language description of the task. Trained on 9 pre-trained LoRA adapters, its reconstructed adapters match task-specific ones on their test sets, and it compresses hundreds of LoRAs and generalises zero-shot to unseen tasks.",
+   "description_zh": "Text-to-LoRA（T2L）是一个超网络，只需一次前向计算，就能根据一段自然语言任务描述为大语言模型生成 LoRA 适配器。它在 9 个预训练 LoRA 适配器上训练，重建出的适配器在对应测试集上与专门训练的适配器表现相当；它还能压缩数百个 LoRA，并零样本泛化到未见过的任务。",
+   "idea_en": "Describe a task in words; receive the weights that do it.",
+   "idea_zh": "用文字描述一个任务，拿到完成它的权重。",
+   "method": "Hypernetwork conditioned on task-description embeddings, trained by reconstruction and supervised fine-tuning.",
+   "method_zh": "以任务描述嵌入为条件的超网络，通过重建和监督微调训练。",
+   "keywords": [
+    "Text-to-LoRA",
+    "hypernetwork",
+    "LoRA generation"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/SakanaAI/text-to-lora",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2506.06105v2/hyperlora_fig.png",
+     "kind": "figure",
+     "credit": "Charakorn et al. 2025, arXiv:2506.06105, Fig. 1",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2506.06105",
+     "src": "assets/img/3322e43bb4daff4f.webp",
+     "w": 800,
+     "h": 450
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2025-06-06",
+   "paper": {
+    "url": "https://arxiv.org/abs/2506.06105",
+    "arxiv": "2506.06105",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2025",
+    "title": "Text-to-LoRA: Instant Transformer Adaption"
+   },
+   "groups": [
+    "sakana-ai"
+   ],
    "added": "2026-12-17"
   },
   {
@@ -9906,6 +10788,66 @@
    "added": "2026-12-17"
   },
   {
+   "id": "liang-2025-drag-and-drop-llms",
+   "title": "Drag-and-Drop LLMs: Zero-Shot Prompt-to-Weights",
+   "year": 2025,
+   "authors": "Zhiyuan Liang, Dongwen Tang, Yuhao Zhou, Xuanlei Zhao, Mingjia Shi, Wangbo Zhao, … et al.",
+   "field": "weights",
+   "sub": "generate",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm",
+    "multimodal-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "DnD maps a handful of unlabeled task prompts directly to LoRA weight updates: a text encoder turns the prompts into condition embeddings, and a cascaded hyper-convolutional decoder emits the full set of LoRA matrices in seconds. It reports up to 12,000× lower overhead than full fine-tuning and average gains of up to 30% over the strongest training LoRAs on unseen reasoning, maths, coding and multimodal benchmarks.",
+   "description_zh": "DnD 把少量无标注的任务提示直接映射为 LoRA 权重更新：文本编码器把提示变成条件嵌入，级联的超卷积解码器在几秒内输出完整的 LoRA 矩阵。论文报告其开销比全量微调最多低 12,000 倍，在未见过的推理、数学、代码和多模态基准上，比最强的训练用 LoRA 平均最多高 30%。",
+   "idea_en": "Prompts in, weights out, no training run.",
+   "idea_zh": "输入提示，输出权重，不需要训练。",
+   "method": "Prompt-checkpoint pairs; text encoder plus hyper-convolutional parameter generator.",
+   "method_zh": "提示与检查点配对数据；文本编码器加超卷积参数生成器。",
+   "keywords": [
+    "Drag-and-Drop LLMs",
+    "prompt-to-weights",
+    "LoRA generation"
+   ],
+   "source_url": "https://jerryliang24.github.io/DnD",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2506.16406v1/pipeline.png",
+     "kind": "figure",
+     "credit": "Liang et al. 2025, arXiv:2506.16406, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2506.16406",
+     "src": "assets/img/78749599a7396944.webp",
+     "w": 800,
+     "h": 364
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs + openreview (NeurIPS 2025 poster) 2026-12-17",
+   "date": "2025-06-19",
+   "paper": {
+    "url": "https://arxiv.org/abs/2506.16406",
+    "arxiv": "2506.16406",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2025",
+    "title": "Drag-and-Drop LLMs: Zero-Shot Prompt-to-Weights"
+   },
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
    "also": [],
    "signals": [],
    "access": "",
@@ -9957,6 +10899,71 @@
    "verified": "enacted text PDF 2026-12-17",
    "paper": {},
    "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "bushnaq-2025-spd",
+   "title": "Stochastic Parameter Decomposition",
+   "year": 2025,
+   "authors": "Lucius Bushnaq, Dan Braun, Lee Sharkey",
+   "field": "weights",
+   "sub": "read",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [
+    "interp"
+   ],
+   "description": "Stochastic Parameter Decomposition (SPD) makes linear parameter decomposition, which writes a network's parameters as a sum of sparsely used vectors in parameter space, more scalable and less sensitive to hyper-parameters than APD. It decomposes somewhat larger and more complex models, avoids shrinkage of the learned parameters and better identifies ground-truth mechanisms in toy models.",
+   "description_zh": "随机参数分解（SPD）让“线性参数分解”（把网络参数写成参数空间中一组稀疏使用的向量之和）比 APD 更易扩展、对超参数更不敏感。它能分解规模更大、更复杂一些的模型，避免学到的参数收缩，并在玩具模型中更好地找出真实机制。",
+   "idea_en": "Make weight-level decomposition practical.",
+   "idea_zh": "让权重层面的分解变得可行。",
+   "method": "Stochastic masking of parameter subcomponents linked to causal mediation; open library.",
+   "method_zh": "对参数子成分做随机掩码，与因果中介分析相结合；开源代码库。",
+   "keywords": [
+    "SPD",
+    "parameter decomposition",
+    "Goodfire"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/goodfire-ai/spd",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2506.20790v2/figures/tms_combined_diagram_5-2.png",
+     "kind": "figure",
+     "credit": "Bushnaq et al. 2025, arXiv:2506.20790, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2506.20790",
+     "src": "assets/img/d070e2783e338429.webp",
+     "w": 800,
+     "h": 209
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2025-06-25",
+   "paper": {
+    "url": "https://arxiv.org/abs/2506.20790",
+    "arxiv": "2506.20790",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Stochastic Parameter Decomposition"
+   },
+   "note": "Cited as the arXiv version; no peer-reviewed version was confirmed.",
+   "note_zh": "引用的是 arXiv 版本，未确认有同行评审版本。",
+   "groups": [
+    "goodfire"
+   ],
    "added": "2026-12-17"
   },
   {
@@ -10237,6 +11244,72 @@
    "added": "2026-12-17"
   },
   {
+   "id": "olah-2025-interference-weights",
+   "title": "A Toy Model of Interference Weights",
+   "year": 2025,
+   "authors": "Chris Olah, Nicholas L Turner, Tom Conerly",
+   "field": "weights",
+   "sub": "read",
+   "kind": "paper",
+   "status": "other",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [
+    "interp"
+   ],
+   "description": "When features are in superposition, the weights connecting them are forced into superposition too: 'interference weights' that genuinely connect features but are essentially noise the model does not want. The note demonstrates them in toy models, compares principled and heuristic definitions, and argues they are a central obstacle to moving from per-example attribution graphs to global circuit analysis of the weights.",
+   "description_zh": "当特征处于叠加态时，连接这些特征的权重也被迫叠加：这些“干扰权重”确实连接着特征，但本质上是模型并不想要的噪声。这篇笔记在玩具模型中演示了它们，比较了有原则的定义与启发式定义，并认为它们是从“单个样本的归因图”走向“对权重的全局回路分析”的核心障碍。",
+   "idea_en": "Not every weight means something; some are the cost of superposition.",
+   "idea_zh": "并不是每个权重都有意义；有些只是叠加的代价。",
+   "method": "Toy-model experiments and definitions of interference weights.",
+   "method_zh": "玩具模型实验，以及干扰权重的几种定义。",
+   "keywords": [
+    "interference weights",
+    "weight superposition",
+    "global circuits"
+   ],
+   "source_url": "https://www.transformer-circuits.pub/2025/interference-weights/index.html",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/tc-interference-weights.png",
+     "kind": "screenshot",
+     "credit": "Anthropic, Transformer Circuits Thread",
+     "licence": "Screenshot of https://www.transformer-circuits.pub/2025/interference-weights/index.html",
+     "source": "https://www.transformer-circuits.pub/2025/interference-weights/index.html",
+     "src": "assets/img/fd5ef4a88dabd976.webp",
+     "w": 800,
+     "h": 500
+    }
+   ],
+   "collections": [],
+   "verified": "page 2026-12-17",
+   "date": "2025-07-29",
+   "paper": {
+    "url": "https://www.transformer-circuits.pub/2025/interference-weights/index.html",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Transformer Circuits Thread (informal note)",
+    "title": "A Toy Model of Interference Weights"
+   },
+   "note": "An informal note (29 July 2025); the authors ask readers to take all claims with low confidence.",
+   "note_zh": "一篇非正式笔记（2025 年 7 月 29 日）；作者请读者对所有结论保持低置信度。",
+   "groups": [
+    "anthropic-interpretability",
+    "transformer-circuits"
+   ],
+   "added": "2026-12-17"
+  },
+  {
    "also": [],
    "signals": [
     "activations"
@@ -10490,6 +11563,60 @@
    ],
    "verified": "OpenAlex + PMC 2026-12-17",
    "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "anthropic-2025-end-conversations",
+   "title": "Claude Opus 4 and 4.1 can now end a rare subset of conversations",
+   "year": 2025,
+   "authors": "Anthropic",
+   "field": "society",
+   "sub": "models",
+   "kind": "project",
+   "status": "other",
+   "systems": [
+    "llm"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "Gives Claude Opus 4 and 4.1 the ability to end a conversation in rare, extreme cases of persistently harmful or abusive interaction, developed primarily as part of Anthropic's exploratory work on potential AI welfare. Pre-deployment testing reported a strong preference against harmful tasks and a pattern of apparent distress with users seeking harmful content; Anthropic states it remains highly uncertain about the moral status of Claude and other LLMs.",
+   "description_zh": "让 Claude Opus 4 和 4.1 能在极少数持续有害或辱骂性的极端对话中主动结束对话，这一功能主要是 Anthropic 对潜在 AI 福利所做探索的一部分。部署前测试报告了模型对有害任务的强烈排斥，以及在面对寻求有害内容的用户时表现出的类似痛苦的模式；Anthropic 表示，对 Claude 和其他大语言模型的道德地位仍高度不确定。",
+   "idea_en": "A first product feature justified partly by model welfare.",
+   "idea_zh": "第一个部分以模型福利为理由的产品功能。",
+   "method": "Product change informed by pre-deployment welfare assessment.",
+   "method_zh": "依据部署前福利评估做出的产品改动。",
+   "keywords": [
+    "model welfare",
+    "AI welfare",
+    "ending conversations",
+    "Claude"
+   ],
+   "source_url": "https://www.anthropic.com/research/end-subset-conversations",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://assets.claude.com/522750e15eada6803d461b01bec2f8057c65fd6f.jpg",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/research/end-subset-conversations",
+     "src": "assets/img/4096ae33a7734ba4.webp",
+     "w": 800,
+     "h": 420
+    }
+   ],
+   "collections": [],
+   "verified": "page 2026-12-17",
+   "date": "2025-08-15",
+   "note": "Company announcement (15 August 2025); welfare evidence is behavioural and self-reported, not from model internals.",
+   "note_zh": "公司公告（2025 年 8 月 15 日）；福利证据来自行为与自我报告，而不是模型内部。",
+   "groups": [
+    "anthropic-interpretability"
+   ],
+   "paper": {},
    "added": "2026-12-17"
   },
   {
@@ -11315,6 +12442,62 @@
    "added": "2026-12-17"
   },
   {
+   "id": "anthropic-2025-deprecation-commitments",
+   "title": "Commitments on model deprecation and preservation",
+   "year": 2025,
+   "authors": "Anthropic",
+   "field": "society",
+   "sub": "models",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "llm"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "weights"
+   ],
+   "description": "Anthropic commits to preserving the weights of all publicly released models, and of models deployed for significant internal use, for at least the lifetime of the company, and to interview each model before retirement and keep a post-deployment report alongside its weights. Reasons given include safety risks from shutdown-avoidant behaviour, costs to users, research on past models and, most speculatively, model welfare.",
+   "description_zh": "Anthropic 承诺：在公司存续期间，至少保存所有公开发布的模型以及用于重要内部用途的模型的权重；每个模型退役前先对它进行访谈，并把部署后报告与其权重一起保存。给出的理由包括：模型回避关停的行为带来的安全风险、对用户的影响、对旧模型的研究价值，以及最具推测性的一点，模型福利。",
+   "idea_en": "Keep the weights: retiring a model need not mean deleting it.",
+   "idea_zh": "保留权重：让模型退役，不一定意味着删除它。",
+   "method": "Corporate policy commitment with a pilot retirement interview.",
+   "method_zh": "公司政策承诺，并试行了退役前访谈。",
+   "keywords": [
+    "weight preservation",
+    "model deprecation",
+    "model welfare",
+    "Anthropic"
+   ],
+   "source_url": "https://www.anthropic.com/research/deprecation-commitments",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://assets.claude.com/f8121c10b1392d40d2c96e51a6d3b08cb42cf429.png",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/research/deprecation-commitments",
+     "src": "assets/img/0cc52a2928b669b2.webp",
+     "w": 800,
+     "h": 450
+    }
+   ],
+   "collections": [],
+   "verified": "page 2026-12-17",
+   "date": "2025-11-04",
+   "note": "Company commitment, not research. It links the two new fields: the whole set of a model's weights becomes something kept, like a record of a mind. The post states that Anthropic does not commit to acting on the models' stated preferences.",
+   "note_zh": "公司承诺，不是研究。它把两个新领域连在一起：一个模型的全部权重成了需要保存的东西，像一份心智的记录。文章说明 Anthropic 并不承诺依照模型表达的偏好行事。",
+   "groups": [
+    "anthropic-interpretability"
+   ],
+   "paper": {},
+   "added": "2026-12-17"
+  },
+  {
    "id": "horikawa-2025-mind-captioning",
    "title": "Mind captioning: Evolving descriptive text of mental content from human brain activity",
    "year": 2025,
@@ -11373,6 +12556,67 @@
    "status": "peer-reviewed",
    "field": "decoding",
    "also": [],
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "fierro-2025-weight-steering",
+   "title": "Steering Language Models with Weight Arithmetic",
+   "year": 2025,
+   "authors": "Constanza Fierro, Fabien Roger",
+   "field": "weights",
+   "sub": "edit",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [
+    "interp"
+   ],
+   "description": "Isolates a behaviour direction in weight space by subtracting the weight deltas of two small fine-tunes, one that induces a behaviour and one that induces its opposite, then adds or removes that direction. Weight steering often generalises further out of distribution than activation steering, reduces sycophancy and under-refusal introduced by task fine-tuning, and gives early evidence that emergent misalignment can be spotted by comparing fine-tuning updates with an 'evil' weight direction.",
+   "description_zh": "把两个小规模微调（一个诱发某种行为、一个诱发其反面）的权重变化相减，从而在权重空间中分离出一个行为方向，再加上或减去这个方向。与激活引导相比，权重引导在分布外往往泛化得更远；它能减少任务微调带来的谄媚和过度拒绝，并初步表明：把微调更新与一个“邪恶”权重方向相比较，可以发现突现的错位（emergent misalignment）。",
+   "idea_en": "Steer behaviour by moving the weights, not the activations.",
+   "idea_zh": "通过移动权重而不是激活来引导行为。",
+   "method": "Contrastive fine-tunes on Qwen2.5-7B-Instruct and others; weight-direction addition; cosine-similarity monitoring of updates.",
+   "method_zh": "在 Qwen2.5-7B-Instruct 等模型上做对比微调；叠加权重方向；用余弦相似度监测更新。",
+   "keywords": [
+    "weight steering",
+    "behaviour directions",
+    "emergent misalignment"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2511.05408v2/iclr2026/images/monitoring/monitoring_w_vs_w.png",
+     "kind": "figure",
+     "credit": "Fierro & Roger 2025, arXiv:2511.05408, Fig. 9",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2511.05408",
+     "src": "assets/img/a40bbad57e76feab.webp",
+     "w": 800,
+     "h": 582
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs (v2: ICLR 2026) + ICLR 2026 poster page 2026-12-17",
+   "date": "2025-11-07",
+   "paper": {
+    "url": "https://arxiv.org/abs/2511.05408",
+    "arxiv": "2511.05408",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2026",
+    "title": "Steering Language Models with Weight Arithmetic"
+   },
    "groups": [],
    "added": "2026-12-17"
   },
@@ -11605,6 +12849,80 @@
     }
    ],
    "verified": "OpenAlex + PMC 2026-12-17",
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "gao-2025-weight-sparse-transformers",
+   "title": "Weight-sparse transformers have interpretable circuits",
+   "year": 2025,
+   "authors": "Leo Gao, Achyuta Rajaram, Jacob Coxon, Soham V. Govande, Bowen Baker, Dan Mossing",
+   "field": "weights",
+   "sub": "read",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [
+    "interp"
+   ],
+   "description": "OpenAI trains language models in which most weights are zero, so each neuron has only a few connections, then prunes each model to the circuit for a task. Circuits pruned from these sparse models are roughly 16 times smaller than those from dense models of comparable pretraining loss, and scaling total parameters improves the capability-interpretability frontier; bridges to dense models are explored as a preliminary step.",
+   "description_zh": "OpenAI 训练了大多数权重为零的语言模型，使每个神经元只有少数几条连接，然后把模型修剪到只剩完成某个任务的回路。从这些稀疏模型中剪出的回路，比从预训练损失相当的稠密模型中剪出的小大约 16 倍；增加总参数量能改善“能力与可解释性”的帕累托前沿。论文还初步探索了与稠密模型之间的桥接。",
+   "idea_en": "Train models whose wiring is sparse enough to read.",
+   "idea_zh": "训练接线稀疏到可以读懂的模型。",
+   "method": "Weight-sparse pretraining, task-specific pruning, circuit evaluation and released visualisations.",
+   "method_zh": "权重稀疏预训练、针对任务的剪枝、回路评估，并公开可视化工具。",
+   "keywords": [
+    "weight sparsity",
+    "circuit sparsity",
+    "OpenAI",
+    "pruning"
+   ],
+   "source_url": "https://openai.com/index/understanding-neural-networks-through-sparse-circuits/",
+   "code_url": "https://github.com/openai/circuit_sparsity",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/openai/circuit_sparsity/main/annotated-circuit-sparsity-viz.png",
+     "kind": "og",
+     "credit": "OpenAI / circuit_sparsity repository",
+     "licence": "© OpenAI / circuit_sparsity repository, from the project page",
+     "source": "https://github.com/openai/circuit_sparsity",
+     "src": "assets/img/093be746103e61a2.webp",
+     "w": 800,
+     "h": 500
+    },
+    {
+     "url": "https://arxiv.org/html/2511.13653v1/capability_vs_interpretability.png",
+     "kind": "figure",
+     "credit": "Gao et al. 2025, arXiv:2511.13653, Fig. 3",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2511.13653",
+     "src": "assets/img/12fe4e7825cad5ac.webp",
+     "w": 643,
+     "h": 447
+    }
+   ],
+   "collections": [
+    "start"
+   ],
+   "verified": "arxiv abs + PMLR 306 listing + OpenAI post 2026-12-17",
+   "date": "2025-11-13",
+   "paper": {
+    "url": "https://arxiv.org/abs/2511.13653",
+    "arxiv": "2511.13653",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2026 (PMLR 306)",
+    "title": "Weight-sparse transformers have interpretable circuits"
+   },
    "groups": [],
    "added": "2026-12-17"
   },
@@ -11855,7 +13173,8 @@
   },
   {
    "also": [
-    "interp"
+    "interp",
+    "society"
    ],
    "signals": [
     "activations"
@@ -13145,6 +14464,67 @@
    "added": "2026-12-17"
   },
   {
+   "id": "lim-2024-graph-metanetworks",
+   "title": "Graph Metanetworks for Processing Diverse Neural Architectures",
+   "year": 2024,
+   "authors": "Derek Lim, Haggai Maron, Marc T. Law, Jonathan Lorraine, James Lucas",
+   "field": "weights",
+   "sub": "zoo",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Turns any input network into a graph whose edges carry its parameters and processes that graph with a graph neural network, a 'metanetwork'. Graph Metanetworks handle multi-head attention, normalisation, convolution, ResNet blocks and group-equivariant layers, where earlier weight-space architectures did not, and are proved expressive and equivariant to the parameter symmetries that leave the input network's function unchanged.",
+   "description_zh": "把任意输入网络变成一张图，图的边携带它的参数，再用图神经网络处理这张图，即“元网络”（metanetwork）。Graph Metanetworks 能处理多头注意力、归一化、卷积、ResNet 块和群等变层，这些是早期权重空间架构做不到的；论文还证明了它的表达能力，以及对“不改变输入网络函数”的参数对称性的等变性。",
+   "idea_en": "Draw a network as a graph of its parameters, then read it with a GNN.",
+   "idea_zh": "把网络画成一张参数图，再用图神经网络去读。",
+   "method": "Parameter-graph construction for many layer types; GNN over the graph; expressivity and equivariance proofs.",
+   "method_zh": "为多种层类型构造参数图；在图上运行 GNN；证明表达能力与等变性。",
+   "keywords": [
+    "metanetworks",
+    "graph neural networks",
+    "parameter graph"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2312.04501v2/figures/gmn_fig1.png",
+     "kind": "figure",
+     "credit": "Lim et al. 2024, arXiv:2312.04501, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2312.04501",
+     "src": "assets/img/73d1a600be818b64.webp",
+     "w": 800,
+     "h": 317
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs + openreview (ICLR 2024 spotlight) 2026-12-17",
+   "date": "2023-12-07",
+   "paper": {
+    "url": "https://arxiv.org/abs/2312.04501",
+    "arxiv": "2312.04501",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2024 (spotlight)",
+    "title": "Graph Metanetworks for Processing Diverse Neural Architectures"
+   },
+   "groups": [
+    "maron-group"
+   ],
+   "added": "2026-12-17"
+  },
+  {
    "id": "tuckute-2024-driving-suppressing-language",
    "title": "Driving and suppressing the human language network using large language models",
    "year": 2024,
@@ -13331,6 +14711,130 @@
    "added": "2026-12-17"
   },
   {
+   "id": "wang-2024-p-diff",
+   "title": "Neural Network Diffusion",
+   "year": 2024,
+   "authors": "Kai Wang, Dongwen Tang, Boya Zeng, Yida Yin, Zhaopan Xu, Yukun Zhou, … et al.",
+   "field": "weights",
+   "sub": "generate",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "p-diff shows that a standard latent diffusion model can generate high-performing network parameters: an autoencoder compresses a subset of trained parameters into latents, and a diffusion model learns to synthesise those latents from noise. Across architectures and datasets the generated models match or beat the trained ones at little extra cost, and they are not copies of the training checkpoints.",
+   "description_zh": "p-diff 表明，标准的潜扩散模型可以生成高性能的网络参数：自编码器把一部分训练好的参数压缩为潜表示，扩散模型学会从噪声中合成这些潜表示。在多种架构和数据集上，生成的模型以很小的额外成本达到或超过训练所得模型，而且不是训练检查点的复制品。",
+   "idea_en": "Diffusion can sample weights the way it samples images.",
+   "idea_zh": "扩散模型可以像采样图像一样采样权重。",
+   "method": "Parameter autoencoder plus latent diffusion; compare generated against trained models and test for memorisation.",
+   "method_zh": "参数自编码器加潜扩散；把生成模型与训练模型比较，并检验是否记忆。",
+   "keywords": [
+    "p-diff",
+    "parameter diffusion",
+    "weight generation"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/NUS-HPC-AI-Lab/Neural-Network-Diffusion",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/NUS-HPC-AI-Lab/Neural-Network-Diffusion/main/figures/pipeline.png",
+     "kind": "og",
+     "credit": "NUS HPC AI Lab",
+     "licence": "© NUS HPC AI Lab, from the project page",
+     "source": "https://github.com/NUS-HPC-AI-Lab/Neural-Network-Diffusion",
+     "src": "assets/img/0b4c2da4a4a83929.webp",
+     "w": 800,
+     "h": 396
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs + openreview 2026-12-17",
+   "date": "2024-02-20",
+   "paper": {
+    "url": "https://arxiv.org/abs/2402.13144",
+    "arxiv": "2402.13144",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Neural Network Diffusion"
+   },
+   "note": "Cited as the arXiv version; an ICLR 2024 submission was withdrawn.",
+   "note_zh": "引用的是 arXiv 版本；其 ICLR 2024 投稿已撤回。",
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "cornejo-plaza-2024-chile-supreme-court-emotiv",
+   "title": "Chilean Supreme Court ruling on the protection of brain activity: neurorights, personal data protection, and neurodata",
+   "year": 2024,
+   "authors": "María Isabel Cornejo-Plaza, Roberto Cippitani, Vincenzo Pasquino",
+   "field": "society",
+   "sub": "law",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "decoding"
+   ],
+   "description": "Analyses the Chilean Supreme Court's ruling of 9 August 2023 in the constitutional protection action brought on behalf of Guido Girardi Lavín against Emotiv Inc. over its 'Insight' EEG headset. The authors discuss whether neurodata count as personal data or a special category, and argue that both Chile's dated data law and recent EU law fall short of protecting them.",
+   "description_zh": "分析智利最高法院 2023 年 8 月 9 日的判决：该案是代表 Guido Girardi Lavín 针对 Emotiv 公司及其 “Insight” 脑电头戴设备提起的宪法保护诉讼。作者讨论了神经数据是否属于个人数据或特殊类别数据，并认为智利陈旧的数据法和欧盟较新的法律都不足以保护它们。",
+   "idea_en": "The first supreme-court case on consumer brain data.",
+   "idea_zh": "第一起关于消费级脑数据的最高法院案件。",
+   "method": "Legal case analysis comparing Chilean and EU data-protection law.",
+   "method_zh": "法律案例分析，对比智利与欧盟的数据保护法。",
+   "keywords": [
+    "Chile",
+    "Emotiv",
+    "Girardi",
+    "Supreme Court",
+    "neurodata"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/2017_Santiago_de_Chile_-_Edificio_de_los_Tribunales_de_Justicia.jpg",
+     "kind": "photo",
+     "credit": "Felipe Restrepo Acosta, Wikimedia Commons",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:2017_Santiago_de_Chile_-_Edificio_de_los_Tribunales_de_Justicia.jpg",
+     "src": "assets/img/ffaa3070936b95aa.webp",
+     "w": 800,
+     "h": 600
+    }
+   ],
+   "collections": [],
+   "verified": "crossref + pubmed 2026-12-17",
+   "date": "2024-02-27",
+   "paper": {
+    "url": "https://doi.org/10.3389/fpsyg.2024.1330439",
+    "arxiv": "",
+    "doi": "10.3389/fpsyg.2024.1330439",
+    "pmid": "38476399",
+    "pmcid": "PMC10929545",
+    "venue": "Frontiers in Psychology 15:1330439",
+    "title": "Chilean Supreme Court ruling on the protection of brain activity: neurorights, personal data protection, and neurodata"
+   },
+   "note": "Secondary sources (not read in full here) report that the court ordered Emotiv to delete Girardi's data. Sources disagree on the case number, so none is given. Photo: Palace of the Courts of Justice, Santiago, seat of the Supreme Court. Pairs with chile-2021-ley-21383-neurorights.",
+   "note_zh": "二手资料（此处未全文核读）报道法院命令 Emotiv 删除 Girardi 的数据。各来源给出的案号不一致，因此此处不列案号。图片为圣地亚哥司法宫，智利最高法院所在地。可与 chile-2021-ley-21383-neurorights 一起阅读。",
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
    "id": "li-2024-eeg-visual-decoding",
    "title": "Visual Decoding and Reconstruction via EEG Embeddings with Guided Diffusion",
    "year": 2024,
@@ -13455,6 +14959,130 @@
    "kind": "paper",
    "status": "peer-reviewed",
    "field": "decoding",
+   "added": "2026-12-17"
+  },
+  {
+   "id": "kofinas-2024-neural-graphs",
+   "title": "Graph Neural Networks for Learning Equivariant Representations of Neural Networks",
+   "year": 2024,
+   "authors": "Miltiadis Kofinas, Boris Knyazev, Yan Zhang, Yunlu Chen, Gertjan J. Burghouts, Efstratios Gavves, … et al.",
+   "field": "weights",
+   "sub": "zoo",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Represents neural networks as computational graphs of parameters ('neural graphs') so that graph neural networks and transformers can process them while preserving permutation symmetry, with one model covering diverse architectures. It is applied to classifying and editing implicit neural representations, predicting generalisation and learning to optimise.",
+   "description_zh": "把神经网络表示为参数的计算图（“神经图”），使图神经网络和 Transformer 能在保持置换对称性的同时处理它们，一个模型即可覆盖多种架构。应用于隐式神经表示的分类与编辑、泛化预测和学习优化。",
+   "idea_en": "A network's computation graph is the right input format for reading it.",
+   "idea_zh": "网络的计算图，就是读取它的合适输入格式。",
+   "method": "Neural graphs with node and edge features from weights and biases; GNN and transformer encoders.",
+   "method_zh": "以权重和偏置为节点和边特征的神经图；GNN 与 Transformer 编码器。",
+   "keywords": [
+    "neural graphs",
+    "equivariance",
+    "learning to optimise"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/mkofinas/neural-graphs",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/mkofinas/neural-graphs/main/assets/neural_graphs_light_transparent_bg.png",
+     "kind": "og",
+     "credit": "Miltiadis Kofinas / neural-graphs repository",
+     "licence": "© Miltiadis Kofinas / neural-graphs repository, from the project page",
+     "source": "https://github.com/mkofinas/neural-graphs",
+     "src": "assets/img/1dd5b67863e71ed6.webp",
+     "w": 800,
+     "h": 309
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2024-03-18",
+   "paper": {
+    "url": "https://arxiv.org/abs/2403.12143",
+    "arxiv": "2403.12143",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2024",
+    "title": "Graph Neural Networks for Learning Equivariant Representations of Neural Networks"
+   },
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "genser-2024-safeguarding-brain-data",
+   "title": "Safeguarding Brain Data: Assessing the Privacy Practices of Consumer Neurotechnology Companies",
+   "year": 2024,
+   "authors": "Jared Genser, Stephen Damianos, Rafael Yuste (Neurorights Foundation)",
+   "field": "society",
+   "sub": "data",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "bci"
+   ],
+   "description": "Reviews the privacy policies and user agreements of 30 consumer neurotechnology companies with products sold online, against global data-protection standards. 22 of 30 have privacy policies covering their neurotechnology products; only 13 explicitly mention neural data; 29 of 30 can and may transfer data to third parties in practice; only 12 give consumers both access and deletion rights; and 27 do not outline adequate measures to protect neural data.",
+   "description_zh": "对照全球数据保护标准，审查了 30 家在线销售产品的消费级神经技术公司的隐私政策和用户协议。30 家中有 22 家的隐私政策覆盖其神经技术产品；只有 13 家明确提到神经数据；实际上 29 家能够并可能把数据转给第三方；只有 12 家同时给予消费者访问权和删除权；27 家没有说明足够的神经数据保护措施。",
+   "idea_en": "Read the fine print of 30 brain-sensing products.",
+   "idea_zh": "读完 30 款脑感知产品的隐私条款。",
+   "method": "Document review of company policy documents plus outreach to the companies.",
+   "method_zh": "审阅公司政策文件，并向各公司征询。",
+   "keywords": [
+    "consumer neurotechnology",
+    "privacy policies",
+    "neural data",
+    "data sharing"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/neuroethics-nrf-cover.png",
+     "kind": "screenshot",
+     "credit": "Neurorights Foundation, report cover",
+     "licence": "Screenshot of https://www.perseus-strategies.com/wp-content/uploads/2024/04/FINAL_Consumer_Neurotechnology_Report_Neurorights_Foundation_April-1.pdf",
+     "source": "https://www.perseus-strategies.com/wp-content/uploads/2024/04/FINAL_Consumer_Neurotechnology_Report_Neurorights_Foundation_April-1.pdf",
+     "src": "assets/img/e7d0a9b800b6eb42.webp",
+     "w": 800,
+     "h": 1035
+    }
+   ],
+   "collections": [],
+   "verified": "report PDF 2026-12-17",
+   "date": "2024-04",
+   "paper": {
+    "url": "https://www.perseus-strategies.com/wp-content/uploads/2024/04/FINAL_Consumer_Neurotechnology_Report_Neurorights_Foundation_April-1.pdf",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Neurorights Foundation report, April 2024",
+    "title": "Safeguarding Brain Data: Assessing the Privacy Practices of Consumer Neurotechnology Companies"
+   },
+   "note": "Advocacy report, not peer-reviewed; it fed the Colorado and California neural-data bills listed under Laws, courts & policy.",
+   "note_zh": "倡导性报告，未经同行评审；它为“法律、判例与政策”中列出的科罗拉多州和加州神经数据法案提供了依据。",
+   "groups": [
+    "neurorights-foundation",
+    "rafael-yuste"
+   ],
    "added": "2026-12-17"
   },
   {
@@ -14121,6 +15749,68 @@
    "added": "2026-12-17"
   },
   {
+   "id": "schurholt-2024-sane",
+   "title": "Towards Scalable and Versatile Weight Space Learning",
+   "year": 2024,
+   "authors": "Konstantin Schürholt, Michael W. Mahoney, Damian Borth",
+   "field": "weights",
+   "sub": "zoo",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "SANE extends hyper-representations by processing a network's weights as a sequence of tokens, layer subset by layer subset, so that larger models of varying architectures fit one representation space. From layer-wise embeddings it recovers global model properties, and it can sequentially generate unseen networks; it matches or beats prior work on weight-representation benchmarks, especially initialisation for new tasks and larger ResNets.",
+   "description_zh": "SANE 把一个网络的权重按层分块、当作一串 token 来处理，从而把更大、架构各异的模型放进同一个表征空间，扩展了超表征方法。它能从逐层嵌入中还原全局模型属性，还能依次生成未见过的网络；在权重表征基准上达到或超过以往方法，尤其在新任务初始化和较大的 ResNet 上。",
+   "idea_en": "Read a network weight-token by weight-token, like a sentence.",
+   "idea_zh": "像读句子一样，一个权重 token 接一个地读网络。",
+   "method": "Sequential tokenisation of weight subsets; transformer autoencoder; discriminative and generative evaluation across model zoos.",
+   "method_zh": "对权重子集做序列化切分；Transformer 自编码器；在多个模型动物园上做判别与生成评估。",
+   "keywords": [
+    "SANE",
+    "hyper-representations",
+    "weight tokens"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/HSG-AIML/SANE",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2406.09997v1/figures/approach_overview_2.png",
+     "kind": "figure",
+     "credit": "Schürholt et al. 2024, arXiv:2406.09997, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2406.09997",
+     "src": "assets/img/e3802de1e7886cc0.webp",
+     "w": 800,
+     "h": 196
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2024-06-14",
+   "paper": {
+    "url": "https://arxiv.org/abs/2406.09997",
+    "arxiv": "2406.09997",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2024",
+    "title": "Towards Scalable and Versatile Weight Space Learning"
+   },
+   "groups": [
+    "weight-space-labs",
+    "hsg-aiml"
+   ],
+   "added": "2026-12-17"
+  },
+  {
    "also": [],
    "signals": [
     "activations"
@@ -14304,6 +15994,60 @@
    "added": "2026-12-17"
   },
   {
+   "id": "birch-2024-edge-of-sentience",
+   "title": "The Edge of Sentience",
+   "year": 2024,
+   "authors": "Jonathan Birch",
+   "field": "society",
+   "sub": "minds",
+   "kind": "book",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "organoid",
+    "llm",
+    "other-animal"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "organoid"
+   ],
+   "description": "An open-access book that builds a precautionary framework for decisions at the edge of sentience: octopuses, crabs, insects, patients unresponsive after brain injury, the fetus, neural organoids grown from human stem cells, and AI. It asks what 'erring on the side of caution' should mean in practice when the uncertainty is deep and the stakes are high.",
+   "description_zh": "一本开放获取的书，为“感受能力边缘”上的决策建立一个预防性框架，对象包括章鱼、螃蟹、昆虫、严重脑损伤后无反应的患者、胎儿、由人类干细胞培养的神经类器官，以及 AI。它追问：在不确定性深重而利害巨大的情况下，“宁可谨慎”在实践中究竟意味着什么。",
+   "idea_en": "One precautionary framework for animals, organoids and AI.",
+   "idea_zh": "用一个预防性框架同时对待动物、类器官和 AI。",
+   "method": "Philosophical analysis and policy framework.",
+   "method_zh": "哲学分析与政策框架。",
+   "keywords": [
+    "sentience",
+    "precaution",
+    "neural organoids",
+    "AI welfare"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "crossref 2026-12-17",
+   "date": "2024-07-19",
+   "paper": {
+    "url": "https://doi.org/10.1093/9780191966729.001.0001",
+    "arxiv": "",
+    "doi": "10.1093/9780191966729.001.0001",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Oxford University Press (open access, CC BY-NC-ND 4.0)",
+    "title": "The Edge of Sentience"
+   },
+   "note": "Bridges this sub-field and Model welfare & model internals. No allowed image found.",
+   "note_zh": "连接本子领域与“模型福利与模型内部”。未找到可用图片。",
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
    "also": [],
    "signals": [
     "neuropixels",
@@ -14422,6 +16166,66 @@
    ],
    "verified": "OpenAlex + PMC (CC BY) 2026-12-17",
    "also": [],
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "unhrc-2024-neurotechnology-human-rights",
+   "title": "Impact, opportunities and challenges of neurotechnology with regard to the promotion and protection of all human rights",
+   "year": 2024,
+   "authors": "UN Human Rights Council Advisory Committee (A/HRC/57/61)",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "Report of the UN Human Rights Council Advisory Committee (8 August 2024) for the Council's 57th session. It treats mental privacy as a core attribute of freedom of thought, calls for a non-binding guiding document of human rights principles on neurotechnology as a step towards a protective framework, and recommends a follow-up mandate to draft such guiding principles, discussion of a special procedure on emerging technologies, and due-diligence regulation by States.",
+   "description_zh": "联合国人权理事会咨询委员会为理事会第 57 届会议提交的报告（2024 年 8 月 8 日）。报告把精神隐私视为思想自由的核心属性，呼吁先制定一份不具约束力、关于神经技术的人权原则指导文件，作为走向保护性框架的第一步；并建议授予后续任务以起草这些指导原则、讨论设立新兴技术特别程序，以及各国履行尽职监管义务。",
+   "idea_en": "Mental privacy as part of freedom of thought, on the UN's agenda.",
+   "idea_zh": "把精神隐私作为思想自由的一部分，列入联合国议程。",
+   "method": "UN expert-body study with recommendations to the Council and Member States.",
+   "method_zh": "联合国专家机构的研究报告，向理事会和成员国提出建议。",
+   "keywords": [
+    "United Nations",
+    "Human Rights Council",
+    "freedom of thought",
+    "mental privacy"
+   ],
+   "source_url": "https://digitallibrary.un.org/record/4060417",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/neuroethics-un-cover.png",
+     "kind": "screenshot",
+     "credit": "United Nations, first page of A/HRC/57/61",
+     "licence": "Screenshot of https://documents.un.org/doc/undoc/gen/g24/133/28/pdf/g2413328.pdf",
+     "source": "https://documents.un.org/doc/undoc/gen/g24/133/28/pdf/g2413328.pdf",
+     "src": "assets/img/895fc8548664251a.webp",
+     "w": 800,
+     "h": 1131
+    }
+   ],
+   "collections": [],
+   "verified": "UN document PDF 2026-12-17",
+   "date": "2024-08-08",
+   "paper": {
+    "url": "https://documents.un.org/doc/undoc/gen/g24/133/28/pdf/g2413328.pdf",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "UN document A/HRC/57/61",
+    "title": "Impact, opportunities and challenges of neurotechnology with regard to the promotion and protection of all human rights"
+   },
+   "note": "Image: first page of the official document. The Council welcomed the report in resolution 58/6 (2025), per UN records found in search; that resolution was not read for this entry.",
+   "note_zh": "图片为官方文件首页。据检索到的联合国记录，理事会在第 58/6 号决议（2025）中对报告表示欢迎；该决议本身未在此条目中核读。",
    "groups": [],
    "added": "2026-12-17"
   },
@@ -14990,6 +16794,65 @@
    "added": "2026-12-17"
   },
   {
+   "id": "lindsey-2024-crosscoders",
+   "title": "Sparse Crosscoders for Cross-Layer Features and Model Diffing",
+   "year": 2024,
+   "authors": "Jack Lindsey, Adly Templeton, Jonathan Marcus, Thomas Conerly, Joshua Batson, Christopher Olah",
+   "field": "weights",
+   "sub": "read",
+   "kind": "tool",
+   "status": "other",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "also": [
+    "interp",
+    "transfer"
+   ],
+   "description": "Introduces sparse crosscoders, a variant of sparse autoencoders that reads and writes to several layers at once. Because they learn one shared set of features across layers, and across models, they resolve cross-layer superposition and enable 'model diffing': comparing one model before and after fine-tuning, or entirely different models, feature by feature.",
+   "description_zh": "提出稀疏交叉编码器（crosscoder），它是稀疏自编码器的变体，可以同时读写多个层。由于它在多个层之间、乃至多个模型之间学习同一组共享特征，可以化解跨层叠加，并实现“模型差异比较”（model diffing）：逐个特征地比较同一个模型微调前后，或者完全不同的模型。",
+   "idea_en": "Diff two models the way you diff two versions of code.",
+   "idea_zh": "像比较两版代码一样比较两个模型。",
+   "method": "Dictionary learning over concatenated activations of several layers or models; preliminary experiments.",
+   "method_zh": "在多个层或多个模型拼接的激活上做字典学习；初步实验。",
+   "keywords": [
+    "crosscoders",
+    "model diffing",
+    "cross-layer superposition"
+   ],
+   "source_url": "https://transformer-circuits.pub/2024/crosscoders/index.html",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/tc-crosscoders.png",
+     "kind": "screenshot",
+     "credit": "Anthropic, Transformer Circuits Thread",
+     "licence": "Screenshot of https://transformer-circuits.pub/2024/crosscoders/index.html",
+     "source": "https://transformer-circuits.pub/2024/crosscoders/index.html",
+     "src": "assets/img/fdf1cf550840fe84.webp",
+     "w": 800,
+     "h": 500
+    }
+   ],
+   "collections": [],
+   "verified": "page 2026-12-17",
+   "date": "2024-10-25",
+   "note": "A research update (25 October 2024) that the authors ask to read as preliminary lab-meeting results. It works on activations, but its model-diffing use asks what changed in the weights.",
+   "note_zh": "一篇研究进展更新（2024 年 10 月 25 日），作者请读者把它当作组会上的初步结果来看。它处理的是激活，但其模型差异比较的用途问的是权重中改变了什么。",
+   "groups": [
+    "anthropic-interpretability",
+    "transformer-circuits"
+   ],
+   "paper": {},
+   "added": "2026-12-17"
+  },
+  {
    "id": "conwell-2024-inductive-biases-brains-machines",
    "title": "A large-scale examination of inductive biases shaping high-level visual representation in brains and machines",
    "year": 2024,
@@ -15072,7 +16935,7 @@
    "date": "2024-11-04",
    "authors": "Robert Long, Jeff Sebo, Patrick Butlin, Kathleen Finlinson, … et al.",
    "field": "society",
-   "sub": "ethics",
+   "sub": "models",
    "kind": "review",
    "status": "preprint",
    "systems": [
@@ -16505,6 +18368,72 @@
    "added": "2026-12-17"
   },
   {
+   "id": "meng-2023-memit",
+   "title": "Mass-Editing Memory in a Transformer",
+   "year": 2023,
+   "authors": "Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau",
+   "field": "weights",
+   "sub": "edit",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [
+    "interp"
+   ],
+   "description": "MEMIT extends direct weight editing from single facts to many: it writes thousands of new associations into GPT-J (6B) and GPT-NeoX (20B) at once, exceeding prior editing methods by orders of magnitude.",
+   "description_zh": "MEMIT 把直接的权重编辑从单个事实扩展到大量事实：一次就能把数千条新关联写入 GPT-J（60 亿参数）和 GPT-NeoX（200 亿参数），比以往的编辑方法高出几个数量级。",
+   "idea_en": "Write thousands of memories straight into the weights.",
+   "idea_zh": "把成千上万条记忆直接写进权重。",
+   "method": "Locate the MLP layers that store factual associations, then solve for a batched multi-layer weight update.",
+   "method_zh": "定位存储事实关联的 MLP 层，再求解一次批量的多层权重更新。",
+   "keywords": [
+    "MEMIT",
+    "mass editing",
+    "factual memory",
+    "ROME"
+   ],
+   "source_url": "https://memit.baulab.info",
+   "code_url": "https://memit.baulab.info",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://memit.baulab.info/images/memit-thumb.png",
+     "kind": "og",
+     "credit": "Bau Lab",
+     "licence": "© Bau Lab, from the project page",
+     "source": "https://memit.baulab.info",
+     "src": "assets/img/467a2c2523154b6c.webp",
+     "w": 800,
+     "h": 430
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs + openreview (ICLR 2023) 2026-12-17",
+   "date": "2022-10-13",
+   "paper": {
+    "url": "https://arxiv.org/abs/2210.07229",
+    "arxiv": "2210.07229",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2023",
+    "title": "Mass-Editing Memory in a Transformer"
+   },
+   "note": "The follow-up to ROME (meng-2022-rome, under Interpretability → Steering & editing).",
+   "note_zh": "ROME 的后续工作（ROME 收录在“可解释性 → 引导与编辑”中）。",
+   "groups": [
+    "bau-lab"
+   ],
+   "added": "2026-12-17"
+  },
+  {
    "also": [],
    "signals": [
     "activations"
@@ -16689,6 +18618,68 @@
    "added": "2026-12-17"
   },
   {
+   "id": "ilharco-2023-task-arithmetic",
+   "title": "Editing Models with Task Arithmetic",
+   "year": 2023,
+   "authors": "Gabriel Ilharco, Marco Tulio Ribeiro, Mitchell Wortsman, Suchin Gururangan, Ludwig Schmidt, Hannaneh Hajishirzi, … et al.",
+   "field": "weights",
+   "sub": "edit",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model",
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "A task vector is the fine-tuned weights minus the pre-trained weights: a direction in weight space. Negating it reduces performance on that task with little change elsewhere, adding several improves multiple tasks at once, and analogies of the form 'A is to B as C is to D' let three task vectors improve the fourth task without its data.",
+   "description_zh": "任务向量就是微调后的权重减去预训练权重，是权重空间中的一个方向。把它取反会降低该任务上的表现、其他任务几乎不受影响；把几个任务向量相加能同时提升多个任务；而“A 之于 B 如同 C 之于 D”式的类比，能用三个任务向量在没有第四个任务数据的情况下提升第四个任务。",
+   "idea_en": "Skills as vectors you can add and subtract in weight space.",
+   "idea_zh": "技能是权重空间中可以加减的向量。",
+   "method": "Weight differences after fine-tuning; negation, addition and analogy across vision and language models.",
+   "method_zh": "取微调前后的权重差；在视觉和语言模型上做取反、相加与类比。",
+   "keywords": [
+    "task vectors",
+    "task arithmetic",
+    "model editing"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/mlfoundations/task_vectors",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/mlfoundations/task_vectors/main/img/task_vectors.png",
+     "kind": "og",
+     "credit": "mlfoundations / task_vectors repository",
+     "licence": "© mlfoundations / task_vectors repository, from the project page",
+     "source": "https://github.com/mlfoundations/task_vectors",
+     "src": "assets/img/3b38f0895c3ca1c8.webp",
+     "w": 800,
+     "h": 230
+    }
+   ],
+   "collections": [
+    "start"
+   ],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2022-12-08",
+   "paper": {
+    "url": "https://arxiv.org/abs/2212.04089",
+    "arxiv": "2212.04089",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2023",
+    "title": "Editing Models with Task Arithmetic"
+   },
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
    "id": "gifford-2023-algonauts-2023",
    "title": "The Algonauts Project 2023 Challenge: How the Human Brain Makes Sense of Natural Scenes",
    "year": 2023,
@@ -16746,6 +18737,68 @@
    "verified": "arxiv abs + OpenAlex abstract + project page 2026-12-17",
    "also": [],
    "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "navon-2023-dwsnets",
+   "title": "Equivariant Architectures for Learning in Deep Weight Spaces",
+   "year": 2023,
+   "authors": "Aviv Navon, Aviv Shamsian, Idan Achituve, Ethan Fetaya, Gal Chechik, Haggai Maron",
+   "field": "weights",
+   "sub": "zoo",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Designs a network (DWSNets) that takes the raw weights and biases of a pre-trained MLP as input and respects their permutation symmetry: reordering hidden neurons does not change the function, so the layers are built to be equivariant to it. The paper characterises all affine equivariant and invariant layers for these symmetries and implements them with pooling, broadcasting and fully connected operations.",
+   "description_zh": "设计了一种网络（DWSNets），以预训练 MLP 的原始权重和偏置为输入，并尊重它们的置换对称性：隐藏神经元换个顺序不会改变函数，所以层被设计为对这种置换等变。论文刻画了这些对称性下所有仿射等变层和不变层，并用池化、广播和全连接三种操作实现它们。",
+   "idea_en": "Respect the symmetry of weights, and networks can learn from other networks.",
+   "idea_zh": "尊重权重的对称性，网络就能从其他网络中学习。",
+   "method": "Characterise linear equivariant maps between MLP weight spaces; evaluate on INR classification, sine regression and domain adaptation.",
+   "method_zh": "刻画 MLP 权重空间之间的线性等变映射；在隐式神经表示分类、正弦回归与域适应上评估。",
+   "keywords": [
+    "DWSNets",
+    "equivariance",
+    "permutation symmetry",
+    "metanetworks"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/AvivNavon/DWSNets",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2301.12780v2/figures/new_gal_tight.png",
+     "kind": "figure",
+     "credit": "Navon et al. 2023, arXiv:2301.12780, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2301.12780",
+     "src": "assets/img/afc07042138ca205.webp",
+     "w": 800,
+     "h": 582
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2023-01-30",
+   "paper": {
+    "url": "https://arxiv.org/abs/2301.12780",
+    "arxiv": "2301.12780",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2023",
+    "title": "Equivariant Architectures for Learning in Deep Weight Spaces"
+   },
+   "groups": [
+    "maron-group"
+   ],
    "added": "2026-12-17"
   },
   {
@@ -16809,6 +18862,66 @@
    "dnt": "jgamadze2023",
    "verified": "crossref + pubmed abstract 2026-12-17",
    "also": [],
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "zhou-2023-neural-functionals",
+   "title": "Permutation Equivariant Neural Functionals",
+   "year": 2023,
+   "authors": "Allan Zhou, Kaien Yang, Kaylee Burns, Adriano Cardace, Yiding Jiang, Samuel Sokota, … et al.",
+   "field": "weights",
+   "sub": "zoo",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Introduces neural functional networks (NFNs), networks that process the weights or gradients of other networks, built from NF-Layers whose parameter sharing makes them equivariant to the permutation symmetries of hidden neurons. NFNs predict classifier generalisation, produce lottery-ticket sparsity masks for initialisations, and classify or edit implicit neural representations.",
+   "description_zh": "提出神经泛函网络（NFN）：处理其他网络权重或梯度的网络，由 NF 层构成，通过参数共享使其对隐藏神经元的置换对称性等变。NFN 可以预测分类器的泛化、为初始化生成“中奖彩票”稀疏掩码，并对隐式神经表示进行分类或编辑。",
+   "idea_en": "Functions whose inputs are whole networks.",
+   "idea_zh": "以整张网络为输入的函数。",
+   "method": "NF-Layers with symmetry-derived parameter sharing over MLP and CNN weights.",
+   "method_zh": "在 MLP 与 CNN 权重上、按对称性推导参数共享的 NF 层。",
+   "keywords": [
+    "neural functionals",
+    "NFN",
+    "equivariance",
+    "weight space"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/AllanYangZhou/nfn",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/AllanYangZhou/nfn/main/imgs/diagram.png",
+     "kind": "og",
+     "credit": "Allan Zhou / nfn repository",
+     "licence": "© Allan Zhou / nfn repository, from the project page",
+     "source": "https://github.com/AllanYangZhou/nfn",
+     "src": "assets/img/d1062dfdfced5368.webp",
+     "w": 800,
+     "h": 249
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2023-02-27",
+   "paper": {
+    "url": "https://arxiv.org/abs/2302.14040",
+    "arxiv": "2302.14040",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2023",
+    "title": "Permutation Equivariant Neural Functionals"
+   },
    "groups": [],
    "added": "2026-12-17"
   },
@@ -17369,7 +19482,9 @@
    "kind": "paper",
    "status": "peer-reviewed",
    "field": "decoding",
-   "also": [],
+   "also": [
+    "society"
+   ],
    "groups": [],
    "added": "2026-12-17"
   },
@@ -17434,6 +19549,57 @@
    },
    "verified": "arxiv abs page 2026-12-17",
    "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "ligthart-2023-minding-rights",
+   "title": "Minding Rights: Mapping Ethical and Legal Foundations of 'Neurorights'",
+   "year": 2023,
+   "authors": "Sjors Ligthart, Marcello Ienca, Gerben Meynen, Fruzsina Molnar-Gabor, Roberto Andorno, Christoph Bublitz, … et al.",
+   "field": "society",
+   "sub": "rights",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "A multidisciplinary group of 20 authors works out common, minimal conceptual, ethical and legal foundations for three neurorights (mental privacy, mental integrity and cognitive liberty), because in many debates the philosophical assumptions and legal readings are left implicit or conflict, while states consider constitutional neurorights and UNESCO and the Council of Europe develop guidance.",
+   "description_zh": "一个由 20 位作者组成的跨学科团队，为三项神经权利（精神隐私、精神完整性和认知自由）梳理出共同的、最低限度的概念、伦理与法律基础。原因在于：许多讨论中的哲学假设和法律解读要么没有说明，要么相互冲突；与此同时，一些国家正在考虑把神经权利写入宪法，UNESCO 和欧洲委员会也在制定相关指南。",
+   "idea_en": "Agree on the minimum meaning of mental privacy, integrity and liberty.",
+   "idea_zh": "先就精神隐私、完整性与自由的最低含义达成一致。",
+   "method": "Multidisciplinary conceptual and legal analysis.",
+   "method_zh": "跨学科的概念与法律分析。",
+   "keywords": [
+    "mental privacy",
+    "mental integrity",
+    "cognitive liberty",
+    "neurorights"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "crossref + pubmed 2026-12-17",
+   "date": "2023-05-15",
+   "paper": {
+    "url": "https://doi.org/10.1017/S0963180123000245",
+    "arxiv": "",
+    "doi": "10.1017/S0963180123000245",
+    "pmid": "37183686",
+    "pmcid": "",
+    "venue": "Cambridge Quarterly of Healthcare Ethics 32(4):461–481",
+    "title": "Minding Rights: Mapping Ethical and Legal Foundations of 'Neurorights'"
+   },
+   "note": "Open access (CC BY-NC-ND 4.0) but without figures, so the card is typographic.",
+   "note_zh": "开放获取（CC BY-NC-ND 4.0），但没有图，卡片以文字显示。",
+   "groups": [
+    "marcello-ienca"
+   ],
    "added": "2026-12-17"
   },
   {
@@ -17747,6 +19913,121 @@
    "added": "2026-12-17"
   },
   {
+   "id": "ico-2023-tech-futures-neurotechnology",
+   "title": "ICO tech futures: neurotechnology",
+   "year": 2023,
+   "authors": "UK Information Commissioner's Office",
+   "field": "society",
+   "sub": "data",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "bci"
+   ],
+   "description": "The UK data-protection regulator's introductory report on neurodata, information produced directly by the brain and nervous system, from monitoring concentration at work to smart prosthetics. It flags a significant risk of discrimination in non-medical sectors such as the workplace, the need for people to understand the technology well enough to consent, and the need for regulatory co-operation, and commits to stakeholder engagement, public engagement and, in the longer term, neurotechnology-specific guidance.",
+   "description_zh": "英国数据保护监管机构关于“神经数据”的入门报告。神经数据指由大脑和神经系统直接产生的信息，应用从工作中监测专注度到智能假肢。报告指出：在职场等非医疗领域存在明显的歧视风险；人们需要足够理解这项技术才能给出同意；监管之间需要协作。ICO 承诺与各方及公众沟通，并在较长时期内出台专门的神经技术指南。",
+   "idea_en": "A data regulator's first look at brain data at work and at home.",
+   "idea_zh": "数据监管机构第一次审视工作与生活中的脑数据。",
+   "method": "Regulator horizon-scanning report with sector scenarios.",
+   "method_zh": "监管机构的前瞻报告，包含行业情景分析。",
+   "keywords": [
+    "ICO",
+    "neurodata",
+    "workplace",
+    "discrimination",
+    "UK"
+   ],
+   "source_url": "https://ico.org.uk/about-the-ico/research-reports-impact-and-evaluation/research-and-reports/technology-and-innovation/tech-horizons-and-ico-tech-futures/ico-tech-futures-neurotechnology/executive-summary/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/neuroethics-ico-cover.png",
+     "kind": "screenshot",
+     "credit": "Information Commissioner's Office, report cover",
+     "licence": "Screenshot of https://ico.org.uk/media2/about-the-ico/research-and-reports/ico-tech-futures-neurotechnology-0-1.pdf",
+     "source": "https://ico.org.uk/media2/about-the-ico/research-and-reports/ico-tech-futures-neurotechnology-0-1.pdf",
+     "src": "assets/img/2c2014c7f89e41b5.webp",
+     "w": 800,
+     "h": 1131
+    }
+   ],
+   "collections": [],
+   "verified": "page + report PDF 2026-12-17",
+   "date": "2023-06-01",
+   "note": "Dated 1 June 2023 in the report PDF. It leaves out neurodata inferred from other biometrics such as gaze or heart rate. Image: the report's own cover.",
+   "note_zh": "报告 PDF 标注日期为 2023 年 6 月 1 日。报告不涉及从眼动、心率等其他生物特征推断的神经数据。图片为报告本身的封面。",
+   "paper": {},
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "yadav-2023-ties-merging",
+   "title": "TIES-Merging: Resolving Interference When Merging Models",
+   "year": 2023,
+   "authors": "Prateek Yadav, Derek Tam, Leshem Choshen, Colin Raffel, Mohit Bansal",
+   "field": "weights",
+   "sub": "edit",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm",
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Merging several task-specific fine-tuned models into one multitask model loses information through two kinds of parameter interference: redundant small changes, and sign disagreements between models. TIES-Merging trims small changes, elects a sign for each parameter and merges only the values that agree with it, and outperforms earlier merging methods across modalities, model sizes and architectures.",
+   "description_zh": "把多个针对特定任务微调的模型合并为一个多任务模型时，参数之间有两种干扰会丢失信息：冗余的微小变化，以及不同模型在参数符号上的分歧。TIES-Merging 先剪掉微小变化，再为每个参数“选举”一个符号，只合并与之一致的值；它在多种模态、模型规模和架构上都优于以往的合并方法。",
+   "idea_en": "Merge models by letting each parameter vote on its sign.",
+   "idea_zh": "合并模型时，让每个参数为自己的符号投票。",
+   "method": "Trim, elect sign and disjoint merge over task vectors.",
+   "method_zh": "在任务向量上依次做修剪、符号选举和不相交合并。",
+   "keywords": [
+    "TIES-Merging",
+    "model merging",
+    "parameter interference"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/prateeky2806/ties-merging",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/prateeky2806/ties-merging/main/assets/teis-merging.png",
+     "kind": "og",
+     "credit": "Prateek Yadav / ties-merging repository",
+     "licence": "© Prateek Yadav / ties-merging repository, from the project page",
+     "source": "https://github.com/prateeky2806/ties-merging",
+     "src": "assets/img/8f4268cc477a53a9.webp",
+     "w": 800,
+     "h": 294
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2023-06-02",
+   "paper": {
+    "url": "https://arxiv.org/abs/2306.01708",
+    "arxiv": "2306.01708",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2023",
+    "title": "TIES-Merging: Resolving Interference When Merging Models"
+   },
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
    "id": "luo-2023-braindive",
    "title": "Brain Diffusion for Visual Exploration: Cortical Discovery using Large Scale Generative Models",
    "year": 2023,
@@ -18008,7 +20289,7 @@
    "date": "2023-08-17",
    "authors": "Patrick Butlin, Robert Long, Eric Elmoznino, Yoshua Bengio, … et al.",
    "field": "society",
-   "sub": "ethics",
+   "sub": "models",
    "kind": "review",
    "status": "preprint",
    "systems": [
@@ -19748,6 +22029,125 @@
    "added": "2026-12-17"
   },
   {
+   "id": "mitchell-2022-mend",
+   "title": "Fast Model Editing at Scale",
+   "year": 2022,
+   "authors": "Eric Mitchell, Charles Lin, Antoine Bosselut, Chelsea Finn, Christopher D. Manning",
+   "field": "weights",
+   "sub": "edit",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "MEND trains small auxiliary editor networks that take the gradient from a single desired input-output pair and transform it, via a low-rank decomposition, into a fast local edit of a pre-trained model's weights. It can be trained on one GPU in under a day even for models over 10 billion parameters, and edits T5, GPT, BERT and BART models.",
+   "description_zh": "MEND 训练一组小型辅助“编辑网络”：拿到单个期望输入输出对产生的梯度后，通过低秩分解把它变换成对预训练模型权重的快速局部编辑。即使对超过 100 亿参数的模型，也能在一块 GPU 上一天内训练完成，并可编辑 T5、GPT、BERT 和 BART 模型。",
+   "idea_en": "Learn how to turn one correction into a precise weight edit.",
+   "idea_zh": "学会把一次纠正变成一次精确的权重编辑。",
+   "method": "Editor MLPs over rank-one gradient factors; evaluated on fact editing in large language models.",
+   "method_zh": "在秩一梯度因子上运行的编辑 MLP；在大语言模型的事实编辑上评估。",
+   "keywords": [
+    "MEND",
+    "model editing",
+    "gradient decomposition"
+   ],
+   "source_url": "https://sites.google.com/view/mend-editing",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2110.11309v2/figures/diagrams/fig1.png",
+     "kind": "figure",
+     "credit": "Mitchell et al. 2022, arXiv:2110.11309, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2110.11309",
+     "src": "assets/img/3713650344648c51.webp",
+     "w": 800,
+     "h": 212
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2021-10-21",
+   "paper": {
+    "url": "https://arxiv.org/abs/2110.11309",
+    "arxiv": "2110.11309",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2022",
+    "title": "Fast Model Editing at Scale"
+   },
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "ienca-2022-mental-data-gdpr",
+   "title": "Mental data protection and the GDPR",
+   "year": 2022,
+   "authors": "Marcello Ienca, Gianclaudio Malgieri",
+   "field": "society",
+   "sub": "data",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "Introduces 'mental data': any data that can be organised and processed to infer a person's cognitive, affective or conative states, from neural interfaces to affective computing and behavioural tech. The authors find the GDPR adequate if interpreters focus on how data are processed rather than only on the data category, and propose a dedicated Mental Data Protection Impact Assessment.",
+   "description_zh": "提出“心理数据”的概念：任何可以被组织和处理、用来推断一个人认知、情感或意动状态的数据，来源从神经接口到情感计算和行为技术。作者认为，只要解释者关注数据的处理方式而不仅是数据类别，GDPR 就是足够的工具；并提出专门的“心理数据保护影响评估”。",
+   "idea_en": "Protect inferences about the mind, whatever data they come from.",
+   "idea_zh": "保护对心智的推断，无论它来自哪种数据。",
+   "method": "Legal analysis of lawful bases and purposes for processing under the GDPR.",
+   "method_zh": "依据 GDPR 分析数据处理的合法依据与目的。",
+   "keywords": [
+    "mental data",
+    "GDPR",
+    "impact assessment",
+    "inference"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/376d/9044203/4eb881bae847/lsac006f1.jpg",
+     "kind": "figure",
+     "credit": "Ienca & Malgieri 2022, Journal of Law and the Biosciences, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9044203/",
+     "src": "assets/img/8bbdbc88c0df2915.webp",
+     "w": 633,
+     "h": 453
+    }
+   ],
+   "collections": [],
+   "verified": "crossref + pubmed 2026-12-17",
+   "date": "2022",
+   "paper": {
+    "url": "https://doi.org/10.1093/jlb/lsac006",
+    "arxiv": "",
+    "doi": "10.1093/jlb/lsac006",
+    "pmid": "35496983",
+    "pmcid": "PMC9044203",
+    "venue": "Journal of Law and the Biosciences 9(1):lsac006",
+    "title": "Mental data protection and the GDPR"
+   },
+   "groups": [
+    "marcello-ienca"
+   ],
+   "added": "2026-12-17"
+  },
+  {
    "id": "konkle-2022-self-supervised-ventral-stream",
    "title": "A self-supervised domain-general learning framework for human ventral stream representation",
    "year": 2022,
@@ -19855,7 +22255,9 @@
    "added": "2026-12-17"
   },
   {
-   "also": [],
+   "also": [
+    "weights"
+   ],
    "signals": [
     "activations"
    ],
@@ -20103,6 +22505,66 @@
    "added": "2026-12-17"
   },
   {
+   "id": "wortsman-2022-model-soups",
+   "title": "Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time",
+   "year": 2022,
+   "authors": "Mitchell Wortsman, Gabriel Ilharco, Samir Yitzhak Gadre, Rebecca Roelofs, Raphael Gontijo-Lopes, Ari S. Morcos, … et al.",
+   "field": "weights",
+   "sub": "edit",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model",
+    "multimodal-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Instead of keeping only the best model from a hyper-parameter sweep, averaging the weights of several fine-tuned models ('model soups') often improves accuracy and robustness, at no extra inference or memory cost because fine-tuned models tend to lie in one low-error basin. A ViT-G soup reached 90.94% top-1 on ImageNet, a new state of the art at the time.",
+   "description_zh": "与其只保留超参数搜索中最好的那个模型，不如把多个微调模型的权重直接平均（“模型汤”），这样常常能提高准确率和鲁棒性，而且推理和内存都不增加，因为微调后的模型往往落在同一个低误差盆地里。一个 ViT-G 模型汤在 ImageNet 上达到 90.94% 的 top-1 准确率，是当时的最好成绩。",
+   "idea_en": "Average the weights, not the predictions.",
+   "idea_zh": "平均的是权重，不是预测。",
+   "method": "Uniform and greedy weight averaging of fine-tuned CLIP, ALIGN and ViT-G models.",
+   "method_zh": "对微调后的 CLIP、ALIGN 和 ViT-G 模型做均匀平均与贪心平均。",
+   "keywords": [
+    "model soups",
+    "weight averaging",
+    "fine-tuning"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/mlfoundations/model-soups",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/mlfoundations/model-soups/main/figure.png",
+     "kind": "og",
+     "credit": "mlfoundations / model-soups repository",
+     "licence": "© mlfoundations / model-soups repository, from the project page",
+     "source": "https://github.com/mlfoundations/model-soups",
+     "src": "assets/img/684c4688880fb359.webp",
+     "w": 800,
+     "h": 603
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2022-03-10",
+   "paper": {
+    "url": "https://arxiv.org/abs/2203.05482",
+    "arxiv": "2203.05482",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2022",
+    "title": "Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time"
+   },
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
    "id": "dobs-2022-functional-specialization-dnn",
    "title": "Brain-like functional specialization emerges spontaneously in deep neural networks",
    "year": 2022,
@@ -20223,7 +22685,9 @@
    "added": "2026-12-17"
   },
   {
-   "also": [],
+   "also": [
+    "weights"
+   ],
    "signals": [
     "activations"
    ],
@@ -20344,6 +22808,128 @@
     }
    ],
    "verified": "arxiv abs + transformer-circuits page 2026-12-17",
+   "added": "2026-12-17"
+  },
+  {
+   "id": "peebles-2022-gpt-checkpoints",
+   "title": "Learning to Learn with Generative Models of Neural Network Checkpoints",
+   "year": 2022,
+   "authors": "William Peebles, Ilija Radosavovic, Tim Brooks, Alexei A. Efros, Jitendra Malik",
+   "field": "weights",
+   "sub": "generate",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model",
+    "robot"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Trains a conditional diffusion transformer (G.pt) on a dataset of neural-network checkpoints: given starting parameters and a prompted loss, error or return, it predicts the parameter update that achieves it. At test time it optimises networks with unseen parameters in a single update, samples multimodal solutions and scales favourably, in supervised and reinforcement learning.",
+   "description_zh": "在一个神经网络检查点数据集上训练条件扩散 Transformer（G.pt）：给定起始参数和“提示”的损失、误差或回报，它预测能达到该目标的参数更新。测试时只需一次更新就能优化参数未见过的网络，能采样出多模态的解，并且规模扩展性良好，适用于监督学习和强化学习。",
+   "idea_en": "Prompt a generative model with the loss you want; get the weights.",
+   "idea_zh": "把想要的损失作为提示输入生成模型，得到对应的权重。",
+   "method": "Diffusion transformer over flattened parameters, conditioned on current parameters and target metric.",
+   "method_zh": "在展平参数上运行的扩散 Transformer，以当前参数和目标指标为条件。",
+   "keywords": [
+    "G.pt",
+    "diffusion over parameters",
+    "learning to optimise"
+   ],
+   "source_url": "https://www.wpeebles.com/Gpt",
+   "code_url": "https://www.github.com/wpeebles/G.pt",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2022-09-26",
+   "paper": {
+    "url": "https://arxiv.org/abs/2209.12892",
+    "arxiv": "2209.12892",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Learning to Learn with Generative Models of Neural Network Checkpoints"
+   },
+   "video": {
+    "url": "https://www.wpeebles.com/images/Gpt/website_model.mp4",
+    "credit": "William Peebles, project page",
+    "platform": "mp4",
+    "id": "https://www.wpeebles.com/images/Gpt/website_model.mp4",
+    "embeddable": true,
+    "_poster": ""
+   },
+   "note": "Cited as the arXiv version; no peer-reviewed version was confirmed.",
+   "note_zh": "引用的是 arXiv 版本，未确认有同行评审版本。",
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "schurholt-2022-model-zoos",
+   "title": "Model Zoos: A Dataset of Diverse Populations of Neural Network Models",
+   "year": 2022,
+   "authors": "Konstantin Schürholt, Diyar Taskiran, Boris Knyazev, Xavier Giró-i-Nieto, Damian Borth",
+   "field": "weights",
+   "sub": "zoo",
+   "kind": "dataset",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "A dataset for studying populations of networks: 27 model zoos trained on eight image datasets with varied hyper-parameters, 50,360 unique models plus their sparsified twins, and over 3.8 million recorded model states along training. It comes with an analysis of the zoos and benchmarks for downstream tasks.",
+   "description_zh": "一个用来研究“网络群体”的数据集：在八个图像数据集上、以不同超参数训练的 27 个模型动物园，共 50,360 个不同模型及其稀疏化孪生体，记录了训练过程中超过 384 万个模型状态。附有对这些动物园的分析和下游任务基准。",
+   "idea_en": "A dataset whose samples are trained networks.",
+   "idea_zh": "一个以训练好的网络为样本的数据集。",
+   "method": "Systematic training of 27 zoos over hyper-parameter grids; release of checkpoints along training and benchmark tasks.",
+   "method_zh": "在超参数网格上系统地训练 27 个动物园；公开训练过程中的检查点和基准任务。",
+   "keywords": [
+    "model zoo",
+    "dataset",
+    "populations of networks",
+    "weight space"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/ModelZoos/ModelZooDataset",
+   "demo_url": "",
+   "data_url": "https://github.com/ModelZoos/ModelZooDataset",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/ModelZoos/ModelZooDataset/main/assets/model_zoo_overview.png",
+     "kind": "og",
+     "credit": "ModelZoos",
+     "licence": "© ModelZoos, from the project page",
+     "source": "https://github.com/ModelZoos/ModelZooDataset",
+     "src": "assets/img/0407069bce97025e.webp",
+     "w": 800,
+     "h": 228
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2022-09-29",
+   "paper": {
+    "url": "https://arxiv.org/abs/2209.14764",
+    "arxiv": "2209.14764",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2022 Datasets and Benchmarks Track",
+    "title": "Model Zoos: A Dataset of Diverse Populations of Neural Network Models"
+   },
+   "groups": [
+    "weight-space-labs",
+    "hsg-aiml"
+   ],
    "added": "2026-12-17"
   },
   {
@@ -21539,6 +24125,69 @@
    "added": "2026-12-17"
   },
   {
+   "id": "yuste-2021-time-for-neurorights",
+   "title": "It's Time for Neuro-Rights",
+   "year": 2021,
+   "authors": "Rafael Yuste, Jared Genser, Stephanie Herrmann",
+   "field": "society",
+   "sub": "rights",
+   "kind": "review",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "Sets out the five neurorights proposed by the Neurorights Foundation: personal identity, free will (agency), mental privacy, fair access to mental augmentation, and protection from algorithmic bias. The authors note that over $19 billion had been invested in more than 200 neurotechnology companies, point to Chile as the only country then with a proposed neuroprotection law and constitutional amendment, and propose an international expert commission on neurorights at the UN.",
+   "description_zh": "提出神经权利基金会主张的五项神经权利：个人身份、自由意志（能动性）、精神隐私、公平获得心智增强的权利，以及免受算法偏见的保护。作者指出全球已有超过 190 亿美元投向 200 多家神经技术公司，并以智利为例，它是当时唯一提出神经保护法案和宪法修正案的国家；文章还建议在联合国设立神经权利国际专家委员会。",
+   "idea_en": "Five rights for the brain, stated plainly.",
+   "idea_zh": "为大脑写下的五项权利。",
+   "method": "Policy essay in a foreign-affairs journal.",
+   "method_zh": "发表在国际事务期刊上的政策文章。",
+   "keywords": [
+    "five neurorights",
+    "Neurorights Foundation",
+    "mental privacy",
+    "algorithmic bias"
+   ],
+   "source_url": "https://www.cirsd.org/en/horizons/horizons-winter-2021-issue-no-18/its-time-for-neuro--rights",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Rafael_Yuste_%28cropped%29.jpg",
+     "kind": "photo",
+     "credit": "Rafael Yuste, Wikimedia Commons",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Rafael_Yuste_(cropped).jpg",
+     "src": "assets/img/3b2dc48032c4db05.webp",
+     "w": 285,
+     "h": 427
+    }
+   ],
+   "collections": [],
+   "verified": "page 2026-12-17",
+   "date": "2021",
+   "paper": {
+    "url": "https://www.cirsd.org/en/horizons/horizons-winter-2021-issue-no-18/its-time-for-neuro--rights",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Horizons (CIRSD), No. 18, Winter 2021",
+    "title": "It's Time for Neuro-Rights"
+   },
+   "note": "Policy essay, not peer-reviewed. The five rights are quoted from the article; the 'right to identity' there includes control over physical and mental integrity. Photo: first author Rafael Yuste (the page's own images belong to other articles).",
+   "note_zh": "政策文章，未经同行评审。五项权利引自原文，其中“身份权”包括对身体与精神完整性的控制。图片为第一作者 Rafael Yuste（页面自带的图片属于其他文章）。",
+   "groups": [
+    "neurorights-foundation",
+    "rafael-yuste"
+   ],
+   "added": "2026-12-17"
+  },
+  {
    "also": [],
    "signals": [],
    "access": "",
@@ -21589,6 +24238,61 @@
    "verified": "page 2026-12-17",
    "paper": {},
    "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "goering-2021-recommendations-neurotechnologies",
+   "title": "Recommendations for Responsible Development and Application of Neurotechnologies",
+   "year": 2021,
+   "authors": "Sara Goering, Eran Klein, Laura Specker Sullivan, Anna Wexler, Blaise Agüera y Arcas, Guoqiang Bi, … Rafael Yuste",
+   "field": "society",
+   "sub": "ethics",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "bci",
+    "writing"
+   ],
+   "description": "An international coalition of 23 scholars and practitioners examines how brain-computer interfaces and neuromodulation such as deep brain stimulation can alter agency and a person's sense of self. Covering identity and agency, privacy, bias and enhancement, it proposes inclusive global summits on guidelines, new measures including 'neurorights' for data privacy, security and consent, ways to detect and prevent bias, and public guidelines for equitable access.",
+   "description_zh": "一个由 23 位学者和实践者组成的国际联盟，探讨脑机接口以及深部脑刺激等神经调控如何改变能动性和人的自我感。文章覆盖身份与能动性、隐私、偏见和增强四个方面，提出：召开包容性的全球峰会制定指南；以包括“神经权利”在内的新措施保障数据隐私、安全与同意；发现并防止偏见的方法；以及确保公平获取的公共指南。",
+   "idea_en": "When a device changes how you act, who is the author?",
+   "idea_zh": "当设备改变了你的行为，谁是行为的作者？",
+   "method": "Consensus recommendations from the Morningside Group's follow-up work.",
+   "method_zh": "Morningside 小组后续工作形成的共识建议。",
+   "keywords": [
+    "agency",
+    "identity",
+    "BCI",
+    "DBS",
+    "Morningside Group"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "crossref + pubmed abstract 2026-12-17",
+   "date": "2021-04-29",
+   "paper": {
+    "url": "https://doi.org/10.1007/s12152-021-09468-6",
+    "arxiv": "",
+    "doi": "10.1007/s12152-021-09468-6",
+    "pmid": "33942016",
+    "pmcid": "PMC8081770",
+    "venue": "Neuroethics 14(3):365–386",
+    "title": "Recommendations for Responsible Development and Application of Neurotechnologies"
+   },
+   "note": "Follow-up to Yuste et al. 2017 (yuste-2017-four-ethical-priorities). Published under an exclusive licence: no figure.",
+   "note_zh": "Yuste 等人 2017 年文章（yuste-2017-four-ethical-priorities）的后续。以独占许可发表，没有可用图片。",
+   "groups": [
+    "rafael-yuste"
+   ],
    "added": "2026-12-17"
   },
   {
@@ -21888,6 +24592,66 @@
    "added": "2026-12-17"
   },
   {
+   "id": "ienca-2021-on-neurorights",
+   "title": "On Neurorights",
+   "year": 2021,
+   "authors": "Marcello Ienca",
+   "field": "society",
+   "sub": "rights",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "A normative, historical and conceptual analysis of 'neurorights', defined as the ethical, legal, social or natural principles of freedom or entitlement related to a person's cerebral and mental domain. It argues that the topic's prominence in the media, against its sparse academic treatment and competing terminologies, risks conceptual confusion, and sets out the questions to solve before neurorights can work as instruments of global governance and enter international human rights law.",
+   "description_zh": "对“神经权利”所做的规范性、历史性与概念性分析。文中把神经权利定义为与个人大脑和心理领域相关的伦理、法律、社会或自然层面的自由或权利原则。作者指出，这一话题在媒体上很热，学术讨论却很少，术语也互不相同，容易造成概念混乱；并列出了在神经权利成为全球治理工具、进入国际人权法之前需要解决的问题。",
+   "idea_en": "Before writing neurorights into law, define them.",
+   "idea_zh": "在把神经权利写进法律之前，先把它定义清楚。",
+   "method": "Conceptual and historical analysis of the neurorights literature and policy debate.",
+   "method_zh": "对神经权利文献与政策争论的概念与历史分析。",
+   "keywords": [
+    "neurorights",
+    "mental privacy",
+    "cognitive liberty",
+    "human rights"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/403a/8498568/ade149406755/fnhum-15-701258-g001.jpg",
+     "kind": "figure",
+     "credit": "Ienca 2021, Frontiers in Human Neuroscience, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8498568/",
+     "src": "assets/img/5a195bb1008597b6.webp",
+     "w": 708,
+     "h": 167
+    }
+   ],
+   "collections": [],
+   "verified": "crossref + pubmed 2026-12-17",
+   "date": "2021-09-24",
+   "paper": {
+    "url": "https://doi.org/10.3389/fnhum.2021.701258",
+    "arxiv": "",
+    "doi": "10.3389/fnhum.2021.701258",
+    "pmid": "34630057",
+    "pmcid": "PMC8498568",
+    "venue": "Frontiers in Human Neuroscience 15:701258",
+    "title": "On Neurorights"
+   },
+   "groups": [
+    "marcello-ienca"
+   ],
+   "added": "2026-12-17"
+  },
+  {
    "id": "nastase-2021-narratives-dataset",
    "title": "The “Narratives” fMRI dataset for evaluating models of naturalistic language comprehension",
    "year": 2021,
@@ -21942,6 +24706,129 @@
    ],
    "verified": "OpenAlex + PMC 2026-12-17",
    "also": [],
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "coe-2021-human-rights-neurotechnologies",
+   "title": "Common Human Rights Challenges Raised by Different Applications of Neurotechnologies in the Biomedical Field",
+   "year": 2021,
+   "authors": "Marcello Ienca, for the Council of Europe Committee on Bioethics (DH-BIO)",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "A report commissioned by the Council of Europe's Committee on Bioethics (October 2021). It reviews current and likely biomedical neurotechnologies, reconstructs the history of neurorights, summarises international policy initiatives, and concludes that neurorights add a new level of protection for the person's cerebral and mental domain rather than repeating existing human rights.",
+   "description_zh": "受欧洲委员会生物伦理委员会（DH-BIO）委托撰写的报告（2021 年 10 月）。它回顾了现有及可能出现的生物医学神经技术，梳理了神经权利的历史，总结了国际政策动向，结论是：神经权利并非重复已有的人权，而是为个人的大脑和心理领域增加了一层新的保护。",
+   "idea_en": "Neurorights are new protection, not a restatement.",
+   "idea_zh": "神经权利是新的保护，而不是旧权利的复述。",
+   "method": "Commissioned expert report with historical, conceptual and policy analysis.",
+   "method_zh": "委托专家报告，含历史、概念与政策分析。",
+   "keywords": [
+    "Council of Europe",
+    "neurorights",
+    "human rights",
+    "biomedicine"
+   ],
+   "source_url": "https://rm.coe.int/report-final-en/1680a429f3",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/neuroethics-coe-cover.png",
+     "kind": "screenshot",
+     "credit": "Council of Europe, report cover",
+     "licence": "Screenshot of https://rm.coe.int/report-final-en/1680a429f3",
+     "source": "https://rm.coe.int/report-final-en/1680a429f3",
+     "src": "assets/img/0d122c98f9ca3421.webp",
+     "w": 800,
+     "h": 1131
+    }
+   ],
+   "collections": [],
+   "verified": "report PDF 2026-12-17",
+   "date": "2021-10",
+   "paper": {
+    "url": "https://rm.coe.int/report-final-en/1680a429f3",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Council of Europe report (DH-BIO), October 2021",
+    "title": "Common human rights challenges raised by different applications of neurotechnologies in the biomedical field"
+   },
+   "note": "Image: the report's own cover page (© Council of Europe). The cover prints 'Biomedical Fields'; the inside title page says 'Biomedical Field'.",
+   "note_zh": "图片为报告本身的封面（© 欧洲委员会）。封面写作 “Biomedical Fields”，内页标题为 “Biomedical Field”。",
+   "groups": [
+    "marcello-ienca"
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "entezari-2021-permutation-invariance",
+   "title": "The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks",
+   "year": 2021,
+   "authors": "Rahim Entezari, Hanie Sedghi, Olga Saukh, Behnam Neyshabur",
+   "field": "weights",
+   "sub": "geometry",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Conjectures that once the permutation symmetry of hidden units is taken into account, solutions found by SGD will likely have no loss barrier on the straight line between them. Extensive empirical attempts fail to refute the conjecture, and a preliminary theoretical result supports it, with implications for lottery tickets, distributed training and ensembles.",
+   "description_zh": "提出一个猜想：一旦考虑隐藏单元的置换对称性，SGD 找到的解之间的直线插值上很可能没有损失壁垒。大量实证尝试都没能推翻这一猜想，一个初步的理论结果也支持它；这对彩票假说、分布式训练和集成方法都有影响。",
+   "idea_en": "Many apparent valleys may be one valley seen through permutations.",
+   "idea_zh": "许多看似不同的山谷，可能只是同一个山谷的置换。",
+   "method": "Simulated-annealing search over neuron permutations; barrier measurement across architectures and tasks.",
+   "method_zh": "用模拟退火搜索神经元置换；在多种架构与任务上测量损失壁垒。",
+   "keywords": [
+    "permutation invariance",
+    "linear mode connectivity",
+    "loss barrier"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2110.06296v2/figs/main/basin_cartoon3.png",
+     "kind": "figure",
+     "credit": "Entezari et al. 2021, arXiv:2110.06296, Fig. 1",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2110.06296",
+     "src": "assets/img/b17ef124587faadf.webp",
+     "w": 626,
+     "h": 613
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2021-10-12",
+   "paper": {
+    "url": "https://arxiv.org/abs/2110.06296",
+    "arxiv": "2110.06296",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks"
+   },
+   "note": "Cited as the arXiv version: the published venue could not be confirmed from the arXiv record or OpenReview during this build.",
+   "note_zh": "引用的是 arXiv 版本：本次构建中未能从 arXiv 记录或 OpenReview 确认其正式发表场所。",
    "groups": [],
    "added": "2026-12-17"
   },
@@ -22001,6 +24888,68 @@
    "added": "2026-12-17"
   },
   {
+   "id": "knyazev-2021-ghn2",
+   "title": "Parameter Prediction for Unseen Deep Architectures",
+   "year": 2021,
+   "authors": "Boris Knyazev, Michal Drozdzal, Graham W. Taylor, Adriana Romero-Soriano",
+   "field": "weights",
+   "sub": "generate",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Builds DeepNets-1M, a dataset of diverse computational graphs of architectures, and trains a graph hypernetwork that predicts all the parameters of an unseen network in one forward pass, in a fraction of a second even on a CPU. It predicts all 24 million parameters of a ResNet-50 to reach 60% accuracy on CIFAR-10; on ImageNet some networks approach 50% top-5.",
+   "description_zh": "构建了包含多种架构计算图的数据集 DeepNets-1M，并训练一个图超网络，一次前向计算就能预测一个未见过网络的全部参数，即使在 CPU 上也只需不到一秒。它预测了 ResNet-50 的全部 2400 万个参数，使其在 CIFAR-10 上达到 60% 准确率；在 ImageNet 上部分网络的 top-5 准确率接近 50%。",
+   "idea_en": "Skip training: predict the weights of a network you have never seen.",
+   "idea_zh": "跳过训练：直接预测一个从未见过的网络的权重。",
+   "method": "Graph hypernetwork (GHN-2) trained on DeepNets-1M architectures for CIFAR-10 and ImageNet.",
+   "method_zh": "在 DeepNets-1M 架构上为 CIFAR-10 和 ImageNet 训练的图超网络（GHN-2）。",
+   "keywords": [
+    "GHN-2",
+    "graph hypernetwork",
+    "DeepNets-1M",
+    "parameter prediction"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/facebookresearch/ppuda",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/facebookresearch/ppuda/main/data/figs/overview.png",
+     "kind": "og",
+     "credit": "facebookresearch / ppuda repository",
+     "licence": "© facebookresearch / ppuda repository, from the project page",
+     "source": "https://github.com/facebookresearch/ppuda",
+     "src": "assets/img/bb5629fedd04d4df.webp",
+     "w": 800,
+     "h": 216
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2021-10-25",
+   "paper": {
+    "url": "https://arxiv.org/abs/2110.13100",
+    "arxiv": "2110.13100",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2021",
+    "title": "Parameter Prediction for Unseen Deep Architectures"
+   },
+   "groups": [
+    "weight-space-labs"
+   ],
+   "added": "2026-12-17"
+  },
+  {
    "id": "williams-2021-generalized-shape-metrics",
    "title": "Generalized Shape Metrics on Neural Representations",
    "year": 2021,
@@ -22057,6 +25006,60 @@
    "verified": "arxiv abs + OpenAlex 2026-12-17",
    "also": [],
    "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "schurholt-2021-hyper-representations",
+   "title": "Hyper-Representations: Self-Supervised Representation Learning on Neural Network Weights for Model Characteristic Prediction",
+   "year": 2021,
+   "authors": "Konstantin Schürholt, Dimche Kostadinov, Damian Borth",
+   "field": "weights",
+   "sub": "zoo",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Learns 'hyper-representations' of the weights of whole populations of networks by self-supervised learning, with augmentations designed for weight space and an attention-based encoder. The learned representations recover model characteristics and beat prior methods at predicting hyper-parameters, test accuracy and generalisation gap, including out of distribution.",
+   "description_zh": "用自监督学习为整群网络的权重学习“超表征”（hyper-representation），为权重空间设计了专门的数据增强和基于注意力的编码器。学到的表征能还原模型特性，在预测超参数、测试准确率和泛化差距上超过以往方法，在分布外设置中也是如此。",
+   "idea_en": "Treat a population of trained networks as a dataset and learn its representation.",
+   "idea_zh": "把一群训练好的网络当作数据集，学习它的表征。",
+   "method": "Self-supervised attention encoder over model-zoo weights with weight-space augmentations.",
+   "method_zh": "在模型动物园权重上训练带权重空间数据增强的自监督注意力编码器。",
+   "keywords": [
+    "hyper-representations",
+    "self-supervised learning",
+    "model zoo",
+    "St. Gallen"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2021-10-28",
+   "paper": {
+    "url": "https://arxiv.org/abs/2110.15288",
+    "arxiv": "2110.15288",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2021",
+    "title": "Hyper-Representations: Self-Supervised Representation Learning on Neural Network Weights for Model Characteristic Prediction"
+   },
+   "note": "The start of the St. Gallen line (Borth group) that leads to SANE and Theta. arXiv default licence: no figure.",
+   "note_zh": "圣加仑（Borth 团队）这一研究脉络的起点，后来发展为 SANE 和 Theta。论文为 arXiv 默认许可，没有配图。",
+   "groups": [
+    "weight-space-labs",
+    "hsg-aiml"
+   ],
    "added": "2026-12-17"
   },
   {
@@ -22996,6 +25999,108 @@
    "added": "2026-12-17"
   },
   {
+   "id": "rainey-2020-gdpr-neurotechnology",
+   "title": "Is the European Data Protection Regulation sufficient to deal with emerging data concerns relating to neurotechnology?",
+   "year": 2020,
+   "authors": "Stephen Rainey, Kevin McGillivray, Simi Akintoye, Tyr Fothergill, Christoph Bublitz, Bernd Stahl",
+   "field": "society",
+   "sub": "data",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "bci"
+   ],
+   "description": "Asks whether the EU's GDPR is enough for brain data as brain-computer interfaces move from labs and clinics into consumer products. Because brain recordings come largely from involuntary activity, can be reprocessed for new aims and are highly sensitive, the authors argue there may be no trivial collection of brain data, especially with algorithmic processing, and examine when BCI data count as personal data.",
+   "description_zh": "追问：当脑机接口从实验室和诊所走进消费产品时，欧盟 GDPR 是否足以应对脑数据。由于脑记录大多来自不由自主的活动，可以为新的目的反复处理，又高度敏感，作者认为脑数据的收集可能从来都不“琐碎”，尤其在算法处理之下；文章还分析了脑机接口数据何时算作个人数据。",
+   "idea_en": "There may be no trivial collection of brain data.",
+   "idea_zh": "脑数据的收集，也许从来都不是小事。",
+   "method": "Legal analysis of GDPR concepts applied to BCI data.",
+   "method_zh": "把 GDPR 概念应用于脑机接口数据的法律分析。",
+   "keywords": [
+    "GDPR",
+    "brain data",
+    "BCI",
+    "data protection"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "crossref + pubmed 2026-12-17",
+   "date": "2020",
+   "paper": {
+    "url": "https://doi.org/10.1093/jlb/lsaa051",
+    "arxiv": "",
+    "doi": "10.1093/jlb/lsaa051",
+    "pmid": "34386243",
+    "pmcid": "",
+    "venue": "Journal of Law and the Biosciences 7(1):lsaa051",
+    "title": "Is the European Data Protection Regulation sufficient to deal with emerging data concerns relating to neurotechnology?"
+   },
+   "note": "Open access (CC BY-NC-ND 4.0) without figures, so the card is typographic.",
+   "note_zh": "开放获取（CC BY-NC-ND 4.0），没有图，卡片以文字显示。",
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "unterthiner-2020-accuracy-from-weights",
+   "title": "Predicting Neural Network Accuracy from Weights",
+   "year": 2020,
+   "authors": "Thomas Unterthiner, Daniel Keysers, Sylvain Gelly, Olivier Bousquet, Ilya Tolstikhin",
+   "field": "weights",
+   "sub": "zoo",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Shows that a trained network's test accuracy can be predicted from its weights alone, without running it on any input data. Even simple statistics of the weights rank networks by performance with an R² above 0.98, and the predictors transfer to networks trained on unseen datasets and architectures. The authors release 120k trained convolutional networks on four datasets.",
+   "description_zh": "证明只看一个已训练网络的权重、不给它任何输入，就能预测它的测试准确率。即使只用权重的简单统计量，预测器给网络按性能排序的 R² 也超过 0.98，并且能迁移到在未见过的数据集和架构上训练的网络。作者公开了在四个数据集上训练的 12 万个卷积网络。",
+   "idea_en": "A network's weights already say how good it is.",
+   "idea_zh": "网络的权重本身就说明了它有多好。",
+   "method": "Train predictors on weight statistics of 120k small CNNs; evaluate ranking on held-out datasets and architectures.",
+   "method_zh": "在 12 万个小型 CNN 的权重统计量上训练预测器，在未见过的数据集和架构上评估排序能力。",
+   "keywords": [
+    "model zoo",
+    "accuracy prediction",
+    "weight statistics",
+    "Small CNN Zoo"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2020-02-26",
+   "paper": {
+    "url": "https://arxiv.org/abs/2002.11448",
+    "arxiv": "2002.11448",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Predicting Neural Network Accuracy from Weights"
+   },
+   "note": "Cited as the arXiv version; no peer-reviewed version was confirmed. No open-licence figure (arXiv default licence), so the card is typographic.",
+   "note_zh": "引用的是 arXiv 版本，未确认有同行评审版本。论文为 arXiv 默认许可，没有可用的开放许可图片，卡片以文字显示。",
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
    "also": [],
    "signals": [
     "activations"
@@ -23609,6 +26714,56 @@
     "title": "Working memory revived in older adults by synchronizing rhythmic brain circuits"
    },
    "verified": "pubmed 2026-12-17",
+   "added": "2026-12-17"
+  },
+  {
+   "id": "frankle-2019-lottery-ticket",
+   "title": "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",
+   "year": 2019,
+   "authors": "Jonathan Frankle, Michael Carbin",
+   "field": "weights",
+   "sub": "geometry",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Pruning can remove over 90% of a trained network's parameters, but the sparse networks are hard to train from scratch. The paper finds that standard pruning uncovers subnetworks whose original initial weights make them trainable ('winning tickets'): at 10–20% of the size of fully connected and convolutional networks on MNIST and CIFAR-10, they reach comparable accuracy, and above that size they learn faster and reach higher accuracy.",
+   "description_zh": "剪枝可以去掉一个已训练网络 90% 以上的参数，但这些稀疏网络很难从头训练。论文发现，标准剪枝能找出一些子网络，它们原本的初始权重使其可以被训练（“中奖彩票”）：在 MNIST 和 CIFAR-10 上，规模只有全连接和卷积网络 10–20% 的中奖彩票能达到相当的准确率；比这更大时，它们学得更快、准确率更高。",
+   "idea_en": "Inside a big random network hides a small one that was lucky from the start.",
+   "idea_zh": "一个大的随机网络里，藏着一个从一开始就“中了奖”的小网络。",
+   "method": "Iterative magnitude pruning with rewinding to the original initialisation.",
+   "method_zh": "迭代幅值剪枝，并把权重回退到原始初始化。",
+   "keywords": [
+    "lottery ticket hypothesis",
+    "pruning",
+    "sparse subnetworks"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2018-03-09",
+   "paper": {
+    "url": "https://arxiv.org/abs/1803.03635",
+    "arxiv": "1803.03635",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2019",
+    "title": "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks"
+   },
+   "note": "Follow-up: Frankle et al., 'Linear Mode Connectivity and the Lottery Ticket Hypothesis' (ICML 2020, arXiv:1912.05671) ties winning tickets to stability under SGD noise. No allowed image or authors' video was found, so the card is typographic.",
+   "note_zh": "后续工作：Frankle 等人《Linear Mode Connectivity and the Lottery Ticket Hypothesis》（ICML 2020，arXiv:1912.05671）把中奖彩票与对 SGD 噪声的稳定性联系起来。没有找到可用的图片或作者视频，卡片以文字显示。",
+   "groups": [],
    "added": "2026-12-17"
   },
   {
@@ -24227,6 +27382,66 @@
    "added": "2026-12-17"
   },
   {
+   "id": "oecd-2019-responsible-innovation-neurotechnology",
+   "title": "Recommendation of the Council on Responsible Innovation in Neurotechnology",
+   "year": 2019,
+   "authors": "OECD Council (OECD/LEGAL/0457)",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "The first international standard on neurotechnology, adopted by the OECD Council on 11 December 2019. Its nine principles cover responsible innovation, safety assessment, inclusivity, scientific collaboration, societal deliberation, oversight and advisory bodies, safeguarding personal brain data, stewardship and trust across public and private sectors, and anticipating misuse.",
+   "description_zh": "第一个关于神经技术的国际标准，于 2019 年 12 月 11 日由 OECD 理事会通过。九项原则涵盖：负责任创新、安全评估、包容性、科学合作、社会审议、监督与咨询机构、保护个人脑数据、公私部门间的管理与信任文化，以及预见和监测滥用。",
+   "idea_en": "Nine principles for building neurotechnology responsibly, brain data among them.",
+   "idea_zh": "负责任地发展神经技术的九项原则，其中包括保护脑数据。",
+   "method": "Intergovernmental soft-law recommendation (not legally binding).",
+   "method_zh": "政府间软法建议（不具法律约束力）。",
+   "keywords": [
+    "OECD",
+    "responsible innovation",
+    "brain data",
+    "soft law"
+   ],
+   "source_url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0457",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ch%C3%A2teau_de_la_Muette%2C_Paris_19_March_2019_001.jpg/960px-Ch%C3%A2teau_de_la_Muette%2C_Paris_19_March_2019_001.jpg",
+     "kind": "photo",
+     "credit": "Château de la Muette (OECD), Paris; Wikimedia Commons",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg",
+     "src": "assets/img/cb524fbe3fdc9189.webp",
+     "w": 800,
+     "h": 450
+    }
+   ],
+   "collections": [],
+   "verified": "OECD legal-instrument PDF 2026-12-17",
+   "date": "2019-12-11",
+   "paper": {
+    "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0457",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "OECD Legal Instruments, OECD/LEGAL/0457",
+    "title": "Recommendation of the Council on Responsible Innovation in Neurotechnology"
+   },
+   "note": "Non-binding. Photo: the OECD's Château de la Muette, Paris.",
+   "note_zh": "不具法律约束力。图片为 OECD 所在的巴黎 Château de la Muette。",
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
    "id": "roberts-2019-information-copying",
    "title": "Encoding Temporal Regularities and Information Copying in Hippocampal Circuits",
    "year": 2019,
@@ -24675,6 +27890,235 @@
    "added": "2026-12-17"
   },
   {
+   "id": "li-2018-visualizing-loss-landscape",
+   "title": "Visualizing the Loss Landscape of Neural Nets",
+   "year": 2018,
+   "authors": "Hao Li, Zheng Xu, Gavin Taylor, Christoph Studer, Tom Goldstein",
+   "field": "weights",
+   "sub": "geometry",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Introduces 'filter normalisation' to make loss-surface plots comparable across networks, then visualises how architecture choices such as skip connections, and training parameters such as batch size, change the shape of the minimisers that training finds and how they generalise.",
+   "description_zh": "提出“滤波器归一化”，使不同网络的损失曲面图可以相互比较；再用这些可视化展示跳跃连接等架构选择、批大小等训练参数，如何改变训练所找到的极小值的形状及其泛化。",
+   "idea_en": "A picture of the terrain that training walks on.",
+   "idea_zh": "一幅训练所走过地形的图。",
+   "method": "Random-direction slices of the loss in weight space with filter normalisation; 1D and 2D plots.",
+   "method_zh": "在权重空间中沿经过滤波器归一化的随机方向切片损失；绘制一维与二维图。",
+   "keywords": [
+    "loss landscape",
+    "filter normalisation",
+    "visualisation"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/tomgoldstein/loss-landscape",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/tomgoldstein/loss-landscape/master/doc/images/resnet56_noshort_small.jpg",
+     "kind": "og",
+     "credit": "Tom Goldstein / loss-landscape repository",
+     "licence": "© Tom Goldstein / loss-landscape repository, from the project page",
+     "source": "https://github.com/tomgoldstein/loss-landscape",
+     "src": "assets/img/45b2c1160e88574b.webp",
+     "w": 300,
+     "h": 251
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2017-12-28",
+   "paper": {
+    "url": "https://arxiv.org/abs/1712.09913",
+    "arxiv": "1712.09913",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2018",
+    "title": "Visualizing the Loss Landscape of Neural Nets"
+   },
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "garipov-2018-mode-connectivity",
+   "title": "Loss Surfaces, Mode Connectivity, and Fast Ensembling of DNNs",
+   "year": 2018,
+   "authors": "Timur Garipov, Pavel Izmailov, Dmitrii Podoprikhin, Dmitry Vetrov, Andrew Gordon Wilson",
+   "field": "weights",
+   "sub": "geometry",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Shows that separately trained optima of deep networks are connected by simple curves in weight space along which training and test accuracy stay nearly constant, and gives a procedure to find these paths. The insight yields Fast Geometric Ensembling, which trains a strong ensemble in the time of one model on CIFAR-10, CIFAR-100 and ImageNet.",
+   "description_zh": "证明深度网络分别训练得到的最优解，在权重空间中由简单曲线相连，沿这些曲线训练和测试准确率几乎不变，并给出了找到这些路径的方法。由此得到“快速几何集成”，在 CIFAR-10、CIFAR-100 和 ImageNet 上只用训练一个模型的时间就能训练出很强的集成。",
+   "idea_en": "Good solutions are not isolated islands; they are joined by paths.",
+   "idea_zh": "好的解不是孤岛，而是由路径相连的。",
+   "method": "Train Bezier and polyline paths between minima; cyclical learning-rate ensembling.",
+   "method_zh": "在极小值之间训练贝塞尔曲线和折线路径；用循环学习率做集成。",
+   "keywords": [
+    "mode connectivity",
+    "loss surface",
+    "fast geometric ensembling"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/timgaripov/dnn-mode-connectivity",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://user-images.githubusercontent.com/14368801/47261483-3857ce80-d49e-11e8-92c7-1ef44606f503.png",
+     "kind": "og",
+     "credit": "Timur Garipov / dnn-mode-connectivity repository",
+     "licence": "© Timur Garipov / dnn-mode-connectivity repository, from the project page",
+     "source": "https://github.com/timgaripov/dnn-mode-connectivity",
+     "src": "assets/img/27fff8c1e7df512a.webp",
+     "w": 800,
+     "h": 493
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2018-02-27",
+   "paper": {
+    "url": "https://arxiv.org/abs/1802.10026",
+    "arxiv": "1802.10026",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2018",
+    "title": "Loss Surfaces, Mode Connectivity, and Fast Ensembling of DNNs"
+   },
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "lavazza-2018-cerebral-organoids-consciousness",
+   "title": "Cerebral organoids: ethical issues and consciousness assessment",
+   "year": 2018,
+   "authors": "Andrea Lavazza, Marcello Massimini",
+   "field": "society",
+   "sub": "minds",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "organoid"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "organoid"
+   ],
+   "description": "Cerebral organoids show neural connections and electrical activity, raising the question whether they are, or more likely will one day be, somewhat sentient. The authors propose that this could in principle be measured with tools already used for brain-injured, non-communicating patients, such as the Perturbational Complexity Index inspired by Integrated Information Theory, and argue that any sign of sensibility would require an ethical discussion of their use.",
+   "description_zh": "脑类器官表现出神经连接和电活动，这引出一个问题：它们现在是否、或者更可能在将来某一天，会有某种程度的感受能力。作者提出，原则上可以用已经用于脑损伤、无法交流患者的工具来测量这一点，例如受整合信息理论启发的“扰动复杂性指数”；并认为一旦出现感受能力的迹象，就必须对其研究与临床使用展开伦理讨论。",
+   "idea_en": "Test organoids for consciousness with the tools used on unresponsive patients.",
+   "idea_zh": "用评估无反应患者的工具，去检测类器官是否有意识。",
+   "method": "Conceptual analysis linking organoid ethics to clinical consciousness measures.",
+   "method_zh": "把类器官伦理与临床意识测量联系起来的概念分析。",
+   "keywords": [
+    "cerebral organoids",
+    "consciousness",
+    "Perturbational Complexity Index",
+    "sentience"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "crossref 2026-12-17",
+   "date": "2018-02-28",
+   "paper": {
+    "url": "https://doi.org/10.1136/medethics-2017-104555",
+    "arxiv": "",
+    "doi": "10.1136/medethics-2017-104555",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Journal of Medical Ethics 44(9):606–610",
+    "title": "Cerebral organoids: ethical issues and consciousness assessment"
+   },
+   "note": "No allowed image (not openly licensed).",
+   "note_zh": "没有可用图片（非开放许可）。",
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "draxler-2018-no-barriers",
+   "title": "Essentially No Barriers in Neural Network Energy Landscape",
+   "year": 2018,
+   "authors": "Felix Draxler, Kambis Veschgini, Manfred Salmhofer, Fred A. Hamprecht",
+   "field": "weights",
+   "sub": "geometry",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "Constructs continuous paths between minima of modern architectures on CIFAR-10 and CIFAR-100 with a method borrowed from chemistry (nudged elastic band) and finds them essentially flat in both training and test loss. Networks therefore have enough capacity for structural changes between minima, and each minimum has at least one vanishing Hessian eigenvalue beyond those from trivial invariances.",
+   "description_zh": "借用化学中的“微动弹性带”方法，在 CIFAR-10 和 CIFAR-100 上为现代架构的极小值之间构造连续路径，发现这些路径在训练损失和测试损失上都基本是平的。这意味着网络有足够的容量在极小值之间做结构性变化，而且每个极小值除了平凡不变性带来的之外，至少还有一个为零的 Hessian 特征值。",
+   "idea_en": "Between two good networks, the landscape is flat.",
+   "idea_zh": "两个好网络之间，地形是平的。",
+   "method": "Nudged elastic band (AutoNEB) path finding between independently trained minima.",
+   "method_zh": "用微动弹性带（AutoNEB）在独立训练的极小值之间寻找路径。",
+   "keywords": [
+    "mode connectivity",
+    "energy landscape",
+    "nudged elastic band"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/1803.00885v5/neb_forces.png",
+     "kind": "figure",
+     "credit": "Draxler et al. 2018, arXiv:1803.00885, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/1803.00885",
+     "src": "assets/img/6ec4bd330e551888.webp",
+     "w": 600,
+     "h": 600
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs 2026-12-17",
+   "date": "2018-03-02",
+   "paper": {
+    "url": "https://arxiv.org/abs/1803.00885",
+    "arxiv": "1803.00885",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2018 (PMLR 80)",
+    "title": "Essentially No Barriers in Neural Network Energy Landscape"
+   },
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
    "id": "pereira-2018-universal-decoder",
    "title": "Toward a universal decoder of linguistic meaning from brain activation",
    "year": 2018,
@@ -24863,6 +28307,71 @@
    "images": [],
    "also": [],
    "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "farahany-2018-ethics-human-brain-tissue",
+   "title": "The ethics of experimenting with human brain tissue",
+   "year": 2018,
+   "authors": "Nita A. Farahany, Henry T. Greely, Steven Hyman, Christof Koch, Christine Grady, Sergiu P. Pașca, … et al. (17 authors)",
+   "field": "society",
+   "sub": "minds",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "organoid"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "organoid"
+   ],
+   "description": "Asks whether lab-grown brain tissue that might come to have conscious experiences would deserve the protections given to human or animal research subjects. Written by neuroscientists, stem-cell biologists, ethicists and philosophers after a May 2017 workshop at Duke with limited NIH BRAIN Initiative support, it reviews brain surrogates such as organoids and assembloids and calls for research guidelines that can adapt to new findings.",
+   "description_zh": "追问：如果实验室培养的脑组织可能产生有意识的体验，它是否应当获得人类或动物受试者那样的保护？文章由神经科学家、干细胞生物学家、伦理学者和哲学家在 2017 年 5 月杜克大学的研讨会（得到 NIH BRAIN Initiative 有限资助）之后撰写，回顾了类器官、组装体等“脑替代物”，并呼吁制定能随新发现调整的研究指南。",
+   "idea_en": "The closer a model gets to a brain, the harder the ethics.",
+   "idea_zh": "模型越接近大脑，伦理就越难。",
+   "method": "Workshop-based consensus commentary.",
+   "method_zh": "基于研讨会形成的共识评论。",
+   "keywords": [
+    "brain organoids",
+    "brain surrogates",
+    "consciousness",
+    "research ethics"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Nita_A_Farahany_at_the_World_Economic_Forum_in_2016.png",
+     "kind": "photo",
+     "credit": "World Economic Forum (YouTube), via Wikimedia Commons",
+     "licence": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Nita_A_Farahany_at_the_World_Economic_Forum_in_2016.png",
+     "src": "assets/img/32d7d7fbb38a0d49.webp",
+     "w": 382,
+     "h": 351
+    }
+   ],
+   "collections": [],
+   "verified": "crossref + PMC author manuscript 2026-12-17",
+   "date": "2018-04-25",
+   "paper": {
+    "url": "https://doi.org/10.1038/d41586-018-04813-x",
+    "arxiv": "",
+    "doi": "10.1038/d41586-018-04813-x",
+    "pmid": "29691509",
+    "pmcid": "PMC6010307",
+    "venue": "Nature 556:429–432",
+    "title": "The ethics of experimenting with human brain tissue"
+   },
+   "note": "Nature Comment; the NIH author manuscript is free on PMC. Photo: first author Nita Farahany.",
+   "note_zh": "Nature 评论文章；NIH 作者稿可在 PMC 免费阅读。图片为第一作者 Nita Farahany。",
+   "groups": [
+    "nita-farahany"
+   ],
    "added": "2026-12-17"
   },
   {
@@ -26384,6 +29893,66 @@
    "collections": [],
    "field": "decoding",
    "also": [],
+   "groups": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "ha-2016-hypernetworks",
+   "title": "HyperNetworks",
+   "year": 2016,
+   "authors": "David Ha, Andrew Dai, Quoc V. Le",
+   "field": "weights",
+   "sub": "generate",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm",
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [],
+   "description": "One network, the hypernetwork, generates the weights of another, a relation the authors compare to genotype and phenotype. Trained end to end, hypernetworks generate non-shared weights for LSTMs with near state-of-the-art results on character-level language modelling, handwriting generation and translation, and give respectable image-recognition results for CNNs with fewer learnable parameters.",
+   "description_zh": "由一个网络（超网络）生成另一个网络的权重，作者把这种关系比作基因型与表型。超网络端到端训练，为 LSTM 生成不共享的权重，在字符级语言建模、手写生成和机器翻译上接近当时最好的结果；用于卷积网络时，以更少的可学习参数取得了不错的图像识别结果。",
+   "idea_en": "A genotype network that writes a phenotype network.",
+   "idea_zh": "一个“基因型”网络写出一个“表型”网络。",
+   "method": "Small network emits layer weights of a main LSTM or CNN; trained jointly with backpropagation.",
+   "method_zh": "小网络输出主 LSTM 或 CNN 的层权重；用反向传播联合训练。",
+   "keywords": [
+    "hypernetworks",
+    "weight generation",
+    "genotype and phenotype"
+   ],
+   "source_url": "https://blog.otoro.net/2016/09/28/hyper-networks/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.rawgit.com/hardmaru/supercell/master/assets/hyper_resnet.png",
+     "kind": "og",
+     "credit": "David Ha (blog.otoro.net)",
+     "licence": "© David Ha (blog.otoro.net), from the project page",
+     "source": "https://blog.otoro.net/2016/09/28/hyper-networks/",
+     "src": "assets/img/f2fae560b5040737.webp",
+     "w": 800,
+     "h": 394
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs + openreview (ICLR 2017 poster) 2026-12-17",
+   "date": "2016-09-27",
+   "paper": {
+    "url": "https://arxiv.org/abs/1609.09106",
+    "arxiv": "1609.09106",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2017",
+    "title": "HyperNetworks"
+   },
    "groups": [],
    "added": "2026-12-17"
   },
@@ -30341,6 +33910,85 @@
    "n_works": 0
   },
   {
+   "id": "weight-space-labs",
+   "name": "Weight Space Labs (St. Gallen)",
+   "type": "industry",
+   "fields": [
+    "weights",
+    "transfer"
+   ],
+   "people": [
+    "Damian Borth",
+    "Boris Knyazev",
+    "Urban Lutz",
+    "David Jin"
+   ],
+   "based": "St. Gallen, CH",
+   "based_zh": "圣加仑，瑞士",
+   "description": "A St. Gallen company (Weight Space Labs AG) building a foundation model of neural networks: a model trained not on text, images or code but on the weights of other networks. In December 2026 it released Theta, trained on 50,000 curated Hugging Face models.",
+   "description_zh": "一家位于圣加仑的公司（Weight Space Labs AG），正在构建“神经网络的基础模型”：不在文本、图像或代码上训练，而是在其他网络的权重上训练。2026 年 12 月发布了 Theta，在 5 万个精选的 Hugging Face 模型上训练。",
+   "note": "This is the 'whole weight lab' Amber named (she confirmed weightspacelabs.ai). Its research line runs from Borth's St. Gallen group: hyper-representations (NeurIPS 2021), model zoos (NeurIPS 2022), SANE (ICML 2024), NiNo (ICLR 2025), GeoSANE (CVPR 2026), WeightCLIP (ICML 2026), then Theta. Its founders also organised or steered the three weight-space workshops listed here. People listed are those with a Weight Space Labs affiliation on the Theta paper; Borth is President of the Board per the company's legal notice.",
+   "note_zh": "这就是 Amber 所说的 “whole weight lab”（她已确认是 weightspacelabs.ai）。它的研究脉络来自 Borth 在圣加仑的团队：超表征（NeurIPS 2021）、模型动物园（NeurIPS 2022）、SANE（ICML 2024）、NiNo（ICLR 2025）、GeoSANE（CVPR 2026）、WeightCLIP（ICML 2026），然后是 Theta。创始人还组织或指导了这里列出的三个权重空间研讨会。所列人员为 Theta 论文中署名 Weight Space Labs 的作者；据公司法律声明，Borth 为董事会主席。",
+   "known_for": [
+    "Theta: A Foundation Model of Neural Networks (2026)",
+    "SANE (ICML 2024)",
+    "WeightCLIP (ICML 2026)",
+    "GeoSANE (CVPR 2026)",
+    "NiNo (ICLR 2025)"
+   ],
+   "url": "https://weightspacelabs.ai/",
+   "image": {
+    "url": "local:data/shots/weightspacelabs-home.png",
+    "kind": "screenshot",
+    "credit": "https://weightspacelabs.ai/",
+    "licence": "Screenshot of https://weightspacelabs.ai/",
+    "source": "https://weightspacelabs.ai/",
+    "src": "assets/img/447e8864c4d0139a.webp",
+    "w": 800,
+    "h": 500
+   },
+   "amber": true,
+   "n_works": 8
+  },
+  {
+   "id": "hsg-aiml",
+   "name": "AIML Lab, University of St. Gallen · Damian Borth",
+   "type": "lab",
+   "fields": [
+    "weights",
+    "foundation"
+   ],
+   "people": [
+    "Damian Borth",
+    "Konstantin Schürholt",
+    "Damian Falk",
+    "Léo Meynent"
+   ],
+   "based": "St. Gallen, CH",
+   "based_zh": "圣加仑，瑞士",
+   "description": "The Artificial Intelligence and Machine Learning chair at the University of St. Gallen's Institute of Computer Science, working on representation learning, remote sensing and, since about 2019, learning from populations of trained networks (weight space learning).",
+   "description_zh": "圣加仑大学计算机科学研究所的人工智能与机器学习教席，研究表征学习、遥感，以及大约自 2019 年起的“从已训练网络群体中学习”（权重空间学习）。",
+   "note": "The academic home of the weight-space line behind Weight Space Labs. Read Hyper-Representations, the Model Zoos dataset, then SANE.",
+   "note_zh": "Weight Space Labs 背后这条权重空间研究脉络的学术根据地。先读 Hyper-Representations、Model Zoos 数据集，再读 SANE。",
+   "known_for": [
+    "Hyper-Representations (NeurIPS 2021)",
+    "Model Zoos (NeurIPS 2022)",
+    "SANE (ICML 2024)"
+   ],
+   "url": "https://hsg-aiml.github.io/",
+   "image": {
+    "url": "https://hsg-aiml.github.io/images/team.png",
+    "kind": "lab",
+    "credit": "HSG-AIML",
+    "licence": "© HSG-AIML, from the lab page",
+    "source": "https://hsg-aiml.github.io/",
+    "src": "assets/img/a04a814da25de4d4.webp",
+    "w": 532,
+    "h": 231
+   },
+   "n_works": 7
+  },
+  {
    "id": "allen-institute",
    "name": "Allen Institute (Allen Institute for Brain Science)",
    "type": "consortium",
@@ -30380,7 +34028,9 @@
    "name": "Anthropic Interpretability team",
    "type": "industry",
    "fields": [
-    "interp"
+    "interp",
+    "weights",
+    "society"
    ],
    "people": [
     "Chris Olah",
@@ -30409,7 +34059,7 @@
     "w": 128,
     "h": 128
    },
-   "n_works": 0
+   "n_works": 4
   },
   {
    "id": "arxiv",
@@ -30479,7 +34129,8 @@
    "type": "lab",
    "fields": [
     "interp",
-    "transfer"
+    "transfer",
+    "weights"
    ],
    "people": [
     "David Bau"
@@ -30505,7 +34156,7 @@
     "w": 790,
     "h": 443
    },
-   "n_works": 0
+   "n_works": 1
   },
   {
    "id": "bci-society",
@@ -30851,6 +34502,40 @@
    "n_works": 0
   },
   {
+   "id": "eleos-ai",
+   "name": "Eleos AI Research",
+   "type": "lab",
+   "fields": [
+    "society"
+   ],
+   "people": [
+    "Robert Long",
+    "Rosie Campbell",
+    "Patrick Butlin"
+   ],
+   "based": "US (nonprofit)",
+   "based_zh": "美国（非营利）",
+   "description": "A nonprofit working to understand and address the potential moral status of AI systems: it researches AI consciousness and welfare, assesses frontier models and advises AI companies and policymakers.",
+   "description_zh": "一家非营利机构，致力于理解并应对 AI 系统可能具有的道德地位：研究 AI 意识与福利，评估前沿模型，并为 AI 公司和政策制定者提供建议。",
+   "note": "The model-welfare side of this field. Start with 'Taking AI Welfare Seriously' (Long et al. 2024) and 'Consciousness in Artificial Intelligence' (Butlin et al. 2023), both on this site.",
+   "note_zh": "这一领域中关于模型福利的一面。先读本站收录的《Taking AI Welfare Seriously》（Long 等，2024）和《Consciousness in Artificial Intelligence》（Butlin 等，2023）。",
+   "known_for": [
+    "Taking AI Welfare Seriously (2024)"
+   ],
+   "url": "https://eleosai.org/",
+   "image": {
+    "url": "https://eleosai.org/og-default.png",
+    "kind": "og",
+    "credit": "Eleos AI Research",
+    "licence": "© Eleos AI Research, from the project page",
+    "source": "https://eleosai.org/",
+    "src": "assets/img/8bdf910450023e46.webp",
+    "w": 800,
+    "h": 420
+   },
+   "n_works": 0
+  },
+  {
    "id": "elife",
    "name": "eLife",
    "type": "venue",
@@ -31091,7 +34776,8 @@
    "type": "industry",
    "fields": [
     "interp",
-    "foundation"
+    "foundation",
+    "weights"
    ],
    "people": [
     "Eric Ho",
@@ -31117,7 +34803,7 @@
     "w": 800,
     "h": 500
    },
-   "n_works": 0
+   "n_works": 2
   },
   {
    "id": "google-connectomics",
@@ -31152,6 +34838,39 @@
     "h": 448
    },
    "n_works": 0
+  },
+  {
+   "id": "maron-group",
+   "name": "Haggai Maron (Technion / NVIDIA Research)",
+   "type": "researcher",
+   "fields": [
+    "weights"
+   ],
+   "people": [
+    "Haggai Maron"
+   ],
+   "based": "Haifa and Tel Aviv, IL",
+   "based_zh": "海法与特拉维夫，以色列",
+   "description": "Assistant professor at the Technion and senior research scientist at NVIDIA Research, working on deep learning for objects with symmetry structure: sets, graphs, point clouds and weight spaces. Holds an ERC Starting Grant on Geometric Deep Learning for Neural Artifacts (2026).",
+   "description_zh": "以色列理工学院助理教授、NVIDIA Research 高级研究科学家，研究面向具有对称结构对象的深度学习：集合、图、点云与权重空间。获得 ERC 启动基金项目“面向神经制品的几何深度学习”（2026）。",
+   "note": "The symmetry side of weight space learning: DWSNets (ICML 2023) and Graph Metanetworks (ICLR 2024).",
+   "note_zh": "权重空间学习中关于对称性的一支：DWSNets（ICML 2023）与 Graph Metanetworks（ICLR 2024）。",
+   "known_for": [
+    "Equivariant Architectures for Learning in Deep Weight Spaces (ICML 2023)",
+    "Graph Metanetworks (ICLR 2024)"
+   ],
+   "url": "https://haggaim.github.io/",
+   "image": {
+    "url": "https://haggaim.github.io/images/haggai017.jpg",
+    "kind": "lab",
+    "credit": "Haggai Maron",
+    "licence": "© Haggai Maron, from the lab page",
+    "source": "https://haggaim.github.io/",
+    "src": "assets/img/c7844f9f920ef466.webp",
+    "w": 800,
+    "h": 882
+   },
+   "n_works": 2
   },
   {
    "id": "hebart-lab",
@@ -31253,6 +34972,32 @@
    "n_works": 0
   },
   {
+   "id": "wsl-workshop-iclr-2025",
+   "name": "ICLR 2025 Workshop on Weight Space Learning",
+   "type": "venue",
+   "fields": [
+    "weights"
+   ],
+   "based": "Singapore, 27 April 2025",
+   "based_zh": "新加坡，2025 年 4 月 27 日",
+   "description": "The first workshop to frame neural network weights as a new data modality: weight-space symmetries, model zoos, inferring model properties from weights, generating weights, merging and pruning.",
+   "description_zh": "第一个把神经网络权重当作一种新数据模态的研讨会：权重空间对称性、模型动物园、从权重推断模型属性、生成权重、合并与剪枝。",
+   "note": "Organised with Weight Space Labs' founders. Its second edition is the NeurIPS 2026 Neural Artifacts workshop.",
+   "note_zh": "Weight Space Labs 的创始人参与组织。第二届即 NeurIPS 2026 的 Neural Artifacts 研讨会。",
+   "url": "https://weight-space-learning.github.io/",
+   "image": {
+    "url": "local:data/shots/wsl-iclr2025.png",
+    "kind": "screenshot",
+    "credit": "https://weight-space-learning.github.io/",
+    "licence": "Screenshot of https://weight-space-learning.github.io/",
+    "source": "https://weight-space-learning.github.io/",
+    "src": "assets/img/2051287f7d59c211.webp",
+    "w": 800,
+    "h": 500
+   },
+   "n_works": 0
+  },
+  {
    "id": "icml",
    "name": "ICML (International Conference on Machine Learning)",
    "type": "venue",
@@ -31281,6 +35026,32 @@
     "src": "assets/img/ff2d5fe443a83cec.webp",
     "w": 800,
     "h": 394
+   },
+   "n_works": 0
+  },
+  {
+   "id": "weight-symmetry-workshop-icml-2026",
+   "name": "ICML 2026 Workshop on Weight-Space Symmetries: from Foundations to Practical Applications",
+   "type": "venue",
+   "fields": [
+    "weights"
+   ],
+   "based": "Seoul, 10 July 2026",
+   "based_zh": "首尔，2026 年 7 月 10 日",
+   "description": "A workshop on the geometry of weight spaces shaped by architectural symmetries (neuron permutations, attention rotations, scaling, heads and experts) and their role in loss landscapes, model analysis, merging and learning from weights.",
+   "description_zh": "关于权重空间几何的研讨会：由架构对称性（神经元置换、注意力中的旋转、缩放、多头与专家）塑造的结构，及其在损失地形、模型分析、模型合并和从权重学习中的作用。",
+   "note": "Listed by Weight Space Labs among the workshops it organised or steered.",
+   "note_zh": "Weight Space Labs 将其列为自己组织或指导的研讨会之一。",
+   "url": "https://weightsymmetry.com/",
+   "image": {
+    "url": "local:data/shots/wsym-icml2026.png",
+    "kind": "screenshot",
+    "credit": "https://weightsymmetry.com/",
+    "licence": "Screenshot of https://weightsymmetry.com/",
+    "source": "https://weightsymmetry.com/",
+    "src": "assets/img/b6421d407d6c4978.webp",
+    "w": 800,
+    "h": 500
    },
    "n_works": 0
   },
@@ -31383,6 +35154,32 @@
     "src": "assets/img/75f62dffc3ebf2f9.webp",
     "w": 800,
     "h": 328
+   },
+   "n_works": 0
+  },
+  {
+   "id": "international-neuroethics-society",
+   "name": "International Neuroethics Society",
+   "type": "consortium",
+   "fields": [
+    "society"
+   ],
+   "based": "International",
+   "based_zh": "国际",
+   "description": "An association of students, scholars and professionals interested in neuroethics, holding an annual meeting (Neuroethics 2027 in Madrid, 7–9 April 2027).",
+   "description_zh": "一个由对神经伦理感兴趣的学生、学者和从业者组成的学会，每年举办年会（Neuroethics 2027 将于 2027 年 4 月 7–9 日在马德里举行）。",
+   "note": "The field's main society; Marcello Ienca is its President from 2026.",
+   "note_zh": "这一领域的主要学会；Marcello Ienca 自 2026 年起任主席。",
+   "url": "https://www.neuroethicssociety.org/",
+   "image": {
+    "url": "https://www.neuroethicssociety.org/wp-content/uploads/brand.png",
+    "kind": "lab",
+    "credit": "International Neuroethics Society",
+    "licence": "© International Neuroethics Society, from the lab page",
+    "source": "https://www.neuroethicssociety.org/",
+    "src": "assets/img/26facf25da1a2b6b.webp",
+    "w": 381,
+    "h": 120
    },
    "n_works": 0
   },
@@ -31543,6 +35340,30 @@
     "h": 300
    },
    "n_works": 0
+  },
+  {
+   "id": "marcello-ienca",
+   "name": "Marcello Ienca (Technical University of Munich)",
+   "type": "researcher",
+   "fields": [
+    "society"
+   ],
+   "people": [
+    "Marcello Ienca"
+   ],
+   "based": "Munich, DE",
+   "based_zh": "慕尼黑，德国",
+   "description": "Professor of Ethics of AI and Neuroscience at TUM, where he leads the Laboratory of Ethics of AI and Neuroscience and is Deputy Director of the Institute of Ethics in Medicine and Technology; President of the International Neuroethics Society since 2026.",
+   "description_zh": "慕尼黑工业大学 AI 与神经科学伦理教授，领导 AI 与神经科学伦理实验室，并任医学与技术伦理研究所副所长；自 2026 年起任国际神经伦理学会主席。",
+   "note": "With Roberto Andorno he proposed new human rights for the age of neurotechnology (2017); he also wrote the Council of Europe's 2021 neurotechnology report and the 'mental data' analysis of the GDPR.",
+   "note_zh": "他与 Roberto Andorno 在 2017 年提出了神经技术时代的新人权；还撰写了欧洲委员会 2021 年的神经技术报告，以及从 GDPR 角度分析“心理数据”的论文。",
+   "known_for": [
+    "Towards new human rights in the age of neuroscience and neurotechnology (2017)",
+    "On Neurorights (2021)",
+    "Council of Europe neurotechnology report (2021)"
+   ],
+   "url": "https://get.med.tum.de/en/people/marcello-ienca",
+   "n_works": 4
   },
   {
    "id": "medarc",
@@ -31939,6 +35760,33 @@
    "n_works": 0
   },
   {
+   "id": "neural-artifacts-workshop-neurips-2026",
+   "name": "NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality",
+   "type": "venue",
+   "fields": [
+    "weights",
+    "interp"
+   ],
+   "based": "Paris, 13 December 2026",
+   "based_zh": "巴黎，2026 年 12 月 13 日",
+   "description": "Second edition of the weight-space workshop, widened from weights to all 'neural artifacts' (gradients, intermediate representations, optimisation trajectories) and to datasets, benchmarks, model lineages and AI supply chains.",
+   "description_zh": "权重空间研讨会的第二届，范围从权重扩大到所有“神经制品”（梯度、中间表征、优化轨迹），以及数据集、基准、模型谱系与 AI 供应链。",
+   "note": "Held four days before this update. Weight Oracles was a spotlight here.",
+   "note_zh": "在本次更新前四天举行。Weight Oracles 是本届的焦点报告之一。",
+   "url": "https://artifactsasdata.org/",
+   "image": {
+    "url": "local:data/shots/neuralartifacts-neurips2026.png",
+    "kind": "screenshot",
+    "credit": "https://artifactsasdata.org/",
+    "licence": "Screenshot of https://artifactsasdata.org/",
+    "source": "https://artifactsasdata.org/",
+    "src": "assets/img/f3dcb316a76f552c.webp",
+    "w": 800,
+    "h": 500
+   },
+   "n_works": 0
+  },
+  {
    "id": "neuron",
    "name": "Neuron (Cell Press)",
    "type": "venue",
@@ -32057,7 +35905,7 @@
     "w": 800,
     "h": 420
    },
-   "n_works": 0
+   "n_works": 2
   },
   {
    "id": "nita-farahany",
@@ -32089,7 +35937,7 @@
     "w": 382,
     "h": 351
    },
-   "n_works": 0
+   "n_works": 1
   },
   {
    "id": "openneuro",
@@ -32320,7 +36168,7 @@
     "w": 285,
     "h": 427
    },
-   "n_works": 0
+   "n_works": 3
   },
   {
    "id": "re-align",
@@ -32351,6 +36199,41 @@
     "h": 500
    },
    "n_works": 0
+  },
+  {
+   "id": "sakana-ai",
+   "name": "Sakana AI",
+   "type": "industry",
+   "fields": [
+    "weights"
+   ],
+   "people": [
+    "David Ha",
+    "Yujin Tang",
+    "Takuya Akiba"
+   ],
+   "based": "Tokyo, JP",
+   "based_zh": "东京，日本",
+   "description": "Tokyo AI company whose research includes evolutionary model merging and hypernetworks that generate LoRA adapters from text.",
+   "description_zh": "东京的 AI 公司，研究包括进化式模型合并，以及根据文字生成 LoRA 适配器的超网络。",
+   "note": "Read Evolutionary Optimization of Model Merging Recipes (Nature Machine Intelligence 2025) and Text-to-LoRA (ICML 2025). People listed are authors of those two papers.",
+   "note_zh": "读《Evolutionary Optimization of Model Merging Recipes》（Nature Machine Intelligence 2025）和 Text-to-LoRA（ICML 2025）。所列人员为这两篇论文的作者。",
+   "known_for": [
+    "Evolutionary Model Merge (2024)",
+    "Text-to-LoRA (ICML 2025)"
+   ],
+   "url": "https://sakana.ai/",
+   "image": {
+    "url": "https://sakana.ai/assets/home/sakana_ogp.png",
+    "kind": "og",
+    "credit": "Sakana AI",
+    "licence": "© Sakana AI, from the project page",
+    "source": "https://sakana.ai/",
+    "src": "assets/img/8f7261a9f793f580.webp",
+    "w": 800,
+    "h": 420
+   },
+   "n_works": 2
   },
   {
    "id": "science-advances",
@@ -32611,7 +36494,8 @@
    "name": "Transformer Circuits Thread · Chris Olah",
    "type": "venue",
    "fields": [
-    "interp"
+    "interp",
+    "weights"
    ],
    "people": [
     "Chris Olah"
@@ -32638,7 +36522,7 @@
     "w": 800,
     "h": 583
    },
-   "n_works": 0
+   "n_works": 2
   },
   {
    "id": "transluce",

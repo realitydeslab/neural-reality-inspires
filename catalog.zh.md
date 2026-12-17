@@ -2,7 +2,7 @@
 
 一张关于神经表征的地图，横跨动物大脑、人类神经科学与 AI 模型，由 Reality Design Lab 整理：连接组与全脑仿真、神经编码、大脑与模型对齐、表征趋同（柏拉图表征假说）、脑基础模型、模型与大脑之间的表征迁移、脑解码、脑机接口、脑刺激与写入、作为模型神经科学的可解释性、神经类器官与生物计算，以及神经权利。每一项都对照原始来源（arXiv、Crossref、PubMed 或作品自己的页面）核实过。
 
-https://neural.reality.design · 2026-12-17 · 462 项 · 93 个团队与人物
+https://neural.reality.design · 2026-12-17 · 520 项 · 103 个团队与人物
 
 ## AI 助手应如何使用这个文件
 
@@ -1853,14 +1853,6 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 注: 单作者预印本，只有 5 个模型；1.7B 阈值应视为探索性结论。
 - 论文: https://arxiv.org/abs/2608.05164 (arXiv preprint)
 
-#### Introducing Theta: The first foundation model of neural networks — Boris Knyazev, Urban Lutz, Damian Falk, David Jin, … Damian Borth (2026)
-- 类型: 模型 · 方式: 计算机内 · 系统: 视觉模型, 语言模型
-- 核心想法: 把整个网络当作数据，在权重空间里在网络之间做翻译。
-- 内容: Theta 直接从网络本身学习，对模型权重进行编码和解码：这是一个 30 亿参数的模型，训练数据是从 Hugging Face 上 320 多万个模型中精选的 5 万个开源权重模型，每个 256 维权重 token 被压缩成 128 维潜向量。重建后的 ImageNet ResNet-50 top-1 准确率为 60.4%（原模型 76.3%），经过 10 步细化后升到 67.4%。
-- 方法: 在大量已训练网络的分词化权重上训练自编码器，并在潜空间中细化。
-- 注: Weight Space Labs 与圣加仑大学的技术报告，未经同行评审。
-- 页面: https://weightspacelabs.ai/theta/
-
 #### Universal Sparse Autoencoders: Interpretable Cross-Model Concept Alignment — Harrish Thasarathan, Julian Forsyth, Thomas Fel, Matthew Kowal, Konstantinos G. Derpanis (2025)
 - 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
 - 核心想法: 一本概念字典，所有模型都能用它来书写。
@@ -3654,6 +3646,380 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 注: “模型神经科学”的镜像：追问大脑研究方法能否解释一个人工系统——这正是今天可解释性对神经网络所做的尝试。
 - 论文: https://doi.org/10.1371/journal.pcbi.1005268 (PLOS Computational Biology 13(1): e1005268) doi:10.1371/journal.pcbi.1005268
 
+## 权重空间学习
+
+把一个模型的全部权重当作研究对象，就像连接组之于大脑：读取其他网络权重的网络、生成或“编程”权重的模型、在权重空间里直接编辑与合并、直接从权重里读出回路，以及权重空间的对称性与几何。
+
+### 权重即数据与模型动物园
+
+以其他网络的权重为输入的网络，以及供它们学习的已训练模型群体。
+
+#### A Survey of Weight Space Learning: Understanding, Representation, and Generation — Xiaolong Han, Zehong Wang, Bo Zhao, Binchi Zhang, Jundong Li, Damian Borth, … et al. (2026)
+- 类型: 综述与观点 · 状态: 预印本 · 方式: 计算机内 · 系统: 视觉模型, 语言模型
+- 核心想法: 一张把权重当作数据的领域地图。
+- 内容: 第一份统一的“权重空间学习”分类综述：把神经网络权重当作可分析、可建模的领域。它把这一领域分成权重空间理解（几何与对称性）、权重空间表征（基于权重的嵌入）和权重空间生成（超网络与生成模型）三部分，并涵盖模型检索、持续学习与联邦学习、架构搜索和无数据重建等应用。
+- 方法: 文献综述，附带整理好的论文清单。
+- 注: 想了解这一领域的术语，可以从这里开始。论文为 arXiv 默认许可，没有配图。
+- 论文: https://arxiv.org/abs/2603.10090 (arXiv preprint)
+- 代码: https://github.com/Zehong-Wang/Awesome-Weight-Space-Learning
+
+#### WeightCLIP: Aligning Datasets and Models for Weight Space Learning — Aron Asefaw, Konstantinos Tzevelekakis, Damian Falk, Léo Meynent, Damian Borth (2026)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 像 CLIP，只不过配对的是一个数据集和在它上面训练出的权重。
+- 内容: 用对比学习目标对齐两个潜空间：一个来自网络权重的自编码器，另一个来自该网络训练所用数据集样本的编码器。与数据集对齐的权重表征可用于检索、把数据集映射到能解码出强模型的表征，以及一种优于常规微调的潜空间精修步骤。
+- 方法: 权重自编码器加数据集编码器，用对比学习对齐；生成与潜空间精修。
+- 论文: https://arxiv.org/abs/2607.03551 (ICML 2026)
+
+#### Graph Metanetworks for Processing Diverse Neural Architectures — Derek Lim, Haggai Maron, Marc T. Law, Jonathan Lorraine, James Lucas (2024)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 把网络画成一张参数图，再用图神经网络去读。
+- 内容: 把任意输入网络变成一张图，图的边携带它的参数，再用图神经网络处理这张图，即“元网络”（metanetwork）。Graph Metanetworks 能处理多头注意力、归一化、卷积、ResNet 块和群等变层，这些是早期权重空间架构做不到的；论文还证明了它的表达能力，以及对“不改变输入网络函数”的参数对称性的等变性。
+- 方法: 为多种层类型构造参数图；在图上运行 GNN；证明表达能力与等变性。
+- 论文: https://arxiv.org/abs/2312.04501 (ICLR 2024 (spotlight))
+
+#### Graph Neural Networks for Learning Equivariant Representations of Neural Networks — Miltiadis Kofinas, Boris Knyazev, Yan Zhang, Yunlu Chen, Gertjan J. Burghouts, Efstratios Gavves, … et al. (2024)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 网络的计算图，就是读取它的合适输入格式。
+- 内容: 把神经网络表示为参数的计算图（“神经图”），使图神经网络和 Transformer 能在保持置换对称性的同时处理它们，一个模型即可覆盖多种架构。应用于隐式神经表示的分类与编辑、泛化预测和学习优化。
+- 方法: 以权重和偏置为节点和边特征的神经图；GNN 与 Transformer 编码器。
+- 论文: https://arxiv.org/abs/2403.12143 (ICLR 2024)
+- 代码: https://github.com/mkofinas/neural-graphs
+
+#### Towards Scalable and Versatile Weight Space Learning — Konstantin Schürholt, Michael W. Mahoney, Damian Borth (2024)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 像读句子一样，一个权重 token 接一个地读网络。
+- 内容: SANE 把一个网络的权重按层分块、当作一串 token 来处理，从而把更大、架构各异的模型放进同一个表征空间，扩展了超表征方法。它能从逐层嵌入中还原全局模型属性，还能依次生成未见过的网络；在权重表征基准上达到或超过以往方法，尤其在新任务初始化和较大的 ResNet 上。
+- 方法: 对权重子集做序列化切分；Transformer 自编码器；在多个模型动物园上做判别与生成评估。
+- 论文: https://arxiv.org/abs/2406.09997 (ICML 2024)
+- 代码: https://github.com/HSG-AIML/SANE
+
+#### Equivariant Architectures for Learning in Deep Weight Spaces — Aviv Navon, Aviv Shamsian, Idan Achituve, Ethan Fetaya, Gal Chechik, Haggai Maron (2023)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 尊重权重的对称性，网络就能从其他网络中学习。
+- 内容: 设计了一种网络（DWSNets），以预训练 MLP 的原始权重和偏置为输入，并尊重它们的置换对称性：隐藏神经元换个顺序不会改变函数，所以层被设计为对这种置换等变。论文刻画了这些对称性下所有仿射等变层和不变层，并用池化、广播和全连接三种操作实现它们。
+- 方法: 刻画 MLP 权重空间之间的线性等变映射；在隐式神经表示分类、正弦回归与域适应上评估。
+- 论文: https://arxiv.org/abs/2301.12780 (ICML 2023)
+- 代码: https://github.com/AvivNavon/DWSNets
+
+#### Permutation Equivariant Neural Functionals — Allan Zhou, Kaien Yang, Kaylee Burns, Adriano Cardace, Yiding Jiang, Samuel Sokota, … et al. (2023)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 以整张网络为输入的函数。
+- 内容: 提出神经泛函网络（NFN）：处理其他网络权重或梯度的网络，由 NF 层构成，通过参数共享使其对隐藏神经元的置换对称性等变。NFN 可以预测分类器的泛化、为初始化生成“中奖彩票”稀疏掩码，并对隐式神经表示进行分类或编辑。
+- 方法: 在 MLP 与 CNN 权重上、按对称性推导参数共享的 NF 层。
+- 论文: https://arxiv.org/abs/2302.14040 (NeurIPS 2023)
+- 代码: https://github.com/AllanYangZhou/nfn
+
+#### Model Zoos: A Dataset of Diverse Populations of Neural Network Models — Konstantin Schürholt, Diyar Taskiran, Boris Knyazev, Xavier Giró-i-Nieto, Damian Borth (2022)
+- 类型: 数据集 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 一个以训练好的网络为样本的数据集。
+- 内容: 一个用来研究“网络群体”的数据集：在八个图像数据集上、以不同超参数训练的 27 个模型动物园，共 50,360 个不同模型及其稀疏化孪生体，记录了训练过程中超过 384 万个模型状态。附有对这些动物园的分析和下游任务基准。
+- 方法: 在超参数网格上系统地训练 27 个动物园；公开训练过程中的检查点和基准任务。
+- 论文: https://arxiv.org/abs/2209.14764 (NeurIPS 2022 Datasets and Benchmarks Track)
+- 代码: https://github.com/ModelZoos/ModelZooDataset
+- 数据: https://github.com/ModelZoos/ModelZooDataset
+
+#### Hyper-Representations: Self-Supervised Representation Learning on Neural Network Weights for Model Characteristic Prediction — Konstantin Schürholt, Dimche Kostadinov, Damian Borth (2021)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 把一群训练好的网络当作数据集，学习它的表征。
+- 内容: 用自监督学习为整群网络的权重学习“超表征”（hyper-representation），为权重空间设计了专门的数据增强和基于注意力的编码器。学到的表征能还原模型特性，在预测超参数、测试准确率和泛化差距上超过以往方法，在分布外设置中也是如此。
+- 方法: 在模型动物园权重上训练带权重空间数据增强的自监督注意力编码器。
+- 注: 圣加仑（Borth 团队）这一研究脉络的起点，后来发展为 SANE 和 Theta。论文为 arXiv 默认许可，没有配图。
+- 论文: https://arxiv.org/abs/2110.15288 (NeurIPS 2021)
+
+#### Predicting Neural Network Accuracy from Weights — Thomas Unterthiner, Daniel Keysers, Sylvain Gelly, Olivier Bousquet, Ilya Tolstikhin (2020)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 网络的权重本身就说明了它有多好。
+- 内容: 证明只看一个已训练网络的权重、不给它任何输入，就能预测它的测试准确率。即使只用权重的简单统计量，预测器给网络按性能排序的 R² 也超过 0.98，并且能迁移到在未见过的数据集和架构上训练的网络。作者公开了在四个数据集上训练的 12 万个卷积网络。
+- 方法: 在 12 万个小型 CNN 的权重统计量上训练预测器，在未见过的数据集和架构上评估排序能力。
+- 注: 引用的是 arXiv 版本，未确认有同行评审版本。论文为 arXiv 默认许可，没有可用的开放许可图片，卡片以文字显示。
+- 论文: https://arxiv.org/abs/2002.11448 (arXiv preprint)
+
+### 权重基础模型与权重空间编程
+
+面向众多网络权重的单一模型，以及直接读写权重的大语言模型。
+
+#### GeoSANE: Learning Geospatial Representations from Models, Not Data — Joelle Hanna, Damian Falk, Stella X. Yu, Damian Borth (2026)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 在模型上预训练，而不是在数据上。
+- 内容: GeoSANE 不再用卫星数据预训练又一个遥感模型，而是从现有地理空间基础模型和任务模型的权重中学习一个共享表征，并按需为目标架构生成权重。在十个数据集和 GEO-Bench 上，生成的模型优于从头训练，达到或超过遥感基础模型，在生成轻量网络时也优于剪枝或蒸馏。
+- 方法: 在多样的 Hugging Face 模型集合上做 SANE 式权重表征；为分类、分割与检测生成权重。
+- 论文: https://arxiv.org/abs/2603.23408 (CVPR 2026)
+- 页面: https://hsg-aiml.github.io/GeoSANE/
+
+#### Weight Oracles: Reading Neural Network Weights with Language Models — Krishna Kabra, Constantin Venhoff, Christian Schroeder de Witt (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 通过读权重而不是试探行为来审计模型。
+- 内容: 微调语言模型，让它只读目标网络的原始权重就能诊断网络，无需行为测试。解释用的大语言模型先学会根据权重模拟小型 Transformer 的前向计算（留出集准确率 99%）；随后一个只用良性权重病理训练的“预言机”可以零样本检测未见过的后门：对注意力路由型后门 AUROC 为 0.93，在多样的威胁集合上为 0.81。
+- 方法: 用分阶段课程和外部计算链微调解释用大语言模型；零样本后门检测。
+- 注: 目标网络是玩具规模；作者指出扩展到真实模型规模是主要的未解问题。论文为 arXiv 默认许可，没有配图。
+- 论文: https://arxiv.org/abs/2610.07334 (arXiv preprint; spotlight, NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality)
+
+#### Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights — Rikiya Takehi, Jayden Teoh, Alex Zhang, Omar Khattab (2026)
+- 类型: 项目与计划 · 方式: 计算机内 · 系统: 语言模型, 视觉模型
+- 核心想法: 让大语言模型像读写代码一样读写权重。
+- 内容: MIT CSAIL 的一篇研究博客，提出“权重空间编程”（Weight-Space Programming）：把网络权重当作程序，由通用大语言模型直接读写，不用梯度。文中的前沿模型读 17,253 个原始权重就能判断一个策略在玩哪款游戏；只改动 3.5% 的权重就修好一个失败的驾车策略（成功率从 0% 到 100%）；改动 Qwen3.5-0.8B 0.016% 的权重来消除推理循环，使 MATH-500 从 7.9% 升到 48.1%。
+- 方法: 向前沿大语言模型提供原始权重或 Python 环境，让它诊断、修复或从零写出网络，再评估其行为。
+- 注: 博客文章（2026 年 11 月 2 日），未经同行评审；结果尚早，大多在小网络上。发表后很快催生了一批后续预印本。
+- 页面: https://rikiyat.github.io/blog/weight-space-programming/
+
+#### Theta: A Foundation Model of Neural Networks — Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, Léo Meynent, … Damian Borth (2026)
+- 类型: 模型 · 状态: 预印本 · 方式: 计算机内 · 系统: 视觉模型, 语言模型, 语音与音频模型
+- 核心想法: 像图像模型从像素中学习一样，从网络本身学习。
+- 内容: Weight Space Labs 的 Theta 是一个 30 亿参数的模型（另有 2 亿和 10 亿参数版本），直接在 5 万个精选开放权重网络的权重上训练，这些网络选自 Hugging Face 上超过 320 万个模型（共 1700 亿个权重 token）。它把任意网络编码成紧凑的潜表示，再解码回可用的权重：94% 的模型在潜空间中的最近邻来自同一领域；ResNet-50 压缩 2 倍后解码，ImageNet top-1 为 60.4%，在潜空间精修 10 步后为 67.4%（原模型 76.3%）；一个小型 CIFAR-10 CNN 在潜空间中移动，达到 66% 测试准确率所需步数比在权重上用 Adam 少 2.8 倍。
+- 方法: 在切分为 token 的权重上训练变分自编码器，并处理权重对称性；在精选的 Hugging Face 模型动物园上预训练；测试嵌入、重建、精修与潜空间优化。
+- 注: 2026 年 12 月 8 日发布（项目页），arXiv 预印本于 12 月 15 日上线。数字来自该实验室自己的报告，尚未经同行评审。这就是 Amber 所说的 “whole weight lab” 的工作。 首版构建曾把它放在“表征迁移”下，现移到这里。
+- 论文: https://arxiv.org/abs/2612.25075 (arXiv preprint)
+- 页面: https://weightspacelabs.ai/theta/
+- 代码: https://github.com/weightspacelabs/theta
+- 数据: https://huggingface.co/collections/weightspacelabs/theta
+
+#### Weight Space Reasoning: Reading and Writing Weights of Computer Vision Models — Moritz Grävinghoff, Aron Asefaw, Tobias Ettling, Konstantinos Tzevelekakis, Léo Meynent, Damian Falk, … et al. (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型, 视觉模型
+- 核心想法: 给大语言模型看权重的统计量，它就能对权重进行推理。
+- 内容: 提出“权重空间推理”：不训练专门的权重空间模型，而是给现成的大语言模型一段任务描述、查询网络的紧凑表示和几个示例。前沿开放权重和闭源大语言模型能预测视觉模型的性能、超参数和训练数据，还能从零生成准确率一般但能工作的小分类器；逐层权重统计量作为输入比原始权重高效得多。
+- 方法: 用原始权重、逐层统计量或学到的嵌入提示大语言模型；评估预测与生成任务。
+- 论文: https://arxiv.org/abs/2612.13259 (arXiv preprint)
+
+### 生成权重
+
+超网络、参数扩散，以及从提示直接生成权重的生成器。
+
+#### Accelerating Training with Neuron Interaction and Nowcasting Networks — Boris Knyazev, Abhinav Moudgil, Guillaume Lajoie, Eugene Belilovsky, Simon Lacoste-Julien (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型, 语言模型
+- 核心想法: 让一个读权重的网络预测训练将走向哪里。
+- 内容: NiNo 在 Adam 训练过程中定期“临近预测”网络在不远未来的参数，用的是基于神经元连接关系的图神经网络。通过建模神经元之间（包括 Transformer 中）的相互作用，它比早期的权重临近预测网络更准确，在视觉和语言任务上把 Adam 训练加速最多 50%。
+- 方法: 每隔几步 Adam 更新，用神经图上的 GNN 预测未来参数。
+- 论文: https://arxiv.org/abs/2409.04434 (ICLR 2025)
+- 代码: https://github.com/SamsungSAILMontreal/nino
+
+#### Text-to-LoRA: Instant Transformer Adaption — Rujikorn Charakorn, Edoardo Cetin, Yujin Tang, Robert Tjarko Lange (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 用文字描述一个任务，拿到完成它的权重。
+- 内容: Text-to-LoRA（T2L）是一个超网络，只需一次前向计算，就能根据一段自然语言任务描述为大语言模型生成 LoRA 适配器。它在 9 个预训练 LoRA 适配器上训练，重建出的适配器在对应测试集上与专门训练的适配器表现相当；它还能压缩数百个 LoRA，并零样本泛化到未见过的任务。
+- 方法: 以任务描述嵌入为条件的超网络，通过重建和监督微调训练。
+- 论文: https://arxiv.org/abs/2506.06105 (ICML 2025)
+- 代码: https://github.com/SakanaAI/text-to-lora
+
+#### Drag-and-Drop LLMs: Zero-Shot Prompt-to-Weights — Zhiyuan Liang, Dongwen Tang, Yuhao Zhou, Xuanlei Zhao, Mingjia Shi, Wangbo Zhao, … et al. (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型, 多模态模型
+- 核心想法: 输入提示，输出权重，不需要训练。
+- 内容: DnD 把少量无标注的任务提示直接映射为 LoRA 权重更新：文本编码器把提示变成条件嵌入，级联的超卷积解码器在几秒内输出完整的 LoRA 矩阵。论文报告其开销比全量微调最多低 12,000 倍，在未见过的推理、数学、代码和多模态基准上，比最强的训练用 LoRA 平均最多高 30%。
+- 方法: 提示与检查点配对数据；文本编码器加超卷积参数生成器。
+- 论文: https://arxiv.org/abs/2506.16406 (NeurIPS 2025)
+- 页面: https://jerryliang24.github.io/DnD
+
+#### Neural Network Diffusion — Kai Wang, Dongwen Tang, Boya Zeng, Yida Yin, Zhaopan Xu, Yukun Zhou, … et al. (2024)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 扩散模型可以像采样图像一样采样权重。
+- 内容: p-diff 表明，标准的潜扩散模型可以生成高性能的网络参数：自编码器把一部分训练好的参数压缩为潜表示，扩散模型学会从噪声中合成这些潜表示。在多种架构和数据集上，生成的模型以很小的额外成本达到或超过训练所得模型，而且不是训练检查点的复制品。
+- 方法: 参数自编码器加潜扩散；把生成模型与训练模型比较，并检验是否记忆。
+- 注: 引用的是 arXiv 版本；其 ICLR 2024 投稿已撤回。
+- 论文: https://arxiv.org/abs/2402.13144 (arXiv preprint)
+- 代码: https://github.com/NUS-HPC-AI-Lab/Neural-Network-Diffusion
+
+#### Learning to Learn with Generative Models of Neural Network Checkpoints — William Peebles, Ilija Radosavovic, Tim Brooks, Alexei A. Efros, Jitendra Malik (2022)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 视觉模型, 机器人与身体
+- 核心想法: 把想要的损失作为提示输入生成模型，得到对应的权重。
+- 内容: 在一个神经网络检查点数据集上训练条件扩散 Transformer（G.pt）：给定起始参数和“提示”的损失、误差或回报，它预测能达到该目标的参数更新。测试时只需一次更新就能优化参数未见过的网络，能采样出多模态的解，并且规模扩展性良好，适用于监督学习和强化学习。
+- 方法: 在展平参数上运行的扩散 Transformer，以当前参数和目标指标为条件。
+- 注: 引用的是 arXiv 版本，未确认有同行评审版本。
+- 论文: https://arxiv.org/abs/2209.12892 (arXiv preprint)
+- 视频: https://www.wpeebles.com/images/Gpt/website_model.mp4
+- 页面: https://www.wpeebles.com/Gpt
+- 代码: https://www.github.com/wpeebles/G.pt
+
+#### Parameter Prediction for Unseen Deep Architectures — Boris Knyazev, Michal Drozdzal, Graham W. Taylor, Adriana Romero-Soriano (2021)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 跳过训练：直接预测一个从未见过的网络的权重。
+- 内容: 构建了包含多种架构计算图的数据集 DeepNets-1M，并训练一个图超网络，一次前向计算就能预测一个未见过网络的全部参数，即使在 CPU 上也只需不到一秒。它预测了 ResNet-50 的全部 2400 万个参数，使其在 CIFAR-10 上达到 60% 准确率；在 ImageNet 上部分网络的 top-5 准确率接近 50%。
+- 方法: 在 DeepNets-1M 架构上为 CIFAR-10 和 ImageNet 训练的图超网络（GHN-2）。
+- 论文: https://arxiv.org/abs/2110.13100 (NeurIPS 2021)
+- 代码: https://github.com/facebookresearch/ppuda
+
+#### HyperNetworks — David Ha, Andrew Dai, Quoc V. Le (2016)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型, 视觉模型
+- 核心想法: 一个“基因型”网络写出一个“表型”网络。
+- 内容: 由一个网络（超网络）生成另一个网络的权重，作者把这种关系比作基因型与表型。超网络端到端训练，为 LSTM 生成不共享的权重，在字符级语言建模、手写生成和机器翻译上接近当时最好的结果；用于卷积网络时，以更少的可学习参数取得了不错的图像识别结果。
+- 方法: 小网络输出主 LSTM 或 CNN 的层权重；用反向传播联合训练。
+- 论文: https://arxiv.org/abs/1609.09106 (ICLR 2017)
+- 页面: https://blog.otoro.net/2016/09/28/hyper-networks/
+
+### 编辑与合并权重
+
+直接在权重空间中改写事实、叠加任务向量与合并模型。
+
+#### Evolutionary Optimization of Model Merging Recipes — Takuya Akiba, Makoto Shing, Yujin Tang, Qi Sun, David Ha (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型, 多模态模型
+- 核心想法: 让进化去寻找混合模型的配方。
+- 内容: 用进化搜索来发现如何合并多样的开源模型，既在参数空间里（权重如何混合），也在数据流空间里（token 经过哪些层）。该方法得到了一个会数学推理的日语大语言模型，在日语基准上达到当时最好的结果，在没有针对这些任务训练的情况下超过了更大的模型；还得到一个能理解日本文化的视觉语言模型。
+- 方法: 用 CMA-ES 搜索现有开放模型的合并系数与层路由。
+- 论文: https://arxiv.org/abs/2403.13187 (Nature Machine Intelligence (2025)) doi:10.1038/s42256-024-00975-8
+- 视频: https://sakana.ai/assets/evolutionary-model-merge/BothSpace.mp4
+- 页面: https://sakana.ai/evolutionary-model-merge/
+
+#### Steering Language Models with Weight Arithmetic — Constanza Fierro, Fabien Roger (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 通过移动权重而不是激活来引导行为。
+- 内容: 把两个小规模微调（一个诱发某种行为、一个诱发其反面）的权重变化相减，从而在权重空间中分离出一个行为方向，再加上或减去这个方向。与激活引导相比，权重引导在分布外往往泛化得更远；它能减少任务微调带来的谄媚和过度拒绝，并初步表明：把微调更新与一个“邪恶”权重方向相比较，可以发现突现的错位（emergent misalignment）。
+- 方法: 在 Qwen2.5-7B-Instruct 等模型上做对比微调；叠加权重方向；用余弦相似度监测更新。
+- 论文: https://arxiv.org/abs/2511.05408 (ICLR 2026)
+
+#### Mass-Editing Memory in a Transformer — Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau (2023)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 把成千上万条记忆直接写进权重。
+- 内容: MEMIT 把直接的权重编辑从单个事实扩展到大量事实：一次就能把数千条新关联写入 GPT-J（60 亿参数）和 GPT-NeoX（200 亿参数），比以往的编辑方法高出几个数量级。
+- 方法: 定位存储事实关联的 MLP 层，再求解一次批量的多层权重更新。
+- 注: ROME 的后续工作（ROME 收录在“可解释性 → 引导与编辑”中）。
+- 论文: https://arxiv.org/abs/2210.07229 (ICLR 2023)
+- 页面: https://memit.baulab.info
+- 代码: https://memit.baulab.info
+
+#### Editing Models with Task Arithmetic — Gabriel Ilharco, Marco Tulio Ribeiro, Mitchell Wortsman, Suchin Gururangan, Ludwig Schmidt, Hannaneh Hajishirzi, … et al. (2023)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型, 语言模型
+- 核心想法: 技能是权重空间中可以加减的向量。
+- 内容: 任务向量就是微调后的权重减去预训练权重，是权重空间中的一个方向。把它取反会降低该任务上的表现、其他任务几乎不受影响；把几个任务向量相加能同时提升多个任务；而“A 之于 B 如同 C 之于 D”式的类比，能用三个任务向量在没有第四个任务数据的情况下提升第四个任务。
+- 方法: 取微调前后的权重差；在视觉和语言模型上做取反、相加与类比。
+- 论文: https://arxiv.org/abs/2212.04089 (ICLR 2023)
+- 代码: https://github.com/mlfoundations/task_vectors
+
+#### TIES-Merging: Resolving Interference When Merging Models — Prateek Yadav, Derek Tam, Leshem Choshen, Colin Raffel, Mohit Bansal (2023)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型, 视觉模型
+- 核心想法: 合并模型时，让每个参数为自己的符号投票。
+- 内容: 把多个针对特定任务微调的模型合并为一个多任务模型时，参数之间有两种干扰会丢失信息：冗余的微小变化，以及不同模型在参数符号上的分歧。TIES-Merging 先剪掉微小变化，再为每个参数“选举”一个符号，只合并与之一致的值；它在多种模态、模型规模和架构上都优于以往的合并方法。
+- 方法: 在任务向量上依次做修剪、符号选举和不相交合并。
+- 论文: https://arxiv.org/abs/2306.01708 (NeurIPS 2023)
+- 代码: https://github.com/prateeky2806/ties-merging
+
+#### Fast Model Editing at Scale — Eric Mitchell, Charles Lin, Antoine Bosselut, Chelsea Finn, Christopher D. Manning (2022)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 学会把一次纠正变成一次精确的权重编辑。
+- 内容: MEND 训练一组小型辅助“编辑网络”：拿到单个期望输入输出对产生的梯度后，通过低秩分解把它变换成对预训练模型权重的快速局部编辑。即使对超过 100 亿参数的模型，也能在一块 GPU 上一天内训练完成，并可编辑 T5、GPT、BERT 和 BART 模型。
+- 方法: 在秩一梯度因子上运行的编辑 MLP；在大语言模型的事实编辑上评估。
+- 论文: https://arxiv.org/abs/2110.11309 (ICLR 2022)
+- 页面: https://sites.google.com/view/mend-editing
+
+#### Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time — Mitchell Wortsman, Gabriel Ilharco, Samir Yitzhak Gadre, Rebecca Roelofs, Raphael Gontijo-Lopes, Ari S. Morcos, … et al. (2022)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型, 多模态模型
+- 核心想法: 平均的是权重，不是预测。
+- 内容: 与其只保留超参数搜索中最好的那个模型，不如把多个微调模型的权重直接平均（“模型汤”），这样常常能提高准确率和鲁棒性，而且推理和内存都不增加，因为微调后的模型往往落在同一个低误差盆地里。一个 ViT-G 模型汤在 ImageNet 上达到 90.94% 的 top-1 准确率，是当时的最好成绩。
+- 方法: 对微调后的 CLIP、ALIGN 和 ViT-G 模型做均匀平均与贪心平均。
+- 论文: https://arxiv.org/abs/2203.05482 (ICML 2022)
+- 代码: https://github.com/mlfoundations/model-soups
+
+### 从权重中读出回路
+
+从参数本身做可解释性：权重稀疏模型、参数分解、基于权重的分析与模型差异比较。
+
+#### Learning to Interpret Weight Differences in Language Models — Avichal Goel, Yoon Kim, Nir Shavit, Tony T. Wang (2026)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 让一个微调过的模型解释它自己的权重差。
+- 内容: 微调对模型权重的改变很难读懂，而微调数据又往往拿不到。差异解释微调（Diff Interpretation Tuning）在人工合成、带标签的权重差上训练一个适配器，让微调后的模型能用自然语言说出自己是怎样被改变的；在报告隐藏行为和总结新学到的知识两个场景中做了演示。
+- 方法: 已知标签的合成权重差；把 DIT 适配器应用到兼容的微调模型上。
+- 论文: https://arxiv.org/abs/2510.05092 (ICLR 2026)
+- 代码: https://github.com/Aviously/diff-interpretation-tuning
+
+#### Individual Parameters in Weight-Sparse Transformers Appear Interpretable — Arnau Marin-Llobet, Stefan Heimersheim (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 为每一个权重写一条百科词条。
+- 内容: 追问单个权重能否在整个训练分布上被理解：描述在哪些输入上消融这个权重会改变模型的预测。一个自动化的大语言模型流程为每个权重写一句简短描述，只有当描述在留出文本上依然成立时才算数；稀疏 Transformer 中有 12% 到 31% 的权重得到了这样的描述，多于稠密 Transformer。
+- 方法: 在留出文本上逐个消融权重；由大语言模型撰写描述并检验其泛化；比较稀疏与稠密模型。
+- 注: 建立在 Gao 等人 2025 年的权重稀疏模型之上。
+- 论文: https://arxiv.org/abs/2607.02964 (arXiv preprint)
+- 页面: https://weightpedia.org/individual-parameters-in-sparse-transformers/
+
+#### Bilinear MLPs enable weight-based mechanistic interpretability — Michael T. Pearce, Thomas Dooms, Alice Rigg, Jose M. Oramas, Lee Sharkey (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型, 视觉模型
+- 核心想法: 选择一种权重可以被直接读懂的架构。
+- 内容: 双线性 MLP 是去掉逐元素非线性的门控线性单元，性能依然有竞争力，却可以完整地写成一个三阶张量。对其权重做特征分解，能在玩具任务、图像分类和语言建模中发现可解释的低秩结构；作者据此构造对抗样本、发现过拟合，并且仅凭权重就找出小语言模型中的回路。
+- 方法: 对双线性张量做特征分解；在 MNIST、图像分类器和小语言模型上分析。
+- 论文: https://arxiv.org/abs/2410.08417 (ICLR 2025)
+
+#### Interpretability in Parameter Space: Minimizing Mechanistic Description Length with Attribution-based Parameter Decomposition — Dan Braun, Lucius Bushnaq, Stefan Heimersheim, Jake Mendel, Lee Sharkey (2025)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 把权重本身分解为一个个机制。
+- 内容: 基于归因的参数分解（APD）分解的是网络的参数而不是激活：分解出的成分加起来等于原始权重，对任一输入只需要少数几个，而且尽可能简单，目标是给出网络机制的最短描述。在玩具设置中，它还原了叠加中的特征、分离了被压缩的计算，并找到了跨层分布的表征。
+- 方法: 利用归因，对参数成分做忠实性、最小性与简单性的联合优化。
+- 注: 引用的是 arXiv 版本，未确认有同行评审版本。
+- 论文: https://arxiv.org/abs/2501.14926 (arXiv preprint)
+
+#### Stochastic Parameter Decomposition — Lucius Bushnaq, Dan Braun, Lee Sharkey (2025)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 让权重层面的分解变得可行。
+- 内容: 随机参数分解（SPD）让“线性参数分解”（把网络参数写成参数空间中一组稀疏使用的向量之和）比 APD 更易扩展、对超参数更不敏感。它能分解规模更大、更复杂一些的模型，避免学到的参数收缩，并在玩具模型中更好地找出真实机制。
+- 方法: 对参数子成分做随机掩码，与因果中介分析相结合；开源代码库。
+- 注: 引用的是 arXiv 版本，未确认有同行评审版本。
+- 论文: https://arxiv.org/abs/2506.20790 (arXiv preprint)
+- 代码: https://github.com/goodfire-ai/spd
+
+#### A Toy Model of Interference Weights — Chris Olah, Nicholas L Turner, Tom Conerly (2025)
+- 类型: 论文 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 并不是每个权重都有意义；有些只是叠加的代价。
+- 内容: 当特征处于叠加态时，连接这些特征的权重也被迫叠加：这些“干扰权重”确实连接着特征，但本质上是模型并不想要的噪声。这篇笔记在玩具模型中演示了它们，比较了有原则的定义与启发式定义，并认为它们是从“单个样本的归因图”走向“对权重的全局回路分析”的核心障碍。
+- 方法: 玩具模型实验，以及干扰权重的几种定义。
+- 注: 一篇非正式笔记（2025 年 7 月 29 日）；作者请读者对所有结论保持低置信度。
+- 论文: https://www.transformer-circuits.pub/2025/interference-weights/index.html (Transformer Circuits Thread (informal note))
+- 页面: https://www.transformer-circuits.pub/2025/interference-weights/index.html
+
+#### Weight-sparse transformers have interpretable circuits — Leo Gao, Achyuta Rajaram, Jacob Coxon, Soham V. Govande, Bowen Baker, Dan Mossing (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 训练接线稀疏到可以读懂的模型。
+- 内容: OpenAI 训练了大多数权重为零的语言模型，使每个神经元只有少数几条连接，然后把模型修剪到只剩完成某个任务的回路。从这些稀疏模型中剪出的回路，比从预训练损失相当的稠密模型中剪出的小大约 16 倍；增加总参数量能改善“能力与可解释性”的帕累托前沿。论文还初步探索了与稠密模型之间的桥接。
+- 方法: 权重稀疏预训练、针对任务的剪枝、回路评估，并公开可视化工具。
+- 论文: https://arxiv.org/abs/2511.13653 (ICML 2026 (PMLR 306))
+- 页面: https://openai.com/index/understanding-neural-networks-through-sparse-circuits/
+- 代码: https://github.com/openai/circuit_sparsity
+
+#### Sparse Crosscoders for Cross-Layer Features and Model Diffing — Jack Lindsey, Adly Templeton, Jonathan Marcus, Thomas Conerly, Joshua Batson, Christopher Olah (2024)
+- 类型: 工具与方法 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 像比较两版代码一样比较两个模型。
+- 内容: 提出稀疏交叉编码器（crosscoder），它是稀疏自编码器的变体，可以同时读写多个层。由于它在多个层之间、乃至多个模型之间学习同一组共享特征，可以化解跨层叠加，并实现“模型差异比较”（model diffing）：逐个特征地比较同一个模型微调前后，或者完全不同的模型。
+- 方法: 在多个层或多个模型拼接的激活上做字典学习；初步实验。
+- 注: 一篇研究进展更新（2024 年 10 月 25 日），作者请读者把它当作组会上的初步结果来看。它处理的是激活，但其模型差异比较的用途问的是权重中改变了什么。
+- 页面: https://transformer-circuits.pub/2024/crosscoders/index.html
+
+### 权重空间的对称性与几何
+
+模式连通、置换对称、彩票假说与损失地形的形状。
+
+#### The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks — Rahim Entezari, Hanie Sedghi, Olga Saukh, Behnam Neyshabur (2021)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 许多看似不同的山谷，可能只是同一个山谷的置换。
+- 内容: 提出一个猜想：一旦考虑隐藏单元的置换对称性，SGD 找到的解之间的直线插值上很可能没有损失壁垒。大量实证尝试都没能推翻这一猜想，一个初步的理论结果也支持它；这对彩票假说、分布式训练和集成方法都有影响。
+- 方法: 用模拟退火搜索神经元置换；在多种架构与任务上测量损失壁垒。
+- 注: 引用的是 arXiv 版本：本次构建中未能从 arXiv 记录或 OpenReview 确认其正式发表场所。
+- 论文: https://arxiv.org/abs/2110.06296 (arXiv preprint)
+
+#### The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks — Jonathan Frankle, Michael Carbin (2019)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 一个大的随机网络里，藏着一个从一开始就“中了奖”的小网络。
+- 内容: 剪枝可以去掉一个已训练网络 90% 以上的参数，但这些稀疏网络很难从头训练。论文发现，标准剪枝能找出一些子网络，它们原本的初始权重使其可以被训练（“中奖彩票”）：在 MNIST 和 CIFAR-10 上，规模只有全连接和卷积网络 10–20% 的中奖彩票能达到相当的准确率；比这更大时，它们学得更快、准确率更高。
+- 方法: 迭代幅值剪枝，并把权重回退到原始初始化。
+- 注: 后续工作：Frankle 等人《Linear Mode Connectivity and the Lottery Ticket Hypothesis》（ICML 2020，arXiv:1912.05671）把中奖彩票与对 SGD 噪声的稳定性联系起来。没有找到可用的图片或作者视频，卡片以文字显示。
+- 论文: https://arxiv.org/abs/1803.03635 (ICLR 2019)
+
+#### Visualizing the Loss Landscape of Neural Nets — Hao Li, Zheng Xu, Gavin Taylor, Christoph Studer, Tom Goldstein (2018)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 一幅训练所走过地形的图。
+- 内容: 提出“滤波器归一化”，使不同网络的损失曲面图可以相互比较；再用这些可视化展示跳跃连接等架构选择、批大小等训练参数，如何改变训练所找到的极小值的形状及其泛化。
+- 方法: 在权重空间中沿经过滤波器归一化的随机方向切片损失；绘制一维与二维图。
+- 论文: https://arxiv.org/abs/1712.09913 (NeurIPS 2018)
+- 代码: https://github.com/tomgoldstein/loss-landscape
+
+#### Loss Surfaces, Mode Connectivity, and Fast Ensembling of DNNs — Timur Garipov, Pavel Izmailov, Dmitrii Podoprikhin, Dmitry Vetrov, Andrew Gordon Wilson (2018)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 好的解不是孤岛，而是由路径相连的。
+- 内容: 证明深度网络分别训练得到的最优解，在权重空间中由简单曲线相连，沿这些曲线训练和测试准确率几乎不变，并给出了找到这些路径的方法。由此得到“快速几何集成”，在 CIFAR-10、CIFAR-100 和 ImageNet 上只用训练一个模型的时间就能训练出很强的集成。
+- 方法: 在极小值之间训练贝塞尔曲线和折线路径；用循环学习率做集成。
+- 论文: https://arxiv.org/abs/1802.10026 (NeurIPS 2018)
+- 代码: https://github.com/timgaripov/dnn-mode-connectivity
+
+#### Essentially No Barriers in Neural Network Energy Landscape — Felix Draxler, Kambis Veschgini, Manfred Salmhofer, Fred A. Hamprecht (2018)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 两个好网络之间，地形是平的。
+- 内容: 借用化学中的“微动弹性带”方法，在 CIFAR-10 和 CIFAR-100 上为现代架构的极小值之间构造连续路径，发现这些路径在训练损失和测试损失上都基本是平的。这意味着网络有足够的容量在极小值之间做结构性变化，而且每个极小值除了平凡不变性带来的之外，至少还有一个为零的 Hessian 特征值。
+- 方法: 用微动弹性带（AutoNEB）在独立训练的极小值之间寻找路径。
+- 论文: https://arxiv.org/abs/1803.00885 (ICML 2018 (PMLR 80))
+
 ## 神经类器官与生物计算
 
 把活的神经组织当作计算机：会学习任务的脑类器官与培养神经网络、组织中的储备池计算、类器官活动的基础模型、移植到动物脑中的类器官，以及出租“湿件”的平台。
@@ -4094,13 +4460,13 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 论文: https://doi.org/10.17226/26078 (National Academies Press) doi:10.17226/26078
 - 页面: https://nap.nationalacademies.org/catalog/26078
 
-## 神经权利与社会
+## 神经伦理
 
-读写心智会对人与法律带来什么：神经权利、精神隐私、最早的神经数据法律、解码与仿真的伦理，以及想象这一切的故事。
+读取、写入和复制心智会对人、法律以及心智本身带来什么：神经权利与精神隐私、最早的神经数据法律与判例、神经数据在现实中如何被处理、解码与脑机接口的伦理、类器官与仿真的伦理，以及 AI 一侧的镜像问题：那些被我们探查、编辑和保存内部状态的模型，其福利如何对待。
 
 ### 神经权利与精神隐私
 
-关于认知自由与精神隐私的提议和原则。
+关于认知自由、精神隐私与精神完整性的提议和原则。
 
 #### Beyond neural data: Cognitive biometrics and mental privacy — Patrick Magee, Marcello Ienca, Nita Farahany (2024)
 - 类型: 综述与观点 · 状态: 同行评审 · 方式: 非侵入式 · 系统: 人类
@@ -4118,6 +4484,14 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 页面: https://us.macmillan.com/books/9781250272959/thebattleforyourbrain/
 - 演示: https://www.ted.com/talks/nita_farahany_your_right_to_mental_privacy_in_the_age_of_brain_sensing_tech
 
+#### Minding Rights: Mapping Ethical and Legal Foundations of 'Neurorights' — Sjors Ligthart, Marcello Ienca, Gerben Meynen, Fruzsina Molnar-Gabor, Roberto Andorno, Christoph Bublitz, … et al. (2023)
+- 类型: 综述与观点 · 状态: 同行评审 · 方式: 计算机内 · 系统: 人类
+- 核心想法: 先就精神隐私、完整性与自由的最低含义达成一致。
+- 内容: 一个由 20 位作者组成的跨学科团队，为三项神经权利（精神隐私、精神完整性和认知自由）梳理出共同的、最低限度的概念、伦理与法律基础。原因在于：许多讨论中的哲学假设和法律解读要么没有说明，要么相互冲突；与此同时，一些国家正在考虑把神经权利写入宪法，UNESCO 和欧洲委员会也在制定相关指南。
+- 方法: 跨学科的概念与法律分析。
+- 注: 开放获取（CC BY-NC-ND 4.0），但没有图，卡片以文字显示。
+- 论文: https://doi.org/10.1017/S0963180123000245 (Cambridge Quarterly of Healthcare Ethics 32(4):461–481) doi:10.1017/S0963180123000245
+
 #### The Neurorights Foundation — Rafael Yuste, Jared Genser, Jamie Daves (founders) (2022)
 - 类型: 项目与计划 · 系统: 人类
 - 核心想法: 一个把 Nature 评论变成法律的倡导组织。
@@ -4132,6 +4506,22 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 方法: 法教义学分析。
 - 注: 宜与 Yuste 2017、Ienca 与 Andorno 2017 对读。没有图，卡片以文字呈现。
 - 论文: https://doi.org/10.1007/s12152-022-09481-3 (Neuroethics 15, 7) doi:10.1007/s12152-022-09481-3
+
+#### It's Time for Neuro-Rights — Rafael Yuste, Jared Genser, Stephanie Herrmann (2021)
+- 类型: 综述与观点 · 方式: 计算机内 · 系统: 人类
+- 核心想法: 为大脑写下的五项权利。
+- 内容: 提出神经权利基金会主张的五项神经权利：个人身份、自由意志（能动性）、精神隐私、公平获得心智增强的权利，以及免受算法偏见的保护。作者指出全球已有超过 190 亿美元投向 200 多家神经技术公司，并以智利为例，它是当时唯一提出神经保护法案和宪法修正案的国家；文章还建议在联合国设立神经权利国际专家委员会。
+- 方法: 发表在国际事务期刊上的政策文章。
+- 注: 政策文章，未经同行评审。五项权利引自原文，其中“身份权”包括对身体与精神完整性的控制。图片为第一作者 Rafael Yuste（页面自带的图片属于其他文章）。
+- 论文: https://www.cirsd.org/en/horizons/horizons-winter-2021-issue-no-18/its-time-for-neuro--rights (Horizons (CIRSD), No. 18, Winter 2021)
+- 页面: https://www.cirsd.org/en/horizons/horizons-winter-2021-issue-no-18/its-time-for-neuro--rights
+
+#### On Neurorights — Marcello Ienca (2021)
+- 类型: 综述与观点 · 状态: 同行评审 · 方式: 计算机内 · 系统: 人类
+- 核心想法: 在把神经权利写进法律之前，先把它定义清楚。
+- 内容: 对“神经权利”所做的规范性、历史性与概念性分析。文中把神经权利定义为与个人大脑和心理领域相关的伦理、法律、社会或自然层面的自由或权利原则。作者指出，这一话题在媒体上很热，学术讨论却很少，术语也互不相同，容易造成概念混乱；并列出了在神经权利成为全球治理工具、进入国际人权法之前需要解决的问题。
+- 方法: 对神经权利文献与政策争论的概念与历史分析。
+- 论文: https://doi.org/10.3389/fnhum.2021.701258 (Frontiers in Human Neuroscience 15:701258) doi:10.3389/fnhum.2021.701258
 
 #### Towards new human rights in the age of neuroscience and neurotechnology — Marcello Ienca, Roberto Andorno (2017)
 - 类型: 论文 · 状态: 同行评审 · 系统: 人类
@@ -4149,9 +4539,9 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 方法: 专家研讨会形成的共识评论。
 - 论文: https://doi.org/10.1038/551159a (Nature 551, 159–163) doi:10.1038/551159a
 
-### 法律与政策
+### 法律、判例与政策
 
-关于神经数据的法规与国际建议。
+关于神经数据与神经技术的法规、法院判决和国际建议。
 
 #### Act No. 101: An act relating to neurological rights and the use of artificial intelligence technology in health and human services — Vermont General Assembly (H.814) (2026)
 - 类型: 法律与政策 · 系统: 人类
@@ -4198,6 +4588,14 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 注: 不具法律约束力；删除数据是否需要连带影响训练好的模型权重，文本并未回答。图片为巴黎 UNESCO 总部庭园。
 - 页面: https://www.unesco.org/en/legal-affairs/recommendation-ethics-neurotechnology
 
+#### Chilean Supreme Court ruling on the protection of brain activity: neurorights, personal data protection, and neurodata — María Isabel Cornejo-Plaza, Roberto Cippitani, Vincenzo Pasquino (2024)
+- 类型: 综述与观点 · 状态: 同行评审 · 方式: 计算机内 · 系统: 人类
+- 核心想法: 第一起关于消费级脑数据的最高法院案件。
+- 内容: 分析智利最高法院 2023 年 8 月 9 日的判决：该案是代表 Guido Girardi Lavín 针对 Emotiv 公司及其 “Insight” 脑电头戴设备提起的宪法保护诉讼。作者讨论了神经数据是否属于个人数据或特殊类别数据，并认为智利陈旧的数据法和欧盟较新的法律都不足以保护它们。
+- 方法: 法律案例分析，对比智利与欧盟的数据保护法。
+- 注: 二手资料（此处未全文核读）报道法院命令 Emotiv 删除 Girardi 的数据。各来源给出的案号不一致，因此此处不列案号。图片为圣地亚哥司法宫，智利最高法院所在地。可与 chile-2021-ley-21383-neurorights 一起阅读。
+- 论文: https://doi.org/10.3389/fpsyg.2024.1330439 (Frontiers in Psychology 15:1330439) doi:10.3389/fpsyg.2024.1330439
+
 #### HB24-1058: Protect Privacy of Biological Data — Colorado General Assembly (sponsors: Rep. Cathy Kipp, Rep. Matt Soper, Sen. Mark Baisley, Sen. Kevin Priola) (2024)
 - 类型: 法律与政策 · 系统: 人类
 - 核心想法: 神经数据在美国州隐私法中成为“敏感数据”。
@@ -4205,6 +4603,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 方法: 对《科罗拉多隐私法》的修订。
 - 注: “用于身份识别”这一限定，让不具识别性的神经表征是否受保护成为悬而未决的问题。
 - 页面: https://leg.colorado.gov/bills/hb24-1058
+
+#### Impact, opportunities and challenges of neurotechnology with regard to the promotion and protection of all human rights — UN Human Rights Council Advisory Committee (A/HRC/57/61) (2024)
+- 类型: 法律与政策 · 方式: 计算机内 · 系统: 人类
+- 核心想法: 把精神隐私作为思想自由的一部分，列入联合国议程。
+- 内容: 联合国人权理事会咨询委员会为理事会第 57 届会议提交的报告（2024 年 8 月 8 日）。报告把精神隐私视为思想自由的核心属性，呼吁先制定一份不具约束力、关于神经技术的人权原则指导文件，作为走向保护性框架的第一步；并建议授予后续任务以起草这些指导原则、讨论设立新兴技术特别程序，以及各国履行尽职监管义务。
+- 方法: 联合国专家机构的研究报告，向理事会和成员国提出建议。
+- 注: 图片为官方文件首页。据检索到的联合国记录，理事会在第 58/6 号决议（2025）中对报告表示欢迎；该决议本身未在此条目中核读。
+- 论文: https://documents.un.org/doc/undoc/gen/g24/133/28/pdf/g2413328.pdf (UN document A/HRC/57/61)
+- 页面: https://digitallibrary.un.org/record/4060417
 
 #### SB 1223: Consumer privacy: sensitive personal information: neural data — California Legislature (author: Sen. Josh Becker) (2024)
 - 类型: 法律与政策 · 系统: 人类
@@ -4214,6 +4621,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 注: 对“由非神经数据推断”的排除，正是 Magee、Ienca 与 Farahany 2024 所批评的缺口。
 - 页面: https://sd13.senate.ca.gov/index.php/news/press-release/may-21-2024/senate-overwhelmingly-approves-nations-strongest-neurorights-bill
 
+#### Common Human Rights Challenges Raised by Different Applications of Neurotechnologies in the Biomedical Field — Marcello Ienca, for the Council of Europe Committee on Bioethics (DH-BIO) (2021)
+- 类型: 法律与政策 · 方式: 计算机内 · 系统: 人类
+- 核心想法: 神经权利是新的保护，而不是旧权利的复述。
+- 内容: 受欧洲委员会生物伦理委员会（DH-BIO）委托撰写的报告（2021 年 10 月）。它回顾了现有及可能出现的生物医学神经技术，梳理了神经权利的历史，总结了国际政策动向，结论是：神经权利并非重复已有的人权，而是为个人的大脑和心理领域增加了一层新的保护。
+- 方法: 委托专家报告，含历史、概念与政策分析。
+- 注: 图片为报告本身的封面（© 欧洲委员会）。封面写作 “Biomedical Fields”，内页标题为 “Biomedical Field”。
+- 论文: https://rm.coe.int/report-final-en/1680a429f3 (Council of Europe report (DH-BIO), October 2021)
+- 页面: https://rm.coe.int/report-final-en/1680a429f3
+
 #### Ley 21.383: Modifica la Carta Fundamental, para establecer el desarrollo científico y tecnológico al servicio de las personas — Republic of Chile (2021)
 - 类型: 法律与政策 · 系统: 人类
 - 核心想法: 第一个把“大脑活动”写进宪法的国家。
@@ -4222,9 +4638,53 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 注: 推断出的精神数据和模型表征是否在保护范围内，仍是灰色地带（见 Lee 2026，斯坦福法律与生物科学博客）。
 - 页面: https://www.bcn.cl/leychile/navegar?idNorma=1166983
 
-### 解码与仿真的伦理
+#### Recommendation of the Council on Responsible Innovation in Neurotechnology — OECD Council (OECD/LEGAL/0457) (2019)
+- 类型: 法律与政策 · 方式: 计算机内 · 系统: 人类
+- 核心想法: 负责任地发展神经技术的九项原则，其中包括保护脑数据。
+- 内容: 第一个关于神经技术的国际标准，于 2019 年 12 月 11 日由 OECD 理事会通过。九项原则涵盖：负责任创新、安全评估、包容性、科学合作、社会审议、监督与咨询机构、保护个人脑数据、公私部门间的管理与信任文化，以及预见和监测滥用。
+- 方法: 政府间软法建议（不具法律约束力）。
+- 注: 不具法律约束力。图片为 OECD 所在的巴黎 Château de la Muette。
+- 论文: https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0457 (OECD Legal Instruments, OECD/LEGAL/0457)
+- 页面: https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0457
 
-解码、脑机接口与数字心智的知情同意、福利与责任。
+### 现实中的神经数据
+
+消费级神经技术公司如何收集、保存和共享脑数据，以及数据保护法能否覆盖它。
+
+#### Safeguarding Brain Data: Assessing the Privacy Practices of Consumer Neurotechnology Companies — Jared Genser, Stephen Damianos, Rafael Yuste (Neurorights Foundation) (2024)
+- 类型: 法律与政策 · 方式: 计算机内 · 系统: 人类
+- 核心想法: 读完 30 款脑感知产品的隐私条款。
+- 内容: 对照全球数据保护标准，审查了 30 家在线销售产品的消费级神经技术公司的隐私政策和用户协议。30 家中有 22 家的隐私政策覆盖其神经技术产品；只有 13 家明确提到神经数据；实际上 29 家能够并可能把数据转给第三方；只有 12 家同时给予消费者访问权和删除权；27 家没有说明足够的神经数据保护措施。
+- 方法: 审阅公司政策文件，并向各公司征询。
+- 注: 倡导性报告，未经同行评审；它为“法律、判例与政策”中列出的科罗拉多州和加州神经数据法案提供了依据。
+- 论文: https://www.perseus-strategies.com/wp-content/uploads/2024/04/FINAL_Consumer_Neurotechnology_Report_Neurorights_Foundation_April-1.pdf (Neurorights Foundation report, April 2024)
+
+#### ICO tech futures: neurotechnology — UK Information Commissioner's Office (2023)
+- 类型: 法律与政策 · 方式: 计算机内 · 系统: 人类
+- 核心想法: 数据监管机构第一次审视工作与生活中的脑数据。
+- 内容: 英国数据保护监管机构关于“神经数据”的入门报告。神经数据指由大脑和神经系统直接产生的信息，应用从工作中监测专注度到智能假肢。报告指出：在职场等非医疗领域存在明显的歧视风险；人们需要足够理解这项技术才能给出同意；监管之间需要协作。ICO 承诺与各方及公众沟通，并在较长时期内出台专门的神经技术指南。
+- 方法: 监管机构的前瞻报告，包含行业情景分析。
+- 注: 报告 PDF 标注日期为 2023 年 6 月 1 日。报告不涉及从眼动、心率等其他生物特征推断的神经数据。图片为报告本身的封面。
+- 页面: https://ico.org.uk/about-the-ico/research-reports-impact-and-evaluation/research-and-reports/technology-and-innovation/tech-horizons-and-ico-tech-futures/ico-tech-futures-neurotechnology/executive-summary/
+
+#### Mental data protection and the GDPR — Marcello Ienca, Gianclaudio Malgieri (2022)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 人类
+- 核心想法: 保护对心智的推断，无论它来自哪种数据。
+- 内容: 提出“心理数据”的概念：任何可以被组织和处理、用来推断一个人认知、情感或意动状态的数据，来源从神经接口到情感计算和行为技术。作者认为，只要解释者关注数据的处理方式而不仅是数据类别，GDPR 就是足够的工具；并提出专门的“心理数据保护影响评估”。
+- 方法: 依据 GDPR 分析数据处理的合法依据与目的。
+- 论文: https://doi.org/10.1093/jlb/lsac006 (Journal of Law and the Biosciences 9(1):lsac006) doi:10.1093/jlb/lsac006
+
+#### Is the European Data Protection Regulation sufficient to deal with emerging data concerns relating to neurotechnology? — Stephen Rainey, Kevin McGillivray, Simi Akintoye, Tyr Fothergill, Christoph Bublitz, Bernd Stahl (2020)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 人类
+- 核心想法: 脑数据的收集，也许从来都不是小事。
+- 内容: 追问：当脑机接口从实验室和诊所走进消费产品时，欧盟 GDPR 是否足以应对脑数据。由于脑记录大多来自不由自主的活动，可以为新的目的反复处理，又高度敏感，作者认为脑数据的收集可能从来都不“琐碎”，尤其在算法处理之下；文章还分析了脑机接口数据何时算作个人数据。
+- 方法: 把 GDPR 概念应用于脑机接口数据的法律分析。
+- 注: 开放获取（CC BY-NC-ND 4.0），没有图，卡片以文字显示。
+- 论文: https://doi.org/10.1093/jlb/lsaa051 (Journal of Law and the Biosciences 7(1):lsaa051) doi:10.1093/jlb/lsaa051
+
+### 解码、脑机接口与翻译的伦理
+
+当大脑被解码、植入或“翻译”时的知情同意、能动性与责任。
 
 #### Interspecies Communication and the Problems of Translation — Alexander Damianos (2026)
 - 类型: 论文 · 状态: 同行评审 · 系统: 其他动物, 语音与音频模型
@@ -4241,6 +4701,54 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 方法: 机构立场声明。
 - 页面: https://earthspecies.org/2026/12/10/our-statement-on-xprize/
 
+#### Fiduciary AI for the Future of Brain-Technology Interactions — Abhishek Bhattacharjee, Jack Pilkington, Nita Farahany (2025)
+- 类型: 论文 · 状态: 预印本 · 系统: 人类, 脑模型
+- 核心想法: 脑基础模型应当对用户承担受托人的义务。
+- 内容: 认为与脑机接口结合的脑基础模型会造成权力不对称——用户既看不到也无法控制自己的神经信号如何被解读——并提出通过技术设计和治理机制，把忠实、谨慎和保密这三项受托义务直接嵌入模型本身。
+- 方法: 法律分析结合 AI 对齐技术；提出架构与治理方案。
+- 注: 没有可用的开放许可图片，卡片以文字呈现。
+- 论文: https://arxiv.org/abs/2507.14339 (arXiv preprint)
+
+#### Recommendations for Responsible Development and Application of Neurotechnologies — Sara Goering, Eran Klein, Laura Specker Sullivan, Anna Wexler, Blaise Agüera y Arcas, Guoqiang Bi, … Rafael Yuste (2021)
+- 类型: 综述与观点 · 状态: 同行评审 · 方式: 计算机内 · 系统: 人类
+- 核心想法: 当设备改变了你的行为，谁是行为的作者？
+- 内容: 一个由 23 位学者和实践者组成的国际联盟，探讨脑机接口以及深部脑刺激等神经调控如何改变能动性和人的自我感。文章覆盖身份与能动性、隐私、偏见和增强四个方面，提出：召开包容性的全球峰会制定指南；以包括“神经权利”在内的新措施保障数据隐私、安全与同意；发现并防止偏见的方法；以及确保公平获取的公共指南。
+- 方法: Morningside 小组后续工作形成的共识建议。
+- 注: Yuste 等人 2017 年文章（yuste-2017-four-ethical-priorities）的后续。以独占许可发表，没有可用图片。
+- 论文: https://doi.org/10.1007/s12152-021-09468-6 (Neuroethics 14(3):365–386) doi:10.1007/s12152-021-09468-6
+
+### 类器官、仿真与数字心智
+
+培养皿中的脑组织与被复制进软件的大脑的道德地位与研究伦理。
+
+#### The Edge of Sentience — Jonathan Birch (2024)
+- 类型: 书籍与小说 · 状态: 同行评审 · 方式: 计算机内 · 系统: 人类, 类器官, 语言模型, 其他动物
+- 核心想法: 用一个预防性框架同时对待动物、类器官和 AI。
+- 内容: 一本开放获取的书，为“感受能力边缘”上的决策建立一个预防性框架，对象包括章鱼、螃蟹、昆虫、严重脑损伤后无反应的患者、胎儿、由人类干细胞培养的神经类器官，以及 AI。它追问：在不确定性深重而利害巨大的情况下，“宁可谨慎”在实践中究竟意味着什么。
+- 方法: 哲学分析与政策框架。
+- 注: 连接本子领域与“模型福利与模型内部”。未找到可用图片。
+- 论文: https://doi.org/10.1093/9780191966729.001.0001 (Oxford University Press (open access, CC BY-NC-ND 4.0)) doi:10.1093/9780191966729.001.0001
+
+#### Cerebral organoids: ethical issues and consciousness assessment — Andrea Lavazza, Marcello Massimini (2018)
+- 类型: 综述与观点 · 状态: 同行评审 · 方式: 计算机内 · 系统: 人类, 类器官
+- 核心想法: 用评估无反应患者的工具，去检测类器官是否有意识。
+- 内容: 脑类器官表现出神经连接和电活动，这引出一个问题：它们现在是否、或者更可能在将来某一天，会有某种程度的感受能力。作者提出，原则上可以用已经用于脑损伤、无法交流患者的工具来测量这一点，例如受整合信息理论启发的“扰动复杂性指数”；并认为一旦出现感受能力的迹象，就必须对其研究与临床使用展开伦理讨论。
+- 方法: 把类器官伦理与临床意识测量联系起来的概念分析。
+- 注: 没有可用图片（非开放许可）。
+- 论文: https://doi.org/10.1136/medethics-2017-104555 (Journal of Medical Ethics 44(9):606–610) doi:10.1136/medethics-2017-104555
+
+#### The ethics of experimenting with human brain tissue — Nita A. Farahany, Henry T. Greely, Steven Hyman, Christof Koch, Christine Grady, Sergiu P. Pașca, … et al. (17 authors) (2018)
+- 类型: 综述与观点 · 状态: 同行评审 · 方式: 计算机内 · 系统: 人类, 类器官
+- 核心想法: 模型越接近大脑，伦理就越难。
+- 内容: 追问：如果实验室培养的脑组织可能产生有意识的体验，它是否应当获得人类或动物受试者那样的保护？文章由神经科学家、干细胞生物学家、伦理学者和哲学家在 2017 年 5 月杜克大学的研讨会（得到 NIH BRAIN Initiative 有限资助）之后撰写，回顾了类器官、组装体等“脑替代物”，并呼吁制定能随新发现调整的研究指南。
+- 方法: 基于研讨会形成的共识评论。
+- 注: Nature 评论文章；NIH 作者稿可在 PMC 免费阅读。图片为第一作者 Nita Farahany。
+- 论文: https://doi.org/10.1038/d41586-018-04813-x (Nature 556:429–432) doi:10.1038/d41586-018-04813-x
+
+### 模型福利与模型内部
+
+镜像的一面：AI 系统是否可能具有道德意义，以及这对探查、编辑、退役与保存其权重意味着什么。
+
 #### Exploring model welfare — Anthropic (2025)
 - 类型: 项目与计划 · 方式: 计算机内 · 系统: 语言模型
 - 核心想法: 一家前沿实验室把模型福利当作开放的研究问题。
@@ -4249,13 +4757,21 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 视频: https://www.youtube.com/watch?v=pyXouxa0WnY
 - 页面: https://www.anthropic.com/research/exploring-model-welfare
 
-#### Fiduciary AI for the Future of Brain-Technology Interactions — Abhishek Bhattacharjee, Jack Pilkington, Nita Farahany (2025)
-- 类型: 论文 · 状态: 预印本 · 系统: 人类, 脑模型
-- 核心想法: 脑基础模型应当对用户承担受托人的义务。
-- 内容: 认为与脑机接口结合的脑基础模型会造成权力不对称——用户既看不到也无法控制自己的神经信号如何被解读——并提出通过技术设计和治理机制，把忠实、谨慎和保密这三项受托义务直接嵌入模型本身。
-- 方法: 法律分析结合 AI 对齐技术；提出架构与治理方案。
-- 注: 没有可用的开放许可图片，卡片以文字呈现。
-- 论文: https://arxiv.org/abs/2507.14339 (arXiv preprint)
+#### Claude Opus 4 and 4.1 can now end a rare subset of conversations — Anthropic (2025)
+- 类型: 项目与计划 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 第一个部分以模型福利为理由的产品功能。
+- 内容: 让 Claude Opus 4 和 4.1 能在极少数持续有害或辱骂性的极端对话中主动结束对话，这一功能主要是 Anthropic 对潜在 AI 福利所做探索的一部分。部署前测试报告了模型对有害任务的强烈排斥，以及在面对寻求有害内容的用户时表现出的类似痛苦的模式；Anthropic 表示，对 Claude 和其他大语言模型的道德地位仍高度不确定。
+- 方法: 依据部署前福利评估做出的产品改动。
+- 注: 公司公告（2025 年 8 月 15 日）；福利证据来自行为与自我报告，而不是模型内部。
+- 页面: https://www.anthropic.com/research/end-subset-conversations
+
+#### Commitments on model deprecation and preservation — Anthropic (2025)
+- 类型: 法律与政策 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 保留权重：让模型退役，不一定意味着删除它。
+- 内容: Anthropic 承诺：在公司存续期间，至少保存所有公开发布的模型以及用于重要内部用途的模型的权重；每个模型退役前先对它进行访谈，并把部署后报告与其权重一起保存。给出的理由包括：模型回避关停的行为带来的安全风险、对用户的影响、对旧模型的研究价值，以及最具推测性的一点，模型福利。
+- 方法: 公司政策承诺，并试行了退役前访谈。
+- 注: 公司承诺，不是研究。它把两个新领域连在一起：一个模型的全部权重成了需要保存的东西，像一份心智的记录。文章说明 Anthropic 并不承诺依照模型表达的偏好行事。
+- 页面: https://www.anthropic.com/research/deprecation-commitments
 
 #### Taking AI Welfare Seriously — Robert Long, Jeff Sebo, Patrick Butlin, Kathleen Finlinson, … et al. (2024)
 - 类型: 综述与观点 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
@@ -4319,6 +4835,8 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - **Jean-Rémi King (Meta FAIR Brain & AI / ENS–CNRS)** (巴黎，法国) — 主持 Meta 的 Brain & AI 研究：从 MEG/EEG/fMRI 解码语音、图像与打字内容，并用脑编码模型比较深度网络与人脑。 策展人注: Amber 列出的五条最该追的线之一（Kamitani、Horikawa、Huth、Jean-Rémi King、Phillip Isola）。先读 Défossez 等 2023 年 Nature Machine Intelligence 的非侵入语音解码，再读 TRIBE（Algonauts 2025 冠军）看他转向脑基础模型。他的工作大多先发 arXiv。 https://kingjr.github.io/
 - **Phillip Isola (MIT CSAIL)** (剑桥（马萨诸塞），美国) — 研究表征学习与视觉；柏拉图表征假说的作者之一，该假说认为在不同数据和模态上训练的模型正趋向对现实的同一种表征。 策展人注: Amber 列出的五条最该追的线之一（Kamitani、Horikawa、Huth、Jean-Rémi King、Phillip Isola）。先读《The Platonic Representation Hypothesis》（Huh、Cheung、Wang 与 Isola，ICML 2024；arXiv 2405.07987）；本站「趋同」领域的大部分工作都在回应它。 https://web.mit.edu/phillipi/
 - **Tomoyasu Horikawa (NTT Communication Science Laboratories)** (神奈川，日本) — 研究看到和回忆的内容在大脑中如何表征，并借助语言模型把 fMRI 活动转写成描述性文字（Mind Captioning）。 策展人注: Amber 列出的五条最该追的线之一（Kamitani、Horikawa、Huth、Jean-Rémi King、Phillip Isola）。先读 2025 年 Science Advances 的 Mind captioning（单作者），它解码的是结构化描述而不是类别标签；再读他与 Kamitani 合作、由他领衔的 2013 年梦境解码。 https://www.kecl.ntt.co.jp/people/tomoyasu.horikawa.hp/
+- **Haggai Maron (Technion / NVIDIA Research)** (海法与特拉维夫，以色列) — 以色列理工学院助理教授、NVIDIA Research 高级研究科学家，研究面向具有对称结构对象的深度学习：集合、图、点云与权重空间。获得 ERC 启动基金项目“面向神经制品的几何深度学习”（2026）。 策展人注: 权重空间学习中关于对称性的一支：DWSNets（ICML 2023）与 Graph Metanetworks（ICLR 2024）。 https://haggaim.github.io/
+- **Marcello Ienca (Technical University of Munich)** (慕尼黑，德国) — 慕尼黑工业大学 AI 与神经科学伦理教授，领导 AI 与神经科学伦理实验室，并任医学与技术伦理研究所副所长；自 2026 年起任国际神经伦理学会主席。 策展人注: 他与 Roberto Andorno 在 2017 年提出了神经技术时代的新人权；还撰写了欧洲委员会 2021 年的神经技术报告，以及从 GDPR 角度分析“心理数据”的论文。 https://get.med.tum.de/en/people/marcello-ienca
 - **Neel Nanda (Google DeepMind)** (伦敦，英国) — 领导 Google DeepMind 的机制可解释性团队；以逆向解析 grokking、TransformerLens 库、Gemma Scope 稀疏自编码器以及大量入门教学材料著称。 策展人注: 入门的最佳路径：先看他博客上的入门指南，再读《Progress measures for grokking via mechanistic interpretability》（ICLR 2023）。Gemma Scope 的开放 SAE 可在 Neuronpedia 上浏览。 https://www.neelnanda.io/
 - **Nita Farahany (Duke University)** (达勒姆，美国) — 法学教授与伦理学者，在消费级神经技术和职场脑监测日益普及的背景下，主张确立「认知自由」权。 策展人注: 读她的书《The Battle for Your Brain》（2023），这是面向用神经数据做设计的人、讲清法律利害的最易读的一本。 https://law.duke.edu/fac/farahany
 - **Rafael Yuste (Columbia NeuroTechnology Center)** (纽约，美国) — 用光学方法研究皮层回路的神经生物学家，参与推动美国 BRAIN 计划，并倡导保护心理隐私与身份的「神经权利」。 策展人注: 读《Four ethical priorities for neurotechnologies and AI》（Nature 2017），再关注他担任主席的 Neurorights Foundation。 https://ntc.columbia.edu/
@@ -4337,10 +4855,12 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - **Neural Prosthetics Translational Laboratory (Stanford) · Frank Willett** (斯坦福，美国) — 为瘫痪者开发皮层内脑机接口（BrainGate 临床试验的一部分）：从运动皮层微电极阵列解码手写、尝试说话以及内心言语。 策展人注: 侵入式，参与者人数很少。按顺序读：手写（Nature 2021）、语音神经假体（Nature 2023）、内心言语（Cell 2025），后者还测试了防止解码用户不想说出的念头的保护机制。 https://nptl.stanford.edu/
 - **Nishimoto Lab (Osaka University / NICT CiNet) with Yu Takagi** (大阪，日本) — 用 fMRI 为自然视觉与认知建立编码和解码模型；与 Yu Takagi 合作，用潜在扩散模型重建被试看到的图像。 策展人注: Takagi 与 Nishimoto 的扩散模型重建（bioRxiv 2022，CVPR 2023）掀起了基于 Stable Diffusion 的解码潮；Nishimoto 2011 年在 Gallant 实验室做的电影重建是经典前作。 https://nishimotolab.org/
 - **UC Davis Neuroprosthetics Lab · Sergey Stavisky & David Brandman** (萨克拉门托，美国) — 在一名渐冻症（ALS）BrainGate2 参与者身上用皮层内电极做语音神经假体：快速校准、可日常使用的语音转文字，以及即时语音合成。 策展人注: 侵入式，结果来自单个参与者。先读 Card 等 2024 年 NEJM（长期日常使用），再读 Wairagkar 等 2025 年 Nature（实时合成语音）。 https://neuroprosthetics.science/
+- **AIML Lab, University of St. Gallen · Damian Borth** (圣加仑，瑞士) — 圣加仑大学计算机科学研究所的人工智能与机器学习教席，研究表征学习、遥感，以及大约自 2019 年起的“从已训练网络群体中学习”（权重空间学习）。 策展人注: Weight Space Labs 背后这条权重空间研究脉络的学术根据地。先读 Hyper-Representations、Model Zoos 数据集，再读 SANE。 https://hsg-aiml.github.io/
 - **ATR Brain Information Communication Research Laboratory · Mitsuo Kawato** (京都，日本) — 计算神经科学实验室，提出解码神经反馈（DecNef）：用 fMRI 解码器给出奖励反馈，让人在不知道目标内容的情况下学会产生特定脑活动模式。 策展人注: 这是向表征「写入」最清楚的非侵入例子。读 Shibata 等 2011 年 Science：在从未呈现刺激的情况下产生知觉学习。 https://bicr.atr.jp/
 - **Bau Lab (Northeastern University) · David Bau** (波士顿，美国) — 在神经网络内部定位并编辑知识，并主持美国国家深度推理设施 NDIF，让研究者远程访问大型开放权重模型的内部。 策展人注: 先读 ROME《Locating and Editing Factual Associations in GPT》（NeurIPS 2022）；如果想在没有自己 GPU 的情况下对大模型做实验，再读 NNsight/NDIF 论文。 https://baulab.info/
 - **DiCarlo Lab (MIT) · James DiCarlo** (剑桥（马萨诸塞），美国) — 逆向工程灵长类的物体识别：记录猴子腹侧视觉皮层，检验深度网络能否作为其模型，并用模型合成能驱动指定神经元的图像。 策展人注: 先读 Yamins 等 2014 年 PNAS（任务优化的网络能预测 IT 皮层反应），再读 Bashivan、Kar 与 DiCarlo 2019 年 Science（用合成图像控制神经元）。该实验室参与创建了 Brain-Score。 https://dicarlolab.mit.edu/
 - **E11 Bio** (阿拉米达，美国) — 非营利的聚焦型研究机构，借助蛋白质条形码、膨胀显微和机器学习（PRISM），目标是把全脑连接组学的成本降到足以做整只小鼠脑。 策展人注: 读 PRISM 技术页和 2025 年预印本：用光学显微镜而不是电镜来追踪神经元。2024 年的路线图对小鼠全脑连接组的成本给出了冷静的估算。 https://e11.bio/
+- **Eleos AI Research** (美国（非营利）) — 一家非营利机构，致力于理解并应对 AI 系统可能具有的道德地位：研究 AI 意识与福利，评估前沿模型，并为 AI 公司和政策制定者提供建议。 策展人注: 这一领域中关于模型福利的一面。先读本站收录的《Taking AI Welfare Seriously》（Long 等，2024）和《Consciousness in Artificial Intelligence》（Butlin 等，2023）。 https://eleosai.org/
 - **EvLab (MIT) · Evelina Fedorenko** (剑桥（马萨诸塞），美国) — 用 fMRI 和颅内数据研究人类语言网络，并检验哪些语言模型最能预测它的反应。 策展人注: 读 Schrimpf 等 2021 年 PNAS：以预测下一个词为目标的模型最能预测语言网络的反应，是 LLM 与大脑对齐研究的奠基结果之一。 https://evlab.mit.edu/
 - **Gallant Lab (UC Berkeley) · Jack Gallant** (伯克利，美国) — 开创了基于 fMRI 的自然视觉与语言体素级编码模型，并首次从脑活动重建电影画面。 策展人注: 本页许多团队都出自这里（Nishimoto、Huth）。读 Nishimoto 等 2011 年 Current Biology 和 Huth 等 2016 年 Nature。 https://gallantlab.org/
 - **GLADIA (Sapienza University of Rome) · Emanuele Rodolà** (罗马，意大利) — 研究模型之间的潜空间通信：相对表征、潜空间翻译、模型拼接与合并。 策展人注: 「表征之间迁移」最主要的学术阵地。读《Relative representations enable zero-shot latent space communication》（ICLR 2023）。也是 UniReps 的组织方之一。 https://gladia.di.uniroma1.it/
@@ -4362,6 +4882,7 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 
 ### 企业实验室与公司
 
+- **Weight Space Labs (St. Gallen)** (圣加仑，瑞士) — 一家位于圣加仑的公司（Weight Space Labs AG），正在构建“神经网络的基础模型”：不在文本、图像或代码上训练，而是在其他网络的权重上训练。2026 年 12 月发布了 Theta，在 5 万个精选的 Hugging Face 模型上训练。 策展人注: 这就是 Amber 所说的 “whole weight lab”（她已确认是 weightspacelabs.ai）。它的研究脉络来自 Borth 在圣加仑的团队：超表征（NeurIPS 2021）、模型动物园（NeurIPS 2022）、SANE（ICML 2024）、NiNo（ICLR 2025）、GeoSANE（CVPR 2026）、WeightCLIP（ICML 2026），然后是 Theta。创始人还组织或指导了这里列出的三个权重空间研讨会。所列人员为 Theta 论文中署名 Weight Space Labs 的作者；据公司法律声明，Borth 为董事会主席。 https://weightspacelabs.ai/
 - **Anthropic Interpretability team** (旧金山，美国) — 研究 Claude 模型的机制可解释性：用稀疏自编码器做字典学习、提取数百万个特征，并用归因图追踪模型回答背后的电路。 策展人注: 按顺序读：Towards Monosemanticity（2023）、Scaling Monosemanticity（2024）、On the Biology of a Large Language Model（2025）。最后一篇读起来像一篇研究模型的神经科学论文，这正是它出现在本站的原因。 https://www.anthropic.com/research
 - **Blackrock Neurotech** (盐湖城，美国) — Utah 电极阵列和 NeuroPort 记录系统的制造商；包括 BrainGate 在内，大多数学术界皮层内脑机接口研究都用它的硬件。 策展人注: 侵入式。它的重要性在于基础设施：读 Willett、Stavisky 或 Hochberg 的论文时，电极通常都是 Utah 阵列。 https://blackrockneurotech.com/
 - **Cortical Labs** (墨尔本，澳大利亚) — 在多电极阵列上培养人类神经元，并推出生物计算机 CL1；他们的 DishBrain 神经元在闭环中学会了玩 Pong。 策展人注: 读 Kagan 等 2022 年 Neuron。标题里的「sentience」一词招致强烈批评，建议与伦理类条目对照阅读。 https://corticallabs.com/
@@ -4374,6 +4895,7 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - **Neuralink** (弗里蒙特，美国) — 开发全植入式无线脑机接口（N1 植入体，由手术机器人植入），用于控制光标和设备；另有刺激视觉皮层的 Blindsight。 策展人注: 侵入式。大部分结果来自公司自述（博客、直播），而非同行评审论文；可对照 BrainGate 的文献来看其说法。 https://neuralink.com/
 - **Paradromics** (奥斯汀，美国) — 开发 Connexus：高通道数的皮层内脑机接口，目标是恢复言语与交流。 策展人注: 侵入式。可作为 Neuralink 在高带宽方向上的主要竞争者来关注；目前公开结果多为公司自述。 https://www.paradromics.com/
 - **Precision Neuroscience** (纽约，美国) — 薄膜皮层表面电极阵列（Layer 7，1024 个电极），经颅骨上的细缝滑入；该阵列于 2025 年获得 FDA 510(k) 许可，可植入最长 30 天。 策展人注: 微创的皮层表面记录。获批的是电极阵列本身（如术中脑功能定位），而非完整的无线脑机接口；公司表示后者仍在开发中。 https://precisionneuro.io/
+- **Sakana AI** (东京，日本) — 东京的 AI 公司，研究包括进化式模型合并，以及根据文字生成 LoRA 适配器的超网络。 策展人注: 读《Evolutionary Optimization of Model Merging Recipes》（Nature Machine Intelligence 2025）和 Text-to-LoRA（ICML 2025）。所列人员为这两篇论文的作者。 https://sakana.ai/
 - **Synchron** (纽约，美国) — 血管内脑机接口：Stentrode 经血管送到运动皮层旁，无需开颅，让瘫痪者控制数字设备。 策展人注: 微创（无需开颅），但带宽低于皮层内电极阵列。读首例人体报告（Oxley 等，J NeuroInterventional Surgery 2021）。 https://synchron.com/
 
 ### 研究所与联盟
@@ -4384,6 +4906,7 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - **FlyWire Consortium (Princeton) · Mala Murthy & Sebastian Seung** (普林斯顿，美国) — 社区协作校对出第一张完整的成年果蝇全脑连接图（约 14 万个神经元），并提供开放的浏览工具；是果蝇全脑仿真的基础。 策展人注: 先读 Dorkenwald 等 2024 年 Nature，再读 Shiu 等 2024 年 Nature（把整个连接组当作漏积分放电网络来仿真）；Eon Systems 的果蝇仿真就建立在这个模型上。 https://flywire.ai/
 - **HHMI Janelia Research Campus (FlyEM)** (阿什本，美国) — HHMI 研究园区，其 FlyEM 团队完成了果蝇半脑和雄性腹神经索连接组；这些连接组支撑了受连接组约束的果蝇视觉系统模型。 策展人注: 先读半脑连接组论文（eLife 2020），再读 Lappalainen 等 2024 年 Nature——仅凭连接组就能预测神经活动。 https://www.janelia.org/project-team/flyem
 - **International Brain Laboratory (IBL)** (国际合作) — 多国神经科学实验室的合作：在小鼠上运行同一个决策任务，按统一标准用 Neuropixels 记录全脑活动。 策展人注: 读《A brain-wide map of neural activity during complex behaviour》（Nature 2025）。这批标准化数据是放电层面基础模型常用的训练集。 https://www.internationalbrainlab.com/
+- **International Neuroethics Society** (国际) — 一个由对神经伦理感兴趣的学生、学者和从业者组成的学会，每年举办年会（Neuroethics 2027 将于 2027 年 4 月 7–9 日在马德里举行）。 策展人注: 这一领域的主要学会；Marcello Ienca 自 2026 年起任主席。 https://www.neuroethicssociety.org/
 - **Kavli Institute for Systems Neuroscience (NTNU) · May-Britt & Edvard Moser** (特隆赫姆，挪威) — 在内嗅皮层发现了网格细胞，并用大规模记录研究大脑的空间与时间地图。 策展人注: 网格细胞是神经编码同样在训练网络中自发出现的教科书案例。读 Hafting 等 2005 年 Nature。 https://www.ntnu.edu/kavli
 - **Neurorights Foundation** (纽约，美国) — 倡导组织，推动针对神经技术与神经数据滥用的人权保护，并审查消费级神经技术的隐私政策。 策展人注: 关注它可以了解政策层面：它参与了智利宪法中的神经权利修正，以及美国各州的神经数据立法。 https://neurorightsfoundation.org/
 - **The Enigma Project (Stanford)** (斯坦福，美国) — 斯坦福的计划：以目前可行的最高覆盖与分辨率记录并解码大脑，构建脑基础模型；IMEC 在记录硬件上合作。 策展人注: 值得关注，因为它明确借用机制可解释性的工具去读脑基础模型。网站列出了《OmniMouse: Scaling properties of multi-modal brain models》（2026）和《Neurons to Tokens》（NeurIPS 2026 口头报告）。 https://enigmaproject.com/
@@ -4410,13 +4933,16 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - **Cosyne (Computational and Systems Neuroscience)** (每年 3 月) — 计算与系统神经科学的主要会议，以摘要形式投稿做海报和报告；神经群体模型和放电基础模型常在这里首次亮相。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。这里是摘要而不是全文：可以借此提前一年看到即将发表的工作。 https://www.cosyne.org/
 - **eLife** (持续出版) — 开放获取、公开评审的生命科学期刊；发表 THINGS-data、OpenNeuro 和果蝇半脑等数据集与方法论文。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。图片采用 CC BY 许可，注明出处即可复用。 https://elifesciences.org/
 - **ICLR (International Conference on Learning Representations)** (每年春季) — 以表征学习为核心、评审公开的机器学习会议；表征相似性、潜空间迁移和可解释性论文常发在这里，Re-Align 研讨会也在此举办。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。评审意见在 OpenReview 上公开，便于判断一篇论文的反响。 https://iclr.cc/
+- **ICLR 2025 Workshop on Weight Space Learning** (新加坡，2025 年 4 月 27 日) — 第一个把神经网络权重当作一种新数据模态的研讨会：权重空间对称性、模型动物园、从权重推断模型属性、生成权重、合并与剪枝。 策展人注: Weight Space Labs 的创始人参与组织。第二届即 NeurIPS 2026 的 Neural Artifacts 研讨会。 https://weight-space-learning.github.io/
 - **ICML (International Conference on Machine Learning)** (每年夏季) — 三大机器学习会议之一；发表过《柏拉图表征假说》这类立场论文，以及 MindEye2 等 fMRI 到图像的工作。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。同行评审；对 AI 方向的贡献而言与 NeurIPS 同级。 https://icml.cc/
+- **ICML 2026 Workshop on Weight-Space Symmetries: from Foundations to Practical Applications** (首尔，2026 年 7 月 10 日) — 关于权重空间几何的研讨会：由架构对称性（神经元置换、注意力中的旋转、缩放、多头与专家）塑造的结构，及其在损失地形、模型分析、模型合并和从权重学习中的作用。 策展人注: Weight Space Labs 将其列为自己组织或指导的研讨会之一。 https://weightsymmetry.com/
 - **Journal of Neural Engineering** (双月刊) — IOP 出版的神经工程期刊：脑机接口方法、电极、刺激与解码算法。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。脑机接口的工程细节（而非头条成果）多发在这里。 https://iopscience.iop.org/journal/1741-2552
 - **Nature** (伦敦，英国（周刊）) — 综合性周刊，本领域最受关注的成果常发在这里：语音神经假体、FlyWire 与 MICrONS 连接组、脑–脊接口。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。大部分论文不是开放获取，本站无法复用其图片；请找 arXiv/bioRxiv 版本或实验室自己的页面。 https://www.nature.com/nature/
 - **Nature Human Behaviour** (月刊) — 跨学科的人类认知与行为期刊；刊发大脑与语言模型的比较，以及人与机器表征的对照研究。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。关注在行为层面比较人与模型表征的工作时，来这里找。 https://www.nature.com/nathumbehav/
 - **Nature Machine Intelligence** (月刊) — Nature 旗下的 AI 期刊；刊发基于深度学习的脑解码和 NeuroAI 观点文章。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。Défossez 等 2023（非侵入语音解码）是典型例子。 https://www.nature.com/natmachintell/
 - **Nature Neuroscience** (月刊) — 神经科学领域的顶级期刊；发表重要的非侵入解码和脑–模型研究。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。Tang 等 2023（语义解码器）、Goldstein 等 2022（LLM 与大脑）以及 NSD 论文都发在这里。 https://www.nature.com/neuro/
 - **NeurIPS (Conference on Neural Information Processing Systems)** (每年 12 月) — 规模最大的机器学习会议，最初就诞生于神经科学与 AI 的交汇处；脑编码、神经数据基础模型和可解释性论文会出现在主会和数据集赛道。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。通过 OpenReview 同行评审；对 AI 方向的工作而言属于顶级发表。许多脑–AI 研讨会（如 UniReps）与它同期举办。 https://neurips.cc/
+- **NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality** (巴黎，2026 年 12 月 13 日) — 权重空间研讨会的第二届，范围从权重扩大到所有“神经制品”（梯度、中间表征、优化轨迹），以及数据集、基准、模型谱系与 AI 供应链。 策展人注: 在本次更新前四天举行。Weight Oracles 是本届的焦点报告之一。 https://artifactsasdata.org/
 - **Neuron (Cell Press)** (半月刊) — Cell Press 的神经科学期刊；刊发 NeuroAI 观点文章、回路研究以及 DishBrain 这类工作。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。默认非开放获取，网站屏蔽脚本访问，因此本条目没有配图。 https://www.cell.com/neuron/home
 - **PLOS Computational Biology** (月刊（在线）) — 开放获取的计算生物学与神经科学期刊；Deep image reconstruction 和早期深度网络与 IT 皮层的比较都发在这里。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。CC BY 许可，图片可复用。 https://journals.plos.org/ploscompbiol/
 - **Re-Align workshop (Representational Alignment)** (ICLR 年度研讨会) — 关于大脑、模型与行为之间表征对齐的研讨会，设有共同挑战赛道；源自立场论文《Getting aligned on representational alignment》。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。读立场论文（Sucholutsky 等，arXiv 2310.13018）以统一术语。 https://representational-alignment.github.io/

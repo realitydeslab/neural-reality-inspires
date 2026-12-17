@@ -2,7 +2,7 @@
 
 > A map of neural representation across animal brains, human neuroscience and AI models, compiled by Reality Design Lab: connectomes and whole-brain emulation, neural codes, brain–model alignment, representational convergence (the Platonic hypothesis), brain foundation models, representation transfer between models and brains, brain decoding, brain–computer interfaces, brain stimulation and writing, interpretability as the neuroscience of models, neural organoids and biological computing, and neurorights. Every entry was checked against its source (arXiv, Crossref, PubMed or the work's own page).
 
-462 works (Connectomes & Whole-Brain Emulation (44), Neural Codes in Brains (37), Brain–Model Alignment (37), Representational Convergence (24), Brain Foundation Models (29), Representation Transfer (38), Brain Decoding (56), Brain–Computer Interfaces (35), Brain Stimulation & Writing (41), Interpretability as Model Neuroscience (51), Neural Organoids & Biological Computing (45), Neurorights & Society (25)); 421 with papers (102 preprints), 93 groups, people, resources and venues; updated 2026-12-17. Bilingual (English / Simplified Chinese).
+520 works (Connectomes & Whole-Brain Emulation (44), Neural Codes in Brains (37), Brain–Model Alignment (37), Representational Convergence (24), Brain Foundation Models (29), Representation Transfer (37), Brain Decoding (56), Brain–Computer Interfaces (35), Brain Stimulation & Writing (41), Interpretability as Model Neuroscience (51), Weight Space Learning (42), Neural Organoids & Biological Computing (45), Neuroethics (42)); 475 with papers (113 preprints), 103 groups, people, resources and venues; updated 2026-12-17. Bilingual (English / Simplified Chinese).
 
 ## Full catalog
 
