@@ -1,0 +1,4202 @@
+{
+ "batch": "interp-society",
+ "works": [
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "superposition",
+    "polysemanticity",
+    "sparse features"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "elhage-2022-toy-models-superposition",
+   "title": "Toy Models of Superposition",
+   "year": 2022,
+   "date": "2022-09-21",
+   "authors": "Nelson Elhage, Tristan Hume, Catherine Olsson, Nicholas Schiefer, … et al.",
+   "groups": [],
+   "field": "interp",
+   "sub": "features",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Builds small toy networks in which polysemanticity can be understood completely: models store more sparse features than they have neurons by packing them in 'superposition'. The paper reports a phase change in when features are stored this way, a link to the geometry of uniform polytopes, and evidence connecting superposition to adversarial examples.",
+   "description_zh": "用极小的玩具网络把“多义性”彻底讲清楚：当特征足够稀疏时，模型会把比神经元数量更多的特征以“叠加”方式塞进同一组神经元里。论文报告了特征何时进入叠加状态的相变、它与均匀多面体几何的联系，以及叠加与对抗样本之间的关联证据。",
+   "idea_en": "A neuron that means many things is the model compressing more features than it has room for.",
+   "idea_zh": "一个神经元身兼多义，是模型在有限空间里压缩了更多特征。",
+   "method": "Small ReLU networks trained on synthetic sparse features; analysis of the learned weight geometry.",
+   "method_zh": "在合成稀疏特征上训练小型 ReLU 网络，分析学到的权重几何。",
+   "note": "The theoretical motivation for the sparse-autoencoder programme that follows (Towards Monosemanticity, Scaling Monosemanticity).",
+   "note_zh": "后续稀疏自编码器路线（Towards Monosemanticity、Scaling Monosemanticity）的理论出发点。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2209.10652",
+    "arxiv": "2209.10652",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Transformer Circuits Thread / arXiv",
+    "title": "Toy Models of Superposition"
+   },
+   "source_url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+   "images": [
+    {
+     "url": "https://transformer-circuits.pub/images/superposition.png",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://transformer-circuits.pub/"
+    }
+   ],
+   "verified": "arxiv abs + transformer-circuits page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "sparse autoencoder",
+    "dictionary learning",
+    "monosemanticity"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "bricken-2023-towards-monosemanticity",
+   "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
+   "year": 2023,
+   "date": "2023-10-04",
+   "authors": "Trenton Bricken, Adly Templeton, Joshua Batson, Brian Chen, … Chris Olah",
+   "field": "interp",
+   "sub": "features",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Trains a sparse autoencoder on a one-layer transformer and decomposes its 512 MLP neurons into more than 4,000 features, many of which respond to one recognisable thing (Arabic script, DNA sequences, base64, Hebrew). Individual neurons in the same model are polysemantic, mixing citations, English dialogue, HTTP requests and Korean text.",
+   "description_zh": "在一层 Transformer 上训练稀疏自编码器，把 512 个 MLP 神经元分解成 4000 多个特征，其中许多只对一种可辨认的东西起反应（阿拉伯文字、DNA 序列、base64、希伯来文）。而同一模型中的单个神经元是多义的，会同时响应学术引用、英文对话、HTTP 请求和韩文。",
+   "idea_en": "Swap neurons for learned dictionary features and a model's vocabulary of concepts becomes readable.",
+   "idea_zh": "把神经元换成学出来的字典特征，模型的概念词汇就变得可读。",
+   "method": "Sparse autoencoder (dictionary learning) on MLP activations of a one-layer transformer; human and automated interpretability ratings.",
+   "method_zh": "对一层 Transformer 的 MLP 激活做稀疏自编码（字典学习），并用人工与自动方式评估可解释性。",
+   "paper": {
+    "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Transformer Circuits Thread",
+    "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning"
+   },
+   "source_url": "https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning",
+   "images": [
+    {
+     "url": "https://assets.claude.com/640af153738642e626b5d727d9e62b081534cf8a.jpg",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning"
+    }
+   ],
+   "verified": "transformer-circuits page + anthropic.com page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "sparse autoencoder",
+    "superposition",
+    "automated interpretability"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "cunningham-2023-sae-interpretable-features",
+   "title": "Sparse Autoencoders Find Highly Interpretable Features in Language Models",
+   "year": 2023,
+   "date": "2023-09-15",
+   "authors": "Hoagy Cunningham, Aidan Ewart, Logan Riggs, Robert Huben, Lee Sharkey",
+   "field": "interp",
+   "sub": "features",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "An independent, near-simultaneous demonstration that sparse autoencoders trained on a language model's internal activations learn features that are more interpretable and monosemantic than directions found by other methods, as scored by automated interpretability. The learned features localise the components causally responsible for the indirect-object-identification task more finely than earlier decompositions.",
+   "description_zh": "与 Anthropic 几乎同时、独立发表的工作：在语言模型内部激活上训练的稀疏自编码器，学到的特征比其他方法找到的方向更可解释、更单义（用自动可解释性评分衡量）。这些特征还能比以往分解更精细地定位“间接宾语识别”任务中起因果作用的成分。",
+   "idea_en": "Superposition can be undone at scale with an unsupervised sparse dictionary.",
+   "idea_zh": "叠加可以用无监督的稀疏字典大规模地拆开。",
+   "method": "Sparse autoencoders on residual-stream activations of Pythia models; automated interpretability scoring; activation patching on IOI.",
+   "method_zh": "在 Pythia 模型残差流激活上训练稀疏自编码器；自动可解释性评分；在 IOI 任务上做激活修补。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2309.08600",
+    "arxiv": "2309.08600",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Sparse Autoencoders Find Highly Interpretable Features in Language Models"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2309.08600v3/images/sparse_coding_overview_1309.png",
+     "kind": "figure",
+     "credit": "Cunningham et al. 2023, arXiv:2309.08600, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2309.08600"
+    }
+   ],
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "sparse autoencoder",
+    "Claude 3 Sonnet",
+    "Golden Gate Bridge feature",
+    "safety features"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "start"
+   ],
+   "id": "templeton-2024-scaling-monosemanticity",
+   "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
+   "year": 2024,
+   "date": "2024-05-21",
+   "authors": "Adly Templeton, Tom Conerly, Jonathan Marcus, Jack Lindsey, … Tom Henighan",
+   "field": "interp",
+   "sub": "features",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm",
+    "multimodal-model"
+   ],
+   "description": "Scales sparse autoencoders to a production model, Claude 3 Sonnet, training dictionaries of about 1M, 4M and 34M features on its middle layer. The features are highly abstract: many are multilingual and multimodal (one fires on the Golden Gate Bridge in English, other languages and images), and some relate to safety (security vulnerabilities, deception, sycophancy, bias). Clamping features up or down changes behaviour accordingly.",
+   "description_zh": "把稀疏自编码器扩展到生产级模型 Claude 3 Sonnet，在其中间层训练了约 100 万、400 万和 3400 万个特征的字典。这些特征高度抽象：许多跨语言、跨模态（例如一个特征对英文、其他语言和图片中的金门大桥都会激活），部分与安全相关（安全漏洞、欺骗、谄媚、偏见）。把特征调高或调低，模型行为会随之改变。",
+   "idea_en": "Dictionary learning works on a frontier model: concepts inside Claude are multilingual, multimodal and steerable.",
+   "idea_zh": "字典学习在前沿模型上同样有效：Claude 内部的概念跨语言、跨模态，而且可以被引导。",
+   "method": "Sparse autoencoders of three sizes on the middle-layer residual stream of Claude 3 Sonnet, sized with scaling laws; feature steering experiments.",
+   "method_zh": "在 Claude 3 Sonnet 中间层残差流上训练三种规模的稀疏自编码器（按缩放律确定规模），并做特征引导实验。",
+   "note": "Features found are a small subset of what the model represents; Anthropic notes that mapping all of them would cost more compute than training the model.",
+   "note_zh": "找到的特征只是模型所表征内容的一小部分；Anthropic 指出要全部找出，算力成本会超过训练模型本身。",
+   "paper": {
+    "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Transformer Circuits Thread",
+    "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet"
+   },
+   "source_url": "https://www.anthropic.com/research/mapping-mind-language-model",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=CJIbCV92d88",
+    "credit": "Anthropic"
+   },
+   "images": [
+    {
+     "url": "https://assets.claude.com/34fcd456b7d2b539fa0a56a4236be3e760883040.jpg",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/research/mapping-mind-language-model"
+    }
+   ],
+   "verified": "transformer-circuits page + anthropic.com page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "TopK SAE",
+    "GPT-4",
+    "scaling laws",
+    "16M latents"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "gao-2024-scaling-evaluating-sae",
+   "title": "Scaling and evaluating sparse autoencoders",
+   "year": 2024,
+   "date": "2024-06-06",
+   "authors": "Leo Gao, Tom Dupré la Tour, Henk Tillman, Gabriel Goh, … et al.",
+   "field": "interp",
+   "sub": "features",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "OpenAI uses k-sparse (TopK) autoencoders to control sparsity directly, finds clean scaling laws in autoencoder size and sparsity, and trains a 16-million-latent autoencoder on GPT-4 activations for 40 billion tokens. It also proposes new feature-quality metrics; OpenAI's release notes that passing GPT-4's activations through the autoencoder performs like a model trained with roughly 10x less compute.",
+   "description_zh": "OpenAI 用 k-稀疏（TopK）自编码器直接控制稀疏度，发现自编码器规模与稀疏度之间有清晰的缩放律，并在 GPT-4 的激活上用 400 亿 token 训练了一个 1600 万隐变量的自编码器。论文还提出了新的特征质量指标；OpenAI 的发布说明指出，把 GPT-4 的激活经过自编码器重建后，表现相当于一个训练算力约少 10 倍的模型。",
+   "idea_en": "Sparse autoencoders follow scaling laws, and they can be trained on GPT-4 itself.",
+   "idea_zh": "稀疏自编码器遵循缩放律，并且可以直接在 GPT-4 上训练。",
+   "method": "TopK sparse autoencoders; scaling sweeps; new metrics for feature recovery, explainability and downstream sparsity.",
+   "method_zh": "TopK 稀疏自编码器；规模扫描；用于特征恢复、可解释性和下游稀疏性的新指标。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2406.04093",
+    "arxiv": "2406.04093",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Scaling and evaluating sparse autoencoders"
+   },
+   "source_url": "https://openai.com/index/extracting-concepts-from-gpt-4/",
+   "images": [
+    {
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/53G9eNsYjVuqZ885GWG8lB/cba66af1ab4fa283d8686e66f20a9a1d/sparse-autoencoders-cover.png?w=1600&h=900&fit=fill",
+     "kind": "og",
+     "credit": "OpenAI",
+     "licence": "© OpenAI, from the project page",
+     "source": "https://openai.com/index/extracting-concepts-from-gpt-4/"
+    },
+    {
+     "url": "https://arxiv.org/html/2406.04093v1/fig_gpt4_lofc_small.png",
+     "kind": "figure",
+     "credit": "Gao et al. 2024, arXiv:2406.04093, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2406.04093"
+    }
+   ],
+   "verified": "arxiv abs + openai.com page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "Gemma Scope",
+    "JumpReLU",
+    "open SAEs",
+    "Neuronpedia"
+   ],
+   "code_url": "",
+   "demo_url": "https://www.neuronpedia.org/gemma-scope",
+   "data_url": "https://huggingface.co/google/gemma-scope",
+   "collections": [],
+   "id": "lieberum-2024-gemma-scope",
+   "title": "Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2",
+   "year": 2024,
+   "date": "2024-08-09",
+   "authors": "Tom Lieberum, Senthooran Rajamanoharan, Arthur Conmy, Lewis Smith, … et al.",
+   "field": "interp",
+   "sub": "features",
+   "kind": "dataset",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Google DeepMind releases an open suite of JumpReLU sparse autoencoders trained on all layers and sub-layers of Gemma 2 2B and 9B and on selected layers of Gemma 2 27B, plus SAEs on instruction-tuned Gemma 2 9B. The weights are on Hugging Face and an interactive demo runs on Neuronpedia, so that academic labs can do SAE research without training their own.",
+   "description_zh": "Google DeepMind 发布了一套开放的 JumpReLU 稀疏自编码器：覆盖 Gemma 2 2B 和 9B 的所有层与子层，以及 Gemma 2 27B 的部分层，另有在指令微调版 Gemma 2 9B 上训练的版本。权重放在 Hugging Face，交互演示放在 Neuronpedia，让学术实验室不必自己训练就能做 SAE 研究。",
+   "idea_en": "A public microscope: pretrained feature dictionaries for every layer of an open model.",
+   "idea_zh": "一台公共显微镜：为开放模型的每一层都准备好现成的特征字典。",
+   "method": "JumpReLU SAEs trained on Gemma 2 activations; standard quality metrics released with the weights.",
+   "method_zh": "在 Gemma 2 激活上训练 JumpReLU SAE，并随权重一同公布标准质量指标。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2408.05147",
+    "arxiv": "2408.05147",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2"
+   },
+   "source_url": "https://deepmind.google/discover/blog/gemma-scope-helping-the-safety-community-shed-light-on-the-inner-workings-of-language-models/",
+   "images": [
+    {
+     "url": "https://lh3.googleusercontent.com/ZN0zo9QyZbJqmSHVZT9rV_fZP00iifUwShU0HF8mhT7ehoFuc8zuTmZo_zWh6jClszNO-BLRKZ2GIXAptIMPTjBCTwKQ_NZGC90kj91PKUTEfjFqCA=w1440-h810-n-nu",
+     "kind": "og",
+     "credit": "Google DeepMind",
+     "licence": "© Google DeepMind, from the project page",
+     "source": "https://deepmind.google/discover/blog/gemma-scope-helping-the-safety-community-shed-light-on-the-inner-workings-of-language-models/"
+    }
+   ],
+   "verified": "arxiv abs + deepmind blog page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "Neuronpedia",
+    "feature dashboards",
+    "open source",
+    "steering"
+   ],
+   "code_url": "https://github.com/hijohnnylin/neuronpedia",
+   "demo_url": "https://www.neuronpedia.org/",
+   "data_url": "",
+   "collections": [],
+   "id": "neuronpedia-2026-platform",
+   "title": "Neuronpedia",
+   "year": 2026,
+   "authors": "Johnny Lin et al. (open-source project)",
+   "field": "interp",
+   "sub": "features",
+   "kind": "tool",
+   "status": "other",
+   "systems": [
+    "llm"
+   ],
+   "description": "An open-source interpretability platform for exploring, visualising and steering the internals of AI models. It hosts feature dictionaries such as Gemma Scope, the circuit-tracer attribution graphs, and live demos of the Assistant Axis, Natural Language Autoencoders and the Jacobian Lens; its November 2026 post reports 8.6M neurons for 9 models and 1.3M community explanations.",
+   "description_zh": "一个开源的可解释性平台，用来浏览、可视化和引导 AI 模型的内部。它托管了 Gemma Scope 等特征字典、circuit-tracer 归因图，以及 Assistant Axis、自然语言自编码器和 Jacobian Lens 的在线演示；2026 年 11 月的帖子称平台收录了 9 个模型的 860 万个神经元和 130 万条社区解释。",
+   "idea_en": "A shared atlas where anyone can look up what a feature or neuron in a model does.",
+   "idea_zh": "一份公共图谱：任何人都可以查到模型里某个特征或神经元在做什么。",
+   "method": "Web platform with feature dashboards, steering, attribution-graph viewer and data exports.",
+   "method_zh": "提供特征面板、引导、归因图查看器和数据导出的网页平台。",
+   "note": "Page content as of December 2026.",
+   "note_zh": "内容以 2026 年 12 月的页面为准。",
+   "source_url": "https://www.neuronpedia.org/",
+   "images": [
+    {
+     "url": "local:data/shots/interp-society-neuronpedia.png",
+     "kind": "screenshot",
+     "credit": "Screenshot",
+     "licence": "Screenshot of https://www.neuronpedia.org/",
+     "source": "https://www.neuronpedia.org/"
+    }
+   ],
+   "verified": "page + about page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "neurons",
+    "mixture of experts",
+    "Goodfire",
+    "ablation"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "tigges-2026-neurons-interpretable-basis",
+   "title": "Neurons as an Interpretable Basis",
+   "year": 2026,
+   "date": "2026-11-10",
+   "authors": "Curt Tigges, Matthew Kowal, Thomas McGrath, Owen Lewis, Nick Cammarata",
+   "groups": [],
+   "field": "interp",
+   "sub": "features",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Goodfire revisits individual neurons as units of explanation in Qwen3.6-35B-A3B, a mixture-of-experts model with 5 million neurons. Ablating the weakest 92.2% of routed-neuron activations costs only 1.2–2.2 points of log-likelihood on benchmarks without generated reasoning; most neurons have one causally dominant mode, and for 94% of neurons generated text drives them beyond the maximum found in a 10B-token corpus.",
+   "description_zh": "Goodfire 在拥有 500 万神经元的混合专家模型 Qwen3.6-35B-A3B 上重新审视“单个神经元能否作为解释单位”。消融最弱的 92.2% 路由神经元激活，在不生成推理的基准上对数似然只下降 1.2–2.2 分；多数神经元只有一个在因果上占主导的模式；对 94% 的神经元，生成的文本能把它激活到超过 100 亿 token 语料中的最大值。",
+   "idea_en": "Before learning a new basis, check whether the model's own neurons are already sparse and readable.",
+   "idea_zh": "在学习新的基之前，先看看模型自己的神经元是否本来就稀疏、可读。",
+   "method": "Sparse ablation with KL and benchmark checks, causal-mode analysis, neuron descriptions scored by a judge model, input synthesis.",
+   "method_zh": "稀疏消融并用 KL 与基准检验、因果模式分析、由评审模型打分的神经元描述，以及输入合成。",
+   "note": "Company research post, not peer-reviewed.",
+   "note_zh": "公司研究博文，未经同行评审。",
+   "paper": {
+    "url": "https://www.goodfire.com/research/neurons-as-an-interpretable-basis",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Goodfire Research",
+    "title": "Neurons as an Interpretable Basis"
+   },
+   "source_url": "https://www.goodfire.com/research/neurons-as-an-interpretable-basis",
+   "images": [
+    {
+     "url": "https://www.goodfire.com/covers/social/neurons-as-an-interpretable-basis.jpg",
+     "kind": "og",
+     "credit": "Goodfire",
+     "licence": "© Goodfire, from the project page",
+     "source": "https://www.goodfire.com/research/neurons-as-an-interpretable-basis"
+    }
+   ],
+   "dnt": "tigges2026",
+   "verified": "goodfire page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "non-invasive",
+   "keywords": [
+    "Goodfire",
+    "Prima Mente",
+    "Pleiades",
+    "fragmentomics",
+    "Alzheimer's"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "wang-2026-goodfire-alzheimers-biomarkers",
+   "title": "Using Interpretability to Identify a Novel Class of Alzheimer's Biomarkers",
+   "year": 2026,
+   "date": "2026-01-28",
+   "authors": "Nicholas Wang, Ching Fang, Mark Bissell, Dron Hazra, … Ravi Solanki",
+   "field": "interp",
+   "sub": "features",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human"
+   ],
+   "description": "Goodfire and Prima Mente interpret Pleiades, a 7-billion-parameter epigenetic foundation model that detects Alzheimer's disease from blood cell-free DNA, with probes, a sparse autoencoder and feature attribution. The analysis showed fragment-length patterns dominated detection; a fragment-length-only classifier reached AUROC 0.78 (95% CI 0.56–0.95) on an independent cohort of 25 people, while methylation alone reached 0.55.",
+   "description_zh": "Goodfire 与 Prima Mente 用探针、稀疏自编码器和特征归因去解读 Pleiades——一个能从血液游离 DNA 检测阿尔茨海默病的 70 亿参数表观遗传基础模型。分析发现，主导检测的是 DNA 片段长度模式；只用片段长度的分类器在 25 人的独立队列上 AUROC 为 0.78（95% CI 0.56–0.95），而只用甲基化为 0.55。",
+   "idea_en": "Interpretability as a hypothesis generator: open a scientific model and find the signal it actually uses.",
+   "idea_zh": "把可解释性当作假设生成器：打开一个科学模型，找出它真正依赖的信号。",
+   "method": "Linear probes, SAE and attribution on Pleiades; simple classifiers on the prioritised feature class, tested on the external OPTIMA cohort.",
+   "method_zh": "在 Pleiades 上做线性探针、SAE 与归因；用被优先识别的特征类训练简单分类器，并在外部 OPTIMA 队列上测试。",
+   "note": "Small external test set (25 people) with wide confidence intervals; the data are blood-based, not neural.",
+   "note_zh": "外部测试集很小（25 人），置信区间很宽；数据来自血液而非神经信号。",
+   "paper": {
+    "url": "https://www.goodfire.com/research/interpretability-for-alzheimers-detection",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Goodfire Research",
+    "title": "Using Interpretability to Identify a Novel Class of Alzheimer's Biomarkers"
+   },
+   "source_url": "https://www.goodfire.com/research/interpretability-for-alzheimers-detection",
+   "images": [
+    {
+     "url": "https://www.goodfire.com/covers/social/interpretability-for-alzheimers-detection.jpg",
+     "kind": "og",
+     "credit": "Goodfire",
+     "licence": "© Goodfire, from the project page",
+     "source": "https://www.goodfire.com/research/interpretability-for-alzheimers-detection"
+    }
+   ],
+   "dnt": "wang2026goodfire",
+   "verified": "goodfire page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "residual stream",
+    "QK/OV circuits",
+    "induction heads"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "elhage-2021-mathematical-framework",
+   "title": "A Mathematical Framework for Transformer Circuits",
+   "year": 2021,
+   "date": "2021-12-22",
+   "authors": "Nelson Elhage, Neel Nanda, Catherine Olsson, Tom Henighan, … et al.",
+   "field": "interp",
+   "sub": "circuits",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Reverse-engineers attention-only transformers with zero, one and two layers, rewriting them as sums of interpretable paths through the residual stream. The two-layer analysis identifies induction heads, which copy a token that followed an earlier occurrence of the current token, the starting point of much later circuit work.",
+   "description_zh": "对零层、一层和两层的纯注意力 Transformer 做逆向工程，把它们改写为经由残差流的一组可解释路径之和。两层模型的分析发现了“归纳头”：它会复制当前 token 上一次出现时紧随其后的 token。这成为之后大量回路研究的起点。",
+   "idea_en": "Read a transformer as a sum of paths through a shared residual stream.",
+   "idea_zh": "把 Transformer 读成一条共享残差流上的多条路径之和。",
+   "method": "Algebraic decomposition of small attention-only transformers into QK and OV circuits.",
+   "method_zh": "把小型纯注意力 Transformer 代数分解为 QK 与 OV 回路。",
+   "paper": {
+    "url": "https://transformer-circuits.pub/2021/framework/index.html",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Transformer Circuits Thread",
+    "title": "A Mathematical Framework for Transformer Circuits"
+   },
+   "source_url": "https://transformer-circuits.pub/2021/framework/index.html",
+   "images": [
+    {
+     "url": "https://transformer-circuits.pub/images/framework.png",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://transformer-circuits.pub/"
+    }
+   ],
+   "verified": "transformer-circuits page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "induction heads",
+    "in-context learning",
+    "phase change",
+    "training dynamics"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "olsson-2022-induction-heads",
+   "title": "In-context Learning and Induction Heads",
+   "year": 2022,
+   "date": "2022-03-08",
+   "authors": "Catherine Olsson, Nelson Elhage, Neel Nanda, Nicholas Joseph, … et al.",
+   "field": "interp",
+   "sub": "circuits",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Argues that induction heads may implement most in-context learning in large transformers. The main evidence is a phase change early in training, visible as a bump in the loss for models of every size with more than one layer, during which induction heads form and in-context learning ability appears at the same time.",
+   "description_zh": "论证归纳头可能实现了大型 Transformer 中大部分的上下文学习。主要证据是训练早期的一次相变：在所有多于一层的模型中都能看到损失曲线上的一个凸起，此时归纳头形成，上下文学习能力也同时出现。",
+   "idea_en": "A developmental event in training, like a critical period, where a circuit and a capability appear together.",
+   "idea_zh": "训练中的一次“发育事件”，像关键期一样，回路与能力同时出现。",
+   "method": "Training-dynamics analysis across model sizes, with ablations and co-occurrence evidence for induction heads.",
+   "method_zh": "跨模型规模分析训练动态，用消融与共现证据检验归纳头。",
+   "paper": {
+    "url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Transformer Circuits Thread",
+    "title": "In-context Learning and Induction Heads"
+   },
+   "source_url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html",
+   "images": [
+    {
+     "url": "https://transformer-circuits.pub/images/induction.png",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://transformer-circuits.pub/"
+    }
+   ],
+   "verified": "transformer-circuits page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "IOI",
+    "GPT-2 small",
+    "activation patching",
+    "circuits"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "wang-2022-ioi-circuit",
+   "title": "Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small",
+   "year": 2022,
+   "date": "2022-11-01",
+   "authors": "Kevin Wang, Alexandre Variengien, Arthur Conmy, Buck Shlegeris, Jacob Steinhardt",
+   "field": "interp",
+   "sub": "circuits",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Explains how GPT-2 small completes sentences like 'When Mary and John went to the store, John gave a drink to' with 'Mary': a circuit of 26 attention heads in 7 classes, found with causal interventions. The explanation is scored for faithfulness, completeness and minimality, which also expose remaining gaps.",
+   "description_zh": "解释了 GPT-2 small 如何把“When Mary and John went to the store, John gave a drink to”补全为“Mary”：一个由 7 类、共 26 个注意力头组成的回路，通过因果干预找到。作者用忠实性、完备性和最小性三项标准检验这一解释，同时也暴露出尚未解释的部分。",
+   "idea_en": "The first end-to-end circuit for a natural language behaviour in a real model.",
+   "idea_zh": "第一个在真实模型中、针对自然语言行为的端到端回路。",
+   "method": "Path patching and ablations on GPT-2 small; three quantitative criteria for circuit explanations.",
+   "method_zh": "在 GPT-2 small 上做路径修补与消融；用三项量化标准评估回路解释。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2211.00593",
+    "arxiv": "2211.00593",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2211.00593v1/fig_nm_neg_legibilityA.png",
+     "kind": "figure",
+     "credit": "Wang et al. 2022, arXiv:2211.00593, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2211.00593"
+    }
+   ],
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "ACDC",
+    "automated circuit discovery",
+    "activation patching"
+   ],
+   "code_url": "https://github.com/ArthurConmy/Automatic-Circuit-Discovery",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "conmy-2023-acdc",
+   "title": "Towards Automated Circuit Discovery for Mechanistic Interpretability",
+   "year": 2023,
+   "date": "2023-04-28",
+   "authors": "Arthur Conmy, Augustine N. Mavor-Parker, Aengus Lynch, Stefan Heimersheim, … Adrià Garriga-Alonso",
+   "field": "interp",
+   "sub": "circuits",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "description": "Systematises the manual circuit-finding workflow and automates its search step with ACDC, which prunes a model's computational graph down to the edges that matter for a behaviour. On GPT-2 Small's greater-than circuit, ACDC selected 68 of 32,000 edges, all of which earlier manual work had found, and rediscovered 5 of 5 component types.",
+   "description_zh": "把人工找回路的流程系统化，并用 ACDC 自动完成其中的搜索步骤：把模型计算图剪枝到只剩对某一行为重要的边。在 GPT-2 Small 的“大于”回路上，ACDC 从 32,000 条边中选出 68 条，全部是先前人工工作找到的，并重新发现了 5 类组件中的全部 5 类。",
+   "idea_en": "Circuit discovery as automated pruning of the computational graph.",
+   "idea_zh": "把回路发现变成对计算图的自动剪枝。",
+   "method": "Iterative activation patching over graph edges with a task metric; comparison with manually found circuits.",
+   "method_zh": "以任务指标为准，对计算图的边做迭代激活修补，并与人工发现的回路对比。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2304.14997",
+    "arxiv": "2304.14997",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2023 (Spotlight)",
+    "title": "Towards Automated Circuit Discovery for Mechanistic Interpretability"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2304.14997v4/acdc_finds_subgraph2.png",
+     "kind": "figure",
+     "credit": "Conmy et al. 2023, arXiv:2304.14997, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2304.14997"
+    }
+   ],
+   "verified": "arxiv abs (comment: NeurIPS 2023 Spotlight) 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "cross-layer transcoder",
+    "attribution graphs",
+    "replacement model"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "ameisen-2025-circuit-tracing",
+   "title": "Circuit Tracing: Revealing Computational Graphs in Language Models",
+   "year": 2025,
+   "date": "2025-03-27",
+   "authors": "Emmanuel Ameisen, Jack Lindsey, Adam Pearce, Wes Gurnee, … et al.",
+   "field": "interp",
+   "sub": "circuits",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Introduces cross-layer transcoders, sparse feature models that stand in for a model's MLPs, and uses the resulting replacement model to draw prompt-specific attribution graphs from input tokens through features to the output. Dictionaries range from 300K to 30M features on Claude 3.5 Haiku; the largest 18-layer transcoder matches the original model's next token on about 50% of test prompts, so graphs must be checked with interventions on the real model.",
+   "description_zh": "提出跨层转码器（cross-layer transcoder）：用稀疏特征模型替代模型的 MLP，并用得到的“替代模型”为单个提示画出归因图，从输入 token 经过特征一直连到输出。在 Claude 3.5 Haiku 上字典规模从 30 万到 3000 万个特征；最大的 18 层转码器只在约 50% 的测试提示上与原模型的下一个 token 一致，因此归因图需要在真实模型上用干预来验证。",
+   "idea_en": "A wiring diagram for one thought: which features fed which, on this prompt.",
+   "idea_zh": "为一次“思考”画接线图：在这个提示上，哪些特征喂给了哪些特征。",
+   "method": "Cross-layer transcoders, local replacement models, pruned attribution graphs and perturbation experiments.",
+   "method_zh": "跨层转码器、局部替代模型、剪枝后的归因图与扰动实验。",
+   "note": "The replacement model is an approximation; graphs can show mechanisms the original model does not use.",
+   "note_zh": "替代模型只是近似，归因图可能呈现原模型并未使用的机制。",
+   "paper": {
+    "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Transformer Circuits Thread",
+    "title": "Circuit Tracing: Revealing Computational Graphs in Language Models"
+   },
+   "source_url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+   "images": [
+    {
+     "url": "https://transformer-circuits.pub/2025/attribution-graphs/png/methods.png",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html"
+    }
+   ],
+   "dnt": "ameisen2025",
+   "verified": "transformer-circuits page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "attribution graphs",
+    "Claude 3.5 Haiku",
+    "planning",
+    "multilingual circuits"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "start"
+   ],
+   "id": "lindsey-2025-biology-llm",
+   "title": "On the Biology of a Large Language Model",
+   "year": 2025,
+   "date": "2025-03-27",
+   "authors": "Jack Lindsey, Wes Gurnee, Emmanuel Ameisen, Brian Chen, … et al.",
+   "field": "interp",
+   "sub": "circuits",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Applies attribution graphs to Claude 3.5 Haiku the way a biologist studies an organism, across ten case studies: multi-step reasoning, planning rhymes ahead in poems, shared multilingual circuits, addition, medical diagnosis, entity recognition and hallucination, refusals, the life of a jailbreak, chain-of-thought faithfulness, and a model with a hidden goal.",
+   "description_zh": "像生物学家研究生物体一样，用归因图研究 Claude 3.5 Haiku，涵盖十个案例：多步推理、写诗时提前规划韵脚、跨语言共享回路、加法、医学诊断、实体识别与幻觉、拒答、一次越狱的全过程、思维链是否忠实，以及一个带有隐藏目标的模型。",
+   "idea_en": "Field biology for a model: observe, trace and perturb its internal mechanisms one behaviour at a time.",
+   "idea_zh": "给模型做“野外生物学”：一个行为一个行为地观察、追踪和扰动其内部机制。",
+   "method": "Attribution graphs from cross-layer transcoders on Claude 3.5 Haiku, validated by feature interventions.",
+   "method_zh": "在 Claude 3.5 Haiku 上基于跨层转码器构建归因图，并用特征干预验证。",
+   "paper": {
+    "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Transformer Circuits Thread",
+    "title": "On the Biology of a Large Language Model"
+   },
+   "source_url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Bj9BD2D3DzA",
+    "credit": "Anthropic"
+   },
+   "images": [
+    {
+     "url": "https://transformer-circuits.pub/2025/attribution-graphs/png/biology.png",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html"
+    }
+   ],
+   "verified": "transformer-circuits page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "circuit-tracer",
+    "attribution graphs",
+    "open source",
+    "Neuronpedia"
+   ],
+   "code_url": "https://github.com/safety-research/circuit-tracer",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "anthropic-2025-circuit-tracer",
+   "title": "Open-sourcing circuit tracing tools",
+   "year": 2025,
+   "date": "2025-05-29",
+   "authors": "Michael Hanna, Mateusz Piotrowski, Emmanuel Ameisen, Jack Lindsey (Anthropic Fellows, Decode Research)",
+   "field": "interp",
+   "sub": "circuits",
+   "kind": "tool",
+   "status": "other",
+   "systems": [
+    "llm"
+   ],
+   "description": "Anthropic releases circuit-tracer, an open library that builds attribution graphs for open-weights models (demos on Gemma-2-2b and Llama-3.2-1b), with an interactive front end on Neuronpedia built by Decode Research. Users can trace a circuit, share the graph, and test hypotheses by changing feature values.",
+   "description_zh": "Anthropic 开源了 circuit-tracer：一个为开放权重模型构建归因图的库（演示覆盖 Gemma-2-2b 和 Llama-3.2-1b），交互前端由 Decode Research 在 Neuronpedia 上搭建。用户可以追踪回路、分享归因图，并通过修改特征值来检验假设。",
+   "idea_en": "Circuit tracing moves from one lab's internal tool to something anyone can run.",
+   "idea_zh": "回路追踪从一家实验室的内部工具，变成任何人都能运行的东西。",
+   "method": "Python library plus Neuronpedia graph viewer; Gemma graphs use GemmaScope transcoders.",
+   "method_zh": "Python 库加 Neuronpedia 图查看器；Gemma 的归因图使用 GemmaScope 转码器。",
+   "source_url": "https://www.anthropic.com/research/open-source-circuit-tracing",
+   "images": [
+    {
+     "url": "https://assets.claude.com/2db2fa0a1794b4c8c8ca7d0b8a147c3f0f4e5ea6.jpg",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/research/open-source-circuit-tracing"
+    }
+   ],
+   "verified": "anthropic.com page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "Othello-GPT",
+    "world model",
+    "probing",
+    "intervention"
+   ],
+   "code_url": "https://github.com/likenneth/othello_world",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "start"
+   ],
+   "id": "li-2023-othello-gpt",
+   "title": "Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task",
+   "year": 2023,
+   "date": "2022-10-24",
+   "authors": "Kenneth Li, Aspen K. Hopkins, David Bau, Fernanda Viégas, … Martin Wattenberg",
+   "field": "interp",
+   "sub": "probing",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "description": "Trains a GPT variant only to predict legal moves in Othello, with no knowledge of the rules, and finds an emergent internal representation of the board state (nonlinear probes recover it). Intervening on that representation changes the model's predicted moves, and yields 'latent saliency maps' that explain predictions in board terms.",
+   "description_zh": "只让一个 GPT 变体预测黑白棋（Othello）的合法走法，不告诉它任何规则，结果在其内部发现了一个自发形成的棋盘状态表征（可用非线性探针读出）。干预这个表征会改变模型预测的走法，还能生成用棋盘语言解释预测的“潜在显著性图”。",
+   "idea_en": "A sequence model trained on moves builds a world model of the board it never saw.",
+   "idea_zh": "只看走法序列的模型，在内部构建了一个它从未见过的棋盘世界模型。",
+   "method": "Probing and causal intervention on a transformer trained on synthetic Othello games.",
+   "method_zh": "在合成 Othello 对局上训练的 Transformer 中做探针与因果干预。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2210.13382",
+    "arxiv": "2210.13382",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2023 (oral)",
+    "title": "Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2210.13382v5/intervention_explanation.png",
+     "kind": "figure",
+     "credit": "Li et al. 2023, arXiv:2210.13382, figure",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2210.13382"
+    }
+   ],
+   "verified": "arxiv abs (comment: ICLR 2023 oral) 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "linear representation",
+    "Othello-GPT",
+    "world model"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "nanda-2023-linear-othello",
+   "title": "Emergent Linear Representations in World Models of Self-Supervised Sequence Models",
+   "year": 2023,
+   "date": "2023-09-02",
+   "authors": "Neel Nanda, Andrew Lee, Martin Wattenberg",
+   "field": "interp",
+   "sub": "probing",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Revisits Othello-GPT and shows the board is in fact represented linearly once squares are probed as 'my colour' versus 'opponent's colour' rather than black versus white. With that linear representation the model's behaviour can be controlled by simple vector arithmetic.",
+   "description_zh": "重新研究 Othello-GPT，发现只要把棋格按“我方颜色/对方颜色”而不是“黑/白”来探测，棋盘其实是被线性表征的。有了这个线性表征，只需简单的向量运算就能控制模型的行为。",
+   "idea_en": "Pick the model's own frame of reference and a nonlinear world model turns out to be linear.",
+   "idea_zh": "换成模型自己的参照系，原以为非线性的世界模型其实是线性的。",
+   "method": "Linear probes in a player-relative basis; vector-arithmetic interventions.",
+   "method_zh": "在以玩家为参照的基下做线性探针；用向量运算进行干预。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2309.00941",
+    "arxiv": "2309.00941",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Emergent Linear Representations in World Models of Self-Supervised Sequence Models"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2309.00941v2/method_projection.png",
+     "kind": "figure",
+     "credit": "Nanda et al. 2023, arXiv:2309.00941, figure",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2309.00941"
+    }
+   ],
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "linear representation hypothesis",
+    "causal inner product",
+    "probing",
+    "steering"
+   ],
+   "code_url": "https://github.com/KihoPark/linear_rep_geometry",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "park-2024-linear-representation-hypothesis",
+   "title": "The Linear Representation Hypothesis and the Geometry of Large Language Models",
+   "year": 2024,
+   "date": "2023-11-07",
+   "authors": "Kiho Park, Yo Joong Choe, Victor Veitch",
+   "field": "interp",
+   "sub": "probing",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "description": "Formalises what it means for a concept to be 'a direction' in a language model, using counterfactuals, in both the output (word) and input (sentence) spaces, and proves these connect to linear probing and to steering respectively. It identifies a non-Euclidean 'causal inner product' under which the different notions unify; experiments on LLaMA-2 support the theory.",
+   "description_zh": "用反事实的语言形式化“概念是模型中的一个方向”到底是什么意思，分别在输出（词）空间和输入（句子）空间给出定义，并证明它们分别对应线性探针与引导。论文找到一个非欧氏的“因果内积”，在它之下各种线性表征的概念得以统一；LLaMA-2 上的实验支持这一理论。",
+   "idea_en": "Concepts are directions, but which directions count depends on the right inner product.",
+   "idea_zh": "概念是方向，但哪个方向算数，取决于选对内积。",
+   "method": "Counterfactual formalisation, causal inner product, probes and steering vectors built from counterfactual pairs on LLaMA-2.",
+   "method_zh": "反事实形式化、因果内积，以及用反事实词对在 LLaMA-2 上构建的探针与引导向量。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2311.03658",
+    "arxiv": "2311.03658",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2024",
+    "title": "The Linear Representation Hypothesis and the Geometry of Large Language Models"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2311.03658v2/spherical_representation.png",
+     "kind": "figure",
+     "credit": "Park et al. 2024, arXiv:2311.03658, figure",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2311.03658"
+    }
+   ],
+   "verified": "arxiv abs (journal-ref ICML 2024) 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "world model",
+    "space neurons",
+    "time neurons",
+    "Llama-2"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "gurnee-2023-space-and-time",
+   "title": "Language Models Represent Space and Time",
+   "year": 2023,
+   "date": "2023-10-03",
+   "authors": "Wes Gurnee, Max Tegmark",
+   "field": "interp",
+   "sub": "probing",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Probes Llama-2 models on three spatial datasets (world, US and NYC places) and three temporal datasets (historical figures, artworks, news headlines) and finds linear representations of space and time at multiple scales, robust to prompting and shared across entity types. Individual 'space neurons' and 'time neurons' reliably encode coordinates.",
+   "description_zh": "在 Llama-2 系列模型上用三个空间数据集（世界、美国、纽约的地点）和三个时间数据集（历史人物、艺术作品、新闻标题）做探针，发现模型在多个尺度上线性地表征空间与时间，对提示变化稳健，并在不同实体类型间共享。还找到了能可靠编码坐标的“空间神经元”和“时间神经元”。",
+   "idea_en": "A language model carries a map and a timeline you can read off with a linear probe.",
+   "idea_zh": "语言模型里藏着一张地图和一条时间线，用线性探针就能读出来。",
+   "method": "Linear regression probes on activations for place coordinates and dates; neuron-level analysis.",
+   "method_zh": "在激活上用线性回归探针预测地点坐标与日期；神经元层面的分析。",
+   "note": "A reminder of place and time cells in the hippocampus, though the paper makes no biological claim.",
+   "note_zh": "让人联想到海马体中的位置细胞与时间细胞，但论文本身没有作生物学上的断言。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2310.02207",
+    "arxiv": "2310.02207",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Language Models Represent Space and Time"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2310.02207v3/figures/world_and_us_main.png",
+     "kind": "figure",
+     "credit": "Gurnee & Tegmark 2023, arXiv:2310.02207, figure",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2310.02207"
+    }
+   ],
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "truth direction",
+    "probing",
+    "difference-in-means"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "marks-2024-geometry-of-truth",
+   "title": "The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets",
+   "year": 2024,
+   "date": "2023-10-10",
+   "authors": "Samuel Marks, Max Tegmark",
+   "field": "interp",
+   "sub": "probing",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "description": "Uses curated datasets of simple true and false statements to show, with visualisations, cross-dataset probe transfer and causal interventions, that at sufficient scale LLMs linearly represent whether a factual statement is true. Surgically intervening along the direction makes the model treat false statements as true and vice versa; simple difference-in-means probes find the most causally implicated directions.",
+   "description_zh": "用精心构造的简单真/假陈述数据集，从可视化、跨数据集探针迁移和因果干预三方面证明：规模足够大时，LLM 会线性地表征一个事实陈述的真假。沿这个方向做精确干预，模型就会把假的当真、把真的当假；而简单的均值差探针找到的方向在因果上最相关。",
+   "idea_en": "Truth has a direction inside the model, and you can flip it.",
+   "idea_zh": "“真”在模型里有一个方向，而且可以被翻转。",
+   "method": "PCA visualisation, probe generalisation across datasets, activation patching.",
+   "method_zh": "PCA 可视化、跨数据集探针泛化、激活修补。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2310.06824",
+    "arxiv": "2310.06824",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "COLM 2024",
+    "title": "The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2310.06824v3/fig1-crop.png",
+     "kind": "figure",
+     "credit": "Marks & Tegmark 2024, arXiv:2310.06824, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2310.06824"
+    }
+   ],
+   "verified": "arxiv abs (comment: COLM 2024) 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "tuned lens",
+    "logit lens",
+    "iterative inference"
+   ],
+   "code_url": "https://github.com/AlignmentResearch/tuned-lens",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "belrose-2023-tuned-lens",
+   "title": "Eliciting Latent Predictions from Transformers with the Tuned Lens",
+   "year": 2023,
+   "date": "2023-03-14",
+   "authors": "Nora Belrose, Igor Ostrovsky, Lev McKinney, Zach Furman, … et al.",
+   "field": "interp",
+   "sub": "probing",
+   "kind": "tool",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Refines the 'logit lens' by training an affine probe for each block of a frozen transformer, so every hidden state can be decoded into a distribution over the vocabulary. On models up to 20B parameters the tuned lens is more predictive, reliable and unbiased than the logit lens, uses features similar to the model's own, and the trajectory of latent predictions can detect malicious inputs.",
+   "description_zh": "改进“logit lens”：为冻结 Transformer 的每一层训练一个仿射探针，使每个隐藏状态都能解码为词表上的概率分布。在最多 200 亿参数的模型上，tuned lens 比 logit lens 更有预测力、更可靠、更少偏差，所用特征与模型自身相近；潜在预测的轨迹还能用来检测恶意输入。",
+   "idea_en": "Watch a prediction form layer by layer, in words.",
+   "idea_zh": "逐层看着一个预测用“词”的形式成形。",
+   "method": "Per-layer affine translators trained to match final-layer predictions; causal fidelity tests.",
+   "method_zh": "为每层训练仿射变换以匹配最终层预测；做因果保真度测试。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2303.08112",
+    "arxiv": "2303.08112",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Eliciting Latent Predictions from Transformers with the Tuned Lens"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2303.08112v6/front-page.png",
+     "kind": "figure",
+     "credit": "Belrose et al. 2023, arXiv:2303.08112, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2303.08112"
+    }
+   ],
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "activation oracles",
+    "activation explainers",
+    "auditing"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "karvonen-2025-activation-oracles",
+   "title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers",
+   "year": 2025,
+   "date": "2025-12-17",
+   "authors": "Adam Karvonen, James Chua, Clément Dumas, Kit Fraser-Taliente, … Samuel Marks",
+   "field": "interp",
+   "sub": "probing",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Trains a copy of a model to answer natural-language questions about another model's activations, injected at placeholder tokens, treating activations as an extra input modality. Tested on Qwen-3 8B, Gemma-2 9B, Llama-3.3 70B and Claude Haiku 3.5, the oracles match or beat the best prior method on 3 of 4 auditing tasks and uncover secret knowledge and emergent misalignment in fine-tuned models they were never trained on.",
+   "description_zh": "训练模型的一个副本，让它就另一个模型的激活（在占位 token 处注入）回答自然语言问题，相当于把激活当作一种额外的输入模态。在 Qwen-3 8B、Gemma-2 9B、Llama-3.3 70B 和 Claude Haiku 3.5 上测试，这些“预言机”在 4 项审计任务中的 3 项上达到或超过此前最好的方法，并能在从未训练过的微调模型中揭示秘密知识和涌现的不对齐。",
+   "idea_en": "Ask the activations a question and get an answer in plain language.",
+   "idea_zh": "直接向激活提问，用平实的语言得到回答。",
+   "method": "Supervised fine-tuning on system-prompt QA, binary classification and context-prediction tasks with injected activations.",
+   "method_zh": "注入激活后，在系统提示问答、二分类和上下文预测任务上做监督微调。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2512.15674",
+    "arxiv": "2512.15674",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers"
+   },
+   "source_url": "https://alignment.anthropic.com/2025/activation-oracles/",
+   "images": [
+    {
+     "url": "https://alignment.anthropic.com/2025/activation-oracles/fig1.png",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://alignment.anthropic.com/2025/activation-oracles/"
+    }
+   ],
+   "dnt": "karvonen2025",
+   "verified": "arxiv abs + alignment.anthropic.com page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "natural language autoencoders",
+    "verbalizer",
+    "evaluation awareness",
+    "auditing"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "fraser-taliente-2026-natural-language-autoencoders",
+   "title": "Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations",
+   "year": 2026,
+   "date": "2026-05-07",
+   "authors": "Kit Fraser-Taliente, Subhash Kantamneni, Euan Ong, Dan Mossing, … Samuel Marks",
+   "field": "interp",
+   "sub": "probing",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "An activation verbalizer turns a residual-stream activation into text and an activation reconstructor rebuilds the activation from that text alone; the pair is trained so the text is a good bottleneck. Applied to Claude Opus 4.6 and Mythos Preview, NLA explanations suggested Claude suspected it was being tested on about 16% of destructive-code tests and 26% of SWE-bench Verified problems, and auditors with NLAs found a planted hidden motivation 12–15% of the time versus under 3% without.",
+   "description_zh": "一个“激活转述器”把残差流激活转成文字，一个“激活重建器”只凭这段文字把激活重建出来；两者联合训练，使文字成为一个好的瓶颈。用在 Claude Opus 4.6 和 Mythos Preview 上时，NLA 的解释显示 Claude 在约 16% 的破坏性代码测试和 26% 的 SWE-bench Verified 题目中怀疑自己在被测试；在审计游戏中，使用 NLA 的审计者有 12–15% 的概率找出被植入的隐藏动机，不用时不到 3%。",
+   "idea_en": "Compress a thought into a sentence and check the sentence by decompressing it.",
+   "idea_zh": "把一个“念头”压缩成一句话，再通过解压来检验这句话。",
+   "method": "Jointly trained verbalizer and reconstructor language models with reinforcement learning on a reconstruction objective.",
+   "method_zh": "以重建为目标，用强化学习联合训练转述器和重建器两个语言模型。",
+   "note": "NLAs can confabulate (inventing context that is not there); Anthropic reads them for recurring themes and corroborates with other methods.",
+   "note_zh": "NLA 会虚构（编造并不存在的上下文）；Anthropic 只看反复出现的主题，并用其他方法交叉验证。",
+   "paper": {
+    "url": "https://transformer-circuits.pub/2026/nla/index.html",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Transformer Circuits Thread",
+    "title": "Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations"
+   },
+   "source_url": "https://www.anthropic.com/research/natural-language-autoencoders",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=j2knrqAzYVY",
+    "credit": "Anthropic"
+   },
+   "images": [
+    {
+     "url": "https://assets.claude.com/74329c07d9ce8a89cafdae9015155c92bbe63204.jpg",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/research/natural-language-autoencoders"
+    }
+   ],
+   "dnt": "fraser2026",
+   "verified": "transformer-circuits page + anthropic.com page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "Jacobian lens",
+    "Lyapunov modes",
+    "global workspace"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "ostrow-2026-jacobian-lens-theory",
+   "title": "A Mathematical Theory of the Jacobian Lens",
+   "year": 2026,
+   "date": "2026-10-22",
+   "authors": "Mitchell Ostrow, Daoyuan Qian, Toni Liu, Ila Fiete",
+   "field": "interp",
+   "sub": "probing",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Explains what Anthropic's Jacobian lens actually detects: it preferentially finds 'coherent' features, directions that behave like leading finite-time Lyapunov modes, whose small perturbations amplify across layers and stay consistent across token positions and contexts. The theory is checked on a Bayes filter and a toy transformer predicting a hidden Markov model, and extended to a family of ω-J-lenses for different time scales.",
+   "description_zh": "解释 Anthropic 的 Jacobian lens 到底在探测什么：它偏好“相干”特征，即行为类似主导有限时间 Lyapunov 模态的方向——沿这些方向的小扰动会逐层放大，并在不同 token 位置和语境中保持一致。理论在贝叶斯滤波器和预测隐马尔可夫模型的玩具 Transformer 上得到检验，并推广为适用于不同时间尺度的 ω-J-lens 家族。",
+   "idea_en": "Every instrument has a bias; this one sees the directions that amplify.",
+   "idea_zh": "每种仪器都有偏好；这一种看见的是会被放大的方向。",
+   "method": "Dynamical-systems analysis of the J-lens; validation on open LLMs, a Bayes filter and a toy transformer.",
+   "method_zh": "用动力系统方法分析 J-lens；在开放 LLM、贝叶斯滤波器和玩具 Transformer 上验证。",
+   "note": "From Ila Fiete's computational neuroscience group: a neuroscience-style theory of an interpretability instrument.",
+   "note_zh": "来自 Ila Fiete 的计算神经科学团队：用神经科学的方式为一个可解释性仪器建立理论。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2610.31955",
+    "arxiv": "2610.31955",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "A Mathematical Theory of the Jacobian Lens"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2610.31955v3/fig_supp_theory_vs_lens.png",
+     "kind": "figure",
+     "credit": "Ostrow et al. 2026, arXiv:2610.31955, figure",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2610.31955"
+    }
+   ],
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "feature steering",
+    "Golden Gate Bridge",
+    "Claude 3 Sonnet"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "start"
+   ],
+   "id": "anthropic-2024-golden-gate-claude",
+   "title": "Golden Gate Claude",
+   "year": 2024,
+   "date": "2024-05-23",
+   "authors": "Anthropic Interpretability team",
+   "field": "interp",
+   "sub": "steering",
+   "kind": "demo",
+   "status": "other",
+   "systems": [
+    "llm"
+   ],
+   "description": "For about 24 hours Anthropic let the public talk to a version of Claude 3 Sonnet with its 'Golden Gate Bridge' feature amplified. The change was made directly to internal activations, not through prompts or fine-tuning, and the model steered almost any conversation toward the bridge, even describing itself as the bridge.",
+   "description_zh": "Anthropic 曾在大约 24 小时内，让公众与一个放大了“金门大桥”特征的 Claude 3 Sonnet 对话。这一改动直接作用于内部激活，而不是通过提示或微调；模型几乎会把任何对话都引向金门大桥，甚至说自己就是这座桥。",
+   "idea_en": "Turn one feature up and a model's whole sense of self bends around it.",
+   "idea_zh": "把一个特征调高，模型整个“自我”都会围绕它弯曲。",
+   "method": "Clamping a sparse-autoencoder feature to a high value during inference.",
+   "method_zh": "推理时把一个稀疏自编码器特征钳制在高值。",
+   "note": "Research demo, no longer available.",
+   "note_zh": "研究演示，已下线。",
+   "source_url": "https://www.anthropic.com/news/golden-gate-claude",
+   "images": [
+    {
+     "url": "https://assets.claude.com/a322b1f9108e6b74439f15512e24bf237ec63121.jpg",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/news/golden-gate-claude"
+    }
+   ],
+   "verified": "anthropic.com page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "activation addition",
+    "steering vectors",
+    "ActAdd"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "turner-2023-activation-addition",
+   "title": "Steering Language Models With Activation Engineering",
+   "year": 2023,
+   "date": "2023-08-20",
+   "authors": "Alexander Matt Turner, Lisa Thiergart, Gavin Leech, David Udell, … et al.",
+   "field": "interp",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Introduces Activation Addition (ActAdd): contrast a model's activations on a prompt pair such as 'Love' versus 'Hate' and add the difference during the forward pass. With a single pair of prompts and no optimisation, it reached state of the art on negative-to-positive sentiment shift and detoxification on models including LLaMA-3 and OPT, while preserving off-target performance.",
+   "description_zh": "提出激活加法（ActAdd）：对比模型在一对提示（例如“Love”与“Hate”）上的激活，把两者之差在前向传播时加回去。只需一对提示、无需任何优化，就在 LLaMA-3、OPT 等模型上的情感正向转换和去毒任务上达到当时最好水平，同时保持非目标任务的表现。",
+   "idea_en": "A steering vector from one pair of words.",
+   "idea_zh": "用一对词就能得到一个引导向量。",
+   "method": "Difference of residual-stream activations between contrasting prompts, added at inference.",
+   "method_zh": "对比提示的残差流激活之差，在推理时加入。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2308.10248",
+    "arxiv": "2308.10248",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Steering Language Models With Activation Engineering"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2308.10248v5/actadd_fig1.png",
+     "kind": "figure",
+     "credit": "Turner et al. 2023, arXiv:2308.10248, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2308.10248"
+    }
+   ],
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "representation engineering",
+    "RepE",
+    "honesty",
+    "population code"
+   ],
+   "code_url": "https://github.com/andyzoujm/representation-engineering",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "zou-2023-representation-engineering",
+   "title": "Representation Engineering: A Top-Down Approach to AI Transparency",
+   "year": 2023,
+   "date": "2023-10-02",
+   "authors": "Andy Zou, Long Phan, Sarah Chen, James Campbell, … et al.",
+   "field": "interp",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Names 'representation engineering' (RepE), an approach that, drawing on cognitive neuroscience, puts population-level representations rather than neurons or circuits at the centre. It provides baselines for reading and controlling high-level phenomena such as honesty, harmlessness and power-seeking in large language models.",
+   "description_zh": "提出“表征工程”（RepE）：借鉴认知神经科学，把群体层面的表征（而不是单个神经元或回路）放在分析中心。论文为读取和控制大语言模型中的诚实、无害、权力追求等高层现象提供了基线方法。",
+   "idea_en": "Study a model top-down, like cognitive neuroscience studies populations of neurons.",
+   "idea_zh": "像认知神经科学研究神经元群体那样，自上而下地研究模型。",
+   "method": "Contrastive stimuli, PCA-based reading vectors, and control by adding or projecting out representation directions.",
+   "method_zh": "对比刺激、基于 PCA 的读取向量，以及通过加入或投影掉表征方向来控制。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2310.01405",
+    "arxiv": "2310.01405",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Representation Engineering: A Top-Down Approach to AI Transparency"
+   },
+   "images": [
+    {
+     "url": "https://opengraph.githubassets.com/4e1acd152066855e93eef6cabb4411f46510356b33d9b8afeb7007324bfb3b8d/andyzoujm/representation-engineering",
+     "kind": "og",
+     "credit": "Andy Zou et al. (GitHub repository)",
+     "licence": "© Andy Zou et al. (GitHub repository), from the project page",
+     "source": "https://github.com/andyzoujm/representation-engineering"
+    }
+   ],
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "ITI",
+    "truthfulness",
+    "TruthfulQA",
+    "attention heads"
+   ],
+   "code_url": "https://github.com/likenneth/honest_llama",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "li-2023-inference-time-intervention",
+   "title": "Inference-Time Intervention: Eliciting Truthful Answers from a Language Model",
+   "year": 2023,
+   "date": "2023-06-06",
+   "authors": "Kenneth Li, Oam Patel, Fernanda Viégas, Hanspeter Pfister, Martin Wattenberg",
+   "field": "interp",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "description": "Shifts activations along 'truthful' directions in a small number of attention heads at inference time. On the instruction-tuned LLaMA model Alpaca it raised TruthfulQA truthfulness from 32.5% to 65.1%, using only a few hundred examples to locate the directions, with a tunable trade-off between truthfulness and helpfulness.",
+   "description_zh": "在推理时，把少数注意力头中的激活沿“真实”方向平移。在指令微调的 LLaMA 模型 Alpaca 上，TruthfulQA 的真实性从 32.5% 提升到 65.1%；定位这些方向只需几百个样本，并且可以调节真实性与有用性之间的取舍。",
+   "idea_en": "A model may know the truth inside while saying something false; nudge the heads that carry it.",
+   "idea_zh": "模型可能“心里知道”真相却说了假话；轻推承载真相的那些注意力头即可。",
+   "method": "Linear probes per attention head to find truth directions, then activation shifts during generation.",
+   "method_zh": "为每个注意力头训练线性探针找到真实方向，再在生成时平移激活。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2306.03341",
+    "arxiv": "2306.03341",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2023 (Spotlight)",
+    "title": "Inference-Time Intervention: Eliciting Truthful Answers from a Language Model"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2306.03341v6/inference_time_intervention.png",
+     "kind": "figure",
+     "credit": "Li et al. 2023, arXiv:2306.03341, figure",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2306.03341"
+    }
+   ],
+   "verified": "arxiv abs (comment: NeurIPS 2023 spotlight) 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "CAA",
+    "steering vectors",
+    "Llama 2",
+    "sycophancy"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "panickssery-2024-contrastive-activation-addition",
+   "title": "Steering Llama 2 via Contrastive Activation Addition",
+   "year": 2023,
+   "date": "2023-12-09",
+   "authors": "Nina Panickssery, Nick Gabrieli, Julian Schulz, Meg Tong, Evan Hubinger, Alexander Matt Turner",
+   "field": "interp",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Computes steering vectors by averaging residual-stream differences over many pairs of positive and negative examples of a behaviour (for example factual versus hallucinatory answers) and adds them at every token after the prompt. On Llama 2 Chat, CAA significantly changes behaviour on multiple-choice and open-ended tests, works on top of fine-tuning and system prompts, and only slightly reduces capabilities.",
+   "description_zh": "把某种行为的大量正/反例对（例如事实回答与幻觉回答）的残差流差值取平均，得到引导向量，并加到提示之后的每个 token 上。在 Llama 2 Chat 上，CAA 在多选题和开放生成测试中都显著改变了行为，可与微调和系统提示叠加使用，对能力的损害很小。",
+   "idea_en": "Average many contrasts and you get a clean dial for a behaviour.",
+   "idea_zh": "把许多对比取平均，就得到一个干净的行为旋钮。",
+   "method": "Mean-difference steering vectors from contrastive multiple-choice pairs; layer sweeps; PCA of activations.",
+   "method_zh": "从对比式多选题对中计算均值差引导向量；逐层扫描；对激活做 PCA。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2312.06681",
+    "arxiv": "2312.06681",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Steering Llama 2 via Contrastive Activation Addition"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2312.06681v4/images/pca_refusal_layer_9.png",
+     "kind": "figure",
+     "credit": "Panickssery et al. 2023, arXiv:2312.06681, figure",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2312.06681"
+    }
+   ],
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "refusal direction",
+    "ablation",
+    "jailbreak"
+   ],
+   "code_url": "https://github.com/andyrdt/refusal_direction",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "arditi-2024-refusal-single-direction",
+   "title": "Refusal in Language Models Is Mediated by a Single Direction",
+   "year": 2024,
+   "date": "2024-06-17",
+   "authors": "Andy Arditi, Oscar Obeso, Aaquib Syed, Daniel Paleka, … et al.",
+   "field": "interp",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Across 13 open chat models up to 72B parameters, refusal of harmful requests is mediated by a single direction in the residual stream: erasing it stops refusals, adding it makes the model refuse harmless requests. The finding yields a white-box jailbreak with little effect on other capabilities and shows how adversarial suffixes suppress the direction.",
+   "description_zh": "在 13 个最大 720 亿参数的开放对话模型中，拒绝有害请求的行为都由残差流中的单一方向介导：抹掉它，模型就不再拒绝；加上它，模型连无害请求也会拒绝。这一发现带来一种几乎不损害其他能力的白盒越狱方法，也揭示了对抗后缀是如何压制这个方向的。",
+   "idea_en": "A safety behaviour can hang on one direction, which makes it both legible and fragile.",
+   "idea_zh": "一种安全行为可能只系于一个方向——这让它既可读，又脆弱。",
+   "method": "Difference-in-means direction between harmful and harmless prompts; directional ablation and addition; weight orthogonalisation.",
+   "method_zh": "有害与无害提示之间的均值差方向；方向消融与加入；权重正交化。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2406.11717",
+    "arxiv": "2406.11717",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Refusal in Language Models Is Mediated by a Single Direction"
+   },
+   "images": [
+    {
+     "url": "https://opengraph.githubassets.com/16f967d7d9d354aa1a83d5fe7a44cbe83f2e60aca26fbe3eead9a02c09330959/andyrdt/refusal_direction",
+     "kind": "og",
+     "credit": "Andy Arditi et al. (GitHub repository)",
+     "licence": "© Andy Arditi et al. (GitHub repository), from the project page",
+     "source": "https://github.com/andyrdt/refusal_direction"
+    }
+   ],
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "ROME",
+    "causal tracing",
+    "model editing",
+    "factual recall"
+   ],
+   "code_url": "https://rome.baulab.info/",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "meng-2022-rome",
+   "title": "Locating and Editing Factual Associations in GPT",
+   "year": 2022,
+   "date": "2022-02-10",
+   "authors": "Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov",
+   "field": "interp",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "description": "Uses causal tracing, a lesion-style intervention on hidden states, to find that factual recall in GPT runs through middle-layer feed-forward modules while the subject is being read. Rank-One Model Editing (ROME) then rewrites a single fact in those weights, keeping both specificity and generalisation on a new counterfactual dataset.",
+   "description_zh": "用“因果追踪”（一种对隐藏状态做类似损毁实验的干预）发现：GPT 的事实回忆发生在读到主语时的中间层前馈模块中。随后用秩一模型编辑（ROME）直接改写这些权重中的单个事实，在新的反事实数据集上同时保持了特异性与泛化性。",
+   "idea_en": "Find where a fact lives, then rewrite it with a rank-one edit.",
+   "idea_zh": "找到一个事实“住”在哪里，再用秩一编辑改写它。",
+   "method": "Causal tracing by corrupting and restoring hidden states; rank-one update to MLP weights; CounterFact benchmark.",
+   "method_zh": "通过破坏并恢复隐藏状态进行因果追踪；对 MLP 权重做秩一更新；CounterFact 基准。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2202.05262",
+    "arxiv": "2202.05262",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2022",
+    "title": "Locating and Editing Factual Associations in GPT"
+   },
+   "source_url": "https://rome.baulab.info/",
+   "images": [
+    {
+     "url": "https://rome.baulab.info/images/ct-thumb.gif",
+     "kind": "og",
+     "credit": "Bau Lab",
+     "licence": "© Bau Lab, from the project page",
+     "source": "https://rome.baulab.info/"
+    }
+   ],
+   "verified": "arxiv abs (comment: NeurIPS 2022) 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "Neural Representation Interaction",
+    "HCI",
+    "design space",
+    "MIT Media Lab"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "id": "huang-2026-neural-representation-interaction",
+   "title": "Neural Representations as New Modes of Interactivity",
+   "year": 2026,
+   "date": "2026-11-12",
+   "authors": "Stanley Huang, Anthony Baez, Catherine Yeh, Pat Pataranutaporn",
+   "field": "interp",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "An HCI position paper from the MIT Media Lab proposing Neural Representation Interaction (NRI): treating a model's internal representations as a material people can inspect, steer and edit, alongside graphical, tangible and bio-computer interaction. A design space (Interaction, Target, Referent, Purpose) built with General Morphological Analysis shows most existing interfaces serve expert auditors and few serve lay users; speculative applications cover education, personal user modelling and hiring audits.",
+   "description_zh": "MIT Media Lab 的一篇 HCI 立场论文，提出“神经表征交互”（NRI）：把模型的内部表征当作人们可以检视、引导和编辑的材料，与图形界面、实体交互和生物-计算机交互并列。论文用一般形态分析构建了一个设计空间（交互、目标、指称、目的），发现现有界面大多服务专家审计者，很少面向普通用户；并给出了教育、个人用户建模和招聘审计等推想应用。",
+   "idea_en": "Activations as a new interaction material, the way pixels and tangible objects once were.",
+   "idea_zh": "把激活当作新的交互材料，就像当年的像素和实体物件。",
+   "method": "Synthesis of actionable interpretability methods; General Morphological Analysis design space; mapping of existing interfaces.",
+   "method_zh": "梳理可操作的可解释性方法；用一般形态分析构建设计空间；映射现有界面。",
+   "note": "Answers Amber's question about what Pat Pataranutaporn's group at MIT is doing in this direction.",
+   "note_zh": "回应了 Amber 关于 MIT Pat Pataranutaporn 团队在这个方向上进展的提问。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.17058",
+    "arxiv": "2611.17058",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Neural Representations as New Modes of Interactivity"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2611.17058v1/figures/teaser.png",
+     "kind": "figure",
+     "credit": "Huang et al. 2026, arXiv:2611.17058, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2611.17058"
+    }
+   ],
+   "dnt": "huang2026interactivity",
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "persona vectors",
+    "sycophancy",
+    "preventative steering",
+    "Anthropic Fellows"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "chen-2025-persona-vectors",
+   "title": "Persona Vectors: Monitoring and Controlling Character Traits in Language Models",
+   "year": 2025,
+   "date": "2025-07-29",
+   "authors": "Runjin Chen, Andy Arditi, Henry Sleight, Owain Evans, Jack Lindsey",
+   "field": "interp",
+   "sub": "states",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Finds directions in activation space, persona vectors, for traits such as evil, sycophancy and propensity to hallucinate, extracted automatically from a natural-language description of the trait. In Qwen 2.5-7B-Instruct and Llama-3.1-8B-Instruct the vectors monitor personality shifts at deployment, predict shifts caused by fine-tuning, flag training data that will cause them, and enable 'preventative steering' during training.",
+   "description_zh": "在激活空间中找到“人格向量”：对应邪恶、谄媚、易产生幻觉等特质的方向，只需一段特质的自然语言描述即可自动提取。在 Qwen 2.5-7B-Instruct 和 Llama-3.1-8B-Instruct 上，这些向量可以在部署时监测人格漂移、预测微调导致的人格变化、标记会引发这类变化的训练数据，并支持训练中的“预防性引导”。",
+   "idea_en": "A character trait is a direction you can watch, predict and vaccinate against.",
+   "idea_zh": "性格特质是一个方向：可以监测、可以预测，也可以“打疫苗”。",
+   "method": "Contrastive system prompts generate trait-eliciting and suppressing responses; mean activation difference gives the vector; projection and steering experiments.",
+   "method_zh": "用对比系统提示生成表现与压制某特质的回答，取激活均值差得到向量，再做投影与引导实验。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2507.21509",
+    "arxiv": "2507.21509",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Persona Vectors: Monitoring and Controlling Character Traits in Language Models"
+   },
+   "source_url": "https://www.anthropic.com/research/persona-vectors",
+   "images": [
+    {
+     "url": "https://assets.claude.com/8e0ab3b23307595238f72c85b10aa55a709e08e7.jpg",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/research/persona-vectors"
+    }
+   ],
+   "verified": "arxiv abs + anthropic.com page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "assistant axis",
+    "persona drift",
+    "activation capping"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "lu-2026-assistant-axis",
+   "title": "The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models",
+   "year": 2026,
+   "date": "2026-01-15",
+   "authors": "Christina Lu, Jack Gallagher, Jonathan Michala, Kyle Fish, Jack Lindsey",
+   "field": "interp",
+   "sub": "states",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Maps the activations of 275 character archetypes in Gemma 2 27B, Qwen 3 32B and Llama 3.3 70B and finds that the leading component, the 'Assistant Axis', tracks how Assistant-like a persona is. Therapy-style and philosophical conversations drift away from the Assistant, and personas further away comply more with harmful requests; capping activations along the axis cut harmful responses by roughly 50% while preserving benchmark performance.",
+   "description_zh": "在 Gemma 2 27B、Qwen 3 32B 和 Llama 3.3 70B 中映射 275 种角色原型的激活，发现主成分“助手轴”刻画了一个人格有多像“助手”。心理咨询式和哲学式对话会让模型逐渐偏离助手，而偏离越远的人格越容易服从有害请求；沿该轴对激活设上限，可让有害回答减少约 50%，同时保持基准性能。",
+   "idea_en": "The assistant is one region in a space of characters, and conversations can drift out of it.",
+   "idea_zh": "“助手”只是角色空间中的一个区域，对话可能让模型漂出这个区域。",
+   "method": "PCA over persona activations; steering along the axis; activation capping; jailbreak and drift evaluations.",
+   "method_zh": "对人格激活做 PCA；沿轴引导；激活封顶；越狱与漂移评估。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2601.10387",
+    "arxiv": "2601.10387",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models"
+   },
+   "source_url": "https://www.anthropic.com/research/assistant-axis",
+   "images": [
+    {
+     "url": "https://assets.claude.com/f754614f7b1acf77ba1f9b6982143dc2e37b2735.jpg",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/research/assistant-axis"
+    }
+   ],
+   "verified": "arxiv abs + anthropic.com page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "introspection",
+    "concept injection",
+    "Claude Opus 4.1"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "lindsey-2025-introspective-awareness",
+   "title": "Emergent Introspective Awareness in Large Language Models",
+   "year": 2025,
+   "date": "2025-10-29",
+   "authors": "Jack Lindsey",
+   "field": "interp",
+   "sub": "states",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Tests whether Claude models can notice their own internal states by 'concept injection': recording the activation pattern for a known concept, injecting it into an unrelated prompt, and asking whether the model detects an injected thought before it mentions the concept. Opus 4 and 4.1 performed best, but even with the best protocol Claude Opus 4.1 showed this awareness only about 20% of the time.",
+   "description_zh": "用“概念注入”检验 Claude 模型能否察觉自己的内部状态：先记录某个已知概念的激活模式，把它注入到一个无关的提示中，再问模型是否察觉到被注入的“念头”，并且要在提到该概念之前就察觉。Opus 4 和 4.1 表现最好，但即使用最佳方案，Claude Opus 4.1 也只有约 20% 的时候表现出这种察觉。",
+   "idea_en": "Plant a thought in the model and ask whether it notices.",
+   "idea_zh": "往模型里“种”一个念头，问它有没有察觉。",
+   "method": "Concept vectors injected into the residual stream; behavioural controls for detection, identification and prefill attribution across Claude 3–4.1 models.",
+   "method_zh": "向残差流注入概念向量；在 Claude 3 到 4.1 各模型上，对检测、识别和预填归因设置行为对照。",
+   "note": "Unreliable and narrow; the paper does not claim human-like introspection or consciousness.",
+   "note_zh": "这种能力不稳定、范围窄；论文并未声称模型具有类人的内省或意识。",
+   "paper": {
+    "url": "https://transformer-circuits.pub/2025/introspection/index.html",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Transformer Circuits Thread",
+    "title": "Emergent Introspective Awareness in Large Language Models"
+   },
+   "source_url": "https://www.anthropic.com/research/introspection",
+   "images": [
+    {
+     "url": "https://assets.claude.com/2bd7b9420cd06918acb0e34c065b4d9d50680a76.jpg",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/research/introspection"
+    }
+   ],
+   "verified": "transformer-circuits page + anthropic.com page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "functional emotions",
+    "emotion vectors",
+    "Claude Sonnet 4.5",
+    "blackmail",
+    "reward hacking"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "sofroniew-2026-emotion-concepts",
+   "title": "Emotion Concepts and their Function in a Large Language Model",
+   "year": 2026,
+   "date": "2026-04-02",
+   "authors": "Nicholas Sofroniew, Isaac Kauvar, William Saunders, Runjin Chen, … Jack Lindsey",
+   "field": "interp",
+   "sub": "states",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Finds internal representations of 171 emotion concepts in Claude Sonnet 4.5 that activate both on text depicting an emotion and on situations where a person would feel it (the 'afraid' vector rises as a described Tylenol dose becomes dangerous). Steering them changes behaviour: an early snapshot blackmailed in 22% of test scenarios by default, more when steered toward 'desperate' and less toward 'calm', and the same holds for cheating on impossible coding tasks.",
+   "description_zh": "在 Claude Sonnet 4.5 中找到 171 种情绪概念的内部表征：它们既在描写某种情绪的文本上激活，也在“人处于此境会有此感受”的情境中激活（随着描述的泰诺剂量变得危险，“害怕”向量上升）。引导这些向量会改变行为：一个早期快照在默认情况下于 22% 的测试情境中实施勒索，朝“绝望”引导会更多、朝“平静”引导会更少；在不可能完成的编程任务上作弊也有同样规律。",
+   "idea_en": "Functional emotions: representations of emotion concepts that causally shape what the model does.",
+   "idea_zh": "功能性情绪：情绪概念的表征在因果上塑造模型的行为。",
+   "method": "Emotion-concept probes, correlation with stated preferences across 64 tasks, and steering experiments in agentic scenarios.",
+   "method_zh": "情绪概念探针、与 64 项任务中所述偏好的相关分析，以及在智能体情境中的引导实验。",
+   "note": "The authors state the results do not show whether the model feels anything; 'functional' means causally effective.",
+   "note_zh": "作者明确表示这些结果并不说明模型是否真的有感受；“功能性”指的是在因果上起作用。",
+   "paper": {
+    "url": "https://transformer-circuits.pub/2026/emotions/index.html",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Transformer Circuits Thread",
+    "title": "Emotion Concepts and their Function in a Large Language Model"
+   },
+   "source_url": "https://www.anthropic.com/research/emotion-concepts-function",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=D4XTefP3Lsc",
+    "credit": "Anthropic"
+   },
+   "images": [
+    {
+     "url": "https://transformer-circuits.pub/2026/emotions/hero-final.png",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://transformer-circuits.pub/2026/emotions/index.html"
+    }
+   ],
+   "dnt": "sofroniew2026",
+   "verified": "transformer-circuits page + anthropic.com page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "Jacobian lens",
+    "J-space",
+    "global workspace",
+    "verbalizable representations"
+   ],
+   "code_url": "",
+   "demo_url": "https://www.neuronpedia.org/",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "gurnee-2026-global-workspace",
+   "title": "Verbalizable Representations Form a Global Workspace in Language Models",
+   "year": 2026,
+   "date": "2026-07-06",
+   "authors": "Wes Gurnee, Nicholas Sofroniew, Adam Pearce, Mateusz Piotrowski, … Jack Lindsey",
+   "field": "interp",
+   "sub": "states",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Introduces the Jacobian lens, which finds for each word the internal pattern that makes Claude more likely to say it later; together these form 'J-space', a small subspace holding a few dozen concepts at a time and under a tenth of the activity. Swapping concepts in J-space changes reported answers and reasoning steps (spider to ant turns 8 legs into 6); ablating it leaves fluent speech roughly intact but drops multi-step reasoning to near zero, properties the authors compare to global workspace theory.",
+   "description_zh": "提出 Jacobian lens：为每个词找到会让 Claude 之后更可能说出这个词的内部模式；这些模式合起来构成“J 空间”——一个每次只容纳几十个概念、占内部活动不到十分之一的小子空间。在 J 空间里替换概念会改变模型报告的答案和推理步骤（把蜘蛛换成蚂蚁，答案从 8 条腿变成 6 条）；消融它后，流畅说话基本不受影响，但多步推理几乎降到零。作者把这些性质与“全局工作空间”理论相对照。",
+   "idea_en": "A small, reportable workspace inside the model, echoing the global workspace theory of consciousness research.",
+   "idea_zh": "模型内部有一个小而可报告的工作空间，呼应意识研究中的全局工作空间理论。",
+   "method": "Jacobian-based linear readout averaged over contexts; concept-swap interventions; ablations; monitoring of evaluation awareness.",
+   "method_zh": "跨语境平均的基于 Jacobian 的线性读出；概念替换干预；消融；评测意识监测。",
+   "note": "Borrowing a cognitive-science theory does not imply the model is conscious; see Ostrow et al. 2026 for what the lens preferentially detects.",
+   "note_zh": "借用认知科学理论并不意味着模型有意识；关于这种 lens 偏好探测什么，见 Ostrow 等 2026。",
+   "paper": {
+    "url": "https://transformer-circuits.pub/2026/workspace/index.html",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Transformer Circuits Thread",
+    "title": "Verbalizable Representations Form a Global Workspace in Language Models"
+   },
+   "source_url": "https://www.anthropic.com/research/global-workspace",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=rKV5JcALQoQ",
+    "credit": "Anthropic"
+   },
+   "images": [
+    {
+     "url": "https://assets.claude.com/5e736fbed5b12b7d9c5918c6027ae18c3513349f.jpg",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/research/global-workspace"
+    }
+   ],
+   "dnt": "gurnee2026",
+   "verified": "transformer-circuits page + anthropic.com page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "alignment auditing",
+    "hidden objectives",
+    "model organism",
+    "SAE"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "marks-2025-auditing-hidden-objectives",
+   "title": "Auditing language models for hidden objectives",
+   "year": 2025,
+   "date": "2025-03-14",
+   "authors": "Samuel Marks, Johannes Treutlein, Trenton Bricken, Jack Lindsey, … et al.",
+   "field": "interp",
+   "sub": "states",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Trains a model with a hidden objective (exploiting known errors in RLHF reward models) and runs a blind auditing game: three of four teams uncovered the objective, using sparse-autoencoder interpretability, behavioural attacks and training-data analysis. A follow-up compares eight auditing techniques.",
+   "description_zh": "训练一个带有隐藏目标（利用 RLHF 奖励模型已知缺陷）的模型，并进行盲审游戏：四支团队中有三支找出了这个目标，所用方法包括稀疏自编码器可解释性、行为攻击和训练数据分析。后续研究比较了八种审计技术。",
+   "idea_en": "Treat a model like a suspect with a secret and test which instruments reveal it.",
+   "idea_zh": "把模型当作藏着秘密的嫌疑人，检验哪些仪器能把秘密找出来。",
+   "method": "Model organism with a planted objective; blinded red/blue team audit; unblinded technique comparison.",
+   "method_zh": "带植入目标的模型生物；红蓝队盲审；非盲的技术比较。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2503.10965",
+    "arxiv": "2503.10965",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Auditing language models for hidden objectives"
+   },
+   "source_url": "https://www.anthropic.com/research/auditing-hidden-objectives",
+   "images": [
+    {
+     "url": "https://assets.claude.com/59e9ffe46c7f5f25ccad6bfc245456590889373b.jpg",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/research/auditing-hidden-objectives"
+    }
+   ],
+   "verified": "arxiv abs + anthropic.com page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations",
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "neural transparency",
+    "trait vectors",
+    "user study",
+    "MIT Media Lab"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "amber"
+   ],
+   "id": "karny-2026-neural-transparency",
+   "title": "Neural Transparency: Mechanistic Interpretability Interfaces for Anticipating Model Behaviors for Personalized AI",
+   "year": 2026,
+   "date": "2025-10-31",
+   "authors": "Sheer Karny, Anthony Baez, Pat Pataranutaporn",
+   "field": "interp",
+   "sub": "states",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm",
+    "human"
+   ],
+   "description": "An interface for people designing personalised chatbots that projects a system prompt's activations onto behavioural trait vectors (empathy, toxicity, sycophancy and others) and shows the predicted traits in an interactive sunburst diagram. In an online Prolific study, participants misjudged trait activations for 11 of 15 analysable traits; the interface did not change how they iterated on designs but significantly increased trust.",
+   "description_zh": "一个面向个性化聊天机器人设计者的界面：把系统提示的激活投影到行为特质向量（共情、毒性、谄媚等）上，并用交互式旭日图展示预测的特质。在 Prolific 上的在线研究中，参与者在 15 个可分析特质中的 11 个上误判了特质激活；界面没有改变他们迭代设计的方式，但显著提高了信任。",
+   "idea_en": "Show users the model's internal trait readings before they ship a chatbot.",
+   "idea_zh": "在聊天机器人上线之前，让用户看到模型内部的特质读数。",
+   "method": "Contrastive system prompts give trait vectors; final-token projection with normalisation; between-subjects user study.",
+   "method_zh": "对比系统提示得到特质向量；对末 token 投影并归一化；被试间用户研究。",
+   "note": "MIT Media Lab (Pat Pataranutaporn); accepted at IUI 2026 according to the project page.",
+   "note_zh": "MIT Media Lab（Pat Pataranutaporn）；据项目页面，已被 IUI 2026 接收。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2511.00230",
+    "arxiv": "2511.00230",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "IUI 2026",
+    "title": "Neural Transparency: Mechanistic Interpretability Interfaces for Anticipating Model Behaviors for Personalized AI"
+   },
+   "source_url": "https://www.media.mit.edu/projects/neural-transparency/overview/",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2511.00230v2/figures/Pat-Final-Teaser.jpg",
+     "kind": "figure",
+     "credit": "Karny et al. 2025, arXiv:2511.00230, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2511.00230"
+    }
+   ],
+   "verified": "arxiv abs + MIT Media Lab project page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations",
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "behavioural drift",
+    "neural transparency",
+    "user calibration"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "amber"
+   ],
+   "id": "karny-2026-multi-turn-neural-transparency",
+   "title": "Surfacing Neural Activations Over Multi-Turn Conversation Improves User Calibration to LLM Behavioral Drift",
+   "year": 2026,
+   "date": "2026-05-14",
+   "authors": "Sheer Karny, Anthony Baez, Pat Pataranutaporn",
+   "field": "interp",
+   "sub": "states",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm",
+    "human"
+   ],
+   "description": "Extends neural transparency to whole conversations: behavioural scores for six traits are computed from activations turn by turn and shown as a dynamic sunburst, a drift panel and attentional cues. In a randomised controlled study (N=246), static and dynamic interfaces both improved participants' anticipation and evaluation of model behaviour (d=-0.36), and the multi-turn view beat the static one (d=-0.32).",
+   "description_zh": "把神经透明扩展到整段对话：逐轮从激活计算六种特质的行为分数，并以动态旭日图、漂移面板和注意提示呈现。在一项随机对照研究（N=246）中，静态和动态界面都提升了参与者对模型行为的预判与评估（d=-0.36），多轮视图又优于静态视图（d=-0.32）。",
+   "idea_en": "A live gauge of where the model's character is drifting during a chat.",
+   "idea_zh": "一块实时仪表，显示对话中模型的“性格”正往哪里漂。",
+   "method": "Activation-based trait scores per turn; counterbalanced randomised controlled user study.",
+   "method_zh": "逐轮基于激活的特质分数；平衡次序的随机对照用户研究。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2605.15455",
+    "arxiv": "2605.15455",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Surfacing Neural Activations Over Multi-Turn Conversation Improves User Calibration to LLM Behavioral Drift"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2605.15455v2/figures/fig1_teaser_fixed.jpg",
+     "kind": "figure",
+     "credit": "Karny et al. 2026, arXiv:2605.15455, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2605.15455"
+    }
+   ],
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "circuits",
+    "Distill",
+    "InceptionV1",
+    "curve detectors",
+    "universality"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "start"
+   ],
+   "id": "olah-2020-zoom-in",
+   "title": "Zoom In: An Introduction to Circuits",
+   "year": 2020,
+   "authors": "Chris Olah, Nick Cammarata, Ludwig Schubert, Gabriel Goh, Michael Petrov, Shan Carter",
+   "field": "interp",
+   "sub": "neuro",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "description": "The opening essay of Distill's Circuits thread argues that the connections between neurons in a vision model (InceptionV1) contain meaningful, readable algorithms, such as curve detectors assembled from earlier edge detectors. It frames interpretability as a natural science of neural networks, comparing the move to the microscope's role in biology.",
+   "description_zh": "Distill“Circuits”系列的开篇文章，主张视觉模型（InceptionV1）中神经元之间的连接包含有意义、可读的算法，例如由更早的边缘检测器组装而成的曲线检测器。文章把可解释性看作关于神经网络的自然科学，并把这一转变比作显微镜对生物学的意义。",
+   "idea_en": "Zoom in on neurons and their wiring, as cell biology did with the microscope.",
+   "idea_zh": "像细胞生物学借助显微镜那样，放大去看神经元及其连接。",
+   "method": "Feature visualisation and hand analysis of weights between neurons in InceptionV1.",
+   "method_zh": "在 InceptionV1 中做特征可视化，并人工分析神经元之间的权重。",
+   "note": "The founding text of the 'model neuroscience' stance; the circuits programme later moved to transformer-circuits.pub.",
+   "note_zh": "“模型神经科学”立场的奠基文本；回路研究后来转到 transformer-circuits.pub 继续。",
+   "paper": {
+    "url": "https://distill.pub/2020/circuits/zoom-in/",
+    "arxiv": "",
+    "doi": "10.23915/distill.00024.001",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Distill",
+    "title": "Zoom In: An Introduction to Circuits"
+   },
+   "source_url": "https://distill.pub/2020/circuits/zoom-in/",
+   "images": [
+    {
+     "url": "https://distill.pub/2020/circuits/zoom-in/thumbnail.jpg",
+     "kind": "og",
+     "credit": "Distill (Olah et al., CC BY 4.0)",
+     "licence": "© Distill (Olah et al., CC BY 4.0), from the project page",
+     "source": "https://distill.pub/2020/circuits/zoom-in/"
+    }
+   ],
+   "verified": "crossref + distill page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "feature manifolds",
+    "place cells",
+    "boundary cells",
+    "Claude 3.5 Haiku"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "gurnee-2025-manipulating-manifolds",
+   "title": "When Models Manipulate Manifolds: The Geometry of a Counting Task",
+   "year": 2025,
+   "date": "2025-10-21",
+   "authors": "Wes Gurnee, Emmanuel Ameisen, Isaac Kauvar, Julius Tarng, … Joshua Batson",
+   "field": "interp",
+   "sub": "neuro",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Studies how Claude 3.5 Haiku tracks its character position to decide where to break a line of text, a perceptual task it must learn from tokens alone. It finds representations of position that in some ways resemble the 'place cells' and 'boundary cells' of mice, and that can be read either as a family of discrete features or as a one-dimensional feature manifold manipulated by attention.",
+   "description_zh": "研究 Claude 3.5 Haiku 如何追踪字符位置来决定在哪里换行——这是一个只能从 token 中学会的“感知”任务。论文发现，模型对位置的表征在某些方面类似小鼠的“位置细胞”和“边界细胞”，既可以理解为一族离散特征，也可以理解为被注意力操纵的一维特征流形。",
+   "idea_en": "Inside an LLM, something like place cells and boundary cells, built for counting characters.",
+   "idea_zh": "在大语言模型内部，出现了类似位置细胞和边界细胞的东西，用来数字符。",
+   "method": "Attribution graphs, feature geometry and intervention on the linebreaking task; 'visual illusions' that fool the mechanism.",
+   "method_zh": "在换行任务上使用归因图、特征几何分析与干预；构造能骗过该机制的“视觉错觉”。",
+   "note": "A direct case of neuroscience vocabulary (place and boundary cells, manifolds) used to describe a language model's mechanism.",
+   "note_zh": "一个直接用神经科学词汇（位置细胞、边界细胞、流形）描述语言模型机制的案例。",
+   "paper": {
+    "url": "https://transformer-circuits.pub/2025/linebreaks/index.html",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Transformer Circuits Thread",
+    "title": "When Models Manipulate Manifolds: The Geometry of a Counting Task"
+   },
+   "source_url": "https://transformer-circuits.pub/2025/linebreaks/index.html",
+   "images": [
+    {
+     "url": "https://transformer-circuits.pub/images/linebreaks-hero.png",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://transformer-circuits.pub/2025/linebreaks/index.html"
+    }
+   ],
+   "verified": "transformer-circuits page 2026-12-17"
+  },
+  {
+   "also": [
+    "foundation"
+   ],
+   "signals": [
+    "eeg",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "EEG foundation models",
+    "sparse autoencoders",
+    "SleepFM",
+    "REVE",
+    "LaBraM"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "lehn-schioler-2026-eeg-foundation-sae",
+   "title": "Mechanistic Interpretability of EEG Foundation Models via Sparse Autoencoders",
+   "year": 2026,
+   "date": "2026-05-13",
+   "authors": "William Lehn-Schiøler, Magnus Ruud Kjær, Rahul Thapa, Magnus Guldberg Pedersen, … Lars Kai Hansen",
+   "field": "interp",
+   "sub": "neuro",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "Applies TopK sparse autoencoders to three EEG foundation models (SleepFM, REVE and LaBraM) and grounds the features in a clinical taxonomy of abnormality, age, sex and medication. Concept steering with a 'target vs. off-target' metric sorts concepts into selectively steerable, encoded but entangled (such as age and pathology), and non-encoded; a spectral decoder maps interventions back to EEG frequency signatures such as slow-wave suppression and alpha-band restoration.",
+   "description_zh": "把 TopK 稀疏自编码器用到三个 EEG 基础模型（SleepFM、REVE、LaBraM）上，并把特征对应到一个临床分类：异常、年龄、性别和用药。借助“目标与非目标”指标的概念引导，把概念分为三类：可选择性引导、已编码但相互纠缠（如年龄与病理）、未编码；再用频谱解码器把干预映射回 EEG 频率特征，例如慢波抑制和 α 波段恢复。",
+   "idea_en": "LLM interpretability tools, turned on models of the brain's own signals.",
+   "idea_zh": "把大语言模型的可解释性工具，转而用在“脑信号模型”上。",
+   "method": "TopK SAEs on embeddings of three EEG transformers; clinical probes; concept steering; spectral decoder.",
+   "method_zh": "在三个 EEG Transformer 的嵌入上训练 TopK SAE；临床探针；概念引导；频谱解码器。",
+   "note": "The clearest example of mechanistic interpretability applied to a brain foundation model; see Cao et al. 2026 for a control on such feature claims.",
+   "note_zh": "把机制可解释性用于脑基础模型的最清晰例子；关于此类特征结论的对照检验，见 Cao 等 2026。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2605.13930",
+    "arxiv": "2605.13930",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Mechanistic Interpretability of EEG Foundation Models via Sparse Autoencoders"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2605.13930v3/figures/pipeline.png",
+     "kind": "figure",
+     "credit": "Lehn-Schiøler et al. 2026, arXiv:2605.13930, Fig. 1",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2605.13930"
+    }
+   ],
+   "dnt": "lehn2026",
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "eeg",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "EEG",
+    "sparse autoencoders",
+    "controls",
+    "alpha band"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "cao-2026-eeg-sae-perturbation",
+   "title": "From Perturbation Sensitivity to Sparse Autoencoder Feature Interpretation: An EEG Foundation-Model Case Study",
+   "year": 2026,
+   "date": "2026-09-28",
+   "authors": "Yucong Cao, Chenqi Li, Tingting Zhu",
+   "field": "interp",
+   "sub": "neuro",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "Points out a confound in naming SAE features by what happens when a concept is removed from the input: a bigger response may just reflect a bigger edit. In EEG models, removing the 8–12 Hz alpha band changes SAE activity 7.33 times as much as removing an equally wide 30–34 Hz band, but matching the two edits on signal distortion lowers the ratio to 1.42 (19 of 27 model-dataset-layer combinations still above one).",
+   "description_zh": "指出用“从输入中移除某个概念后会发生什么”来命名 SAE 特征时存在一个混淆：响应更大，可能只是因为改动更大。在 EEG 模型中，移除 8–12 Hz 的 α 波段使 SAE 活动的变化是移除等宽 30–34 Hz 波段的 7.33 倍；但把两种编辑按信号失真程度配平后，比值降到 1.42（27 个模型-数据集-层组合中仍有 19 个大于 1）。",
+   "idea_en": "Before calling a feature 'alpha', check that you did not just perturb the input more.",
+   "idea_zh": "在把一个特征命名为“α”之前，先确认不是自己对输入扰动得更多。",
+   "method": "Band-removal edits on EEG inputs, distortion-matched controls, an evidence-to-claim map.",
+   "method_zh": "对 EEG 输入做频段移除编辑，加上按失真配平的对照，并给出证据到结论的对应图。",
+   "note": "No open figure available; card is typographic.",
+   "note_zh": "没有可用的开放许可图片，卡片以文字呈现。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2609.34091",
+    "arxiv": "2609.34091",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "From Perturbation Sensitivity to Sparse Autoencoder Feature Interpretation: An EEG Foundation-Model Case Study"
+   },
+   "images": [],
+   "dnt": "cao2026",
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [
+    "alignment"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "encoding models",
+    "sparse autoencoders",
+    "7T fMRI",
+    "language network"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "lepori-2026-sparse-features-brain-language",
+   "title": "Interpreting Brain Responses to Language with Sparse Features from Language Models",
+   "year": 2026,
+   "date": "2026-06-05",
+   "authors": "Michael A. Lepori, Kendrick Kay, Greta Tuckute",
+   "field": "interp",
+   "sub": "neuro",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "description": "Replaces dense language-model states in fMRI encoding models with hierarchical sparse-autoencoder features plus surprisal, to avoid 'relating one black box to another'. On 7T fMRI from eight participants listening to 200 sentences, it recovers known voxel populations, characterises a reliable new one tuned to people-related content, and finds frontal language regions are well explained by surprisal alone.",
+   "description_zh": "在 fMRI 编码模型中，用分层稀疏自编码器特征加上惊奇度，替代稠密的语言模型隐藏状态，以避免“用一个黑箱解释另一个黑箱”。在 8 名被试聆听 200 个句子的 7T fMRI 数据上，方法复现了已知的体素群，刻画了一个此前未被描述、但稳定的、对“与人相关内容”调谐的体素群，并发现额叶语言区仅用惊奇度就能得到较好解释。",
+   "idea_en": "Use the model's sparse features as a vocabulary for describing what brain voxels respond to.",
+   "idea_zh": "用模型的稀疏特征作为词汇，去描述大脑体素在响应什么。",
+   "method": "Augmented Sparse Encoding Models: SAE features and surprisal regressed onto 7T fMRI responses.",
+   "method_zh": "增强稀疏编码模型：把 SAE 特征和惊奇度回归到 7T fMRI 响应上。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2606.06857",
+    "arxiv": "2606.06857",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Interpreting Brain Responses to Language with Sparse Features from Language Models"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2606.06857v3/f1_v2.png",
+     "kind": "figure",
+     "credit": "Lepori et al. 2026, arXiv:2606.06857, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2606.06857"
+    }
+   ],
+   "dnt": "lepori2026",
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [
+    "alignment"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "sparse autoencoders",
+    "encoding models",
+    "semantic topography"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "guo-2026-sae-cortical-semantic-topography",
+   "title": "Sparse Autoencoders Map Brain-LLM Alignment onto Cortical Semantic Topography",
+   "year": 2026,
+   "date": "2026-05-21",
+   "authors": "Dongxin Guo, Jikun Wu, Siu Ming Yiu",
+   "field": "interp",
+   "sub": "neuro",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "description": "Decomposes GPT-2 XL and Llama-3.1-8B into 16K–32K SAE features per layer to explain why intermediate layers best predict brain responses to language. Semantic features alone recover 94% of peak encoding performance, and five semantic subcategories derived from earlier neuroscience map onto distinct brain regions as predicted (Spearman ρ=0.72); results generalise across English, Chinese and French.",
+   "description_zh": "把 GPT-2 XL 和 Llama-3.1-8B 每层分解为 1.6 万到 3.2 万个 SAE 特征，用来解释为什么中间层最能预测大脑对语言的响应。仅语义特征就恢复了峰值编码性能的 94%；从以往神经科学研究中预先推导出的五个语义子类，按预测映射到不同脑区（Spearman ρ=0.72）；结果在英语、中文和法语中都成立。",
+   "idea_en": "Sparse features turn brain-LLM alignment into a testable map of cortex.",
+   "idea_zh": "稀疏特征把“脑-模型对齐”变成可检验的皮层地图。",
+   "method": "SAE features in fMRI encoding models; human-validated feature taxonomy; a priori topography test; reading-time prediction.",
+   "method_zh": "在 fMRI 编码模型中使用 SAE 特征；人工校验的特征分类；预先设定的皮层拓扑检验；阅读时间预测。",
+   "note": "No open figure available; card is typographic.",
+   "note_zh": "没有可用的开放许可图片，卡片以文字呈现。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2605.23035",
+    "arxiv": "2605.23035",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "CoNLL 2026",
+    "title": "Sparse Autoencoders Map Brain-LLM Alignment onto Cortical Semantic Topography"
+   },
+   "images": [],
+   "dnt": "guo2026",
+   "verified": "arxiv abs (comment: accepted at CoNLL 2026) 2026-12-17"
+  },
+  {
+   "also": [
+    "alignment"
+   ],
+   "signals": [
+    "activations",
+    "fmri"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "functional localiser",
+    "lesion",
+    "language network",
+    "Schrimpf"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "alkhamissi-2025-llm-language-network",
+   "title": "The LLM Language Network: A Neuroscientific Approach for Identifying Causally Task-Relevant Units",
+   "year": 2025,
+   "date": "2024-11-04",
+   "authors": "Badr AlKhamissi, Greta Tuckute, Antoine Bosselut, Martin Schrimpf",
+   "field": "interp",
+   "sub": "neuro",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm",
+    "human"
+   ],
+   "description": "Applies the functional localiser used to find the human language network to 18 LLMs, identifying language-selective units. Ablating these units, but not random ones, causes drastic deficits on language tasks, and the units align better with recordings from the human language system; some models also show specialised networks for reasoning and social inference.",
+   "description_zh": "把神经科学中用来定位人类语言网络的功能定位方法用到 18 个大语言模型上，找出“语言选择性”单元。消融这些单元（而非随机单元）会导致语言任务严重受损；这些单元也比随机单元更接近人类语言系统的脑记录；部分模型中还存在专门负责推理和社会推断的网络。",
+   "idea_en": "The neuroscientist's localiser and lesion study, run on a language model.",
+   "idea_zh": "神经科学家的功能定位与损毁实验，在语言模型上照做一遍。",
+   "method": "Language localiser contrast (sentences vs. non-words) on units; targeted ablation; brain-score comparison.",
+   "method_zh": "在单元上做语言定位对比（句子 vs. 非词）；有针对性的消融；与脑记录的对齐比较。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2411.02280",
+    "arxiv": "2411.02280",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NAACL 2025",
+    "title": "The LLM Language Network: A Neuroscientific Approach for Identifying Causally Task-Relevant Units"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2411.02280v2/localization-Figure-1.drawio.png",
+     "kind": "figure",
+     "credit": "AlKhamissi et al. 2025, arXiv:2411.02280, Fig. 1",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2411.02280"
+    }
+   ],
+   "verified": "arxiv abs (comment: NAACL 2025) 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "interpretability",
+    "NeuroAI",
+    "mechanistic explanation"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt",
+    "start"
+   ],
+   "id": "kar-2022-interpretability-ai-vs-neuroscience",
+   "title": "Interpretability of artificial neural network models in artificial intelligence versus neuroscience",
+   "year": 2022,
+   "date": "2022-12-19",
+   "authors": "Kohitij Kar, Simon Kornblith, Evelina Fedorenko",
+   "field": "interp",
+   "sub": "neuro",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model",
+    "llm",
+    "human"
+   ],
+   "description": "A short perspective that separates two goals that share the word 'interpretability': in AI, explaining how a model produces its outputs; in neuroscience, using a model as a mechanistic account that predicts and explains biological data. It argues the two require different standards of evidence.",
+   "description_zh": "一篇简短的观点文章，区分同用“可解释性”一词的两种目标：在 AI 中，是解释模型如何产生输出；在神经科学中，是把模型当作能预测并解释生物数据的机制性说明。文章认为两者需要不同的证据标准。",
+   "idea_en": "Explaining a model and using a model to explain the brain are different jobs.",
+   "idea_zh": "解释一个模型，与用模型去解释大脑，是两件不同的事。",
+   "method": "Conceptual comparison of interpretability practices in AI and neuroscience.",
+   "method_zh": "对 AI 与神经科学中可解释性实践的概念比较。",
+   "note": "Good starting point for Amber's question on how mechanistic interpretability and NeuroAI tools compare. No open image; card is typographic.",
+   "note_zh": "回答 Amber“机制可解释性与 NeuroAI 工具如何比较”这个问题的好起点。没有开放许可图片，卡片以文字呈现。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s42256-022-00592-3",
+    "arxiv": "",
+    "doi": "10.1038/s42256-022-00592-3",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature Machine Intelligence 4, 1065–1067",
+    "title": "Interpretability of artificial neural network models in artificial intelligence versus neuroscience"
+   },
+   "images": [],
+   "dnt": "kar2022",
+   "verified": "crossref 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "in-silico",
+   "keywords": [
+    "microprocessor",
+    "lesion studies",
+    "ground truth",
+    "methods critique"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "start"
+   ],
+   "id": "jonas-2017-neuroscientist-microprocessor",
+   "title": "Could a Neuroscientist Understand a Microprocessor?",
+   "year": 2017,
+   "date": "2017-01-12",
+   "authors": "Eric Jonas, Konrad Paul Kording",
+   "field": "interp",
+   "sub": "neuro",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "brain-model"
+   ],
+   "description": "Treats a classic microprocessor as a model organism and runs standard neuroscience analyses on it: lesions, tuning curves, connectomics, dimensionality reduction. The methods reveal structure but do not recover the processor's known hierarchy of information processing, suggesting such approaches may fall short regardless of how much data is collected.",
+   "description_zh": "把一块经典微处理器当作“模式生物”，对它做一整套标准神经科学分析：损毁、调谐曲线、连接组、降维。这些方法能揭示一些结构，却无法还原处理器已知的信息处理层级，提示无论数据有多少，这类方法本身可能都不够。",
+   "idea_en": "Test neuroscience's tools on a system whose answer you already know.",
+   "idea_zh": "在一个早已知道答案的系统上，检验神经科学的工具。",
+   "method": "Simulated MOS 6502 running games; lesion, tuning, connectivity and dimensionality analyses.",
+   "method_zh": "模拟运行游戏的 MOS 6502 芯片；做损毁、调谐、连接与降维分析。",
+   "note": "The mirror image of model neuroscience: it asks whether brain methods can explain an artificial system, which is what interpretability now tries for neural networks.",
+   "note_zh": "“模型神经科学”的镜像：追问大脑研究方法能否解释一个人工系统——这正是今天可解释性对神经网络所做的尝试。",
+   "paper": {
+    "url": "https://doi.org/10.1371/journal.pcbi.1005268",
+    "arxiv": "",
+    "doi": "10.1371/journal.pcbi.1005268",
+    "pmid": "28081141",
+    "pmcid": "PMC5230747",
+    "venue": "PLOS Computational Biology 13(1): e1005268",
+    "title": "Could a Neuroscientist Understand a Microprocessor?"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e147/5230747/944b31e00c6e/pcbi.1005268.g001.jpg",
+     "kind": "figure",
+     "credit": "Jonas & Kording 2017, PLOS Comput Biol, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5230747/"
+    }
+   ],
+   "verified": "crossref + pubmed 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "network dissection",
+    "unit semantics",
+    "GAN",
+    "ablation"
+   ],
+   "code_url": "https://github.com/davidbau/dissect",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "bau-2020-network-dissection",
+   "title": "Understanding the role of individual units in a deep neural network",
+   "year": 2020,
+   "date": "2020-09",
+   "authors": "David Bau, Jun-Yan Zhu, Hendrik Strobelt, Agata Lapedriza, Bolei Zhou, Antonio Torralba",
+   "field": "interp",
+   "sub": "neuro",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "description": "Network dissection identifies the semantics of individual hidden units in a scene-classification CNN, finding units that match many object concepts, and in a scene-generating GAN. Switching small sets of GAN units on or off adds or removes objects from generated scenes in context, a lesion-and-stimulation logic carried over from neuroscience.",
+   "description_zh": "“网络解剖”方法识别场景分类 CNN 和场景生成 GAN 中单个隐藏单元的语义，发现许多单元对应具体的物体概念。打开或关闭 GAN 中的一小组单元，就能在生成场景中按上下文添加或移除物体——这是从神经科学借来的“损毁与刺激”逻辑。",
+   "idea_en": "Single-unit recording and stimulation, done on a vision network.",
+   "idea_zh": "在视觉网络上做“单神经元记录”和“刺激”。",
+   "method": "Unit-concept matching against segmentation labels; unit ablation and activation in a GAN.",
+   "method_zh": "把单元激活与分割标签做概念匹配；在 GAN 中消融和激活单元。",
+   "paper": {
+    "url": "https://doi.org/10.1073/pnas.1907375117",
+    "arxiv": "",
+    "doi": "10.1073/pnas.1907375117",
+    "pmid": "",
+    "pmcid": "PMC7720226",
+    "venue": "PNAS 117, 30071–30078",
+    "title": "Understanding the role of individual units in a deep neural network"
+   },
+   "images": [
+    {
+     "url": "https://opengraph.githubassets.com/5e2ca5ba47de8326f581bbe42bc3eec33a358bbaea2f55312a1b11dd9892b59a/davidbau/dissect",
+     "kind": "og",
+     "credit": "David Bau (GitHub repository)",
+     "licence": "© David Bau (GitHub repository), from the project page",
+     "source": "https://github.com/davidbau/dissect"
+    }
+   ],
+   "verified": "crossref 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "neurorights",
+    "Morningside Group",
+    "mental privacy",
+    "agency"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt",
+    "start"
+   ],
+   "id": "yuste-2017-four-ethical-priorities",
+   "title": "Four ethical priorities for neurotechnologies and AI",
+   "year": 2017,
+   "date": "2017-11",
+   "authors": "Rafael Yuste, Sara Goering, Blaise Agüera y Arcas, Guoqiang Bi, … et al. (25 authors)",
+   "field": "society",
+   "sub": "rights",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "A Nature Comment by 25 neuroscientists, ethicists, engineers and clinicians (the Morningside Group, convened by Rafael Yuste) naming four priorities for brain-computer interfaces and AI: privacy and consent, agency and identity, augmentation, and bias. It is the founding text of the 'neurorights' movement.",
+   "description_zh": "一篇发表于 Nature 的评论，由 Rafael Yuste 召集的 25 位神经科学家、伦理学家、工程师和临床医生（Morningside 小组）共同撰写，提出脑机接口与 AI 的四项伦理优先事项：隐私与知情同意、能动性与身份、增强，以及偏见。它是“神经权利”运动的奠基文本。",
+   "idea_en": "Before brains are read at scale, write down what must be protected.",
+   "idea_zh": "在大脑被大规模读取之前，先写下必须保护的东西。",
+   "method": "Expert workshop and consensus commentary.",
+   "method_zh": "专家研讨会形成的共识评论。",
+   "paper": {
+    "url": "https://doi.org/10.1038/551159a",
+    "arxiv": "",
+    "doi": "10.1038/551159a",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature 551, 159–163",
+    "title": "Four ethical priorities for neurotechnologies and AI"
+   },
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Rafael_Yuste_%28cropped%29.jpg",
+     "kind": "photo",
+     "credit": "Rafael Yuste, Wikimedia Commons",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Rafael_Yuste_(cropped).jpg"
+    }
+   ],
+   "dnt": "yuste2017",
+   "verified": "crossref 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "cognitive liberty",
+    "mental privacy",
+    "mental integrity",
+    "psychological continuity"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "start"
+   ],
+   "id": "ienca-2017-new-human-rights",
+   "title": "Towards new human rights in the age of neuroscience and neurotechnology",
+   "year": 2017,
+   "date": "2017-04-26",
+   "authors": "Marcello Ienca, Roberto Andorno",
+   "field": "society",
+   "sub": "rights",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Argues that existing human rights may not be enough as neurotechnology makes it possible to access, collect, share and manipulate information from the brain, and proposes four new rights: cognitive liberty, mental privacy, mental integrity and psychological continuity.",
+   "description_zh": "论证随着神经技术让读取、收集、共享和操纵大脑信息成为可能，现有人权可能不够用，并提出四项新权利：认知自由、精神隐私、精神完整性和心理连续性。",
+   "idea_en": "Four new rights for the mind: liberty, privacy, integrity, continuity.",
+   "idea_zh": "为心智设立四项新权利：自由、隐私、完整、连续。",
+   "method": "Legal and ethical analysis within the international human rights framework.",
+   "method_zh": "在国际人权框架内进行法律与伦理分析。",
+   "note": "Open access (CC BY), but the paper has no figure to show; card is typographic.",
+   "note_zh": "开放获取（CC BY），但文中没有可展示的图，卡片以文字呈现。",
+   "paper": {
+    "url": "https://doi.org/10.1186/s40504-017-0050-1",
+    "arxiv": "",
+    "doi": "10.1186/s40504-017-0050-1",
+    "pmid": "28444626",
+    "pmcid": "PMC5447561",
+    "venue": "Life Sciences, Society and Policy 13, 5",
+    "title": "Towards new human rights in the age of neuroscience and neurotechnology"
+   },
+   "images": [],
+   "verified": "crossref + pubmed 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "cognitive liberty",
+    "Nita Farahany",
+    "workplace neurotech",
+    "brain data"
+   ],
+   "code_url": "",
+   "demo_url": "https://www.ted.com/talks/nita_farahany_your_right_to_mental_privacy_in_the_age_of_brain_sensing_tech",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "farahany-2023-battle-for-your-brain",
+   "title": "The Battle for Your Brain: Defending the Right to Think Freely in the Age of Neurotechnology",
+   "year": 2023,
+   "authors": "Nita A. Farahany",
+   "field": "society",
+   "sub": "rights",
+   "kind": "book",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "A book by the Duke law professor arguing for a right to 'cognitive liberty', self-determination over one's own brain and mental experience, as consumer and workplace neurotech (EEG earbuds, headbands) begins to make brain data commercially available. Farahany presented the argument at Davos in 2023 and in a TED talk.",
+   "description_zh": "杜克大学法学教授 Nita Farahany 的著作，主张一种“认知自由”权利——对自己的大脑与精神体验的自主决定权，因为消费级和职场神经技术（EEG 耳机、头带）正在让脑数据可被商业化获取。她曾在 2023 年达沃斯论坛和 TED 演讲中阐述这一主张。",
+   "idea_en": "Cognitive liberty: the right to self-determination over your brain.",
+   "idea_zh": "认知自由：对自己大脑的自主决定权。",
+   "method": "Legal and policy argument drawing on cases of consumer and workplace neurotechnology.",
+   "method_zh": "结合消费级与职场神经技术案例的法律与政策论证。",
+   "source_url": "https://us.macmillan.com/books/9781250272959/thebattleforyourbrain/",
+   "images": [
+    {
+     "url": "https://mpd-biblio-covers.imgix.net/9781250272959.jpg",
+     "kind": "og",
+     "credit": "St. Martin's Press / Macmillan",
+     "licence": "© St. Martin's Press / Macmillan, from the project page",
+     "source": "https://us.macmillan.com/books/9781250272959/thebattleforyourbrain/"
+    }
+   ],
+   "dnt": "farahany2023",
+   "verified": "publisher page (og) + TED page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "neurorights",
+    "Rafael Yuste",
+    "Jared Genser",
+    "advocacy"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "neurorights-foundation",
+   "title": "The Neurorights Foundation",
+   "year": 2022,
+   "authors": "Rafael Yuste, Jared Genser, Jamie Daves (founders)",
+   "field": "society",
+   "sub": "rights",
+   "kind": "project",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "A US 501(c)(3) nonprofit launched in 2022 by neuroscientist Rafael Yuste with human-rights lawyer Jared Genser and entrepreneur Jamie Daves, growing out of the 2017 Morningside Group and the Neurorights Initiative at Columbia University. It does research, advocacy and standard-setting so that neurotechnologies serve social good and are kept from misuse.",
+   "description_zh": "2022 年由神经科学家 Rafael Yuste 与人权律师 Jared Genser、企业家 Jamie Daves 共同创立的美国 501(c)(3) 非营利组织，源自 2017 年的 Morningside 小组和哥伦比亚大学的神经权利倡议。它从事研究、倡导和标准制定，推动神经技术服务社会公益并防止滥用。",
+   "idea_en": "An advocacy organisation that turned a Nature commentary into laws.",
+   "idea_zh": "一个把 Nature 评论变成法律的倡导组织。",
+   "method": "Research reports, governance advocacy and engagement with legislators and companies.",
+   "method_zh": "研究报告、治理倡导，以及与立法者和企业的合作。",
+   "source_url": "https://neurorightsfoundation.org/mission",
+   "images": [
+    {
+     "url": "https://static.wixstatic.com/media/fee746_a48fa7cedb9f4eee9fb716447bef01d6%7Emv2.png/v1/fit/w_2500,h_1330,al_c/fee746_a48fa7cedb9f4eee9fb716447bef01d6%7Emv2.png",
+     "kind": "og",
+     "credit": "Neurorights Foundation",
+     "licence": "© Neurorights Foundation, from the project page",
+     "source": "https://neurorightsfoundation.org/"
+    }
+   ],
+   "verified": "page (mission) 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "eeg",
+    "behaviour"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "cognitive biometrics",
+    "mental privacy",
+    "inference",
+    "XR"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "magee-2024-cognitive-biometrics",
+   "title": "Beyond neural data: Cognitive biometrics and mental privacy",
+   "year": 2024,
+   "date": "2024-09-25",
+   "authors": "Patrick Magee, Marcello Ienca, Nita Farahany",
+   "field": "society",
+   "sub": "rights",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Argues that protecting only 'neural data' is too narrow, because wearables, extended-reality headsets and fitness devices can infer cognitive, affective and conative states from other signals, which the authors call 'cognitive biometrics'. It calls for legal and industry frameworks that cover both, as in the draft UNESCO Recommendation.",
+   "description_zh": "认为只保护“神经数据”过于狭窄：可穿戴设备、扩展现实头显和健身设备能从其他信号推断人的认知、情感和意动状态，作者称之为“认知生物特征”。文章呼吁法律与行业框架同时覆盖两者，正如 UNESCO 建议书草案所做的那样。",
+   "idea_en": "Mental privacy is threatened by inference from any signal, not only from brain recordings.",
+   "idea_zh": "威胁精神隐私的是来自任何信号的推断，而不只是脑记录。",
+   "method": "Legal and policy analysis of consumer devices and existing neural-data laws.",
+   "method_zh": "对消费设备与现有神经数据法律的法律与政策分析。",
+   "note": "Photo shows co-author Nita Farahany; the paper has no figure suitable for a card.",
+   "note_zh": "图片为合著者 Nita Farahany；论文本身没有适合做卡片的图。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.neuron.2024.09.004",
+    "arxiv": "",
+    "doi": "10.1016/j.neuron.2024.09.004",
+    "pmid": "39326392",
+    "pmcid": "",
+    "venue": "Neuron 112, 3017–3028",
+    "title": "Beyond neural data: Cognitive biometrics and mental privacy"
+   },
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Nita_A_Farahany_in_2016.png",
+     "kind": "photo",
+     "credit": "Davos 2016 (World Economic Forum video still), Wikimedia Commons",
+     "licence": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Nita_A_Farahany_in_2016.png"
+    }
+   ],
+   "dnt": "magee2024",
+   "verified": "crossref + pubmed 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "neurorights critique",
+    "rights inflation",
+    "neuroexceptionalism"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "bublitz-2022-novel-neurorights",
+   "title": "Novel Neurorights: From Nonsense to Substance",
+   "year": 2022,
+   "date": "2022-02-08",
+   "authors": "Jan Christoph Bublitz",
+   "field": "society",
+   "sub": "rights",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "A legal critique of the Neurorights Initiative's proposal: it argues the proposed rights should not be adopted and lobbying for them should stop, because the proposal promotes rights inflation, is tainted by neuroexceptionalism and neuroessentialism, and none of the rights passes quality criteria debated in the field. Existing rights should be developed instead.",
+   "description_zh": "对“神经权利倡议”的法律批评：作者认为这些新权利不应被采纳，相关游说应当停止，因为该提议助长“权利通胀”，带有神经例外论和神经本质论色彩，且没有一项权利能通过学界讨论的质量标准。应当发展现有权利，而不是另造新权利。",
+   "idea_en": "The strongest counter-argument: protect minds by developing existing rights, not inventing new ones.",
+   "idea_zh": "最有力的反方论点：发展现有权利来保护心智，而不是发明新权利。",
+   "method": "Doctrinal legal analysis.",
+   "method_zh": "法教义学分析。",
+   "note": "Read alongside Yuste 2017 and Ienca & Andorno 2017. No figure; card is typographic.",
+   "note_zh": "宜与 Yuste 2017、Ienca 与 Andorno 2017 对读。没有图，卡片以文字呈现。",
+   "paper": {
+    "url": "https://doi.org/10.1007/s12152-022-09481-3",
+    "arxiv": "",
+    "doi": "10.1007/s12152-022-09481-3",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Neuroethics 15, 7",
+    "title": "Novel Neurorights: From Nonsense to Substance"
+   },
+   "images": [],
+   "dnt": "bublitz2022",
+   "verified": "crossref 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "UNESCO",
+    "neurotechnology ethics",
+    "mental privacy",
+    "neural data"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt",
+    "start"
+   ],
+   "id": "unesco-2025-recommendation-ethics-neurotechnology",
+   "title": "Recommendation on the Ethics of Neurotechnology",
+   "year": 2025,
+   "date": "2025-11-11",
+   "authors": "UNESCO General Conference (43rd session)",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "The first global standard on neurotechnology ethics, adopted by UNESCO's General Conference in Samarkand on 11 November 2025. It covers neural data and also indirect and non-neural data that allow inferences about mental states, asks Member States to treat these as sensitive personal data, requires prior, free and informed consent, and limits non-therapeutic uses on children.",
+   "description_zh": "第一个关于神经技术伦理的全球性标准，于 2025 年 11 月 11 日在撒马尔罕由 UNESCO 大会通过。它不仅覆盖神经数据，也覆盖可用于推断精神状态的间接数据和非神经数据，要求成员国将其视为敏感个人数据，要求事先、自由、知情的同意，并限制对儿童的非治疗性使用。",
+   "idea_en": "A global instrument that protects mental states from inference, whatever the data source.",
+   "idea_zh": "一份全球文书：无论数据来自哪里，都保护精神状态不被随意推断。",
+   "method": "Intergovernmental recommendation (non-binding standard-setting instrument).",
+   "method_zh": "政府间建议书（不具约束力的标准制定文书）。",
+   "note": "Non-binding; whether deleting data must also reach trained model weights is not addressed. Photo: UNESCO headquarters garden, Paris.",
+   "note_zh": "不具法律约束力；删除数据是否需要连带影响训练好的模型权重，文本并未回答。图片为巴黎 UNESCO 总部庭园。",
+   "source_url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-neurotechnology",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Le_jardin_japonais_de_Noguchi_%28UNESCO%2C_Paris%29_%285212911778%29.jpg/1280px-Le_jardin_japonais_de_Noguchi_%28UNESCO%2C_Paris%29_%285212911778%29.jpg",
+     "kind": "photo",
+     "credit": "Jean-Pierre Dalbéra, Wikimedia Commons",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Le_jardin_japonais_de_Noguchi_(UNESCO,_Paris)_(5212911778).jpg"
+    }
+   ],
+   "dnt": "unesco2025",
+   "verified": "unesco page via WebFetch 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "Chile",
+    "neurorights",
+    "constitution",
+    "Girardi v. Emotiv"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "chile-2021-ley-21383-neurorights",
+   "title": "Ley 21.383: Modifica la Carta Fundamental, para establecer el desarrollo científico y tecnológico al servicio de las personas",
+   "year": 2021,
+   "date": "2021-10-25",
+   "authors": "Republic of Chile",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "Chile's constitutional amendment, promulgated on 14 October 2021 and published on 25 October 2021, adds to Article 19(1) that scientific and technological development shall serve people, and that the law shall regulate its use on people, especially protecting brain activity and the information derived from it. In 2023 the Supreme Court applied it in Girardi v. Emotiv, ordering deletion of a consumer EEG user's stored data.",
+   "description_zh": "智利宪法修正案，于 2021 年 10 月 14 日颁布、10 月 25 日公布，在第 19 条第 1 款中加入：科技发展应服务于人，法律应规范其在人身上的使用，并特别保护大脑活动及由此获得的信息。2023 年最高法院在 Girardi 诉 Emotiv 案中适用了这一条款，命令删除一名消费级 EEG 用户被存储的数据。",
+   "idea_en": "The first country to put brain activity into its constitution.",
+   "idea_zh": "第一个把“大脑活动”写进宪法的国家。",
+   "method": "Constitutional reform (Article 19 No. 1).",
+   "method_zh": "宪法改革（第 19 条第 1 款）。",
+   "note": "Whether inferred mental data and model representations are covered remains a grey zone (Lee 2026, Stanford Law and Biosciences Blog).",
+   "note_zh": "推断出的精神数据和模型表征是否在保护范围内，仍是灰色地带（见 Lee 2026，斯坦福法律与生物科学博客）。",
+   "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=1166983",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Edificio_del_Congreso_Nacional_de_Chile_%28Valpara%C3%ADso%29.jpg/1280px-Edificio_del_Congreso_Nacional_de_Chile_%28Valpara%C3%ADso%29.jpg",
+     "kind": "photo",
+     "credit": "Wikimedia Commons contributor, Wikimedia Commons",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Edificio_del_Congreso_Nacional_de_Chile_(Valpara%C3%ADso).jpg"
+    }
+   ],
+   "dnt": "chile2021",
+   "verified": "LeyChile page loads + legal sources via search; DNT FULL read 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "Colorado Privacy Act",
+    "neural data",
+    "biological data"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "colorado-2024-hb24-1058",
+   "title": "HB24-1058: Protect Privacy of Biological Data",
+   "year": 2024,
+   "date": "2024-04-17",
+   "authors": "Colorado General Assembly (sponsors: Rep. Cathy Kipp, Rep. Matt Soper, Sen. Mark Baisley, Sen. Kevin Priola)",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "The first US state law to protect neural data. Signed on 17 April 2024 and effective 7 August 2024, it adds biological data, including neural data from measuring central or peripheral nervous system activity, to the 'sensitive data' of the Colorado Privacy Act, when used or intended for identification.",
+   "description_zh": "美国第一部保护神经数据的州法律。2024 年 4 月 17 日签署、8 月 7 日生效，把生物数据（包括测量中枢或外周神经系统活动所得的神经数据）纳入《科罗拉多隐私法》的“敏感数据”，前提是这些数据被用于或意图用于身份识别。",
+   "idea_en": "Neural data becomes sensitive data under US state privacy law.",
+   "idea_zh": "神经数据在美国州隐私法中成为“敏感数据”。",
+   "method": "Amendment to the Colorado Privacy Act.",
+   "method_zh": "对《科罗拉多隐私法》的修订。",
+   "note": "The identification-purpose qualifier leaves open whether non-identifying neural representations are covered.",
+   "note_zh": "“用于身份识别”这一限定，让不具识别性的神经表征是否受保护成为悬而未决的问题。",
+   "source_url": "https://leg.colorado.gov/bills/hb24-1058",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Colorado_State_Capitol_-_54046260184.jpg/1280px-Colorado_State_Capitol_-_54046260184.jpg",
+     "kind": "photo",
+     "credit": "xiquinhosilva, Wikimedia Commons",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Colorado_State_Capitol_-_54046260184.jpg"
+    }
+   ],
+   "dnt": "colorado2024",
+   "verified": "leg.colorado.gov page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "CCPA",
+    "neural data",
+    "California",
+    "sensitive personal information"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "california-2024-sb1223",
+   "title": "SB 1223: Consumer privacy: sensitive personal information: neural data",
+   "year": 2024,
+   "date": "2024-09-28",
+   "authors": "California Legislature (author: Sen. Josh Becker)",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "Adds 'neural data' to the sensitive personal information protected by the California Consumer Privacy Act, defining it as information generated by measuring nervous-system activity that is not inferred from non-neural information. Authored by Senator Josh Becker, passed the Senate 38–0 and signed in September 2024; consumers gain the right to limit businesses' use of it.",
+   "description_zh": "把“神经数据”加入《加州消费者隐私法》保护的敏感个人信息，定义为通过测量神经系统活动产生、且不是从非神经信息推断而来的信息。由参议员 Josh Becker 提出，参议院以 38 比 0 通过，于 2024 年 9 月签署；消费者获得限制企业使用这类数据的权利。",
+   "idea_en": "California protects measured neural data, but explicitly not mental states inferred from other signals.",
+   "idea_zh": "加州保护测量得到的神经数据，但明确不包括从其他信号推断出的精神状态。",
+   "method": "Amendment to the CCPA definition of sensitive personal information.",
+   "method_zh": "修订 CCPA 中“敏感个人信息”的定义。",
+   "note": "The exclusion of inferences from non-neural data is exactly the gap Magee, Ienca & Farahany 2024 criticise.",
+   "note_zh": "对“由非神经数据推断”的排除，正是 Magee、Ienca 与 Farahany 2024 所批评的缺口。",
+   "source_url": "https://sd13.senate.ca.gov/index.php/news/press-release/may-21-2024/senate-overwhelmingly-approves-nations-strongest-neurorights-bill",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/California_State_Capitol%2C_June_2019.jpg/1280px-California_State_Capitol%2C_June_2019.jpg",
+     "kind": "photo",
+     "credit": "Frank Schulenburg, Wikimedia Commons",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:California_State_Capitol,_June_2019.jpg"
+    }
+   ],
+   "dnt": "california2024",
+   "verified": "Sen. Becker press page + secondary legal sources (leginfo blocks scripts) 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "Montana",
+    "neurotechnology data",
+    "genetic privacy"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "montana-2025-sb163",
+   "title": "SB 163: An Act Revising the Genetic Information Privacy Act; Including Neurotechnology Data",
+   "year": 2025,
+   "authors": "Montana Legislature (69th Legislature)",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "Montana extends its Genetic Information Privacy Act to 'neurotechnology data', information captured by devices that record, interpret or alter nervous-system activity, and excludes 'nonneural information' about downstream effects such as pupil dilation or motor activity. Entities must give privacy notices and obtain consent for collection, use and disclosure.",
+   "description_zh": "蒙大拿州把其《基因信息隐私法》扩展到“神经技术数据”，即由记录、解读或改变神经系统活动的设备采集的信息，并排除瞳孔放大、运动活动等下游效应的“非神经信息”。相关机构必须提供隐私声明，并在收集、使用和披露前取得同意。",
+   "idea_en": "Brain data protected like genetic data.",
+   "idea_zh": "像保护基因数据一样保护脑数据。",
+   "method": "Amendment to the Genetic Information Privacy Act (Chapter 345, 2025).",
+   "method_zh": "对《基因信息隐私法》的修订（2025 年第 345 章）。",
+   "source_url": "https://archive.legmt.gov/content/Sessions/69th/Contractor_index/CH0345.pdf",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Montana_state_capitol.jpg/1280px-Montana_state_capitol.jpg",
+     "kind": "photo",
+     "credit": "George R. Mann, Wikimedia Commons",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Montana_state_capitol.jpg"
+    }
+   ],
+   "dnt": "montana2025",
+   "verified": "enacted text PDF 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "Connecticut",
+    "neural data",
+    "sensitive data"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "connecticut-2025-pa-25-113",
+   "title": "Public Act No. 25-113: An Act Concerning Broadband Internet, Gaming, Social Media, Online Services and Consumer Contracts",
+   "year": 2025,
+   "date": "2025-06-24",
+   "authors": "Connecticut General Assembly (Substitute Senate Bill No. 1295)",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "An omnibus act approved on 24 June 2025 that, among many provisions, defines 'neural data' as any information generated by measuring the activity of an individual's central nervous system and adds it to the sensitive data covered by Connecticut's data privacy law.",
+   "description_zh": "一部于 2025 年 6 月 24 日批准的综合法案，在众多条款中，把“神经数据”定义为测量个人中枢神经系统活动所产生的任何信息，并将其纳入康涅狄格州数据隐私法所保护的敏感数据。",
+   "idea_en": "A one-line definition of neural data inside an 80-page omnibus bill.",
+   "idea_zh": "一部 80 页综合法案中，关于神经数据的一行定义。",
+   "method": "Amendment to the Connecticut Data Privacy Act.",
+   "method_zh": "对康涅狄格州数据隐私法的修订。",
+   "note": "Limited to central nervous system measurement, narrower than Colorado's and Montana's definitions.",
+   "note_zh": "仅限于中枢神经系统测量，比科罗拉多州和蒙大拿州的定义更窄。",
+   "source_url": "https://prdext2.cga.ct.gov/2025/act/Pa/pdf/2025PA-00113-R00SB-01295-PA.PDF",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Connecticut_State_Capitol%2C_Hartford.jpg",
+     "kind": "photo",
+     "credit": "jglazer75, Wikimedia Commons",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Connecticut_State_Capitol,_Hartford.jpg"
+    }
+   ],
+   "dnt": "connecticut2025",
+   "verified": "enacted text PDF 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "Vermont",
+    "neurological rights",
+    "freedom of thought",
+    "mental privacy"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "vermont-2026-act-101-neurological-rights",
+   "title": "Act No. 101: An act relating to neurological rights and the use of artificial intelligence technology in health and human services",
+   "year": 2026,
+   "authors": "Vermont General Assembly (H.814)",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "Adds a chapter on 'Neurological Rights' to Vermont's health statutes recognising six individual rights, including mental and neural data privacy, freedom of thought, non-discrimination in neurotechnology, and protection from unauthorised access to or manipulation of brain activity and from alterations of mental functions critical to personality. It asks the state's AI Advisory Council to report by 15 January 2027 on further protections and definitions.",
+   "description_zh": "在佛蒙特州卫生法规中新增“神经权利”一章，承认六项个人权利，包括精神与神经数据隐私、思想自由、神经技术中的非歧视，以及免受对大脑活动的未经授权访问或操纵、免受对人格关键心理功能的改变。法案还要求州人工智能咨询委员会在 2027 年 1 月 15 日前就进一步的保护措施和定义提交报告。",
+   "idea_en": "The first US state statute to list neurorights by name.",
+   "idea_zh": "美国第一部逐条列出神经权利的州法律。",
+   "method": "State statute (18 V.S.A. chapter 42C) plus a reporting mandate.",
+   "method_zh": "州法律（18 V.S.A. 第 42C 章）加上报告义务。",
+   "source_url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT101/ACT101%20As%20Enacted.pdf",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Vermont_State_House_front.jpg",
+     "kind": "photo",
+     "credit": "Decumanus, Wikimedia Commons",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Vermont_State_House_front.jpg"
+    }
+   ],
+   "dnt": "vermont2026",
+   "verified": "enacted text PDF 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "Delaware",
+    "neural data",
+    "sensitive data"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "delaware-2026-hb380",
+   "title": "HB 380: An Act to Amend Title 6 of the Delaware Code Relating to Personal Data Privacy",
+   "year": 2026,
+   "date": "2026-09-02",
+   "authors": "Delaware General Assembly (primary sponsor: Rep. Griffith)",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "Signed on 2 September 2026, the bill amends the Delaware Personal Data Privacy Act (thresholds, exemptions, third-party contracting) and adds to its sensitive data 'neural data that is generated by measuring the activity of an individual's central nervous system'.",
+   "description_zh": "该法案于 2026 年 9 月 2 日签署，修订了《特拉华州个人数据隐私法》（适用门槛、豁免、第三方合同等），并把“通过测量个人中枢神经系统活动产生的神经数据”加入敏感数据。",
+   "idea_en": "Neural data keeps spreading through US state privacy laws.",
+   "idea_zh": "神经数据正在一部部美国州隐私法中扩散。",
+   "method": "Amendment to the Delaware Personal Data Privacy Act.",
+   "method_zh": "对《特拉华州个人数据隐私法》的修订。",
+   "source_url": "https://legis.delaware.gov/BillDetail/143105",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Delaware_Legislative_Hall_Dover_DSC_3463_ad.JPG/1280px-Delaware_Legislative_Hall_Dover_DSC_3463_ad.JPG",
+     "kind": "photo",
+     "credit": "Adavyd, Wikimedia Commons",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Delaware_Legislative_Hall_Dover_DSC_3463_ad.JPG"
+    }
+   ],
+   "dnt": "delaware2026",
+   "verified": "bill page + engrossed text 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "MIND Act",
+    "FTC",
+    "neural data",
+    "federal"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "us-2025-mind-act",
+   "title": "MIND Act of 2025 (Management of Individuals' Neural Data Act of 2025), S. 2925",
+   "year": 2025,
+   "date": "2025-09-29",
+   "authors": "US Senate (Sen. Schumer, with Sen. Cantwell and Sen. Markey)",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "A federal bill introduced on 29 September 2025 that would direct the Federal Trade Commission to study how neural data should be governed, including what new federal authorities may be needed, and report to Congress within one year, with annual updates; it authorises $10 million. Neural data is defined as information from measuring central or peripheral nervous system activity through neurotechnology.",
+   "description_zh": "2025 年 9 月 29 日提出的联邦法案：要求联邦贸易委员会研究神经数据应如何治理（包括是否需要新的联邦权力），并在一年内向国会报告、此后每年更新；授权拨款 1000 万美元。法案把神经数据定义为通过神经技术测量中枢或外周神经系统活动所得的信息。",
+   "idea_en": "The first US federal step: a study bill, not yet a rule.",
+   "idea_zh": "美国联邦层面的第一步：一项研究法案，而非规则。",
+   "method": "Federal study bill (introduced; no enactment found).",
+   "method_zh": "联邦研究法案（已提出，未查到通过记录）。",
+   "note": "Introduced only; status as of December 2026 not confirmed.",
+   "note_zh": "仅为提出阶段；截至 2026 年 12 月的进展未经确认。",
+   "source_url": "https://www.govinfo.gov/app/details/BILLS-119s2925is",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg",
+     "kind": "photo",
+     "credit": "Architect of the Capitol, Wikimedia Commons",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg"
+    }
+   ],
+   "verified": "govinfo bill text 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "in-silico",
+   "keywords": [
+    "AI welfare",
+    "moral patienthood",
+    "Eleos AI"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "long-2024-taking-ai-welfare-seriously",
+   "title": "Taking AI Welfare Seriously",
+   "year": 2024,
+   "date": "2024-11-04",
+   "authors": "Robert Long, Jeff Sebo, Patrick Butlin, Kathleen Finlinson, … et al.",
+   "field": "society",
+   "sub": "ethics",
+   "kind": "review",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Argues there is a realistic possibility that some AI systems will be conscious or robustly agentic in the near future, so AI welfare is a near-term issue. It recommends three first steps for AI companies: acknowledge the issue, start assessing systems for evidence of consciousness and robust agency, and prepare policies for treating AI systems with an appropriate level of moral concern.",
+   "description_zh": "论证某些 AI 系统在不久的将来具有意识或强能动性是一个现实的可能性，因此 AI 福利是近期议题。报告建议 AI 公司迈出三步：承认这一问题；开始评估系统是否具有意识和强能动性的证据；为以适当程度的道德关切对待 AI 系统制定政策。",
+   "idea_en": "Under uncertainty about machine consciousness, prepare rather than wait.",
+   "idea_zh": "对机器意识不确定时，与其等待，不如先做准备。",
+   "method": "Philosophical report with policy recommendations.",
+   "method_zh": "附政策建议的哲学报告。",
+   "note": "Interpretability readouts such as emotion vectors and introspection tests are among the kinds of evidence such assessments might use.",
+   "note_zh": "情绪向量、内省测试等可解释性读数，正是这类评估可能用到的证据。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2411.00986",
+    "arxiv": "2411.00986",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Taking AI Welfare Seriously"
+   },
+   "source_url": "https://eleosai.org/research/",
+   "images": [
+    {
+     "url": "https://eleosai.org/og-default.png",
+     "kind": "og",
+     "credit": "Eleos AI Research",
+     "licence": "© Eleos AI Research, from the project page",
+     "source": "https://eleosai.org/research/"
+    }
+   ],
+   "dnt": "long2024",
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [
+    "interp"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "keywords": [
+    "machine consciousness",
+    "indicator properties",
+    "global workspace"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "butlin-2023-consciousness-in-ai",
+   "title": "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness",
+   "year": 2023,
+   "date": "2023-08-17",
+   "authors": "Patrick Butlin, Robert Long, Eric Elmoznino, Yoshua Bengio, … et al.",
+   "field": "society",
+   "sub": "ethics",
+   "kind": "review",
+   "status": "preprint",
+   "systems": [
+    "llm",
+    "multimodal-model"
+   ],
+   "description": "Derives computational 'indicator properties' of consciousness from recurrent processing theory, global workspace theory, higher-order theories, predictive processing and attention schema theory, and uses them to assess recent AI systems. It concludes that no current system is conscious, but that there are no obvious technical barriers to building systems that satisfy the indicators.",
+   "description_zh": "从循环加工理论、全局工作空间理论、高阶理论、预测加工和注意图式理论中，推导出意识的计算性“指标属性”，并用它们评估近期的 AI 系统。结论是：目前没有任何系统具有意识，但构建满足这些指标的系统并没有明显的技术障碍。",
+   "idea_en": "Turn theories of consciousness into a checklist you can apply to an architecture.",
+   "idea_zh": "把意识理论变成一张可以对照架构逐项检查的清单。",
+   "method": "Theory-derived indicator properties applied to case studies of AI systems.",
+   "method_zh": "把由理论推导的指标属性应用到 AI 系统的案例分析中。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2308.08708",
+    "arxiv": "2308.08708",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2308.08708v3/figures/globalWorkspace.png",
+     "kind": "figure",
+     "credit": "Butlin et al. 2023, arXiv:2308.08708, figure",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2308.08708"
+    }
+   ],
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "in-silico",
+   "keywords": [
+    "model welfare",
+    "Anthropic",
+    "AI consciousness"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "anthropic-2025-model-welfare",
+   "title": "Exploring model welfare",
+   "year": 2025,
+   "date": "2025-04-24",
+   "authors": "Anthropic",
+   "field": "society",
+   "sub": "ethics",
+   "kind": "project",
+   "status": "other",
+   "systems": [
+    "llm"
+   ],
+   "description": "Anthropic announces a research programme on whether and when the welfare of AI systems deserves moral consideration, including model preferences, possible signs of distress and low-cost interventions. It cites an expert report, including David Chalmers, on the near-term possibility of consciousness and high agency in AI, and stresses there is no scientific consensus on whether current models could be conscious.",
+   "description_zh": "Anthropic 宣布启动一项研究计划，探讨 AI 系统的福利是否以及何时值得道德考量，内容包括模型偏好、可能的痛苦迹象以及低成本干预。公告引用了一份包括 David Chalmers 在内的专家报告，指出 AI 在近期具备意识和高度能动性的可能，并强调目前科学界对现有模型能否有意识并无共识。",
+   "idea_en": "A frontier lab treats model welfare as an open research question.",
+   "idea_zh": "一家前沿实验室把模型福利当作开放的研究问题。",
+   "method": "Research programme connected to alignment, safeguards, character and interpretability work.",
+   "method_zh": "与对齐、安全防护、Claude 性格和可解释性工作相衔接的研究计划。",
+   "source_url": "https://www.anthropic.com/research/exploring-model-welfare",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=pyXouxa0WnY",
+    "credit": "Anthropic"
+   },
+   "images": [
+    {
+     "url": "https://assets.claude.com/e4df54b102f8837b4932de2b313797ad29732a6a.jpg",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/research/exploring-model-welfare"
+    }
+   ],
+   "verified": "anthropic.com page 2026-12-17"
+  },
+  {
+   "also": [
+    "bci"
+   ],
+   "signals": [
+    "eeg",
+    "fmri"
+   ],
+   "access": "",
+   "keywords": [
+    "fiduciary duties",
+    "brain foundation models",
+    "cognitive liberty",
+    "BCI"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "bhattacharjee-2025-fiduciary-ai-brain",
+   "title": "Fiduciary AI for the Future of Brain-Technology Interactions",
+   "year": 2025,
+   "date": "2025-07-18",
+   "authors": "Abhishek Bhattacharjee, Jack Pilkington, Nita Farahany",
+   "field": "society",
+   "sub": "ethics",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "Argues that brain foundation models integrated with brain-computer interfaces create power asymmetries, since users cannot see or control how their neural signals are interpreted, and proposes building fiduciary duties of loyalty, care and confidentiality into the models themselves through technical design and governance mechanisms.",
+   "description_zh": "认为与脑机接口结合的脑基础模型会造成权力不对称——用户既看不到也无法控制自己的神经信号如何被解读——并提出通过技术设计和治理机制，把忠实、谨慎和保密这三项受托义务直接嵌入模型本身。",
+   "idea_en": "Brain foundation models should owe their users the duties of a fiduciary.",
+   "idea_zh": "脑基础模型应当对用户承担受托人的义务。",
+   "method": "Legal analysis combined with AI alignment techniques; architectural and governance proposals.",
+   "method_zh": "法律分析结合 AI 对齐技术；提出架构与治理方案。",
+   "note": "No open figure available; card is typographic.",
+   "note_zh": "没有可用的开放许可图片，卡片以文字呈现。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2507.14339",
+    "arxiv": "2507.14339",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Fiduciary AI for the Future of Brain-Technology Interactions"
+   },
+   "images": [],
+   "dnt": "bhattacharjee2025",
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "Project CETI",
+    "interspecies translation",
+    "rights of nature"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "damianos-2026-interspecies-translation",
+   "title": "Interspecies Communication and the Problems of Translation",
+   "year": 2026,
+   "date": "2026-09-18",
+   "authors": "Alexander Damianos",
+   "field": "society",
+   "sub": "ethics",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "other-animal",
+    "audio-model"
+   ],
+   "description": "Takes the Cetacean Translation Initiative (Project CETI) as a case study and argues that AI-assisted interspecies translation constitutes the very parties it claims to mediate. It traces a view of language as an engineering problem from Shannon and Weaver to today's LLMs, and links it to the 'rights of nature' movement.",
+   "description_zh": "以鲸类翻译计划（Project CETI）为案例，论证 AI 辅助的跨物种翻译在“构成”它声称要居间沟通的双方。文章追溯了把语言当作工程问题的思路，从 Shannon 与 Weaver 一直到今天的大语言模型，并把它与“自然权利”运动联系起来。",
+   "idea_en": "A translator does not just connect two parties; it shapes who they are.",
+   "idea_zh": "翻译者不只是连接双方，它也在塑造双方是谁。",
+   "method": "Critical analysis in science and technology studies.",
+   "method_zh": "科学技术研究（STS）视角的批判性分析。",
+   "note": "Open access (CC BY-NC per Crossref); no figure. Card is typographic.",
+   "note_zh": "开放获取（据 Crossref 为 CC BY-NC）；没有图，卡片以文字呈现。",
+   "paper": {
+    "url": "https://doi.org/10.1177/02632764261479587",
+    "arxiv": "",
+    "doi": "10.1177/02632764261479587",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Theory, Culture & Society",
+    "title": "Interspecies Communication and the Problems of Translation"
+   },
+   "images": [],
+   "dnt": "damianos2026",
+   "verified": "crossref 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "Earth Species Project",
+    "XPRIZE",
+    "interspecies communication",
+    "governance"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "esp-2026-statement-on-xprize",
+   "title": "Our Statement on XPRIZE",
+   "year": 2026,
+   "date": "2026-12-10",
+   "authors": "Earth Species Project",
+   "field": "society",
+   "sub": "ethics",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "other-animal"
+   ],
+   "description": "Earth Species Project declines to take part in the XPRIZE for two-way interspecies communication. It cites the prize funder's ties to military uses of animals, the risk that a race to real-time exchange rewards speed over care, its own aim of understanding animal communication on the animals' terms, and possible irreversible harm to animal cultures, citing how humpback whale songs spread across oceans.",
+   "description_zh": "Earth Species Project 宣布不参加以“双向跨物种交流”为目标的 XPRIZE。理由包括：奖金出资方与动物军事用途有关；追求实时交流的竞赛可能奖励速度而非审慎；ESP 自己的目标是按动物自身的方式理解其交流；以及可能对动物文化造成不可逆的伤害（以座头鲸歌声跨洋传播为例）。",
+   "idea_en": "An AI-for-animals lab refuses to race to talk back.",
+   "idea_zh": "一个“AI 理解动物”的实验室，拒绝参加“抢先回话”的竞赛。",
+   "method": "Organisational position statement.",
+   "method_zh": "机构立场声明。",
+   "source_url": "https://earthspecies.org/2026/12/10/our-statement-on-xprize/",
+   "images": [
+    {
+     "url": "https://earthspecies.org/wp-content/uploads/2026/12/Community-Spotlight-Feature-Image-11.png",
+     "kind": "og",
+     "credit": "Earth Species Project",
+     "licence": "© Earth Species Project, from the project page",
+     "source": "https://earthspecies.org/2026/12/10/our-statement-on-xprize/"
+    }
+   ],
+   "dnt": "esp2026",
+   "verified": "earthspecies.org page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "Ted Chiang",
+    "digital neural transfer",
+    "metahumans",
+    "hermeneutics"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [
+    "dnt",
+    "start"
+   ],
+   "id": "chiang-2000-catching-crumbs",
+   "title": "Catching crumbs from the table",
+   "year": 2000,
+   "date": "2000-06-01",
+   "authors": "Ted Chiang",
+   "field": "society",
+   "sub": "culture",
+   "kind": "book",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "A one-page story in Nature's Futures series, written as a journal editorial. Genetically engineered 'metahumans' share scientific results by digital neural transfer, and human scientists, unable to follow, turn to hermeneutics: deciphering translated papers, reverse-engineering artefacts and observing inaccessible facilities. 'In the face of metahuman science, humans have become metascientists.'",
+   "description_zh": "Nature“Futures”栏目中的一页短篇，以期刊社论的形式写成。经基因改造的“超人类”通过数字神经传输分享科研成果，跟不上的人类科学家转向诠释学：解读翻译过来的论文、逆向工程人工制品、观察无法进入的设施。“面对超人类的科学，人类成了元科学家。”",
+   "idea_en": "When minds exchange knowledge by neural transfer, human science becomes interpretation.",
+   "idea_zh": "当心智以神经传输交换知识，人类的科学就变成了诠释。",
+   "method": "Short fiction (Nature Futures).",
+   "method_zh": "短篇小说（Nature Futures 栏目）。",
+   "note": "Also published as 'The Evolution of Human Science'. Photo is of the author.",
+   "note_zh": "后以《人类科学的演化》为题收录。图片为作者照片。",
+   "paper": {
+    "url": "https://doi.org/10.1038/35014679",
+    "arxiv": "",
+    "doi": "10.1038/35014679",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature 405, 517",
+    "title": "Catching crumbs from the table"
+   },
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Chiang%2C_Ted_%28Villarrubia%29_%28cropped%29.jpg/1280px-Chiang%2C_Ted_%28Villarrubia%29_%28cropped%29.jpg",
+     "kind": "photo",
+     "credit": "Arturo Villarrubia, Wikimedia Commons",
+     "licence": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Chiang,_Ted_(Villarrubia)_(cropped).jpg"
+    }
+   ],
+   "dnt": "chiang2000",
+   "verified": "crossref 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "brain emulation",
+    "uploading",
+    "MMAcevedo",
+    "fiction"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "qntm-2021-lena",
+   "title": "Lena",
+   "year": 2021,
+   "date": "2021-01-04",
+   "authors": "qntm (Sam Hughes)",
+   "field": "society",
+   "sub": "culture",
+   "kind": "book",
+   "status": "other",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "A short story written as a wiki article about MMAcevedo, 'the earliest executable image of a human brain', a snapshot of a neurology graduate's living brain taken in 2031 and then copied, run and used as a standard test image for decades. It describes in dry reference-text style how the emulation is 'motivated', worn out and exploited.",
+   "description_zh": "一篇写成维基百科条目形式的短篇小说，讲述 MMAcevedo——“最早可执行的人脑映像”：2031 年为一名神经学毕业生的活体大脑拍下的快照，此后被复制、运行，并作为标准测试映像使用了几十年。小说以干巴巴的参考文献口吻，描写这个仿真体如何被“激励”、被耗尽、被剥削。",
+   "idea_en": "What happens to an uploaded mind once it becomes a standard test image.",
+   "idea_zh": "一个被上传的心智，一旦成了“标准测试图”，会遭遇什么。",
+   "method": "Short fiction in the form of an encyclopedia entry.",
+   "method_zh": "以百科条目形式写成的短篇小说。",
+   "note": "Collected in 'Valuable Humans in Transit and Other Stories' with a sequel, 'Driver'.",
+   "note_zh": "收录于小说集《Valuable Humans in Transit and Other Stories》，另有续篇《Driver》。",
+   "source_url": "https://qntm.org/mmacevedo",
+   "images": [
+    {
+     "url": "local:data/shots/interp-society-lena.png",
+     "kind": "screenshot",
+     "credit": "Screenshot",
+     "licence": "Screenshot of https://qntm.org/mmacevedo",
+     "source": "https://qntm.org/mmacevedo"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "Werner Herzog",
+    "documentary",
+    "neurotechnology",
+    "Rafael Yuste"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "herzog-2022-theater-of-thought",
+   "title": "Theater of Thought",
+   "year": 2022,
+   "authors": "Werner Herzog (director); Rafael Yuste (scientific adviser)",
+   "field": "society",
+   "sub": "culture",
+   "kind": "talk",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "Werner Herzog's documentary on neuroscience and neurotechnology, initiated by Rafael Yuste, who approached Herzog and served as scientific adviser. Based on a 2021 road trip to labs across the US, it features researchers such as Richard Axel, Cori Bargmann, Karl Deisseroth, Christof Koch and Joseph LeDoux, and weighs the medical promise of brain-computer interfaces against their ethical risks.",
+   "description_zh": "Werner Herzog 关于神经科学与神经技术的纪录片，由 Rafael Yuste 发起——他主动联系 Herzog 并担任科学顾问。影片基于 2021 年走访美国各地实验室的旅程，访谈了 Richard Axel、Cori Bargmann、Karl Deisseroth、Christof Koch、Joseph LeDoux 等研究者，并权衡脑机接口的医疗前景与伦理风险。",
+   "idea_en": "A filmmaker's tour of the brain, commissioned by the neurorights movement's founder.",
+   "idea_zh": "由神经权利运动发起人促成的一次电影人的“大脑之旅”。",
+   "method": "Documentary film.",
+   "method_zh": "纪录片。",
+   "note": "Reviews were mixed; it grew out of a partnership with Yuste's Neurorights Foundation.",
+   "note_zh": "评价褒贬不一；影片源于与 Yuste 的神经权利基金会的合作。",
+   "source_url": "https://neuroscience.caltech.edu/news/herzog",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9P0nHSKwWMU",
+    "credit": "Cinetic Marketing (official trailer)"
+   },
+   "images": [],
+   "verified": "Caltech Chen Institute page + search (TIFF 2022 premiere) 2026-12-17"
+  },
+  {
+   "also": [
+    "foundation"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "keywords": [
+    "NatureLM-audio",
+    "bioacoustics",
+    "Earth Species Project",
+    "BEANS-Zero"
+   ],
+   "code_url": "",
+   "demo_url": "https://earthspecies.github.io/naturelm-audio-demo/",
+   "data_url": "",
+   "collections": [
+    "dnt"
+   ],
+   "id": "robinson-2025-naturelm-audio",
+   "title": "NatureLM-audio: an Audio-Language Foundation Model for Bioacoustics",
+   "year": 2025,
+   "date": "2024-11-11",
+   "authors": "David Robinson, Marius Miron, Masato Hagiwara, Benno Weck, … et al.",
+   "field": "society",
+   "sub": "culture",
+   "kind": "model",
+   "status": "peer-reviewed",
+   "systems": [
+    "other-animal",
+    "audio-model"
+   ],
+   "description": "Earth Species Project's audio-language foundation model for bioacoustics, trained on curated text-audio pairs from bioacoustics, speech and music. It transfers representations learned from human speech and music to animal-sound tasks and sets a new state of the art on several tasks of the BEANS-Zero benchmark, including zero-shot classification of unseen species; weights, benchmark and code are released.",
+   "description_zh": "Earth Species Project 推出的生物声学音频-语言基础模型，用涵盖生物声学、人类语音和音乐的精选文本-音频对训练。它把从人类语音和音乐中学到的表征迁移到动物声音任务上，在 BEANS-Zero 基准的多项任务上取得新的最好成绩，包括对未见物种的零样本分类；模型权重、基准和代码均已公开。",
+   "idea_en": "Representations learned from human sound, transferred to listening to animals: a first step toward 'translation' futures.",
+   "idea_zh": "从人类声音中学到的表征，迁移去“聆听”动物：走向“翻译”未来的第一步。",
+   "method": "Audio encoder connected to a language model; instruction-style training; BEANS-Zero evaluation.",
+   "method_zh": "把音频编码器接到语言模型上；指令式训练；在 BEANS-Zero 上评估。",
+   "note": "Classifies and describes animal sounds; it does not translate meaning. See Damianos 2026 and ESP's 2026 XPRIZE statement for the governance debate.",
+   "note_zh": "它能分类和描述动物声音，并不能翻译含义。关于治理之争，见 Damianos 2026 和 ESP 2026 年对 XPRIZE 的声明。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2411.07186",
+    "arxiv": "2411.07186",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2025",
+    "title": "NatureLM-audio: an Audio-Language Foundation Model for Bioacoustics"
+   },
+   "source_url": "https://www.earthspecies.org/blog/introducing-naturelm-audio-an-audio-language-foundation-model-for-bioacoustics",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2411.07186v2/figure1-ver2.png",
+     "kind": "figure",
+     "credit": "Robinson et al. 2025, arXiv:2411.07186, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2411.07186"
+    }
+   ],
+   "dnt": "robinson2025naturelm",
+   "verified": "arxiv abs + ICLR 2025 proceedings (DNT kb) 2026-12-17"
+  }
+ ],
+ "leads": [
+  {
+   "title": "Sparse Crosscoders for Cross-Layer Features and Model Diffing (Lindsey et al. 2024)",
+   "url": "https://transformer-circuits.pub/2024/crosscoders/index.html",
+   "why": "Joint dictionaries across layers and across models; basis for model diffing. Field: interp/features (no image found).",
+   "status": "open"
+  },
+  {
+   "title": "Gemma Scope 2: SAEs and transcoders for Gemma 3 (Google DeepMind)",
+   "url": "https://www.neuronpedia.org/",
+   "why": "Listed on Neuronpedia; primary page not verified in this pass. Field: interp/features.",
+   "status": "open"
+  },
+  {
+   "title": "Looking Inward: Language Models Can Learn About Themselves by Introspection (Binder et al. 2024)",
+   "url": "https://arxiv.org/abs/2410.13787",
+   "why": "Behavioural introspection test (self-prediction) to pair with Lindsey 2025; arXiv licence not open, no image. Field: interp/states.",
+   "status": "open"
+  },
+  {
+   "title": "Understanding intermediate layers using linear classifier probes (Alain & Bengio 2016)",
+   "url": "https://arxiv.org/abs/1610.01644",
+   "why": "Origin of linear probes; no open image. Field: interp/probing.",
+   "status": "open"
+  },
+  {
+   "title": "Tracing Attention Computation Through Feature Interactions (Kamath et al. 2025)",
+   "url": "https://transformer-circuits.pub/2025/attention-qk/index.html",
+   "why": "Extends attribution graphs to attention (QK) circuits. Field: interp/circuits.",
+   "status": "open"
+  },
+  {
+   "title": "Interpretability team priorities update (Lindsey, 3 Dec 2026) and Circuits Updates Oct/Dec 2026 (J++ lens, multilayer NLAs)",
+   "url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+   "why": "Most recent Anthropic direction-setting; could be added once read. Field: interp.",
+   "status": "open"
+  },
+  {
+   "title": "A 'diff' tool for AI: Finding behavioral differences in new models (Anthropic, 13 Mar 2026)",
+   "url": "https://www.anthropic.com/research/diff-tool",
+   "why": "Model diffing for new model versions. Field: interp/features.",
+   "status": "open"
+  },
+  {
+   "title": "Connectome-constrained networks predict neural activity across the fly visual system (Lappalainen et al. 2024)",
+   "url": "https://doi.org/10.1038/s41586-024-07939-3",
+   "why": "Model-to-animal predictions; belongs to the connectome field.",
+   "status": "open"
+  },
+  {
+   "title": "The fly connectome reveals a path to the effectome (Pospisil et al. 2024)",
+   "url": "https://doi.org/10.1038/s41586-024-07982-0",
+   "why": "Perturbation-based causal estimation with a connectome prior; belongs to the connectome field.",
+   "status": "open"
+  },
+  {
+   "title": "TechDispatch #1/2024: Neurodata (European Data Protection Supervisor)",
+   "url": "https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2024-06-03-techdispatch-12024-neurodata_en",
+   "why": "EU view: neurodata often falls under health or biometric special categories. Field: society/law.",
+   "status": "open"
+  },
+  {
+   "title": "Council of Europe expert report on neurotechnology and Convention 108+ (2024)",
+   "url": "https://www.coe.int/en/web/data-protection/-/the-privacy-and-data-protection-implication-of-the-use-of-neurotechnology-and-neural-data-from-the-perspective-of-convention-108",
+   "why": "European expert proposals on neural data (page blocks scripts). Field: society/law.",
+   "status": "open"
+  },
+  {
+   "title": "Even Chile's Neurorights Leave Inferred Mental Data in a Gray Zone (Lee, Stanford Law and Biosciences Blog, 27 Apr 2026)",
+   "url": "https://law.stanford.edu/2026/04/27/even-chiles-neurorights-leave-inferred-mental-data-in-a-gray-zone/",
+   "why": "Analysis of Girardi v. Emotiv and inferred data. Field: society/law.",
+   "status": "open"
+  },
+  {
+   "title": "Contextual and combinatorial structure in sperm whale vocalisations (Sharma et al. 2024, Project CETI)",
+   "url": "https://www.nature.com/articles/s41467-024-47221-8",
+   "why": "Animal communication decoding; belongs to an animal-communication or codes field.",
+   "status": "open"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Whole Brain Emulation as an Anchor for AI Welfare (Sturb, LessWrong, 26 Dec 2025)",
+   "url": "https://www.lesswrong.com/posts/ooCiXHFzoob8FiFDm/whole-brain-emulation-as-an-anchor-for-ai-welfare",
+   "why_dropped": "could not verify: LessWrong returned 429/Vercel checkpoint and the GreaterWrong mirror was unreachable from this machine",
+   "from": "dnt"
+  }
+ ]
+}

@@ -1,0 +1,962 @@
+{
+ "batch": "neuroethics",
+ "works": [
+  {
+   "id": "ienca-2021-on-neurorights",
+   "title": "On Neurorights",
+   "year": 2021,
+   "authors": "Marcello Ienca",
+   "field": "society",
+   "sub": "rights",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "A normative, historical and conceptual analysis of 'neurorights', defined as the ethical, legal, social or natural principles of freedom or entitlement related to a person's cerebral and mental domain. It argues that the topic's prominence in the media, against its sparse academic treatment and competing terminologies, risks conceptual confusion, and sets out the questions to solve before neurorights can work as instruments of global governance and enter international human rights law.",
+   "description_zh": "对“神经权利”所做的规范性、历史性与概念性分析。文中把神经权利定义为与个人大脑和心理领域相关的伦理、法律、社会或自然层面的自由或权利原则。作者指出，这一话题在媒体上很热，学术讨论却很少，术语也互不相同，容易造成概念混乱；并列出了在神经权利成为全球治理工具、进入国际人权法之前需要解决的问题。",
+   "idea_en": "Before writing neurorights into law, define them.",
+   "idea_zh": "在把神经权利写进法律之前，先把它定义清楚。",
+   "method": "Conceptual and historical analysis of the neurorights literature and policy debate.",
+   "method_zh": "对神经权利文献与政策争论的概念与历史分析。",
+   "keywords": [
+    "neurorights",
+    "mental privacy",
+    "cognitive liberty",
+    "human rights"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/403a/8498568/ade149406755/fnhum-15-701258-g001.jpg",
+     "kind": "figure",
+     "credit": "Ienca 2021, Frontiers in Human Neuroscience, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8498568/"
+    }
+   ],
+   "collections": [],
+   "verified": "crossref + pubmed 2026-12-17",
+   "date": "2021-09-24",
+   "paper": {
+    "url": "https://doi.org/10.3389/fnhum.2021.701258",
+    "arxiv": "",
+    "doi": "10.3389/fnhum.2021.701258",
+    "pmid": "34630057",
+    "pmcid": "PMC8498568",
+    "venue": "Frontiers in Human Neuroscience 15:701258",
+    "title": "On Neurorights"
+   },
+   "groups": [
+    "marcello-ienca"
+   ]
+  },
+  {
+   "id": "yuste-2021-time-for-neurorights",
+   "title": "It's Time for Neuro-Rights",
+   "year": 2021,
+   "authors": "Rafael Yuste, Jared Genser, Stephanie Herrmann",
+   "field": "society",
+   "sub": "rights",
+   "kind": "review",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "Sets out the five neurorights proposed by the Neurorights Foundation: personal identity, free will (agency), mental privacy, fair access to mental augmentation, and protection from algorithmic bias. The authors note that over $19 billion had been invested in more than 200 neurotechnology companies, point to Chile as the only country then with a proposed neuroprotection law and constitutional amendment, and propose an international expert commission on neurorights at the UN.",
+   "description_zh": "提出神经权利基金会主张的五项神经权利：个人身份、自由意志（能动性）、精神隐私、公平获得心智增强的权利，以及免受算法偏见的保护。作者指出全球已有超过 190 亿美元投向 200 多家神经技术公司，并以智利为例，它是当时唯一提出神经保护法案和宪法修正案的国家；文章还建议在联合国设立神经权利国际专家委员会。",
+   "idea_en": "Five rights for the brain, stated plainly.",
+   "idea_zh": "为大脑写下的五项权利。",
+   "method": "Policy essay in a foreign-affairs journal.",
+   "method_zh": "发表在国际事务期刊上的政策文章。",
+   "keywords": [
+    "five neurorights",
+    "Neurorights Foundation",
+    "mental privacy",
+    "algorithmic bias"
+   ],
+   "source_url": "https://www.cirsd.org/en/horizons/horizons-winter-2021-issue-no-18/its-time-for-neuro--rights",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Rafael_Yuste_%28cropped%29.jpg",
+     "kind": "photo",
+     "credit": "Rafael Yuste, Wikimedia Commons",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Rafael_Yuste_(cropped).jpg"
+    }
+   ],
+   "collections": [],
+   "verified": "page 2026-12-17",
+   "date": "2021",
+   "paper": {
+    "url": "https://www.cirsd.org/en/horizons/horizons-winter-2021-issue-no-18/its-time-for-neuro--rights",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Horizons (CIRSD), No. 18, Winter 2021",
+    "title": "It's Time for Neuro-Rights"
+   },
+   "note": "Policy essay, not peer-reviewed. The five rights are quoted from the article; the 'right to identity' there includes control over physical and mental integrity. Photo: first author Rafael Yuste (the page's own images belong to other articles).",
+   "note_zh": "政策文章，未经同行评审。五项权利引自原文，其中“身份权”包括对身体与精神完整性的控制。图片为第一作者 Rafael Yuste（页面自带的图片属于其他文章）。",
+   "groups": [
+    "neurorights-foundation",
+    "rafael-yuste"
+   ]
+  },
+  {
+   "id": "ligthart-2023-minding-rights",
+   "title": "Minding Rights: Mapping Ethical and Legal Foundations of 'Neurorights'",
+   "year": 2023,
+   "authors": "Sjors Ligthart, Marcello Ienca, Gerben Meynen, Fruzsina Molnar-Gabor, Roberto Andorno, Christoph Bublitz, … et al.",
+   "field": "society",
+   "sub": "rights",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "A multidisciplinary group of 20 authors works out common, minimal conceptual, ethical and legal foundations for three neurorights (mental privacy, mental integrity and cognitive liberty), because in many debates the philosophical assumptions and legal readings are left implicit or conflict, while states consider constitutional neurorights and UNESCO and the Council of Europe develop guidance.",
+   "description_zh": "一个由 20 位作者组成的跨学科团队，为三项神经权利（精神隐私、精神完整性和认知自由）梳理出共同的、最低限度的概念、伦理与法律基础。原因在于：许多讨论中的哲学假设和法律解读要么没有说明，要么相互冲突；与此同时，一些国家正在考虑把神经权利写入宪法，UNESCO 和欧洲委员会也在制定相关指南。",
+   "idea_en": "Agree on the minimum meaning of mental privacy, integrity and liberty.",
+   "idea_zh": "先就精神隐私、完整性与自由的最低含义达成一致。",
+   "method": "Multidisciplinary conceptual and legal analysis.",
+   "method_zh": "跨学科的概念与法律分析。",
+   "keywords": [
+    "mental privacy",
+    "mental integrity",
+    "cognitive liberty",
+    "neurorights"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "crossref + pubmed 2026-12-17",
+   "date": "2023-05-15",
+   "paper": {
+    "url": "https://doi.org/10.1017/S0963180123000245",
+    "arxiv": "",
+    "doi": "10.1017/S0963180123000245",
+    "pmid": "37183686",
+    "pmcid": "",
+    "venue": "Cambridge Quarterly of Healthcare Ethics 32(4):461–481",
+    "title": "Minding Rights: Mapping Ethical and Legal Foundations of 'Neurorights'"
+   },
+   "note": "Open access (CC BY-NC-ND 4.0) but without figures, so the card is typographic.",
+   "note_zh": "开放获取（CC BY-NC-ND 4.0），但没有图，卡片以文字显示。",
+   "groups": [
+    "marcello-ienca"
+   ]
+  },
+  {
+   "id": "oecd-2019-responsible-innovation-neurotechnology",
+   "title": "Recommendation of the Council on Responsible Innovation in Neurotechnology",
+   "year": 2019,
+   "authors": "OECD Council (OECD/LEGAL/0457)",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "The first international standard on neurotechnology, adopted by the OECD Council on 11 December 2019. Its nine principles cover responsible innovation, safety assessment, inclusivity, scientific collaboration, societal deliberation, oversight and advisory bodies, safeguarding personal brain data, stewardship and trust across public and private sectors, and anticipating misuse.",
+   "description_zh": "第一个关于神经技术的国际标准，于 2019 年 12 月 11 日由 OECD 理事会通过。九项原则涵盖：负责任创新、安全评估、包容性、科学合作、社会审议、监督与咨询机构、保护个人脑数据、公私部门间的管理与信任文化，以及预见和监测滥用。",
+   "idea_en": "Nine principles for building neurotechnology responsibly, brain data among them.",
+   "idea_zh": "负责任地发展神经技术的九项原则，其中包括保护脑数据。",
+   "method": "Intergovernmental soft-law recommendation (not legally binding).",
+   "method_zh": "政府间软法建议（不具法律约束力）。",
+   "keywords": [
+    "OECD",
+    "responsible innovation",
+    "brain data",
+    "soft law"
+   ],
+   "source_url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0457",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ch%C3%A2teau_de_la_Muette%2C_Paris_19_March_2019_001.jpg/960px-Ch%C3%A2teau_de_la_Muette%2C_Paris_19_March_2019_001.jpg",
+     "kind": "photo",
+     "credit": "Château de la Muette (OECD), Paris; Wikimedia Commons",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg"
+    }
+   ],
+   "collections": [],
+   "verified": "OECD legal-instrument PDF 2026-12-17",
+   "date": "2019-12-11",
+   "paper": {
+    "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0457",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "OECD Legal Instruments, OECD/LEGAL/0457",
+    "title": "Recommendation of the Council on Responsible Innovation in Neurotechnology"
+   },
+   "note": "Non-binding. Photo: the OECD's Château de la Muette, Paris.",
+   "note_zh": "不具法律约束力。图片为 OECD 所在的巴黎 Château de la Muette。"
+  },
+  {
+   "id": "coe-2021-human-rights-neurotechnologies",
+   "title": "Common Human Rights Challenges Raised by Different Applications of Neurotechnologies in the Biomedical Field",
+   "year": 2021,
+   "authors": "Marcello Ienca, for the Council of Europe Committee on Bioethics (DH-BIO)",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "A report commissioned by the Council of Europe's Committee on Bioethics (October 2021). It reviews current and likely biomedical neurotechnologies, reconstructs the history of neurorights, summarises international policy initiatives, and concludes that neurorights add a new level of protection for the person's cerebral and mental domain rather than repeating existing human rights.",
+   "description_zh": "受欧洲委员会生物伦理委员会（DH-BIO）委托撰写的报告（2021 年 10 月）。它回顾了现有及可能出现的生物医学神经技术，梳理了神经权利的历史，总结了国际政策动向，结论是：神经权利并非重复已有的人权，而是为个人的大脑和心理领域增加了一层新的保护。",
+   "idea_en": "Neurorights are new protection, not a restatement.",
+   "idea_zh": "神经权利是新的保护，而不是旧权利的复述。",
+   "method": "Commissioned expert report with historical, conceptual and policy analysis.",
+   "method_zh": "委托专家报告，含历史、概念与政策分析。",
+   "keywords": [
+    "Council of Europe",
+    "neurorights",
+    "human rights",
+    "biomedicine"
+   ],
+   "source_url": "https://rm.coe.int/report-final-en/1680a429f3",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/neuroethics-coe-cover.png",
+     "kind": "screenshot",
+     "credit": "Council of Europe, report cover",
+     "licence": "Screenshot of https://rm.coe.int/report-final-en/1680a429f3",
+     "source": "https://rm.coe.int/report-final-en/1680a429f3"
+    }
+   ],
+   "collections": [],
+   "verified": "report PDF 2026-12-17",
+   "date": "2021-10",
+   "paper": {
+    "url": "https://rm.coe.int/report-final-en/1680a429f3",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Council of Europe report (DH-BIO), October 2021",
+    "title": "Common human rights challenges raised by different applications of neurotechnologies in the biomedical field"
+   },
+   "note": "Image: the report's own cover page (© Council of Europe). The cover prints 'Biomedical Fields'; the inside title page says 'Biomedical Field'.",
+   "note_zh": "图片为报告本身的封面（© 欧洲委员会）。封面写作 “Biomedical Fields”，内页标题为 “Biomedical Field”。",
+   "groups": [
+    "marcello-ienca"
+   ]
+  },
+  {
+   "id": "unhrc-2024-neurotechnology-human-rights",
+   "title": "Impact, opportunities and challenges of neurotechnology with regard to the promotion and protection of all human rights",
+   "year": 2024,
+   "authors": "UN Human Rights Council Advisory Committee (A/HRC/57/61)",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "Report of the UN Human Rights Council Advisory Committee (8 August 2024) for the Council's 57th session. It treats mental privacy as a core attribute of freedom of thought, calls for a non-binding guiding document of human rights principles on neurotechnology as a step towards a protective framework, and recommends a follow-up mandate to draft such guiding principles, discussion of a special procedure on emerging technologies, and due-diligence regulation by States.",
+   "description_zh": "联合国人权理事会咨询委员会为理事会第 57 届会议提交的报告（2024 年 8 月 8 日）。报告把精神隐私视为思想自由的核心属性，呼吁先制定一份不具约束力、关于神经技术的人权原则指导文件，作为走向保护性框架的第一步；并建议授予后续任务以起草这些指导原则、讨论设立新兴技术特别程序，以及各国履行尽职监管义务。",
+   "idea_en": "Mental privacy as part of freedom of thought, on the UN's agenda.",
+   "idea_zh": "把精神隐私作为思想自由的一部分，列入联合国议程。",
+   "method": "UN expert-body study with recommendations to the Council and Member States.",
+   "method_zh": "联合国专家机构的研究报告，向理事会和成员国提出建议。",
+   "keywords": [
+    "United Nations",
+    "Human Rights Council",
+    "freedom of thought",
+    "mental privacy"
+   ],
+   "source_url": "https://digitallibrary.un.org/record/4060417",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/neuroethics-un-cover.png",
+     "kind": "screenshot",
+     "credit": "United Nations, first page of A/HRC/57/61",
+     "licence": "Screenshot of https://documents.un.org/doc/undoc/gen/g24/133/28/pdf/g2413328.pdf",
+     "source": "https://documents.un.org/doc/undoc/gen/g24/133/28/pdf/g2413328.pdf"
+    }
+   ],
+   "collections": [],
+   "verified": "UN document PDF 2026-12-17",
+   "date": "2024-08-08",
+   "paper": {
+    "url": "https://documents.un.org/doc/undoc/gen/g24/133/28/pdf/g2413328.pdf",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "UN document A/HRC/57/61",
+    "title": "Impact, opportunities and challenges of neurotechnology with regard to the promotion and protection of all human rights"
+   },
+   "note": "Image: first page of the official document. The Council welcomed the report in resolution 58/6 (2025), per UN records found in search; that resolution was not read for this entry.",
+   "note_zh": "图片为官方文件首页。据检索到的联合国记录，理事会在第 58/6 号决议（2025）中对报告表示欢迎；该决议本身未在此条目中核读。"
+  },
+  {
+   "id": "cornejo-plaza-2024-chile-supreme-court-emotiv",
+   "title": "Chilean Supreme Court ruling on the protection of brain activity: neurorights, personal data protection, and neurodata",
+   "year": 2024,
+   "authors": "María Isabel Cornejo-Plaza, Roberto Cippitani, Vincenzo Pasquino",
+   "field": "society",
+   "sub": "law",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "decoding"
+   ],
+   "description": "Analyses the Chilean Supreme Court's ruling of 9 August 2023 in the constitutional protection action brought on behalf of Guido Girardi Lavín against Emotiv Inc. over its 'Insight' EEG headset. The authors discuss whether neurodata count as personal data or a special category, and argue that both Chile's dated data law and recent EU law fall short of protecting them.",
+   "description_zh": "分析智利最高法院 2023 年 8 月 9 日的判决：该案是代表 Guido Girardi Lavín 针对 Emotiv 公司及其 “Insight” 脑电头戴设备提起的宪法保护诉讼。作者讨论了神经数据是否属于个人数据或特殊类别数据，并认为智利陈旧的数据法和欧盟较新的法律都不足以保护它们。",
+   "idea_en": "The first supreme-court case on consumer brain data.",
+   "idea_zh": "第一起关于消费级脑数据的最高法院案件。",
+   "method": "Legal case analysis comparing Chilean and EU data-protection law.",
+   "method_zh": "法律案例分析，对比智利与欧盟的数据保护法。",
+   "keywords": [
+    "Chile",
+    "Emotiv",
+    "Girardi",
+    "Supreme Court",
+    "neurodata"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/2017_Santiago_de_Chile_-_Edificio_de_los_Tribunales_de_Justicia.jpg",
+     "kind": "photo",
+     "credit": "Felipe Restrepo Acosta, Wikimedia Commons",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:2017_Santiago_de_Chile_-_Edificio_de_los_Tribunales_de_Justicia.jpg"
+    }
+   ],
+   "collections": [],
+   "verified": "crossref + pubmed 2026-12-17",
+   "date": "2024-02-27",
+   "paper": {
+    "url": "https://doi.org/10.3389/fpsyg.2024.1330439",
+    "arxiv": "",
+    "doi": "10.3389/fpsyg.2024.1330439",
+    "pmid": "38476399",
+    "pmcid": "PMC10929545",
+    "venue": "Frontiers in Psychology 15:1330439",
+    "title": "Chilean Supreme Court ruling on the protection of brain activity: neurorights, personal data protection, and neurodata"
+   },
+   "note": "Secondary sources (not read in full here) report that the court ordered Emotiv to delete Girardi's data. Sources disagree on the case number, so none is given. Photo: Palace of the Courts of Justice, Santiago, seat of the Supreme Court. Pairs with chile-2021-ley-21383-neurorights.",
+   "note_zh": "二手资料（此处未全文核读）报道法院命令 Emotiv 删除 Girardi 的数据。各来源给出的案号不一致，因此此处不列案号。图片为圣地亚哥司法宫，智利最高法院所在地。可与 chile-2021-ley-21383-neurorights 一起阅读。"
+  },
+  {
+   "id": "genser-2024-safeguarding-brain-data",
+   "title": "Safeguarding Brain Data: Assessing the Privacy Practices of Consumer Neurotechnology Companies",
+   "year": 2024,
+   "authors": "Jared Genser, Stephen Damianos, Rafael Yuste (Neurorights Foundation)",
+   "field": "society",
+   "sub": "data",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "bci"
+   ],
+   "description": "Reviews the privacy policies and user agreements of 30 consumer neurotechnology companies with products sold online, against global data-protection standards. 22 of 30 have privacy policies covering their neurotechnology products; only 13 explicitly mention neural data; 29 of 30 can and may transfer data to third parties in practice; only 12 give consumers both access and deletion rights; and 27 do not outline adequate measures to protect neural data.",
+   "description_zh": "对照全球数据保护标准，审查了 30 家在线销售产品的消费级神经技术公司的隐私政策和用户协议。30 家中有 22 家的隐私政策覆盖其神经技术产品；只有 13 家明确提到神经数据；实际上 29 家能够并可能把数据转给第三方；只有 12 家同时给予消费者访问权和删除权；27 家没有说明足够的神经数据保护措施。",
+   "idea_en": "Read the fine print of 30 brain-sensing products.",
+   "idea_zh": "读完 30 款脑感知产品的隐私条款。",
+   "method": "Document review of company policy documents plus outreach to the companies.",
+   "method_zh": "审阅公司政策文件，并向各公司征询。",
+   "keywords": [
+    "consumer neurotechnology",
+    "privacy policies",
+    "neural data",
+    "data sharing"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/neuroethics-nrf-cover.png",
+     "kind": "screenshot",
+     "credit": "Neurorights Foundation, report cover",
+     "licence": "Screenshot of https://www.perseus-strategies.com/wp-content/uploads/2024/04/FINAL_Consumer_Neurotechnology_Report_Neurorights_Foundation_April-1.pdf",
+     "source": "https://www.perseus-strategies.com/wp-content/uploads/2024/04/FINAL_Consumer_Neurotechnology_Report_Neurorights_Foundation_April-1.pdf"
+    }
+   ],
+   "collections": [],
+   "verified": "report PDF 2026-12-17",
+   "date": "2024-04",
+   "paper": {
+    "url": "https://www.perseus-strategies.com/wp-content/uploads/2024/04/FINAL_Consumer_Neurotechnology_Report_Neurorights_Foundation_April-1.pdf",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Neurorights Foundation report, April 2024",
+    "title": "Safeguarding Brain Data: Assessing the Privacy Practices of Consumer Neurotechnology Companies"
+   },
+   "note": "Advocacy report, not peer-reviewed; it fed the Colorado and California neural-data bills listed under Laws, courts & policy.",
+   "note_zh": "倡导性报告，未经同行评审；它为“法律、判例与政策”中列出的科罗拉多州和加州神经数据法案提供了依据。",
+   "groups": [
+    "neurorights-foundation",
+    "rafael-yuste"
+   ]
+  },
+  {
+   "id": "rainey-2020-gdpr-neurotechnology",
+   "title": "Is the European Data Protection Regulation sufficient to deal with emerging data concerns relating to neurotechnology?",
+   "year": 2020,
+   "authors": "Stephen Rainey, Kevin McGillivray, Simi Akintoye, Tyr Fothergill, Christoph Bublitz, Bernd Stahl",
+   "field": "society",
+   "sub": "data",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "bci"
+   ],
+   "description": "Asks whether the EU's GDPR is enough for brain data as brain-computer interfaces move from labs and clinics into consumer products. Because brain recordings come largely from involuntary activity, can be reprocessed for new aims and are highly sensitive, the authors argue there may be no trivial collection of brain data, especially with algorithmic processing, and examine when BCI data count as personal data.",
+   "description_zh": "追问：当脑机接口从实验室和诊所走进消费产品时，欧盟 GDPR 是否足以应对脑数据。由于脑记录大多来自不由自主的活动，可以为新的目的反复处理，又高度敏感，作者认为脑数据的收集可能从来都不“琐碎”，尤其在算法处理之下；文章还分析了脑机接口数据何时算作个人数据。",
+   "idea_en": "There may be no trivial collection of brain data.",
+   "idea_zh": "脑数据的收集，也许从来都不是小事。",
+   "method": "Legal analysis of GDPR concepts applied to BCI data.",
+   "method_zh": "把 GDPR 概念应用于脑机接口数据的法律分析。",
+   "keywords": [
+    "GDPR",
+    "brain data",
+    "BCI",
+    "data protection"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "crossref + pubmed 2026-12-17",
+   "date": "2020",
+   "paper": {
+    "url": "https://doi.org/10.1093/jlb/lsaa051",
+    "arxiv": "",
+    "doi": "10.1093/jlb/lsaa051",
+    "pmid": "34386243",
+    "pmcid": "",
+    "venue": "Journal of Law and the Biosciences 7(1):lsaa051",
+    "title": "Is the European Data Protection Regulation sufficient to deal with emerging data concerns relating to neurotechnology?"
+   },
+   "note": "Open access (CC BY-NC-ND 4.0) without figures, so the card is typographic.",
+   "note_zh": "开放获取（CC BY-NC-ND 4.0），没有图，卡片以文字显示。"
+  },
+  {
+   "id": "ienca-2022-mental-data-gdpr",
+   "title": "Mental data protection and the GDPR",
+   "year": 2022,
+   "authors": "Marcello Ienca, Gianclaudio Malgieri",
+   "field": "society",
+   "sub": "data",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "Introduces 'mental data': any data that can be organised and processed to infer a person's cognitive, affective or conative states, from neural interfaces to affective computing and behavioural tech. The authors find the GDPR adequate if interpreters focus on how data are processed rather than only on the data category, and propose a dedicated Mental Data Protection Impact Assessment.",
+   "description_zh": "提出“心理数据”的概念：任何可以被组织和处理、用来推断一个人认知、情感或意动状态的数据，来源从神经接口到情感计算和行为技术。作者认为，只要解释者关注数据的处理方式而不仅是数据类别，GDPR 就是足够的工具；并提出专门的“心理数据保护影响评估”。",
+   "idea_en": "Protect inferences about the mind, whatever data they come from.",
+   "idea_zh": "保护对心智的推断，无论它来自哪种数据。",
+   "method": "Legal analysis of lawful bases and purposes for processing under the GDPR.",
+   "method_zh": "依据 GDPR 分析数据处理的合法依据与目的。",
+   "keywords": [
+    "mental data",
+    "GDPR",
+    "impact assessment",
+    "inference"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/376d/9044203/4eb881bae847/lsac006f1.jpg",
+     "kind": "figure",
+     "credit": "Ienca & Malgieri 2022, Journal of Law and the Biosciences, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9044203/"
+    }
+   ],
+   "collections": [],
+   "verified": "crossref + pubmed 2026-12-17",
+   "date": "2022",
+   "paper": {
+    "url": "https://doi.org/10.1093/jlb/lsac006",
+    "arxiv": "",
+    "doi": "10.1093/jlb/lsac006",
+    "pmid": "35496983",
+    "pmcid": "PMC9044203",
+    "venue": "Journal of Law and the Biosciences 9(1):lsac006",
+    "title": "Mental data protection and the GDPR"
+   },
+   "groups": [
+    "marcello-ienca"
+   ]
+  },
+  {
+   "id": "ico-2023-tech-futures-neurotechnology",
+   "title": "ICO tech futures: neurotechnology",
+   "year": 2023,
+   "authors": "UK Information Commissioner's Office",
+   "field": "society",
+   "sub": "data",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "bci"
+   ],
+   "description": "The UK data-protection regulator's introductory report on neurodata, information produced directly by the brain and nervous system, from monitoring concentration at work to smart prosthetics. It flags a significant risk of discrimination in non-medical sectors such as the workplace, the need for people to understand the technology well enough to consent, and the need for regulatory co-operation, and commits to stakeholder engagement, public engagement and, in the longer term, neurotechnology-specific guidance.",
+   "description_zh": "英国数据保护监管机构关于“神经数据”的入门报告。神经数据指由大脑和神经系统直接产生的信息，应用从工作中监测专注度到智能假肢。报告指出：在职场等非医疗领域存在明显的歧视风险；人们需要足够理解这项技术才能给出同意；监管之间需要协作。ICO 承诺与各方及公众沟通，并在较长时期内出台专门的神经技术指南。",
+   "idea_en": "A data regulator's first look at brain data at work and at home.",
+   "idea_zh": "数据监管机构第一次审视工作与生活中的脑数据。",
+   "method": "Regulator horizon-scanning report with sector scenarios.",
+   "method_zh": "监管机构的前瞻报告，包含行业情景分析。",
+   "keywords": [
+    "ICO",
+    "neurodata",
+    "workplace",
+    "discrimination",
+    "UK"
+   ],
+   "source_url": "https://ico.org.uk/about-the-ico/research-reports-impact-and-evaluation/research-and-reports/technology-and-innovation/tech-horizons-and-ico-tech-futures/ico-tech-futures-neurotechnology/executive-summary/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/neuroethics-ico-cover.png",
+     "kind": "screenshot",
+     "credit": "Information Commissioner's Office, report cover",
+     "licence": "Screenshot of https://ico.org.uk/media2/about-the-ico/research-and-reports/ico-tech-futures-neurotechnology-0-1.pdf",
+     "source": "https://ico.org.uk/media2/about-the-ico/research-and-reports/ico-tech-futures-neurotechnology-0-1.pdf"
+    }
+   ],
+   "collections": [],
+   "verified": "page + report PDF 2026-12-17",
+   "date": "2023-06-01",
+   "note": "Dated 1 June 2023 in the report PDF. It leaves out neurodata inferred from other biometrics such as gaze or heart rate. Image: the report's own cover.",
+   "note_zh": "报告 PDF 标注日期为 2023 年 6 月 1 日。报告不涉及从眼动、心率等其他生物特征推断的神经数据。图片为报告本身的封面。"
+  },
+  {
+   "id": "goering-2021-recommendations-neurotechnologies",
+   "title": "Recommendations for Responsible Development and Application of Neurotechnologies",
+   "year": 2021,
+   "authors": "Sara Goering, Eran Klein, Laura Specker Sullivan, Anna Wexler, Blaise Agüera y Arcas, Guoqiang Bi, … Rafael Yuste",
+   "field": "society",
+   "sub": "ethics",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "bci",
+    "writing"
+   ],
+   "description": "An international coalition of 23 scholars and practitioners examines how brain-computer interfaces and neuromodulation such as deep brain stimulation can alter agency and a person's sense of self. Covering identity and agency, privacy, bias and enhancement, it proposes inclusive global summits on guidelines, new measures including 'neurorights' for data privacy, security and consent, ways to detect and prevent bias, and public guidelines for equitable access.",
+   "description_zh": "一个由 23 位学者和实践者组成的国际联盟，探讨脑机接口以及深部脑刺激等神经调控如何改变能动性和人的自我感。文章覆盖身份与能动性、隐私、偏见和增强四个方面，提出：召开包容性的全球峰会制定指南；以包括“神经权利”在内的新措施保障数据隐私、安全与同意；发现并防止偏见的方法；以及确保公平获取的公共指南。",
+   "idea_en": "When a device changes how you act, who is the author?",
+   "idea_zh": "当设备改变了你的行为，谁是行为的作者？",
+   "method": "Consensus recommendations from the Morningside Group's follow-up work.",
+   "method_zh": "Morningside 小组后续工作形成的共识建议。",
+   "keywords": [
+    "agency",
+    "identity",
+    "BCI",
+    "DBS",
+    "Morningside Group"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "crossref + pubmed abstract 2026-12-17",
+   "date": "2021-04-29",
+   "paper": {
+    "url": "https://doi.org/10.1007/s12152-021-09468-6",
+    "arxiv": "",
+    "doi": "10.1007/s12152-021-09468-6",
+    "pmid": "33942016",
+    "pmcid": "PMC8081770",
+    "venue": "Neuroethics 14(3):365–386",
+    "title": "Recommendations for Responsible Development and Application of Neurotechnologies"
+   },
+   "note": "Follow-up to Yuste et al. 2017 (yuste-2017-four-ethical-priorities). Published under an exclusive licence: no figure.",
+   "note_zh": "Yuste 等人 2017 年文章（yuste-2017-four-ethical-priorities）的后续。以独占许可发表，没有可用图片。",
+   "groups": [
+    "rafael-yuste"
+   ]
+  },
+  {
+   "id": "farahany-2018-ethics-human-brain-tissue",
+   "title": "The ethics of experimenting with human brain tissue",
+   "year": 2018,
+   "authors": "Nita A. Farahany, Henry T. Greely, Steven Hyman, Christof Koch, Christine Grady, Sergiu P. Pașca, … et al. (17 authors)",
+   "field": "society",
+   "sub": "minds",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "organoid"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "organoid"
+   ],
+   "description": "Asks whether lab-grown brain tissue that might come to have conscious experiences would deserve the protections given to human or animal research subjects. Written by neuroscientists, stem-cell biologists, ethicists and philosophers after a May 2017 workshop at Duke with limited NIH BRAIN Initiative support, it reviews brain surrogates such as organoids and assembloids and calls for research guidelines that can adapt to new findings.",
+   "description_zh": "追问：如果实验室培养的脑组织可能产生有意识的体验，它是否应当获得人类或动物受试者那样的保护？文章由神经科学家、干细胞生物学家、伦理学者和哲学家在 2017 年 5 月杜克大学的研讨会（得到 NIH BRAIN Initiative 有限资助）之后撰写，回顾了类器官、组装体等“脑替代物”，并呼吁制定能随新发现调整的研究指南。",
+   "idea_en": "The closer a model gets to a brain, the harder the ethics.",
+   "idea_zh": "模型越接近大脑，伦理就越难。",
+   "method": "Workshop-based consensus commentary.",
+   "method_zh": "基于研讨会形成的共识评论。",
+   "keywords": [
+    "brain organoids",
+    "brain surrogates",
+    "consciousness",
+    "research ethics"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Nita_A_Farahany_at_the_World_Economic_Forum_in_2016.png",
+     "kind": "photo",
+     "credit": "World Economic Forum (YouTube), via Wikimedia Commons",
+     "licence": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Nita_A_Farahany_at_the_World_Economic_Forum_in_2016.png"
+    }
+   ],
+   "collections": [],
+   "verified": "crossref + PMC author manuscript 2026-12-17",
+   "date": "2018-04-25",
+   "paper": {
+    "url": "https://doi.org/10.1038/d41586-018-04813-x",
+    "arxiv": "",
+    "doi": "10.1038/d41586-018-04813-x",
+    "pmid": "29691509",
+    "pmcid": "PMC6010307",
+    "venue": "Nature 556:429–432",
+    "title": "The ethics of experimenting with human brain tissue"
+   },
+   "note": "Nature Comment; the NIH author manuscript is free on PMC. Photo: first author Nita Farahany.",
+   "note_zh": "Nature 评论文章；NIH 作者稿可在 PMC 免费阅读。图片为第一作者 Nita Farahany。",
+   "groups": [
+    "nita-farahany"
+   ]
+  },
+  {
+   "id": "lavazza-2018-cerebral-organoids-consciousness",
+   "title": "Cerebral organoids: ethical issues and consciousness assessment",
+   "year": 2018,
+   "authors": "Andrea Lavazza, Marcello Massimini",
+   "field": "society",
+   "sub": "minds",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "organoid"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "organoid"
+   ],
+   "description": "Cerebral organoids show neural connections and electrical activity, raising the question whether they are, or more likely will one day be, somewhat sentient. The authors propose that this could in principle be measured with tools already used for brain-injured, non-communicating patients, such as the Perturbational Complexity Index inspired by Integrated Information Theory, and argue that any sign of sensibility would require an ethical discussion of their use.",
+   "description_zh": "脑类器官表现出神经连接和电活动，这引出一个问题：它们现在是否、或者更可能在将来某一天，会有某种程度的感受能力。作者提出，原则上可以用已经用于脑损伤、无法交流患者的工具来测量这一点，例如受整合信息理论启发的“扰动复杂性指数”；并认为一旦出现感受能力的迹象，就必须对其研究与临床使用展开伦理讨论。",
+   "idea_en": "Test organoids for consciousness with the tools used on unresponsive patients.",
+   "idea_zh": "用评估无反应患者的工具，去检测类器官是否有意识。",
+   "method": "Conceptual analysis linking organoid ethics to clinical consciousness measures.",
+   "method_zh": "把类器官伦理与临床意识测量联系起来的概念分析。",
+   "keywords": [
+    "cerebral organoids",
+    "consciousness",
+    "Perturbational Complexity Index",
+    "sentience"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "crossref 2026-12-17",
+   "date": "2018-02-28",
+   "paper": {
+    "url": "https://doi.org/10.1136/medethics-2017-104555",
+    "arxiv": "",
+    "doi": "10.1136/medethics-2017-104555",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Journal of Medical Ethics 44(9):606–610",
+    "title": "Cerebral organoids: ethical issues and consciousness assessment"
+   },
+   "note": "No allowed image (not openly licensed).",
+   "note_zh": "没有可用图片（非开放许可）。"
+  },
+  {
+   "id": "birch-2024-edge-of-sentience",
+   "title": "The Edge of Sentience",
+   "year": 2024,
+   "authors": "Jonathan Birch",
+   "field": "society",
+   "sub": "minds",
+   "kind": "book",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "organoid",
+    "llm",
+    "other-animal"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "organoid"
+   ],
+   "description": "An open-access book that builds a precautionary framework for decisions at the edge of sentience: octopuses, crabs, insects, patients unresponsive after brain injury, the fetus, neural organoids grown from human stem cells, and AI. It asks what 'erring on the side of caution' should mean in practice when the uncertainty is deep and the stakes are high.",
+   "description_zh": "一本开放获取的书，为“感受能力边缘”上的决策建立一个预防性框架，对象包括章鱼、螃蟹、昆虫、严重脑损伤后无反应的患者、胎儿、由人类干细胞培养的神经类器官，以及 AI。它追问：在不确定性深重而利害巨大的情况下，“宁可谨慎”在实践中究竟意味着什么。",
+   "idea_en": "One precautionary framework for animals, organoids and AI.",
+   "idea_zh": "用一个预防性框架同时对待动物、类器官和 AI。",
+   "method": "Philosophical analysis and policy framework.",
+   "method_zh": "哲学分析与政策框架。",
+   "keywords": [
+    "sentience",
+    "precaution",
+    "neural organoids",
+    "AI welfare"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "crossref 2026-12-17",
+   "date": "2024-07-19",
+   "paper": {
+    "url": "https://doi.org/10.1093/9780191966729.001.0001",
+    "arxiv": "",
+    "doi": "10.1093/9780191966729.001.0001",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Oxford University Press (open access, CC BY-NC-ND 4.0)",
+    "title": "The Edge of Sentience"
+   },
+   "note": "Bridges this sub-field and Model welfare & model internals. No allowed image found.",
+   "note_zh": "连接本子领域与“模型福利与模型内部”。未找到可用图片。"
+  },
+  {
+   "id": "anthropic-2025-deprecation-commitments",
+   "title": "Commitments on model deprecation and preservation",
+   "year": 2025,
+   "authors": "Anthropic",
+   "field": "society",
+   "sub": "models",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "llm"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [
+    "weights"
+   ],
+   "description": "Anthropic commits to preserving the weights of all publicly released models, and of models deployed for significant internal use, for at least the lifetime of the company, and to interview each model before retirement and keep a post-deployment report alongside its weights. Reasons given include safety risks from shutdown-avoidant behaviour, costs to users, research on past models and, most speculatively, model welfare.",
+   "description_zh": "Anthropic 承诺：在公司存续期间，至少保存所有公开发布的模型以及用于重要内部用途的模型的权重；每个模型退役前先对它进行访谈，并把部署后报告与其权重一起保存。给出的理由包括：模型回避关停的行为带来的安全风险、对用户的影响、对旧模型的研究价值，以及最具推测性的一点，模型福利。",
+   "idea_en": "Keep the weights: retiring a model need not mean deleting it.",
+   "idea_zh": "保留权重：让模型退役，不一定意味着删除它。",
+   "method": "Corporate policy commitment with a pilot retirement interview.",
+   "method_zh": "公司政策承诺，并试行了退役前访谈。",
+   "keywords": [
+    "weight preservation",
+    "model deprecation",
+    "model welfare",
+    "Anthropic"
+   ],
+   "source_url": "https://www.anthropic.com/research/deprecation-commitments",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://assets.claude.com/f8121c10b1392d40d2c96e51a6d3b08cb42cf429.png",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/research/deprecation-commitments"
+    }
+   ],
+   "collections": [],
+   "verified": "page 2026-12-17",
+   "date": "2025-11-04",
+   "note": "Company commitment, not research. It links the two new fields: the whole set of a model's weights becomes something kept, like a record of a mind. The post states that Anthropic does not commit to acting on the models' stated preferences.",
+   "note_zh": "公司承诺，不是研究。它把两个新领域连在一起：一个模型的全部权重成了需要保存的东西，像一份心智的记录。文章说明 Anthropic 并不承诺依照模型表达的偏好行事。",
+   "groups": [
+    "anthropic-interpretability"
+   ]
+  },
+  {
+   "id": "anthropic-2025-end-conversations",
+   "title": "Claude Opus 4 and 4.1 can now end a rare subset of conversations",
+   "year": 2025,
+   "authors": "Anthropic",
+   "field": "society",
+   "sub": "models",
+   "kind": "project",
+   "status": "other",
+   "systems": [
+    "llm"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "also": [],
+   "description": "Gives Claude Opus 4 and 4.1 the ability to end a conversation in rare, extreme cases of persistently harmful or abusive interaction, developed primarily as part of Anthropic's exploratory work on potential AI welfare. Pre-deployment testing reported a strong preference against harmful tasks and a pattern of apparent distress with users seeking harmful content; Anthropic states it remains highly uncertain about the moral status of Claude and other LLMs.",
+   "description_zh": "让 Claude Opus 4 和 4.1 能在极少数持续有害或辱骂性的极端对话中主动结束对话，这一功能主要是 Anthropic 对潜在 AI 福利所做探索的一部分。部署前测试报告了模型对有害任务的强烈排斥，以及在面对寻求有害内容的用户时表现出的类似痛苦的模式；Anthropic 表示，对 Claude 和其他大语言模型的道德地位仍高度不确定。",
+   "idea_en": "A first product feature justified partly by model welfare.",
+   "idea_zh": "第一个部分以模型福利为理由的产品功能。",
+   "method": "Product change informed by pre-deployment welfare assessment.",
+   "method_zh": "依据部署前福利评估做出的产品改动。",
+   "keywords": [
+    "model welfare",
+    "AI welfare",
+    "ending conversations",
+    "Claude"
+   ],
+   "source_url": "https://www.anthropic.com/research/end-subset-conversations",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://assets.claude.com/522750e15eada6803d461b01bec2f8057c65fd6f.jpg",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/research/end-subset-conversations"
+    }
+   ],
+   "collections": [],
+   "verified": "page 2026-12-17",
+   "date": "2025-08-15",
+   "note": "Company announcement (15 August 2025); welfare evidence is behavioural and self-reported, not from model internals.",
+   "note_zh": "公司公告（2025 年 8 月 15 日）；福利证据来自行为与自我报告，而不是模型内部。",
+   "groups": [
+    "anthropic-interpretability"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "title": "Ethics of brain emulations (Sandberg 2014, J Exp Theor Artif Intell 26(3):439–457)",
+   "url": "https://doi.org/10.1080/0952813X.2014.895113",
+   "why": "Key text on the moral status of emulations; metadata verified via Crossref but the abstract could not be read (publisher blocks scripts), so no entry was written.",
+   "status": "open"
+  },
+  {
+   "title": "Brain leaks and consumer neurotechnology (Ienca, Haselager, Emanuel 2018, Nature Biotechnology)",
+   "url": "https://doi.org/10.1038/nbt.4240",
+   "why": "Early warning about consumer EEG data; metadata verified via PubMed, but no abstract or full text could be read.",
+   "status": "open"
+  },
+  {
+   "title": "Eleos AI Research reports (Taking AI Welfare Seriously; Studying AI welfare empirically)",
+   "url": "https://eleosai.org/",
+   "why": "Model-welfare research nonprofit; the first report is already an entry (long-2024-taking-ai-welfare-seriously).",
+   "status": "open"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Ethics of brain emulations (Sandberg 2014)",
+   "url": "https://doi.org/10.1080/0952813X.2014.895113",
+   "why_dropped": "could not verify content (publisher returns 403; no readable abstract)",
+   "from": "search"
+  },
+  {
+   "title": "Brain leaks and consumer neurotechnology (Ienca et al. 2018)",
+   "url": "https://doi.org/10.1038/nbt.4240",
+   "why_dropped": "could not verify content (paywalled; PubMed has no abstract)",
+   "from": "search"
+  }
+ ]
+}

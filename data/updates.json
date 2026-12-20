@@ -1,0 +1,23 @@
+[
+ {
+  "date": "2026-12-20",
+  "en": "Latest research, December 2026: 22 new works",
+  "zh": "2026 年 12 月最新研究：新增 22 项",
+  "note_en": "New since 17 December: the BICCN's whole-mouse-brain circuit architecture (Nature) and the Allen Institute's cortico–thalamic–basal ganglia connectome; the IBL's electrophysiological atlas ElectRA; generative causal testing from the Huth lab; MIND-EEG, pretrained on 800,000 hours; an information budget for neural decoding; few-shot cross-day handwriting decoding; ultrasound stimulation of a human white matter tract; a test of plasticity in cortical organoids; BayesCompare; two papers on weight-space programming and on reading weights with LLMs; executable annotations of SAE features; and a diagnostic showing that latent communication between LLM agents is often inert. From the lead queue: Anthropic's improved natural language autoencoders, its interpretability priorities update, attention (QK) attributions and cross-architecture model diffing; Neuralink's 50,000-hour pretraining and VOICE engineering sprint; the EDPS TechDispatch on neurodata; and a negative result on decoding inner speech from EEG and MEG.",
+  "note_zh": "12 月 17 日以来的新增：BICCN 的小鼠全脑神经环路结构（Nature）和 Allen Institute 的皮层—丘脑—基底神经节连接组；IBL 的全脑电生理图谱 ElectRA；Huth 实验室的生成式因果检验；用 80 万小时数据预训练的 MIND-EEG；神经解码的信息预算；少样本跨日手写解码；对人类白质纤维束的超声刺激；对皮层类器官可塑性的检验；BayesCompare；两篇关于权重空间编程和用语言模型读权重的论文；可执行的 SAE 特征标注；以及一项表明语言模型智能体之间的潜在通信常常不起作用的诊断。来自线索队列的有：Anthropic 改进的自然语言自编码器、可解释性团队的方向更新、注意力（QK）归因和跨架构模型差分；Neuralink 的 5 万小时预训练和 VOICE 工程冲刺；EDPS 的神经数据技术简报；以及用 EEG 和 MEG 解码内部言语的阴性结果。"
+ },
+ {
+  "date": "2026-12-17",
+  "en": "Two new fields: Weight Space Learning and Neuroethics",
+  "zh": "新增两个领域：权重空间学习与神经伦理",
+  "note_en": "Weight Space Learning maps work that treats a model's whole set of weights as the object to read, generate, edit and model, with Weight Space Labs' Theta at its centre. Neurorights & Society grows into Neuroethics, adding international law, how neural data is handled in practice, the ethics of organoids and emulations, and model welfare.",
+  "note_zh": "“权重空间学习”收录把模型全部权重当作读取、生成、编辑和建模对象的工作，以 Weight Space Labs 的 Theta 为中心。“神经权利与社会”扩展为“神经伦理”，新增国际法律文书、神经数据的实际处理、类器官与仿真的伦理，以及模型福利。"
+ },
+ {
+  "date": "2026-12-17",
+  "en": "Rebuilt from scratch",
+  "zh": "从头重建",
+  "note_en": "The whole map rebuilt by Claude Opus 5.5: twelve fields, every entry re-verified against its source, images or videos on almost every work, Amber's link list and the Digital Neural Transfer literature brought in.",
+  "note_zh": "整张地图由 Claude Opus 5.5 从头重建：十二个领域，每一项都重新对照来源核实，几乎每项都有图片或视频，并收入 Amber 的链接清单和 Digital Neural Transfer 的文献。"
+ }
+]

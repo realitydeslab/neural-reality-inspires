@@ -1,0 +1,2619 @@
+{
+ "batch": "organoid",
+ "works": [
+  {
+   "id": "lancaster-2013-cerebral-organoids",
+   "title": "Cerebral organoids model human brain development and microcephaly",
+   "year": 2013,
+   "date": "2013-08-28",
+   "authors": "Madeline A. Lancaster, Magdalena Renner, Carol-Anne Martin, Daniel Wenzel … Jürgen A. Knoblich",
+   "field": "organoid",
+   "sub": "oi",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human"
+   ],
+   "signals": [],
+   "access": "in-vitro",
+   "description": "Introduces cerebral organoids: three-dimensional cultures grown from human pluripotent stem cells that develop several discrete but interdependent brain regions, including a cerebral cortex with organised progenitor zones and abundant outer radial glia. Using patient-derived iPSCs and RNA interference, the organoids reproduced premature neuronal differentiation in microcephaly, a disorder that mouse models capture poorly.",
+   "description_zh": "提出“脑类器官”：由人多能干细胞长成的三维培养物，会自发形成多个彼此依存的脑区，包括带有分层祖细胞区和大量外放射状胶质细胞的大脑皮层。借助患者来源的 iPSC 和 RNA 干扰，类器官重现了小头畸形中神经元过早分化的现象，而小鼠模型很难模拟这一疾病。",
+   "idea_en": "Stem cells can self-organise into a pea-sized model of the developing human brain.",
+   "idea_zh": "干细胞能自组织成一粒豌豆大小的“发育中的人脑”模型。",
+   "method": "Human pluripotent stem cells grown in 3D Matrigel droplets in a spinning bioreactor; histology, RNAi and patient iPSCs.",
+   "method_zh": "将人多能干细胞包埋在 Matrigel 液滴中，于旋转生物反应器中三维培养；结合组织学、RNA 干扰与患者 iPSC。",
+   "note": "The starting point for everything in this field; it is about development and disease, not computation. Video: Lancaster's own TED-Ed lesson.",
+   "note_zh": "这一领域一切工作的起点；论文关注的是发育与疾病，而非计算。视频为 Lancaster 本人参与的 TED-Ed 课程。",
+   "keywords": [
+    "cerebral organoids",
+    "brain organoids",
+    "microcephaly",
+    "iPSC"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/nature12517",
+    "arxiv": "",
+    "doi": "10.1038/nature12517",
+    "pmid": "23995685",
+    "pmcid": "",
+    "venue": "Nature 501:373–379",
+    "title": "Cerebral organoids model human brain development and microcephaly"
+   },
+   "source_url": "https://doi.org/10.1038/nature12517",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=s_LxZx42sIk",
+    "credit": "TED-Ed (Madeline Lancaster)"
+   },
+   "images": [],
+   "collections": [
+    "amber"
+   ],
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "smirnova-2023-organoid-intelligence",
+   "title": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish",
+   "year": 2023,
+   "date": "2023-02-28",
+   "authors": "Lena Smirnova, Brian S. Caffo, David H. Gracias, Qi Huang … Thomas Hartung",
+   "field": "organoid",
+   "sub": "oi",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Coins 'organoid intelligence' and lays out a multidisciplinary programme to use human brain organoids as genuine biological computers. It combines standardised, myelinated 3D organoids, microfluidic perfusion and 3D microelectrode arrays with stimulus-response training, and envisages organoids networked with sensors, output devices, retinal organoids and each other, with an embedded-ethics process running alongside.",
+   "description_zh": "提出“类器官智能”（OI）一词，并为把人脑类器官用作真正的生物计算机勾画了跨学科研究纲领：标准化、髓鞘化的三维类器官，微流控灌注，三维微电极阵列，再加上刺激—反应训练；设想类器官与传感器、输出设备、视网膜类器官以及彼此相连，同时并行开展“嵌入式伦理”研究。",
+   "idea_en": "Treat a brain organoid as a computer you train, and design the ethics in from day one.",
+   "idea_zh": "把脑类器官当作可以训练的计算机，并从第一天起把伦理嵌进去。",
+   "method": "Perspective and roadmap from a Johns Hopkins-led consortium.",
+   "method_zh": "由约翰斯·霍普金斯大学牵头的联盟撰写的观点与路线图。",
+   "note": "A programme statement: its promises of faster decisions and energy efficiency are goals, not results.",
+   "note_zh": "这是一份纲领性文章：其中关于更快决策和更高能效的设想是目标，而非已实现的结果。",
+   "keywords": [
+    "organoid intelligence",
+    "biocomputing",
+    "embedded ethics",
+    "3D MEA"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/fsci.2023.1017235",
+    "arxiv": "",
+    "doi": "10.3389/fsci.2023.1017235",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Frontiers in Science 1:1017235",
+    "title": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish"
+   },
+   "source_url": "https://www.frontiersin.org/journals/science/articles/10.3389/fsci.2023.1017235/full",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Dgihhl2SR20",
+    "credit": "Frontiers"
+   },
+   "images": [
+    {
+     "url": "https://www.frontiersin.org/files/Articles/1017235/xml-images/fsci-01-1017235-g001.webp",
+     "kind": "figure",
+     "credit": "Smirnova et al. 2023, Frontiers in Science, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.frontiersin.org/journals/science/articles/10.3389/fsci.2023.1017235/full"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "dnt": "smirnova2023oi",
+   "verified": "crossref abstract 2026-12-17"
+  },
+  {
+   "id": "hartung-2023-baltimore-declaration",
+   "title": "The Baltimore declaration toward the exploration of organoid intelligence",
+   "year": 2023,
+   "date": "2023-02-28",
+   "authors": "Thomas Hartung, Lena Smirnova, Itzy E. Morales Pantoja, Akwasi Akwaboah … et al. (43 authors)",
+   "field": "organoid",
+   "sub": "oi",
+   "also": [
+    "society"
+   ],
+   "kind": "policy",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human"
+   ],
+   "signals": [],
+   "access": "in-vitro",
+   "description": "A declaration from the participants of the first Organoid Intelligence Workshop (22–24 February 2022) calling on the international scientific community to explore human brain organoid cultures for biocomputing, brain-machine interfaces and dementia research, while addressing the ethical implications from the start.",
+   "description_zh": "首届类器官智能研讨会（2022 年 2 月 22–24 日）与会者发表的宣言，呼吁国际科学界探索以人脑类器官培养物用于生物计算、脑机接口和痴呆研究，并从一开始就正视其伦理问题。",
+   "idea_en": "The field announced itself together with its ethics agenda.",
+   "idea_zh": "这个领域在宣告诞生的同时，也写下了自己的伦理议程。",
+   "method": "Consensus statement (editorial) by 43 workshop participants.",
+   "method_zh": "43 位研讨会参与者联合发表的共识声明（社论）。",
+   "note": "Companion to Smirnova et al. 2023 in the same journal. Video: Frontiers Forum Deep Dive with Hartung and colleagues.",
+   "note_zh": "与同刊 Smirnova 等人 2023 年的文章配套。视频为 Hartung 等人参加的 Frontiers Forum 深度讨论。",
+   "keywords": [
+    "Baltimore declaration",
+    "organoid intelligence",
+    "ethics",
+    "consensus"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/fsci.2023.1068159",
+    "arxiv": "",
+    "doi": "10.3389/fsci.2023.1068159",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Frontiers in Science 1:1068159",
+    "title": "The Baltimore declaration toward the exploration of organoid intelligence"
+   },
+   "source_url": "https://www.frontiersin.org/journals/science/articles/10.3389/fsci.2023.1068159/full",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=3dIjWDCchtc",
+    "credit": "Frontiers"
+   },
+   "images": [],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "hartung2023baltimore",
+   "verified": "crossref + article page 2026-12-17"
+  },
+  {
+   "id": "brown-2026-computing-inspired-brain",
+   "title": "Computing inspired by the brain: a journey from algorithms to organoids",
+   "year": 2026,
+   "date": "2026-07-03",
+   "authors": "Paris Brown, Shyni Varghese",
+   "field": "organoid",
+   "sub": "oi",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human",
+    "brain-model"
+   ],
+   "signals": [],
+   "access": "",
+   "description": "A review tracing brain-inspired computing from symbolic logic through artificial neural networks and neuromorphic processors to biohybrid computers built with living neural organoids. It sets out what organoid intelligence could offer and the technical, biological and ethical challenges it faces.",
+   "description_zh": "一篇综述，梳理类脑计算从符号逻辑、人工神经网络、神经形态处理器一路走到以活体神经类器官构建的生物混合计算机的演变，并讨论类器官智能的潜力及其面临的技术、生物与伦理挑战。",
+   "idea_en": "One lineage: logic, neural nets, neuromorphic chips, then living tissue.",
+   "idea_zh": "一条谱系：逻辑、神经网络、神经形态芯片，再到活组织。",
+   "method": "Narrative review.",
+   "method_zh": "叙述性综述。",
+   "note": "Useful as a map that puts brains, ANNs, neuromorphic hardware and organoids side by side. No open-licence image available.",
+   "note_zh": "适合作为把大脑、人工神经网络、神经形态硬件与类器官放在同一张图上的导览。无可用的开放许可图片。",
+   "keywords": [
+    "brain-inspired computing",
+    "neuromorphic",
+    "organoid intelligence",
+    "review"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s43588-026-01012-x",
+    "arxiv": "",
+    "doi": "10.1038/s43588-026-01012-x",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature Computational Science 6:686–696",
+    "title": "Computing inspired by the brain: a journey from algorithms to organoids"
+   },
+   "source_url": "https://doi.org/10.1038/s43588-026-01012-x",
+   "images": [],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "brown2026organoids",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "leung-2025-organoid-array-computing",
+   "title": "Organoid Array Computing: The Design Space of Organoid Intelligence",
+   "year": 2025,
+   "authors": "Jenn Leung, Chloe Loewith, Ivar Frisch",
+   "field": "organoid",
+   "sub": "oi",
+   "also": [
+    "society"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid"
+   ],
+   "signals": [],
+   "access": "",
+   "description": "A design-led essay from Antikythera's Synthetic Intelligence studio that treats organoid intelligence as a possible new form of AI and sketches an in-vitro/in-silico architecture of organoid arrays, modality-specific nodes and interfaces. It maps the design space rather than reporting experiments.",
+   "description_zh": "来自 Antikythera“合成智能”工作室的一篇设计取向文章，把类器官智能视为一种可能的新型 AI，勾画由类器官阵列、按模态分工的节点与接口组成的体外/计算机内混合架构。它描绘的是设计空间，而非实验结果。",
+   "idea_en": "Design the architecture of organoid computers before the biology is ready.",
+   "idea_zh": "在生物学准备好之前，先把类器官计算机的架构设计出来。",
+   "method": "Speculative design and architecture proposal.",
+   "method_zh": "思辨设计与架构提案。",
+   "note": "Closest design precedent for networked organoid systems; its ideas about passing learned content between organoids are proposals. No allowed image found.",
+   "note_zh": "与“联网类器官系统”最接近的设计先例；关于在类器官之间传递习得内容的设想仍是提案。未找到可用图片。",
+   "keywords": [
+    "organoid arrays",
+    "speculative design",
+    "Antikythera",
+    "planetary computation"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1162/ANTI.5CZM",
+    "arxiv": "",
+    "doi": "10.1162/ANTI.5CZM",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Antikythera Digital Journal (MIT Press)",
+    "title": "Organoid Array Computing: The Design Space of Organoid Intelligence"
+   },
+   "source_url": "https://ualresearchonline.arts.ac.uk/id/eprint/24036/",
+   "images": [],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "leung2025array",
+   "verified": "crossref + UAL repository page 2026-12-17"
+  },
+  {
+   "id": "trujillo-2019-organoid-oscillations",
+   "title": "Complex Oscillatory Waves Emerging from Cortical Organoids Model Early Human Brain Network Development",
+   "year": 2019,
+   "date": "2019-08-29",
+   "authors": "Cleber A. Trujillo, Richard Gao, Priscilla D. Negraes, Jing Gu … Alysson R. Muotri",
+   "field": "organoid",
+   "sub": "oi",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human"
+   ],
+   "signals": [
+    "mea"
+   ],
+   "access": "in-vitro",
+   "description": "Human cortical organoids grown for months showed steadily increasing electrical activity, with periodic oscillatory network events that depended on glutamatergic and GABAergic signalling. The activity later became more irregular, and synchronous network events resembled features of preterm human EEG.",
+   "description_zh": "培养数月的人皮层类器官电活动持续增强，出现依赖谷氨酸能与 GABA 能信号的周期性振荡网络事件；之后活动变得更不规则，其同步网络事件与早产儿脑电的某些特征相似。",
+   "idea_en": "A dish of cortex develops brain waves on roughly the schedule of a premature baby.",
+   "idea_zh": "培养皿里的皮层会按近似早产儿的时间表长出“脑电波”。",
+   "method": "Months-long multi-electrode array recordings of cortical organoids, compared with preterm neonatal EEG features.",
+   "method_zh": "用多电极阵列对皮层类器官进行数月记录，并与早产新生儿脑电特征比较。",
+   "note": "Compares developmental statistics across modalities, not the encoding of the same stimulus. Video: UCTV talk on the study.",
+   "note_zh": "比较的是跨模态的发育统计特征，而不是对同一刺激的编码。视频为 UCTV 关于该研究的讲座。",
+   "keywords": [
+    "cortical organoids",
+    "oscillations",
+    "preterm EEG",
+    "network development"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.stem.2019.08.002",
+    "arxiv": "",
+    "doi": "10.1016/j.stem.2019.08.002",
+    "pmid": "31474560",
+    "pmcid": "PMC6778040",
+    "venue": "Cell Stem Cell 25:558–569",
+    "title": "Complex Oscillatory Waves Emerging from Cortical Organoids Model Early Human Brain Network Development"
+   },
+   "source_url": "https://today.ucsd.edu/story/machine-learning-algorithm-cant-distinguish-these-lab-mini-brains-from-preemie-babies",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=rkpo7R8UOlc",
+    "credit": "University of California Television (UCTV)"
+   },
+   "images": [],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "trujillo2019",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "faravelli-2026-organoids-record-time",
+   "title": "Human brain organoids record the passage of time over multiple years",
+   "year": 2026,
+   "date": "2026-08-19",
+   "authors": "Irene Faravelli, Noelia Antón-Bolaños, Anqi Wei, Tyler Faits … Paola Arlotta",
+   "field": "organoid",
+   "sub": "oi",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human"
+   ],
+   "signals": [],
+   "access": "in-vitro",
+   "description": "Human brain organoids were kept for 5 years in culture. They aged transcriptionally with cell-type specificity, their predicted epigenomic age tracked time in vitro and paralleled ageing in vivo, and old progenitors mixed into young organoids skipped early neuron types, showing a memory of time spent in culture.",
+   "description_zh": "人脑类器官在体外培养了 5 年。它们在转录层面按细胞类型逐步“变老”，预测的表观基因组年龄与体外时间高度一致并与体内衰老平行；把老祖细胞混入年轻类器官后，它们跳过早期神经元类型，说明祖细胞“记得”自己在培养中度过的时间。",
+   "idea_en": "Organoids are not stuck at the fetal stage: they keep a clock for years.",
+   "idea_zh": "类器官并不停留在胎儿阶段：它们能计时好几年。",
+   "method": "Five-year cultures; transcriptomic maturation modules, whole-genome methylation clocks and chimeric organoids.",
+   "method_zh": "五年长期培养；转录组成熟模块、全基因组甲基化时钟与嵌合类器官实验。",
+   "note": "Matters for organoid computing because substrate age and maturity change what the tissue can do.",
+   "note_zh": "与类器官计算相关：底物的年龄与成熟度会改变组织的能力。",
+   "keywords": [
+    "long-term organoids",
+    "epigenetic clock",
+    "maturation",
+    "ageing"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-026-10877-x",
+    "arxiv": "",
+    "doi": "10.1038/s41586-026-10877-x",
+    "pmid": "42618795",
+    "pmcid": "PMC13581598",
+    "venue": "Nature 657:713–723",
+    "title": "Human brain organoids record the passage of time over multiple years"
+   },
+   "source_url": "https://doi.org/10.1038/s41586-026-10877-x",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/558c/13581598/7589dfea7753/41586_2026_10877_Fig1_HTML.webp",
+     "kind": "figure",
+     "credit": "Faravelli et al. 2026, Nature, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13581598/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "faravelli2026",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "alameldin-2025-organoid-learning-blocks",
+   "title": "Human neural organoid microphysiological systems show the building blocks necessary for basic learning and memory",
+   "year": 2025,
+   "date": "2025-08-16",
+   "authors": "Dowlette-Mary Alam El Din, Leah Moenkemoeller, Alon Loeffler, Forough Habibollahi … et al.",
+   "field": "organoid",
+   "sub": "oi",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Neural organoids from human iPSCs showed synapse formation, glutamatergic and GABAergic receptors, basal and evoked immediate-early gene expression, functional connectivity, criticality, and short- and long-term potentiation and depression after input-specific theta-burst stimulation.",
+   "description_zh": "人 iPSC 来源的神经类器官表现出突触形成、谷氨酸能与 GABA 能受体、基础及诱发的即刻早期基因表达、功能连接与临界性，并在输入特异的 θ 爆发刺激后出现短时与长时程增强和抑制。",
+   "idea_en": "Before asking organoids to learn, check they have the cellular parts for learning.",
+   "idea_zh": "在要求类器官学习之前，先确认它们具备学习所需的细胞“零件”。",
+   "method": "Gene expression, MEA electrophysiology, pharmacology and theta-burst plasticity protocols.",
+   "method_zh": "基因表达、多电极阵列电生理、药理学与 θ 爆发可塑性实验。",
+   "keywords": [
+    "synaptic plasticity",
+    "LTP",
+    "criticality",
+    "microphysiological systems"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s42003-025-08632-5",
+    "arxiv": "",
+    "doi": "10.1038/s42003-025-08632-5",
+    "pmid": "40819006",
+    "pmcid": "PMC12357958",
+    "venue": "Communications Biology 8:1237",
+    "title": "Human neural organoid microphysiological systems show the building blocks necessary for basic learning and memory"
+   },
+   "source_url": "https://doi.org/10.1038/s42003-025-08632-5",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f575/12357958/99f8b7474f34/42003_2025_8632_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Alam El Din et al. 2025, Communications Biology, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12357958/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "alameldin2025",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "kagan-2022-dishbrain",
+   "title": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world",
+   "year": 2022,
+   "date": "2022-10-12",
+   "authors": "Brett J. Kagan, Andy C. Kitchen, Nhi T. Tran, Forough Habibollahi … et al.",
+   "field": "organoid",
+   "sub": "learning",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "culture",
+    "human",
+    "mouse"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "DishBrain embeds human or rodent neurons cultured on a high-density multi-electrode array in a simulated game of Pong, encoding ball position as stimulation and reading paddle movement from activity. Guided by active inference, the cultures showed apparent learning within five minutes of real-time play that control conditions did not, and closed-loop structured feedback was needed for it.",
+   "description_zh": "DishBrain 把培养在高密度多电极阵列上的人或啮齿类神经元接入模拟的 Pong 游戏：球的位置编码为电刺激，球拍动作从神经活动中读出。在主动推理理论指导下，培养物在实时游戏五分钟内就出现了对照条件中没有的“表观学习”，而且这种学习依赖闭环、结构化的反馈。",
+   "idea_en": "Give neurons a world and feedback about their actions, and they start to play.",
+   "idea_zh": "给神经元一个世界，并告诉它们行动的后果，它们就开始“玩”起来。",
+   "method": "Closed-loop HD-MEA stimulation and recording; rest, media-only and in-silico controls.",
+   "method_zh": "闭环高密度多电极阵列刺激与记录；设有静息、仅培养液和计算机内对照。",
+   "note": "The word 'sentience' in the title drew strong criticism (see Balci et al. 2023). Video: IEEE Spectrum explainer.",
+   "note_zh": "标题中的“sentience（感知/意识）”一词招致强烈批评（见 Balci 等 2023）。视频为 IEEE Spectrum 的解读。",
+   "keywords": [
+    "DishBrain",
+    "Pong",
+    "synthetic biological intelligence",
+    "active inference",
+    "free energy principle"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.neuron.2022.09.001",
+    "arxiv": "",
+    "doi": "10.1016/j.neuron.2022.09.001",
+    "pmid": "36228614",
+    "pmcid": "PMC9747182",
+    "venue": "Neuron 110:3952–3969",
+    "title": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world"
+   },
+   "source_url": "https://doi.org/10.1016/j.neuron.2022.09.001",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GJaXiR_uvVI",
+    "credit": "IEEE Spectrum"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fc9c/9747182/12018c84d073/fx1.jpg",
+     "kind": "figure",
+     "credit": "Kagan et al. 2022, Neuron, graphical abstract",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9747182/"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "dnt": "kagan2022dishbrain",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "habibollahi-2023-critical-dynamics",
+   "title": "Critical dynamics arise during structured information presentation within embodied in vitro neuronal networks",
+   "year": 2023,
+   "date": "2023-08-30",
+   "authors": "Forough Habibollahi, Brett J. Kagan, Anthony N. Burkitt, Chris French",
+   "field": "organoid",
+   "sub": "learning",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "culture"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Using cortical cultures trained to play simplified Pong, the study found that task-related structured input reorganised the networks towards a near-critical state, and better game performance correlated with proximity to criticality. Criticality alone was not enough for learning without information about the consequences of previous actions.",
+   "description_zh": "利用被训练玩简化版 Pong 的皮层培养物，研究发现与任务相关的结构化输入会把网络重组到接近临界的状态，且离临界越近、游戏表现越好；但如果缺少关于此前行动后果的信息，仅有临界性并不足以产生学习。",
+   "idea_en": "Near-critical dynamics come from structured input, but learning also needs feedback.",
+   "idea_zh": "接近临界的动力学来自结构化输入，但学习还需要反馈。",
+   "method": "DishBrain recordings analysed with neuronal avalanche and criticality metrics.",
+   "method_zh": "用神经雪崩与临界性指标分析 DishBrain 记录。",
+   "note": "Authors are Cortical Labs employees.",
+   "note_zh": "作者为 Cortical Labs 员工。",
+   "keywords": [
+    "criticality",
+    "neuronal avalanches",
+    "DishBrain",
+    "embodiment"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-023-41020-3",
+    "arxiv": "",
+    "doi": "10.1038/s41467-023-41020-3",
+    "pmid": "37648737",
+    "pmcid": "PMC10469171",
+    "venue": "Nature Communications 14:5287",
+    "title": "Critical dynamics arise during structured information presentation within embodied in vitro neuronal networks"
+   },
+   "source_url": "https://doi.org/10.1038/s41467-023-41020-3",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7bd8/10469171/2dd2f294f8a1/41467_2023_41020_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Habibollahi et al. 2023, Nature Communications, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10469171/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "habibollahi2023",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "khajehnejad-2025-sample-efficiency",
+   "title": "Dynamic Network Plasticity and Sample Efficiency in Biological Neural Cultures: A Comparative Study with Deep Reinforcement Learning",
+   "year": 2025,
+   "date": "2025-08-04",
+   "authors": "Moein Khajehnejad, Forough Habibollahi, Alon Loeffler, Aswin Paul, Adeel Razi, Brett J. Kagan",
+   "field": "organoid",
+   "sub": "learning",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "culture"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Analysing DishBrain cultures in low-dimensional embeddings separated rest from gameplay and showed connectivity changing during play. In a simplified Pong with samples limited to a real-world time course, the cultures outperformed DQN, A2C and PPO deep RL agents on several game measures, which the authors read as higher sample efficiency.",
+   "description_zh": "在低维嵌入空间中分析 DishBrain 培养物，可以区分静息与游戏状态，并看到游戏中连接结构在变化。在样本量被限制在真实时间尺度的简化 Pong 中，这些培养物在多项游戏指标上胜过 DQN、A2C 和 PPO 深度强化学习智能体，作者据此认为其样本效率更高。",
+   "idea_en": "With only a few minutes of experience, neurons in a dish beat deep RL at Pong.",
+   "idea_zh": "只给几分钟经验时，培养皿里的神经元打 Pong 胜过深度强化学习。",
+   "method": "Dimensionality reduction and connectivity analysis of HD-MEA spiking; matched-sample comparison with DQN, A2C and PPO.",
+   "method_zh": "对高密度多电极阵列放电做降维与连接分析；在样本量匹配下与 DQN、A2C、PPO 比较。",
+   "note": "The advantage holds only under the small real-time sample budget.",
+   "note_zh": "优势只在实时、小样本预算下成立。",
+   "keywords": [
+    "sample efficiency",
+    "deep reinforcement learning",
+    "DishBrain",
+    "network plasticity"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.34133/cbsystems.0336",
+    "arxiv": "",
+    "doi": "10.34133/cbsystems.0336",
+    "pmid": "40762022",
+    "pmcid": "PMC12320521",
+    "venue": "Cyborg and Bionic Systems 6:0336",
+    "title": "Dynamic Network Plasticity and Sample Efficiency in Biological Neural Cultures: A Comparative Study with Deep Reinforcement Learning"
+   },
+   "source_url": "https://doi.org/10.34133/cbsystems.0336",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9579/12320521/b20886a1ae76/cbsystems.0336.fig.001.jpg",
+     "kind": "figure",
+     "credit": "Khajehnejad et al. 2025, Cyborg and Bionic Systems, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12320521/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "khajehnejad2025sample",
+   "verified": "crossref + pubmed abstract + PMC licence 2026-12-17"
+  },
+  {
+   "id": "watmuff-2025-drug-gameplay",
+   "title": "Drug treatment alters performance in a neural microphysiological system of information processing",
+   "year": 2025,
+   "date": "2025-06-17",
+   "authors": "Bradley Watmuff, Forough Habibollahi, Candice Desouza, Moein Khajehnejad … Brett J. Kagan",
+   "field": "organoid",
+   "sub": "learning",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "culture",
+    "human"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Hyperactive NGN2 glutamatergic human neurons were tested in DishBrain with three anti-seizure drugs. All three altered spontaneous firing, but only carbamazepine at 200 µM significantly improved gameplay, the first reported change in synthetic biological intelligence after drug treatment; only inhibitory compounds enhanced goal-directed activity.",
+   "description_zh": "研究在 DishBrain 中用三种抗癫痫药处理过度兴奋的 NGN2 谷氨酸能人神经元。三种药都改变了自发放电，但只有 200 µM 卡马西平显著改善了游戏表现，这是首次报告药物处理改变“合成生物智能”；并且只有抑制性药物增强了目标导向活动。",
+   "idea_en": "A game score can be a drug assay for living neural networks.",
+   "idea_zh": "游戏得分可以成为活体神经网络的药物检测指标。",
+   "method": "DishBrain closed-loop Pong with phenytoin, perampanel and carbamazepine dose-response.",
+   "method_zh": "在 DishBrain 闭环 Pong 中测试苯妥英、吡仑帕奈和卡马西平的剂量反应。",
+   "keywords": [
+    "drug screening",
+    "DishBrain",
+    "NGN2 neurons",
+    "anti-seizure medication"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s42003-025-08194-6",
+    "arxiv": "",
+    "doi": "10.1038/s42003-025-08194-6",
+    "pmid": "40527961",
+    "pmcid": "PMC12174357",
+    "venue": "Communications Biology 8",
+    "title": "Drug treatment alters performance in a neural microphysiological system of information processing"
+   },
+   "source_url": "https://doi.org/10.1038/s42003-025-08194-6",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/af2d/12174357/30b83ec03d7e/42003_2025_8194_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Watmuff et al. 2025, Communications Biology, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12174357/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "watmuff2025drug",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "robbins-2026-organoid-cartpole",
+   "title": "Goal-directed learning in cortical organoids",
+   "year": 2026,
+   "date": "2026-02-19",
+   "authors": "Ash Robbins, Hunter E. Schweiger, Sebastian Hernandez, Alex Spaeth … Mohammed A. Mostajo-Radji",
+   "field": "organoid",
+   "sub": "learning",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "mouse"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Mouse cortical organoids were embodied in a pole-balancing (cartpole) task through closed-loop electrophysiology. For most organoids, training signals chosen by reinforcement learning gave better performance than random or no training signals; the institution reports winning rates rising from 4.5% with random training to 46%. Gains did not persist after a 45-minute rest, and blocking AMPA and NMDA receptors abolished them.",
+   "description_zh": "通过闭环电生理，把小鼠皮层类器官接入倒立摆（cartpole）任务。对多数类器官而言，由强化学习挑选的训练信号比随机或不给训练信号效果更好；所在机构报道成功率从随机训练的 4.5% 升至 46%。休息 45 分钟后提升消失，阻断 AMPA 和 NMDA 受体后提升也不再出现。",
+   "idea_en": "An AI coach picks which neurons to stimulate, and the organoid learns to balance, for a while.",
+   "idea_zh": "由 AI 教练决定刺激哪些神经元，类器官就学会了平衡——但只维持一会儿。",
+   "method": "HD-MEA closed loop; RL-selected high-frequency training stimulation vs random and none; pharmacological blockade.",
+   "method_zh": "高密度多电极阵列闭环；比较强化学习挑选的高频训练刺激、随机刺激与无刺激；药理阻断。",
+   "note": "The 4.5% → 46% figures come from the UC Santa Cruz release, not the abstract. No retention after rest.",
+   "note_zh": "4.5% → 46% 来自加州大学圣克鲁兹分校的新闻稿，而非摘要。休息后没有保留。",
+   "keywords": [
+    "cartpole",
+    "reinforcement learning",
+    "cortical organoids",
+    "Braingeneers",
+    "closed loop"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.celrep.2026.116984",
+    "arxiv": "",
+    "doi": "10.1016/j.celrep.2026.116984",
+    "pmid": "41720084",
+    "pmcid": "",
+    "venue": "Cell Reports 45:116984",
+    "title": "Goal-directed learning in cortical organoids"
+   },
+   "source_url": "https://www.eurekalert.org/news-releases/1116917",
+   "images": [
+    {
+     "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2211124726000628-gr1.jpg",
+     "kind": "figure",
+     "credit": "Robbins et al. 2026, Cell Reports, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://doi.org/10.1016/j.celrep.2026.116984"
+    },
+    {
+     "url": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/d58041cb-a436-4a8b-9170-815dce18fff4/Rendition/low-res/Content/Public",
+     "kind": "press",
+     "credit": "Ash Robbins/UC Santa Cruz",
+     "licence": "© UC Santa Cruz, press image",
+     "source": "https://www.eurekalert.org/news-releases/1116917"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "robbins2026cartpole",
+   "verified": "crossref + pubmed abstract + UCSC release 2026-12-17"
+  },
+  {
+   "id": "zhou-2026-embodied-neurocomputation",
+   "title": "Embodied Neurocomputation: A Framework for Interfacing Biological Neural Cultures with Scaled Task-Driven Validation",
+   "year": 2026,
+   "date": "2026-05-13",
+   "authors": "Johnson Zhou, Daniel Tanneberg, Forough Habibollahi, Alon Loeffler … et al.",
+   "field": "organoid",
+   "sub": "learning",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "culture",
+    "human"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Human neural cultures on Cortical Labs CL1 units controlled an agent navigating an odour-style gradient in a grid world. Evaluating about 1,300 encoding configurations over more than 4,000 hours of real-time interaction found 12 that consistently showed learning, and these beat optimised DQN agents given the same interaction budget.",
+   "description_zh": "在 Cortical Labs CL1 设备上的人神经培养物控制一个在网格世界中沿“气味”梯度导航的智能体。研究在 4000 多小时的实时交互中评估了约 1300 种编码配置，找到 12 种稳定表现出学习的配置，它们在相同交互预算下胜过优化后的 DQN 智能体。",
+   "idea_en": "Most of the work in biocomputing is finding the right interface: 12 of about 1,300 encodings learned.",
+   "idea_zh": "生物计算的大部分功夫在于找到对的接口：约 1300 种编码中只有 12 种学得会。",
+   "method": "Large-scale closed-loop parameter search across 26 CL1 units; budget-matched DQN baselines and replay controls.",
+   "method_zh": "在 26 台 CL1 上进行大规模闭环参数搜索；与交互预算匹配的 DQN 基线及回放对照比较。",
+   "note": "Accepted at NeurIPS 2026 (arXiv comment and Cortical Labs release); Cortical Labs with Honda Research Institute Europe. The screening cost is not part of the matched budget.",
+   "note_zh": "已被 NeurIPS 2026 接收（据 arXiv 注释与 Cortical Labs 新闻稿）；由 Cortical Labs 与本田欧洲研究院合作。前期筛选的成本不计入匹配预算。",
+   "keywords": [
+    "CL1",
+    "encoding search",
+    "grid-world navigation",
+    "DQN comparison",
+    "NeurIPS 2026"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2605.13315",
+    "arxiv": "2605.13315",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2026 (arXiv:2605.13315)",
+    "title": "Embodied Neurocomputation: A Framework for Interfacing Biological Neural Cultures with Scaled Task-Driven Validation"
+   },
+   "source_url": "https://corticallabs.com/press/living-neurons-learn-to-navigate/",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2605.13315v2/fig_1_framework.png",
+     "kind": "figure",
+     "credit": "Zhou et al. 2026, arXiv:2605.13315, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2605.13315"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "zhou2026embodied",
+   "verified": "arxiv abs + Cortical Labs release 2026-12-17"
+  },
+  {
+   "id": "sono-2026-temporal-patterns",
+   "title": "Online supervised learning of temporal patterns in biological neural networks under feedback control",
+   "year": 2026,
+   "date": "2026-03-12",
+   "authors": "Yuki Sono, Hideaki Yamamoto, Yusei Nishi, Takuma Sumi … et al.",
+   "field": "organoid",
+   "sub": "learning",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "culture"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Cultured cortical neurons in microfluidic devices on high-density MEAs were trained in real-time closed loop, with a linear decoder and fixed feedback weights, to generate periodic and chaotic signals. Feedback turned irregular activity into low-dimensional structured dynamics; networks sustained oscillations with target periods from 4 to 30 s, and microfluidic modularity was key to suppressing excessive synchrony.",
+   "description_zh": "把置于微流控装置中的培养皮层神经元接到高密度多电极阵列上，用线性解码器加固定反馈权重进行实时闭环训练，使其生成周期与混沌信号。反馈把不规则活动转化为低维、结构化的动力学；网络能维持 4 到 30 秒不同目标周期的振荡，而微流控带来的模块化是抑制过度同步的关键。",
+   "idea_en": "Living networks can be taught to produce rhythms, like a reservoir computer that writes back to itself.",
+   "idea_zh": "活体网络能被教会产生节律，像一台会把输出反馈给自己的储备池计算机。",
+   "method": "FORCE-style online training of a linear readout with feedback stimulation; microfluidic modular cultures.",
+   "method_zh": "类 FORCE 的在线训练线性读出并反馈刺激；微流控模块化培养。",
+   "keywords": [
+    "temporal pattern generation",
+    "closed-loop feedback",
+    "microfluidics",
+    "modular networks"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1073/pnas.2521560123",
+    "arxiv": "",
+    "doi": "10.1073/pnas.2521560123",
+    "pmid": "41818149",
+    "pmcid": "PMC12994192",
+    "venue": "PNAS",
+    "title": "Online supervised learning of temporal patterns in biological neural networks under feedback control"
+   },
+   "source_url": "https://doi.org/10.1073/pnas.2521560123",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7391/12994192/eb15728ecc66/pnas.2521560123fig01.jpg",
+     "kind": "figure",
+     "credit": "Sono et al. 2026, PNAS, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12994192/"
+    }
+   ],
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "maurer-2026-inkube-rl",
+   "title": "A reinforcement learning framework for goal-directed stimulation of engineered neuronal networks",
+   "year": 2026,
+   "date": "2026-10-19",
+   "authors": "Benedikt Maurer, Vaiva Vasiliauskaitė, Julian Hengsteler, Gino Cathomen … et al.",
+   "field": "organoid",
+   "sub": "learning",
+   "kind": "tool",
+   "status": "preprint",
+   "systems": [
+    "culture"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Extends inkube, a low-cost open-source electrophysiology system, with closed-loop control so independent RL agents can choose stimulation patterns for microfluidically patterned neuronal networks. Agents learned, relative to random stimulation, to find patterns that lengthen clockwise circular firing sequences, converging on non-trivial patterns across the full action space.",
+   "description_zh": "在低成本开源电生理系统 inkube 上加入闭环控制，使多个独立的强化学习智能体可以为微流控图案化的神经网络挑选刺激模式。与随机刺激相比，智能体学会找到能延长顺时针环形放电序列的刺激，并收敛到覆盖整个动作空间的非平凡模式。",
+   "idea_en": "Let an RL agent search for the stimulation that makes living circuits do what you want.",
+   "idea_zh": "让强化学习智能体去寻找能让活体回路按你所想运作的刺激。",
+   "method": "Open hardware/software; millisecond round-trip closed loop; benchmark of RL agents on engineered recurrent networks.",
+   "method_zh": "开源软硬件；毫秒级往返闭环；在工程化循环网络上比较多种强化学习智能体。",
+   "note": "eLife reviewed preprint; all hardware and software open.",
+   "note_zh": "eLife 评审后预印本；全部软硬件开源。",
+   "keywords": [
+    "inkube",
+    "reinforcement learning",
+    "closed-loop stimulation",
+    "open hardware"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.7554/eLife.112316.1",
+    "arxiv": "",
+    "doi": "10.7554/eLife.112316.1",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "eLife reviewed preprint 112316",
+    "title": "A reinforcement learning framework for goal-directed stimulation of engineered neuronal networks"
+   },
+   "source_url": "https://elifesciences.org/reviewed-preprints/112316",
+   "images": [
+    {
+     "url": "https://www.biorxiv.org/content/biorxiv/early/2026/04/16/2026.04.14.718383/F1.large.jpg",
+     "kind": "figure",
+     "credit": "Maurer et al. 2026, bioRxiv 10.64898/2026.04.14.718383, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.04.14.718383v1.full"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "maurer2026inkube",
+   "verified": "crossref (eLife + bioRxiv) + eLife API 2026-12-17"
+  },
+  {
+   "id": "carvalho-2026-insilico-rl-transfer",
+   "title": "Closed-loop control of in vitro neuronal activity using reinforcement learning after in silico pre-training",
+   "year": 2026,
+   "date": "2026-07",
+   "authors": "Eduardo Carvalho, José Mateus, Ricardo Pinto, Miguel Aroso, Paulo Aguiar",
+   "field": "organoid",
+   "sub": "learning",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "culture",
+    "brain-model"
+   ],
+   "signals": [
+    "mea",
+    "imaging",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "An RL control policy for network bursting was trained in a biophysically calibrated digital twin and transferred directly to living cultured neurons, where it beat heuristic controls with constrained stimulation. Calcium imaging showed the agent exploiting local network topology and intrinsic temporal dynamics.",
+   "description_zh": "在经过生物物理校准的数字孪生中训练控制网络爆发的强化学习策略，再直接迁移到活体培养神经元上，在限制刺激用量的情况下优于启发式控制。钙成像显示智能体利用了局部网络拓扑与内在时间动力学。",
+   "idea_en": "Train the controller on a digital twin, then drive real neurons with it.",
+   "idea_zh": "先在数字孪生上训练控制器，再用它驱动真实神经元。",
+   "method": "Sim-to-tissue RL transfer; brain-on-chip cultures with concurrent calcium imaging.",
+   "method_zh": "从仿真到组织的强化学习迁移；脑芯片培养并同步钙成像。",
+   "keywords": [
+    "digital twin",
+    "sim-to-real",
+    "reinforcement learning",
+    "neuromodulation"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.07.13.738298",
+    "arxiv": "",
+    "doi": "10.64898/2026.07.13.738298",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv",
+    "title": "Closed-loop control of in vitro neuronal activity using reinforcement learning after in silico pre-training"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.07.13.738298v1",
+   "images": [
+    {
+     "url": "https://www.biorxiv.org/content/biorxiv/early/2026/07/20/2026.07.13.738298/F1.large.jpg",
+     "kind": "figure",
+     "credit": "Carvalho et al. 2026, bioRxiv 10.64898/2026.07.13.738298, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.07.13.738298v1.full"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "carvalho2026insilico",
+   "verified": "crossref 2026-12-17"
+  },
+  {
+   "id": "corticallabs-2026-cl1-doom",
+   "title": "Living Human Brain Cells Play DOOM on a CL1",
+   "year": 2026,
+   "authors": "Cortical Labs",
+   "field": "organoid",
+   "sub": "learning",
+   "kind": "demo",
+   "status": "other",
+   "systems": [
+    "culture",
+    "human"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "A Cortical Labs video showing a CL1 unit running the 1993 first-person shooter DOOM through the Cortical Cloud, with human neurons on a chip receiving the game as stimulation and their activity decoded into moves.",
+   "description_zh": "Cortical Labs 发布的视频：一台 CL1 通过 Cortical Cloud 运行 1993 年的第一人称射击游戏 DOOM，芯片上的人神经元以电刺激形式接收游戏画面，其活动被解码为操作。",
+   "idea_en": "From Pong to DOOM: the demo that made biocomputing go viral.",
+   "idea_zh": "从 Pong 到 DOOM：让生物计算刷屏的演示。",
+   "method": "Company demo using the CL1 cloud API.",
+   "method_zh": "基于 CL1 云 API 的公司演示。",
+   "note": "A company demo, not a controlled experiment: there is no measure of learning.",
+   "note_zh": "公司演示，并非对照实验：没有对学习效果的量化。",
+   "keywords": [
+    "DOOM",
+    "CL1",
+    "Cortical Cloud",
+    "demo"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=yRV8fSw6HaE",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=yRV8fSw6HaE",
+    "credit": "Cortical Labs"
+   },
+   "images": [],
+   "verified": "YouTube oEmbed (Cortical Labs channel) 2026-12-17"
+  },
+  {
+   "id": "cai-2023-brainoware",
+   "title": "Brain organoid reservoir computing for artificial intelligence",
+   "year": 2023,
+   "date": "2023-12-11",
+   "authors": "Hongwei Cai, Zheng Ao, Chunhui Tian, Zhuhao Wu … Feng Guo",
+   "field": "organoid",
+   "sub": "reservoir",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Brainoware uses a human brain organoid on a multi-electrode array as the reservoir in a reservoir-computing system: inputs arrive as spatiotemporal electrical stimulation and a software readout decodes the organoid's responses. The organoid showed nonlinear dynamics and fading memory, and the hybrid system was applied to speech recognition (identifying speakers from vowel recordings) and to predicting a nonlinear equation.",
+   "description_zh": "Brainoware 把多电极阵列上的人脑类器官当作储备池计算中的“储备池”：输入以时空电刺激的形式送入，再由软件读出层解码类器官的反应。类器官表现出非线性动力学和渐隐记忆，这一混合系统被用于语音识别（从元音录音中辨认说话人）和非线性方程预测。",
+   "idea_en": "Let a living organoid be the reservoir; train only the readout.",
+   "idea_zh": "让活的类器官充当储备池，只训练读出层。",
+   "method": "Electrical encoding of audio and time series into an organoid on an MEA; digital readout trained on evoked responses.",
+   "method_zh": "把音频和时间序列编码为电刺激送入多电极阵列上的类器官；用诱发反应训练数字读出层。",
+   "note": "Indiana University with Cincinnati Children's (organoids). Speaker identity, not vowel meaning; the software readout is part of the classifier. Image: an organoid section from co-author institution Cincinnati Children's release, not the journal figure.",
+   "note_zh": "由印第安纳大学与辛辛那提儿童医院（提供类器官）合作完成。识别的是说话人身份而非元音含义；软件读出层本身是分类器的一部分。图片为合作机构辛辛那提儿童医院新闻稿中的类器官切片，而非期刊图。",
+   "keywords": [
+    "Brainoware",
+    "reservoir computing",
+    "speech recognition",
+    "Hénon map",
+    "brain organoid"
+   ],
+   "paper": {
+    "url": "https://www.nature.com/articles/s41928-023-01069-w",
+    "arxiv": "",
+    "doi": "10.1038/s41928-023-01069-w",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature Electronics 6:1032–1039",
+    "title": "Brain organoid reservoir computing for artificial intelligence"
+   },
+   "source_url": "https://scienceblog.cincinnatichildrens.org/brain-organoids-power-new-wave-of-computer-science-innovation/",
+   "images": [
+    {
+     "url": "https://scienceblog.cincinnatichildrens.org/wp-content/uploads/2023/12/BrainOrganoid.webp",
+     "kind": "press",
+     "credit": "Cincinnati Children's Research Horizons (brain organoid used in Brainoware)",
+     "licence": "© Cincinnati Children's, press image",
+     "source": "https://scienceblog.cincinnatichildrens.org/brain-organoids-power-new-wave-of-computer-science-innovation/"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "dnt": "cai2023brainoware",
+   "verified": "crossref + bioRxiv preprint abstract (pubmed 36909615) + Cincinnati Children's post 2026-12-17"
+  },
+  {
+   "id": "liu-2026-braille-organoids",
+   "title": "Encoding tactile stimuli for Braille recognition with organoids",
+   "year": 2026,
+   "date": "2026-10-16",
+   "authors": "Tianyi Liu, Hemma Philamore, Benjamin Ward-Cherrier",
+   "field": "organoid",
+   "sub": "reservoir",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human",
+    "robot"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Event-based tactile recordings from an Evetac sensor were encoded as electrical stimulation of human forebrain organoids on FinalSpark's Neuroplatform, and an external classifier read the 26 Braille letters from their responses. Accuracy was 61% with one organoid and 83% with a three-organoid ensemble, which was also more robust to artificially added noise.",
+   "description_zh": "把 Evetac 事件式触觉传感器记录的数据编码为电刺激，送入 FinalSpark Neuroplatform 上的人前脑类器官，再由外部分类器从其反应中识别 26 个盲文字母。单个类器官准确率为 61%，三个类器官组合达到 83%，并且对人为加入的噪声更稳健。",
+   "idea_en": "Three organoids read Braille better, and more robustly, than one.",
+   "idea_zh": "三个类器官读盲文，比一个更准，也更抗噪。",
+   "method": "Systematic stimulation-parameter mapping; open-loop encoding of tactile events; SVM readout; comparison with direct decoding of the stimulation pattern.",
+   "method_zh": "系统标定刺激参数；把触觉事件开环编码为刺激；SVM 读出；与直接解码刺激模式的基线比较。",
+   "note": "Includes a direct no-tissue baseline: clean ensemble accuracy is comparable to decoding the stimulation itself, so the gain is robustness, not raw accuracy.",
+   "note_zh": "包含不经过组织的直接基线：在无噪声时，组合准确率与直接解码刺激相当，因此类器官带来的是稳健性，而非更高的原始准确率。",
+   "keywords": [
+    "Braille",
+    "tactile sensing",
+    "FinalSpark",
+    "organoid ensemble",
+    "bio-hybrid computing"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/frai.2026.1800219",
+    "arxiv": "",
+    "doi": "10.3389/frai.2026.1800219",
+    "pmid": "42964296",
+    "pmcid": "PMC13719542",
+    "venue": "Frontiers in Artificial Intelligence 9:1800219",
+    "title": "Encoding tactile stimuli for Braille recognition with organoids"
+   },
+   "source_url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1800219/full",
+   "data_url": "https://doi.org/10.5523/bris.19qmlywobvl3u22pzo67z3bc6l",
+   "images": [
+    {
+     "url": "https://www.frontiersin.org/files/Articles/1800219/xml-images/frai-09-1800219-g0004.webp",
+     "kind": "figure",
+     "credit": "Liu et al. 2026, Frontiers in Artificial Intelligence, Fig. 4",
+     "licence": "CC BY 4.0",
+     "source": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1800219/full"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "liu2026braille",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "kim-2026-chaos-controlled-reservoir",
+   "title": "Computing with Living Neurons: Chaos-Controlled Reservoir Computing with Knowledge Transplant",
+   "year": 2026,
+   "date": "2026-04-02",
+   "authors": "Seung Hyun Kim, Zhi Dou, Gaurav Upadhyay, Anay Pattanaik … Mattia Gazzola",
+   "field": "organoid",
+   "sub": "reservoir",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "culture"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Chaos-controlled reservoir computing first identifies each culture's dynamical signature, then stabilises its activity with low-power optical chaos control before training a readout. Across hundreds of samples it improved accuracy and model longevity by about 300% over standard reservoir computing. 'Knowledge Transplant' moves a reservoir map learned on an expert culture to an attractor-equivalent student culture, cutting training to minutes.",
+   "description_zh": "“混沌控制储备池计算”先识别每个培养物的动力学特征，再用低功率光学混沌控制稳定其活动，最后训练读出层。在数百个样本上，准确率与模型寿命比标准储备池计算提高约 300%。“知识移植”把在“专家”培养物上学到的储备池映射迁移到吸引子等价的“学生”培养物，把训练时间缩短到几分钟。",
+   "idea_en": "Tame each culture's chaos, then transplant what one culture learned into another.",
+   "idea_zh": "先驯服每个培养物的混沌，再把一个培养物学到的东西移植给另一个。",
+   "method": "Phase-portrait attractor identification, optical chaos control, readout training, attractor-matched transfer.",
+   "method_zh": "相图吸引子识别、光学混沌控制、读出训练与吸引子匹配迁移。",
+   "note": "What transfers is a readout mapping between cultures, not weights written into tissue.",
+   "note_zh": "迁移的是培养物之间的读出映射，而不是写入组织的权重。",
+   "keywords": [
+    "reservoir computing",
+    "chaos control",
+    "knowledge transplant",
+    "neural cultures"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2604.02552",
+    "arxiv": "2604.02552",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Computing with Living Neurons: Chaos-Controlled Reservoir Computing with Knowledge Transplant"
+   },
+   "source_url": "https://arxiv.org/abs/2604.02552",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2604.02552v1/apparatus_v8.png",
+     "kind": "figure",
+     "credit": "Kim et al. 2026, arXiv:2604.02552, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2604.02552"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "kim2026transplant",
+   "verified": "arxiv abs 2026-12-17"
+  },
+  {
+   "id": "cai-2026-brainobot",
+   "title": "Brain organoid computing for robotic decision-making",
+   "year": 2026,
+   "date": "2026-09-15",
+   "authors": "Hongwei Cai, Chunhui Tian, Yang Yang, Yantao Xing … Feng Guo",
+   "field": "organoid",
+   "sub": "reservoir",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "organoid",
+    "human",
+    "robot"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Brainobot uses brain organoid reservoir computing as the high-level decision layer of a humanoid robot in closed loop: sensor data go into the organoid and decoded activity becomes motor actions. As proof of concept the robot grasped objects and chased a laser, and the authors report cross-task adaptivity and low energy use.",
+   "description_zh": "Brainobot 把脑类器官储备池计算作为人形机器人的高层决策层并形成闭环：传感器数据输入类器官，解码后的活动转化为动作。作为概念验证，机器人完成了抓取物体和追逐激光点，作者报告其具有跨任务适应性且能耗低。",
+   "idea_en": "An organoid becomes the decision layer of a humanoid robot.",
+   "idea_zh": "类器官成了人形机器人的决策层。",
+   "method": "Organoid reservoir on MEA coupled to a humanoid robot's sensors and actuators.",
+   "method_zh": "多电极阵列上的类器官储备池与人形机器人的传感器和执行器相耦合。",
+   "note": "Biohybrid intelligence in Amber's list. Preprint from the Brainoware group; results are representative demonstrations, and the robot policy is not shown to live in the tissue. bioRxiv licence does not allow figure reuse; no other image found.",
+   "note_zh": "对应 Amber 清单中的“生物混合智能”。来自 Brainoware 团队的预印本；结果为代表性演示，并未证明机器人策略存在于组织之中。bioRxiv 许可不允许复用图，未找到其他图片。",
+   "keywords": [
+    "Brainobot",
+    "biohybrid robot",
+    "organoid reservoir",
+    "embodiment"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.09.09.750426",
+    "arxiv": "",
+    "doi": "10.64898/2026.09.09.750426",
+    "pmid": "42780126",
+    "pmcid": "PMC13596552",
+    "venue": "bioRxiv",
+    "title": "Brain organoid computing for robotic decision-making"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.09.750426v1",
+   "images": [],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "dnt": "cai2026brainobot",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "schweiger-2026-pulse",
+   "title": "A foundation model for brain organoid network dynamics uncovers intrinsic computation and convergent disease phenotypes",
+   "year": 2026,
+   "date": "2026-10-13",
+   "authors": "Hunter E. Schweiger, Ash Robbins, Sebastian Hernandez, Avelina Moreno-Ochando … Mohammed A. Mostajo-Radji",
+   "field": "organoid",
+   "sub": "models",
+   "also": [
+    "foundation"
+   ],
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "organoid",
+    "culture",
+    "mouse",
+    "human"
+   ],
+   "signals": [
+    "mea",
+    "activations"
+   ],
+   "access": "in-vitro",
+   "description": "PULSE is a foundation model trained on over 900 hours of high-density MEA recordings from in vitro and ex vivo neural tissue (mouse organoids, dissociated cultures and slices), with human organoids held out. It revealed accelerated network maturation in held-out human 16p11.2-deletion organoids and a coordination change shared with SHANK3 deficiency, and showed that closed-loop control of a virtual inverted pendulum engaged existing spontaneous activity patterns rather than creating new ones.",
+   "description_zh": "PULSE 是一个基础模型，训练数据为 900 多小时的离体与体外神经组织高密度多电极阵列记录（小鼠类器官、解离培养物与脑片），人类类器官全部留作测试。它揭示了留出的人 16p11.2 缺失类器官网络成熟加速，以及与 SHANK3 缺陷共有的网络协调性变化；并发现虚拟倒立摆的闭环控制调用的是已有的自发活动模式，而不是创造新的模式。",
+   "idea_en": "AI learns to model living neural tissue, and finds that tasks reuse the tissue's own spontaneous patterns.",
+   "idea_zh": "AI 学会为活体神经组织建模，并发现任务调用的是组织自身的自发模式。",
+   "method": "Self-supervised Mamba-2 model forecasting multichannel spiking; frozen latents used for development, disease and task analyses.",
+   "method_zh": "自监督 Mamba-2 模型预测多通道放电；用冻结的潜在表示分析发育、疾病与任务。",
+   "note": "bioRxiv preprint (CC BY-NC-ND 4.0), not yet peer-reviewed. DNT notes a 2-minute per-culture calibration is needed on unseen cultures, and no independent-lab or in vivo test.",
+   "note_zh": "bioRxiv 预印本（CC BY-NC-ND 4.0），尚未经同行评审。DNT 记录：对未见过的培养物需每个约 2 分钟的校准，且没有独立实验室或在体数据的测试。",
+   "keywords": [
+    "PULSE",
+    "foundation model",
+    "HD-MEA",
+    "Mamba-2",
+    "16p11.2",
+    "SHANK3",
+    "spontaneous activity"
+   ],
+   "paper": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742634/",
+    "arxiv": "",
+    "doi": "10.64898/2026.10.11.758231",
+    "pmid": "42999288",
+    "pmcid": "PMC13742634",
+    "venue": "bioRxiv",
+    "title": "A foundation model for brain organoid network dynamics uncovers intrinsic computation and convergent disease phenotypes"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742634/",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/cd54/13742634/e0335425c014/nihpp-2026.10.11.758231v1-f0001.webp",
+     "kind": "figure",
+     "credit": "Schweiger et al. 2026, bioRxiv, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742634/"
+    },
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/cd54/13742634/484344ae79c0/nihpp-2026.10.11.758231v1-f0007.webp",
+     "kind": "figure",
+     "credit": "Schweiger et al. 2026, bioRxiv, Fig. 7",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742634/"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "dnt": "schweiger2026pulse",
+   "verified": "crossref (posted-content) + pubmed abstract + PMC licence 2026-12-17"
+  },
+  {
+   "id": "xing-2026-organoid-benchmark",
+   "title": "A benchmarking framework for organoid computing",
+   "year": 2026,
+   "date": "2026-11-06",
+   "authors": "Yantao Xing, Yi Gao, Zichen Hong, Chunhui Tian … Feng Guo",
+   "field": "organoid",
+   "sub": "models",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Proposes a benchmarking framework for organoid computing: criteria for 'benchmark-ready' organoid substrates (viability, identity, structure, maturation, baseline networks), qualification metrics for the organoid-machine interface and intrinsic network function, and a hierarchical scheme for stimulation-evoked computation with standardised scoring and statistical reporting.",
+   "description_zh": "为类器官计算提出一套基准框架：先界定“可用于基准测试”的类器官底物（活性、身份、结构、成熟度、基线网络），再为类器官—机器接口和内在网络功能设定资格指标，最后对刺激诱发的计算建立分层评估方案，并规定标准化评分与统计报告。",
+   "idea_en": "Qualify the tissue and the interface before you score the task.",
+   "idea_zh": "先给组织和接口“验货”，再给任务打分。",
+   "method": "Framework paper with multimodal phenotyping criteria and scoring rules.",
+   "method_zh": "框架性论文，提出多模态表型标准与评分规则。",
+   "note": "Journal volume dated 2027; published online 6 November 2026.",
+   "note_zh": "期刊卷期标为 2027 年；2026 年 11 月 6 日在线发表。",
+   "keywords": [
+    "benchmark",
+    "reproducibility",
+    "organoid computing",
+    "standards"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.bioactmat.2026.10.027",
+    "arxiv": "",
+    "doi": "10.1016/j.bioactmat.2026.10.027",
+    "pmid": "43034668",
+    "pmcid": "PMC13769064",
+    "venue": "Bioactive Materials 70:121–133",
+    "title": "A benchmarking framework for organoid computing"
+   },
+   "source_url": "https://doi.org/10.1016/j.bioactmat.2026.10.027",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/254c/13769064/be4b4ba251a3/ga1.webp",
+     "kind": "figure",
+     "credit": "Xing et al. 2026, Bioactive Materials, graphical abstract",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13769064/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "xing2026benchmark",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "loeffler-2026-digit-classification",
+   "title": "Handwritten Digit classification with neural cultures is influenced by neural architecture, network dynamics, and decoding methods",
+   "year": 2026,
+   "date": "2026-08",
+   "authors": "Alon Loeffler, Forough Habibollahi, Kwaku Dad Abu-Bonsrah, Azin Azadi … Brett J. Kagan",
+   "field": "organoid",
+   "sub": "models",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "culture",
+    "organoid",
+    "human"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Reservoir computing on the CL1 platform with human iPSC-derived networks of different lineages and architectures (monolayers, 3D organoids, microfluidic modular networks) on a spatiotemporal MNIST task. The authors first show that decoding needs strict artifact control and trial-based cross-validation to avoid false positives; with that pipeline, modular cortical cultures significantly outperformed monolayers and organoids, and frequency-domain decoding beat time-bin decoding.",
+   "description_zh": "在 CL1 平台上，用不同谱系和结构（单层、三维类器官、微流控模块化网络）的人 iPSC 神经网络做时空版 MNIST 储备池计算。作者先证明解码必须严格控制伪迹并按试次交叉验证，否则会出现假阳性；在此流程下，模块化皮层培养显著优于单层与类器官，频域解码也优于时间分箱解码。",
+   "idea_en": "Without artifact controls, a dish can look like it computes when it does not.",
+   "idea_zh": "没有伪迹对照，一皿细胞可能看起来在计算，其实并没有。",
+   "method": "Comparison of cell lineage, architecture and decoding pipelines with artifact and leakage controls.",
+   "method_zh": "在伪迹与数据泄漏对照下，比较细胞谱系、网络结构与解码流程。",
+   "note": "A methods critique from inside Cortical Labs: a useful check on every reservoir claim in this field.",
+   "note_zh": "来自 Cortical Labs 内部的方法学自查：可以用来检验本领域所有储备池计算的结论。",
+   "keywords": [
+    "MNIST",
+    "reservoir computing",
+    "artifact control",
+    "modular networks",
+    "CL1"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.08.10.743829",
+    "arxiv": "",
+    "doi": "10.64898/2026.08.10.743829",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv",
+    "title": "Handwritten Digit classification with neural cultures is influenced by neural architecture, network dynamics, and decoding methods"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.08.10.743829v1",
+   "images": [
+    {
+     "url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/16/2026.08.10.743829/F1.large.jpg",
+     "kind": "figure",
+     "credit": "Loeffler et al. 2026, bioRxiv 10.64898/2026.08.10.743829, Fig. 1",
+     "licence": "CC BY-NC 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.08.10.743829v1.full"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "loeffler2026digits",
+   "verified": "crossref 2026-12-17"
+  },
+  {
+   "id": "chen-2026-llm-organoid-replay",
+   "title": "Language Model Exploration and Survival Behavior Under Offline Replay of Organoid Neural Signals",
+   "year": 2026,
+   "date": "2026-11",
+   "authors": "Haoman Chen, Qingzu He, Fanxuan Chen, Xinyu Chen … Jianwei Shuai",
+   "field": "organoid",
+   "sub": "models",
+   "also": [
+    "foundation"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "organoid",
+    "llm"
+   ],
+   "signals": [
+    "mea"
+   ],
+   "access": "in-vitro",
+   "description": "Organoid MEA recordings were replayed into a language-model agent playing a survival game. In a first trial, groups fed spontaneous or unstimulated recordings revealed about 2 more cells per game after six decisions than an all-zero input, but median paired differences were zero; in a second trial all six adjusted intervals crossed zero, and a separate chip also showed no clear effect.",
+   "description_zh": "把类器官的多电极阵列记录回放给一个玩生存游戏的语言模型智能体。第一次试验中，接收自发或未刺激记录的组在六步决策后每局比全零输入多揭开约 2 个格子，但配对差的中位数为零；第二次试验中六个校正区间全部跨过零，另一块芯片上也没有明确效应。",
+   "idea_en": "The only LLM–organoid coupling we found, and its honest answer is: mostly inconclusive.",
+   "idea_zh": "我们找到的唯一一项“语言模型—类器官”耦合研究，而它坦率的结论是：基本无定论。",
+   "method": "Offline replay of recorded organoid signals as extra input to an LLM agent; seed/map resampling statistics.",
+   "method_zh": "把记录下的类器官信号离线回放为语言模型智能体的额外输入；按种子与地图重采样做统计。",
+   "note": "Offline replay, not a live loop; effects are small and fragile.",
+   "note_zh": "是离线回放而非实时闭环；效应微弱且不稳。",
+   "keywords": [
+    "LLM agent",
+    "organoid signals",
+    "replay",
+    "negative result"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.11.26.769443",
+    "arxiv": "",
+    "doi": "10.64898/2026.11.26.769443",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv",
+    "title": "Language Model Exploration and Survival Behavior Under Offline Replay of Organoid Neural Signals"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769443v1",
+   "images": [
+    {
+     "url": "https://www.biorxiv.org/content/biorxiv/early/2026/11/30/2026.11.26.769443/F1.large.jpg",
+     "kind": "figure",
+     "credit": "Chen et al. 2026, bioRxiv 10.64898/2026.11.26.769443, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.11.26.769443v1.full"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "chen2026replay",
+   "verified": "crossref 2026-12-17"
+  },
+  {
+   "id": "mansour-2018-vascularized-organoid-grafts",
+   "title": "An in vivo model of functional and vascularized human brain organoids",
+   "year": 2018,
+   "date": "2018-04-16",
+   "authors": "Abed AlFatah Mansour, J. Tiago Gonçalves, Cooper W. Bloyd, Hao Li … Fred H. Gage",
+   "field": "organoid",
+   "sub": "grafts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human",
+    "mouse"
+   ],
+   "signals": [
+    "imaging",
+    "intracortical",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "description": "Human brain organoids transplanted into the adult mouse brain matured, gained microglia and blood vessels, and grew axons to multiple host regions. Two-photon imaging showed functional neuronal networks and blood flow in the grafts, and extracellular recording with optogenetics suggested graft-to-host synaptic connectivity.",
+   "description_zh": "把人脑类器官移植到成年小鼠脑内后，它们继续成熟，长入小胶质细胞和血管，并向宿主多个脑区伸出轴突。双光子成像显示移植物中有功能性神经网络和血流，细胞外记录结合光遗传学提示移植物与宿主之间存在突触连接。",
+   "idea_en": "Give an organoid a blood supply by putting it inside a living brain.",
+   "idea_zh": "把类器官放进活体大脑，让它获得血液供应。",
+   "method": "Intracerebral transplantation; in vivo two-photon imaging; extracellular recording with optogenetics.",
+   "method_zh": "脑内移植；在体双光子成像；细胞外记录结合光遗传学。",
+   "keywords": [
+    "organoid transplantation",
+    "vascularization",
+    "two-photon imaging",
+    "Salk"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/nbt.4127",
+    "arxiv": "",
+    "doi": "10.1038/nbt.4127",
+    "pmid": "29658944",
+    "pmcid": "PMC6331203",
+    "venue": "Nature Biotechnology 36:432–441",
+    "title": "An in vivo model of functional and vascularized human brain organoids"
+   },
+   "source_url": "https://www.salk.edu/news-release/grafted-brain-organoids-provide-insight-into-neurological-disorders/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GuhUb9-Syzo",
+    "credit": "Salk Institute"
+   },
+   "images": [
+    {
+     "url": "http://www.salk.edu/wp-content/uploads/2018/04/Human-organoid-tissue-green-grafted-into-mouse-tissue.-Neurons-are-labeled-with-red-dye..jpg",
+     "kind": "press",
+     "credit": "Salk Institute: human organoid tissue (green) grafted into mouse tissue",
+     "licence": "© Salk Institute, press image",
+     "source": "https://www.salk.edu/news-release/grafted-brain-organoids-provide-insight-into-neurological-disorders/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "mansour2018",
+   "verified": "crossref + pubmed abstract + Salk release 2026-12-17"
+  },
+  {
+   "id": "revah-2022-transplanted-cortical-organoids",
+   "title": "Maturation and circuit integration of transplanted human cortical organoids",
+   "year": 2022,
+   "date": "2022-10-12",
+   "authors": "Omer Revah, Felicity Gore, Kevin W. Kelley, Jimena Andersen … Sergiu P. Pașca",
+   "field": "organoid",
+   "sub": "grafts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human",
+    "rat"
+   ],
+   "signals": [
+    "intracortical",
+    "stimulation",
+    "behaviour"
+   ],
+   "access": "invasive",
+   "description": "Human cortical organoids transplanted into the somatosensory cortex of newborn rats matured further than in vitro and integrated into sensory and motivation-related circuits. They received thalamocortical and corticocortical input, whisker deflection evoked responses in the human cells, and optogenetic activation of the graft could drive reward-seeking behaviour; the grafts also revealed defects in Timothy syndrome neurons.",
+   "description_zh": "把人皮层类器官移植到新生大鼠的体感皮层后，它们比体外培养时更成熟，并接入感觉和动机相关回路：接收丘脑皮层与皮层间输入，触须刺激能在人类细胞中诱发反应，光遗传激活移植物还能驱动大鼠的觅奖行为；该模型也揭示了 Timothy 综合征神经元的缺陷。",
+   "idea_en": "Human neurons in a rat brain hear the whiskers and can steer behaviour.",
+   "idea_zh": "大鼠脑中的人类神经元能“感知”触须，也能左右行为。",
+   "method": "Neonatal transplantation, MRI, single-nucleus RNA-seq, tracing, in vivo recording and optogenetic reward conditioning.",
+   "method_zh": "新生期移植、磁共振成像、单核转录组、示踪、在体记录与光遗传奖励条件化。",
+   "note": "Shows signals flowing both ways between graft and host; it does not test transfer of a learned representation. Video: Stanford Medicine 90-second explainer.",
+   "note_zh": "展示了移植物与宿主之间的双向信号；但并未检验习得表征的迁移。视频为斯坦福医学院 90 秒解读。",
+   "keywords": [
+    "transplantation",
+    "cortical organoids",
+    "rat",
+    "reward seeking",
+    "Pașca lab"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-022-05277-w",
+    "arxiv": "",
+    "doi": "10.1038/s41586-022-05277-w",
+    "pmid": "36224417",
+    "pmcid": "PMC9556304",
+    "venue": "Nature 610:319–326",
+    "title": "Maturation and circuit integration of transplanted human cortical organoids"
+   },
+   "source_url": "https://doi.org/10.1038/s41586-022-05277-w",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UjT7etEe3As",
+    "credit": "Stanford Medicine"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0502/9556304/3a9be124db7a/41586_2022_5277_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Revah et al. 2022, Nature, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9556304/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "revah2022",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "jgamadze-2023-organoids-rat-visual-system",
+   "title": "Structural and functional integration of human forebrain organoids with the injured adult rat visual system",
+   "year": 2023,
+   "date": "2023-02-02",
+   "authors": "Dennis Jgamadze, James T. Lim, Zhijian Zhang, Paul M. Harary … H. Isaac Chen",
+   "field": "organoid",
+   "sub": "grafts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human",
+    "rat"
+   ],
+   "signals": [
+    "intracortical",
+    "imaging"
+   ],
+   "access": "invasive",
+   "description": "Human brain organoids transplanted into large injury cavities in the adult rat visual cortex integrated with the host visual system. Trans-synaptic tracing found a polysynaptic pathway from the host retina to organoid neurons and reciprocal connections with other visual areas, and visual stimulation of the rats evoked responses in organoid neurons, including orientation selectivity.",
+   "description_zh": "把人脑类器官移植到成年大鼠视觉皮层的大面积损伤腔中，它们与宿主视觉系统整合：跨突触示踪显示从宿主视网膜到类器官神经元存在多突触通路，并与其他视觉区相互连接；对大鼠进行视觉刺激时，类器官神经元出现反应，包括方向选择性。",
+   "idea_en": "Transplanted human organoid neurons become orientation-tuned inside a rat's visual cortex.",
+   "idea_zh": "移植进大鼠视觉皮层的人类类器官神经元，长出了方向选择性。",
+   "method": "Transplantation into injured V1; viral trans-synaptic tracing; in vivo recordings during visual stimulation.",
+   "method_zh": "移植到受损的初级视觉皮层；病毒跨突触示踪；视觉刺激下的在体记录。",
+   "note": "Video: interview with senior author H. Isaac Chen. No open-licence figure (Elsevier).",
+   "note_zh": "视频为对通讯作者 H. Isaac Chen 的访谈。无开放许可图片（Elsevier）。",
+   "keywords": [
+    "visual cortex repair",
+    "orientation selectivity",
+    "transplantation",
+    "rat"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.stem.2023.01.004",
+    "arxiv": "",
+    "doi": "10.1016/j.stem.2023.01.004",
+    "pmid": "36736289",
+    "pmcid": "PMC9926224",
+    "venue": "Cell Stem Cell 30:137–152",
+    "title": "Structural and functional integration of human forebrain organoids with the injured adult rat visual system"
+   },
+   "source_url": "https://doi.org/10.1016/j.stem.2023.01.004",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=G58yYpaku1k",
+    "credit": "Ones Changing The World (interview with H. Isaac Chen)"
+   },
+   "images": [],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "jgamadze2023",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "chang-2026-gamma-guided-grafts",
+   "title": "Neural interface instructs layer 4-appropriate circuit reconstruction with engrafted human brain organoids and improves visually guided behavior",
+   "year": 2026,
+   "date": "2026-11-06",
+   "authors": "Zhe-Han Chang, Jian-Xin Shi, Chong Chen, Xiong-Gang Yang … Xiao-Hong Li",
+   "field": "organoid",
+   "sub": "grafts",
+   "also": [
+    "writing"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human",
+    "mouse"
+   ],
+   "signals": [
+    "intracortical",
+    "stimulation",
+    "behaviour"
+   ],
+   "access": "invasive",
+   "description": "A neural interface delivered stimulation paced by the host's endogenous narrowband gamma rhythm to human brain organoid grafts in the injured adult mouse visual cortex. This guided layer-4-like properties, bidirectional connectivity with the host visual circuit and direction selectivity in graft neurons; graft spiking phase-locked to host gamma, and the mice's visual acuity and contrast sensitivity were significantly restored.",
+   "description_zh": "研究用神经接口向成年小鼠受损视觉皮层中的人脑类器官移植物施加以宿主自身窄带 γ 节律为节拍的刺激。这引导移植物形成类似第 4 层的特性、与宿主视觉回路的双向连接以及神经元的方向选择性；移植物放电与宿主 γ 振荡锁相，小鼠的视敏度和对比敏感度显著恢复。",
+   "idea_en": "Stimulate a graft in time with the brain's own rhythm, and it wires in the right way.",
+   "idea_zh": "按大脑自身的节律刺激移植物，它就能以正确的方式接入回路。",
+   "method": "Implanted neural interface; gamma-rhythmic stimulation of graft clusters; electrophysiology and visual behaviour tests.",
+   "method_zh": "植入式神经接口；对移植物功能簇施加 γ 节律刺激；电生理与视觉行为测试。",
+   "note": "A rare case where an interface writes into a graft to shape its integration. No image extractable.",
+   "note_zh": "少见的通过接口“写入”移植物以塑造其整合方式的研究。未能提取图片。",
+   "keywords": [
+    "narrowband gamma",
+    "graft integration",
+    "visual cortex repair",
+    "neural interface"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.stem.2026.10.011",
+    "arxiv": "",
+    "doi": "10.1016/j.stem.2026.10.011",
+    "pmid": "42994426",
+    "pmcid": "",
+    "venue": "Cell Stem Cell",
+    "title": "Neural interface instructs layer 4-appropriate circuit reconstruction with engrafted human brain organoids and improves visually guided behavior"
+   },
+   "source_url": "https://doi.org/10.1016/j.stem.2026.10.011",
+   "images": [
+    {
+     "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1934590926003929-ga1.jpg",
+     "kind": "figure",
+     "credit": "Chang et al. 2026, Cell Stem Cell, graphical abstract",
+     "licence": "CC BY-NC 4.0",
+     "source": "https://doi.org/10.1016/j.stem.2026.10.011"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "chang2026engraft",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "kaganovsky-2026-xenocortical-mice",
+   "title": "Developmental xenocortication using human-derived organoids in mice",
+   "year": 2026,
+   "date": "2026-09-16",
+   "authors": "Konstantin Kaganovsky, Kevin W. Kelley, Tilo Gschwind, Paul M. Harary … et al.",
+   "field": "organoid",
+   "sub": "grafts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human",
+    "mouse"
+   ],
+   "signals": [
+    "imaging",
+    "intracortical",
+    "behaviour"
+   ],
+   "access": "invasive",
+   "description": "Glutamatergic neurons were genetically depleted from mouse neocortex and hippocampus and the cavity was engrafted neonatally with human cortical organoids, producing 'xenocortical' mice whose human grafts occupied most of the cortical volume. Human neurons, including layer 5 projection neurons, integrated with the mouse nervous system and showed organised activity resembling developing circuits; locomotion was broadly preserved, with selective differences in limb coordination and spontaneous behaviour.",
+   "description_zh": "先用遗传手段清除小鼠新皮层和海马中的谷氨酸能神经元，再在新生期向空出的皮层腔中移植人皮层类器官，得到“异种皮层”小鼠，人类移植物占据了大部分皮层体积。包括第 5 层投射神经元在内的人类神经元与小鼠神经系统整合，表现出类似发育中回路的有组织活动；小鼠运动能力大体保留，但肢体协调和自发行为组织有选择性差异。",
+   "idea_en": "A mouse whose cortex is mostly human organoid tissue.",
+   "idea_zh": "一只皮层大部分由人类类器官组织构成的小鼠。",
+   "method": "Genetic ablation of host cortex, neonatal organoid engraftment, graft-wide calcium imaging, electrophysiology and behavioural analysis.",
+   "method_zh": "遗传性去除宿主皮层、新生期类器官移植、全移植物钙成像、电生理与行为分析。",
+   "keywords": [
+    "xenocortication",
+    "transplantation",
+    "human cortical organoids",
+    "mouse behaviour"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-026-11032-2",
+    "arxiv": "",
+    "doi": "10.1038/s41586-026-11032-2",
+    "pmid": "42749812",
+    "pmcid": "PMC13645680",
+    "venue": "Nature 658:430–441",
+    "title": "Developmental xenocortication using human-derived organoids in mice"
+   },
+   "source_url": "https://doi.org/10.1038/s41586-026-11032-2",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a47c/13645680/15696c73ec02/41586_2026_11032_Fig1_HTML.webp",
+     "kind": "figure",
+     "credit": "Kaganovsky et al. 2026, Nature, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13645680/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "kaganovsky2026",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "osaki-2024-connected-organoids",
+   "title": "Complex activity and short-term plasticity of human cerebral organoids reciprocally connected with axons",
+   "year": 2024,
+   "date": "2024-04-10",
+   "authors": "Tatsuya Osaki, Tomoya Duenki, Siu Yu A. Chow, Yasuhiro Ikegami … Yoshiho Ikeuchi",
+   "field": "organoid",
+   "sub": "grafts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Two cerebral organoids linked by a bundle of reciprocally extended axons ('connectoids') produced more complex and intense oscillatory activity than single or directly fused organoids. Optogenetic stimulation of the axon bundle entrained the organoids and induced robust short-term plasticity of the circuit.",
+   "description_zh": "两个由相互延伸的轴突束连接的大脑类器官（“connectoids”）比单个或直接融合的类器官产生更复杂、更强的振荡活动。光遗传刺激轴突束可以带动两侧类器官同步，并诱导整个回路出现明显的短时程可塑性。",
+   "idea_en": "Wire two organoids with an axon cable and their activity gets richer.",
+   "idea_zh": "用一束轴突把两个类器官连起来，它们的活动就变得更丰富。",
+   "method": "Microfluidic axon-bundle connection between organoids; MEA recording; optogenetic stimulation.",
+   "method_zh": "用微流控装置让类器官之间形成轴突束连接；多电极阵列记录；光遗传刺激。",
+   "note": "Video: the Ikeuchi lab's own how-to for connecting organoids.",
+   "note_zh": "视频为 Ikeuchi 实验室自己制作的类器官连接方法演示。",
+   "keywords": [
+    "connectoids",
+    "axon bundle",
+    "inter-organoid connection",
+    "short-term plasticity"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-024-46787-7",
+    "arxiv": "",
+    "doi": "10.1038/s41467-024-46787-7",
+    "pmid": "38600094",
+    "pmcid": "PMC11006899",
+    "venue": "Nature Communications 15:2945",
+    "title": "Complex activity and short-term plasticity of human cerebral organoids reciprocally connected with axons"
+   },
+   "source_url": "https://doi.org/10.1038/s41467-024-46787-7",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=x3oUKTOQQxA",
+    "credit": "Ikeuchi lab IIS-UTokyo"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f58a/11006899/1684a31e1784/41467_2024_46787_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Osaki et al. 2024, Nature Communications, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11006899/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "osaki2024",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "kim-2025-sensory-assembloid",
+   "title": "Human assembloid model of the ascending neural sensory pathway",
+   "year": 2025,
+   "date": "2025-04-09",
+   "authors": "Ji-il Kim, Kent Imaizumi, Ovidiu Jurjuț, Kevin W. Kelley … Sergiu P. Pașca",
+   "field": "organoid",
+   "sub": "grafts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human"
+   ],
+   "signals": [
+    "imaging",
+    "mea"
+   ],
+   "access": "in-vitro",
+   "description": "A four-part human ascending somatosensory assembloid joins somatosensory, spinal, thalamic and cortical organoids to model the spinothalamic pathway. Sensory neurons connected to spinal neurons and on to thalamic neurons, noxious chemical stimulation evoked a coordinated response, and activity was synchronised across the assembloid; loss of NaV1.7 disrupted synchrony while a pain-disorder variant caused hypersynchrony.",
+   "description_zh": "一个由体感、脊髓、丘脑和皮层四种类器官组成的人类上行体感“组装体”，用来模拟脊髓丘脑通路。感觉神经元与脊髓神经元相连并进一步连到丘脑神经元；伤害性化学刺激引发协调反应，整个组装体的活动同步；缺失 NaV1.7 会破坏同步，而与极端疼痛相关的变异则造成过度同步。",
+   "idea_en": "Build a pain pathway from four organoids, from skin sensor to cortex.",
+   "idea_zh": "用四个类器官拼出一条从感受器到皮层的疼痛通路。",
+   "method": "Assembloid fusion, rabies tracing, calcium imaging and extracellular recording.",
+   "method_zh": "组装体融合、狂犬病毒示踪、钙成像与细胞外记录。",
+   "keywords": [
+    "assembloid",
+    "somatosensory pathway",
+    "pain",
+    "NaV1.7"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-025-08808-3",
+    "arxiv": "",
+    "doi": "10.1038/s41586-025-08808-3",
+    "pmid": "40205039",
+    "pmcid": "PMC12137141",
+    "venue": "Nature 642:143–153",
+    "title": "Human assembloid model of the ascending neural sensory pathway"
+   },
+   "source_url": "https://doi.org/10.1038/s41586-025-08808-3",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8074/12137141/f07021c6c5e1/41586_2025_8808_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Kim et al. 2025, Nature, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12137141/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "kim2025sensory",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "gabriel-2021-optic-vesicle-organoids",
+   "title": "Human brain organoids assemble functionally integrated bilateral optic vesicles",
+   "year": 2021,
+   "date": "2021-08-17",
+   "authors": "Elke Gabriel, Walid Albanna, Giovanni Pasquini, Anand Ramani … Jay Gopalakrishnan",
+   "field": "organoid",
+   "sub": "grafts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human"
+   ],
+   "signals": [],
+   "access": "in-vitro",
+   "description": "iPSC-derived brain organoids began assembling optic vesicles around day 30, visible within 60 days, with primitive corneal, lens-like, retinal pigment and retinal progenitor cells, axon-like projections and electrically active networks. Different light intensities triggered photosensitive activity, and sensitivity could be reset after photobleaching.",
+   "description_zh": "iPSC 来源的脑类器官在第 30 天左右开始组装视泡，60 天内形成肉眼可见的结构，含原始角膜上皮、类晶状体细胞、视网膜色素上皮和视网膜祖细胞、类轴突投射以及有电活动的网络。不同强度的光能触发其光敏活动，光漂白后敏感性还能重置。",
+   "idea_en": "A brain organoid grows its own primitive eyes that respond to light.",
+   "idea_zh": "脑类器官长出了会对光作出反应的原始“眼睛”。",
+   "method": "Organoid differentiation protocol, immunostaining and light-evoked electrophysiology.",
+   "method_zh": "类器官分化方案、免疫染色与光诱发电生理。",
+   "note": "A built-in sensory input for organoid computing. Image: Heinrich Heine University Düsseldorf press release.",
+   "note_zh": "为类器官计算提供了“内置”的感觉输入。图片来自杜塞尔多夫海因里希·海涅大学的新闻稿。",
+   "keywords": [
+    "optic vesicles",
+    "light sensing",
+    "brain organoids",
+    "sensory input"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.stem.2021.07.010",
+    "arxiv": "",
+    "doi": "10.1016/j.stem.2021.07.010",
+    "pmid": "34407456",
+    "pmcid": "",
+    "venue": "Cell Stem Cell 28",
+    "title": "Human brain organoids assemble functionally integrated bilateral optic vesicles"
+   },
+   "source_url": "https://medizin.hhu.de/en/news-detail-information/human-brain-organoids-assemble-functionally-integrated-bilateral-optic-vesicles-1",
+   "images": [
+    {
+     "url": "https://medizin.hhu.de/fileadmin/_processed_/c/5/csm_Gopalakrishnan_eyelikestructre_7e1bc45aee.png",
+     "kind": "press",
+     "credit": "HHU Düsseldorf / Gopalakrishnan lab: eye-like structures on a brain organoid",
+     "licence": "© Heinrich Heine University Düsseldorf, press image",
+     "source": "https://medizin.hhu.de/en/news-detail-information/human-brain-organoids-assemble-functionally-integrated-bilateral-optic-vesicles-1"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "gabriel2021",
+   "verified": "crossref + pubmed abstract + HHU release 2026-12-17"
+  },
+  {
+   "id": "roberts-2019-information-copying",
+   "title": "Encoding Temporal Regularities and Information Copying in Hippocampal Circuits",
+   "year": 2019,
+   "date": "2019-12-13",
+   "authors": "Terri P. Roberts, Felix B. Kern, Chrisantha Fernando, Eörs Szathmáry … Kevin Staras",
+   "field": "organoid",
+   "sub": "grafts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "culture",
+    "rat"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Sparse reconstituted rat hippocampal circuits on multi-electrode arrays learned and stored sub-second time intervals for over an hour, with increases in mutual information and transfer entropy. Temporal relationships from trained circuits could serve as templates to copy intervals into untrained networks.",
+   "description_zh": "多电极阵列上的稀疏重建大鼠海马回路能学习并保存亚秒级时间间隔超过一小时，同时互信息与传递熵上升。训练过的回路中的时间关系可以作为模板，把时间间隔“复制”进未训练的网络。",
+   "idea_en": "A learned timing pattern copied from one dish of neurons to another.",
+   "idea_zh": "把一皿神经元学到的时间模式复制到另一皿。",
+   "method": "MEA interval training; information-theoretic analysis; template-based stimulation of naive cultures.",
+   "method_zh": "多电极阵列间隔训练；信息论分析；用模板刺激未训练的培养物。",
+   "note": "Early evidence for circuit-to-circuit transfer between living preparations.",
+   "note_zh": "活体制备之间“回路到回路”信息传递的早期证据。",
+   "keywords": [
+    "information copying",
+    "interval learning",
+    "hippocampal cultures",
+    "transfer entropy"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41598-019-55395-1",
+    "arxiv": "",
+    "doi": "10.1038/s41598-019-55395-1",
+    "pmid": "31836825",
+    "pmcid": "PMC6910951",
+    "venue": "Scientific Reports 9",
+    "title": "Encoding Temporal Regularities and Information Copying in Hippocampal Circuits"
+   },
+   "source_url": "https://doi.org/10.1038/s41598-019-55395-1",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/447b/6910951/f3c2c0ec07a4/41598_2019_55395_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Roberts et al. 2019, Scientific Reports, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6910951/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "roberts2019copying",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "brown-2024-biohybrid-cortical-implant",
+   "title": "Optogenetic stimulation of a cortical biohybrid implant guides goal directed behavior",
+   "year": 2024,
+   "date": "2024-11-22",
+   "authors": "Jennifer Brown, Kara M. Zappitelli, Paul M. Dawson, Eugene Yoon … et al. (Science Corporation)",
+   "field": "organoid",
+   "sub": "grafts",
+   "also": [
+    "bci"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "culture",
+    "mouse"
+   ],
+   "signals": [
+    "stimulation",
+    "behaviour"
+   ],
+   "access": "invasive",
+   "description": "Science Corporation engrafted optogenetically enabled neurons housed in a 2D scaffold of microwells onto the mouse cortical surface. The neurons survived, showed spontaneous activity and integrated with the host brain over several weeks, and implanted mice learned to report optogenetic stimulation of their graft, showing that a biohybrid implant can send information into the brain.",
+   "description_zh": "Science Corporation 把装在二维微孔支架中的光遗传神经元移植到小鼠皮层表面。这些神经元存活、出现自发活动，并在数周内与宿主大脑整合；植入的小鼠学会报告移植物受到的光遗传刺激，说明生物混合植入物能够向大脑传递信息。",
+   "idea_en": "Instead of pushing electrodes into the brain, let lab-grown neurons grow the connections.",
+   "idea_zh": "不把电极插进大脑，而是让实验室培养的神经元去长出连接。",
+   "method": "Biohybrid microwell scaffold with engrafted optogenetic neurons; behavioural stimulation-detection task in mice.",
+   "method_zh": "带有移植光遗传神经元的生物混合微孔支架；小鼠刺激检测行为任务。",
+   "note": "Living neural interfaces in Amber's list. Company preprint; one direction only (stimulation in). Video: talk by Science CSO Alan Mardinly.",
+   "note_zh": "对应 Amber 清单中的“活体神经接口”。公司预印本；仅实现单向（向脑内刺激）。视频为 Science 首席科学官 Alan Mardinly 的讲座。",
+   "keywords": [
+    "biohybrid neural interface",
+    "Science Corp",
+    "engrafted neurons",
+    "BCI"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1101/2024.11.22.624907",
+    "arxiv": "",
+    "doi": "10.1101/2024.11.22.624907",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv",
+    "title": "Optogenetic stimulation of a cortical biohybrid implant guides goal directed behavior"
+   },
+   "source_url": "https://science.xyz/news/biohybrid-neural-interfaces/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ko4kJT3TLN8",
+    "credit": "Foresight Institute (Alan Mardinly, Science Corp.)"
+   },
+   "images": [
+    {
+     "url": "https://science.xyz/_astro/biohybrid-histology-blog.BSQslHBI_Z2soQQh.png",
+     "kind": "og",
+     "credit": "Science Corp.: biohybrid neurons engrafted into the brain",
+     "licence": "© Science Corporation, from the project page",
+     "source": "https://science.xyz/news/biohybrid-neural-interfaces/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "verified": "crossref + Science Corp. page 2026-12-17"
+  },
+  {
+   "id": "jordan-2024-finalspark-neuroplatform",
+   "title": "Open and remotely accessible Neuroplatform for research in wetware computing",
+   "year": 2024,
+   "date": "2024-05-02",
+   "authors": "Fred D. Jordan, Martin Kutter, Jean-Marc Comby, Flora Brozzi, Ewelina Kurtys",
+   "field": "organoid",
+   "sub": "platforms",
+   "kind": "device",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "FinalSpark's Neuroplatform lets researchers run remote electrophysiology on neural organoids that live for more than 100 days, with 24/7 recording, electrical stimulation, automated microfluidic medium exchange and a Python API that also controls pumps, cameras and UV light for molecule uncaging. Over three years it used more than 1,000 brain organoids and collected more than 18 terabytes of data.",
+   "description_zh": "FinalSpark 的 Neuroplatform 让研究者远程对寿命超过 100 天的神经类器官做电生理实验：全天候记录、电刺激、自动微流控换液，并提供 Python API，还能控制泵、相机以及用于分子光解笼的紫外光。三年间平台共使用了 1000 多个脑类器官，采集了 18 TB 以上的数据。",
+   "idea_en": "Wetware as a cloud service: log in and stimulate living organoids from your laptop.",
+   "idea_zh": "湿件即云服务：登录后就能在笔记本上刺激活的类器官。",
+   "method": "Platform paper: MEA hardware, microfluidics, scheduling and remote API.",
+   "method_zh": "平台论文：多电极阵列硬件、微流控、实验调度与远程 API。",
+   "note": "Wetware computing in Amber's list. Company paper; free for research use in 2024 per the paper.",
+   "note_zh": "对应 Amber 清单中的“湿件计算”。公司论文；据论文所述，2024 年对科研用途免费开放。",
+   "keywords": [
+    "FinalSpark",
+    "Neuroplatform",
+    "wetware computing",
+    "remote lab",
+    "API"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/frai.2024.1376042",
+    "arxiv": "",
+    "doi": "10.3389/frai.2024.1376042",
+    "pmid": "38756757",
+    "pmcid": "PMC11097343",
+    "venue": "Frontiers in Artificial Intelligence 7:1376042",
+    "title": "Open and remotely accessible Neuroplatform for research in wetware computing"
+   },
+   "source_url": "https://finalspark.com/neuroplatform/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7nRM247t4jM",
+    "credit": "FinalSpark"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f3a8/11097343/d151435cd830/frai-07-1376042-g001.jpg",
+     "kind": "figure",
+     "credit": "Jordan et al. 2024, Frontiers in Artificial Intelligence, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11097343/"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "dnt": "jordan2024neuroplatform",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "corticallabs-2025-cl1",
+   "title": "CL1",
+   "year": 2025,
+   "date": "2025-03",
+   "authors": "Cortical Labs",
+   "field": "organoid",
+   "sub": "platforms",
+   "kind": "device",
+   "status": "other",
+   "systems": [
+    "culture",
+    "human"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Cortical Labs' CL1 grows living human neurons from induced stem cells on a silicon chip with a bidirectional stimulation and recording interface, keeps them alive for up to 6 months, and lets users deploy code to the neurons through its biOS software and the Cortical Cloud. It launched commercially at Mobile World Congress in March 2025; the company reports a 120-unit biological data centre in Melbourne and about 0.6 kW for a rack of 20 units.",
+   "description_zh": "Cortical Labs 的 CL1 在硅芯片上培养由诱导干细胞分化而来的活体人类神经元，配有双向刺激与记录接口，神经元最长可存活 6 个月，用户可通过其 biOS 软件和 Cortical Cloud 直接向神经元部署代码。CL1 于 2025 年 3 月在世界移动通信大会上商业发布；公司称其墨尔本生物数据中心有 120 台设备，一架 20 台的机柜功耗约 0.6 千瓦。",
+   "idea_en": "The first biological computer you can buy, or rent by the hour in the cloud.",
+   "idea_zh": "第一台可以买到、也可以在云端按时租用的生物计算机。",
+   "method": "Commercial neuron-on-silicon device with cloud API.",
+   "method_zh": "商用“硅上神经元”设备，提供云 API。",
+   "note": "Company-reported figures, not peer-reviewed. Video: CEO Hon Weng Chong's talk at Dassault Systèmes.",
+   "note_zh": "数据均为公司自报，未经同行评审。视频为 CEO Hon Weng Chong 在达索系统的演讲。",
+   "keywords": [
+    "CL1",
+    "Cortical Labs",
+    "biological computer",
+    "Cortical Cloud",
+    "biOS"
+   ],
+   "source_url": "https://corticallabs.com/cl1.html",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=69byI7_zTC0",
+    "credit": "Dassault Systèmes (Hon Weng Chong, Cortical Labs)"
+   },
+   "images": [
+    {
+     "url": "https://corticallabs.com/images/c-share.jpg",
+     "kind": "og",
+     "credit": "Cortical Labs CL1",
+     "licence": "© Cortical Labs, from the project page",
+     "source": "https://corticallabs.com/cl1.html"
+    }
+   ],
+   "verified": "company pages cl1.html + press release (commercial milestones, 28 Apr 2026) 2026-12-17"
+  },
+  {
+   "id": "corticallabs-2026-hive",
+   "title": "Cortical Labs unveils HIVE",
+   "year": 2026,
+   "date": "2026-10-25",
+   "authors": "Cortical Labs",
+   "field": "organoid",
+   "sub": "platforms",
+   "kind": "project",
+   "status": "other",
+   "systems": [
+    "culture",
+    "human"
+   ],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "HIVE (Highly Integrated Virtual Ensembles) connects multiple CL1 units, each with about 200,000 living human neurons, so they can vote, specialise or form virtual layers. The company reports symbol-classification accuracy rising from 79.8% (±4) to 99.1% (±1) with seven units, and on grid navigation about 70% (voting) and 80% (mixture of experts) of maximum versus about 40% for the best single CL1 and 32% for a DQN; the demonstration connected 15 CL1 systems.",
+   "description_zh": "HIVE（Highly Integrated Virtual Ensembles）把多台 CL1（每台约 20 万个活体人类神经元）连接起来，让它们投票、分工或组成虚拟层。公司报告：用七台设备时符号分类准确率从 79.8%（±4）升到 99.1%（±1）；在网格导航中，投票式与专家混合式分别达到最高分的约 70% 和 80%，而最佳单台 CL1 约 40%，DQN 约 32%；演示共连接了 15 台 CL1。",
+   "idea_en": "Ensembles of living-neuron computers that vote and divide the work.",
+   "idea_zh": "由活体神经元计算机组成、会投票、会分工的“蜂群”。",
+   "method": "Company release; software aggregation across CL1 units.",
+   "method_zh": "公司新闻稿；在多台 CL1 之间做软件聚合。",
+   "note": "Vendor-reported, no independent benchmark; the release calls the baseline both a DQN and an LLM. Unveiled at the International Conference on Organoid Intelligence.",
+   "note_zh": "厂商自报，无独立基准；新闻稿对基线一时称 DQN、一时称 LLM。在国际类器官智能会议上发布。",
+   "keywords": [
+    "HIVE",
+    "ensembles",
+    "CL1",
+    "mixture of experts"
+   ],
+   "source_url": "https://www.corticallabs.com/press/cortical-labs-unveils-hive/",
+   "images": [
+    {
+     "url": "https://corticallabs.com/images/footer-device.jpg",
+     "kind": "og",
+     "credit": "Cortical Labs CL1 device",
+     "licence": "© Cortical Labs, from the project page",
+     "source": "https://www.corticallabs.com/press/cortical-labs-unveils-hive/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "corticallabs2026hive",
+   "verified": "company press page 2026-12-17"
+  },
+  {
+   "id": "intel-2024-hala-point",
+   "title": "Intel Builds World's Largest Neuromorphic System to Enable More Sustainable AI",
+   "year": 2024,
+   "date": "2024-04-17",
+   "authors": "Intel Labs; Sandia National Laboratories",
+   "field": "organoid",
+   "sub": "platforms",
+   "kind": "device",
+   "status": "other",
+   "systems": [
+    "brain-model"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "description": "Hala Point packs 1,152 Loihi 2 neuromorphic research processors into a system about the size of a microwave oven, with 1.15 billion artificial neurons, delivered to Sandia National Laboratories on 1 February 2024. Sandia reports it is 10 times faster and 15 times denser than the earlier 50-million-neuron Pohoiki Springs system.",
+   "description_zh": "Hala Point 把 1152 颗 Loihi 2 神经形态研究处理器装进约一台微波炉大小的系统，共 11.5 亿个人工神经元，于 2024 年 2 月 1 日交付桑迪亚国家实验室。桑迪亚称其速度是此前 5000 万神经元的 Pohoiki Springs 系统的 10 倍，密度是其 15 倍。",
+   "idea_en": "The silicon route to brain-like computing: a billion spiking neurons in a box.",
+   "idea_zh": "类脑计算的硅基路线：一个盒子里装下十亿个脉冲神经元。",
+   "method": "Research prototype system built from Loihi 2 chips.",
+   "method_zh": "由 Loihi 2 芯片组成的研究原型系统。",
+   "note": "Neuromorphic computing in Amber's list: silicon, not living tissue, included as the contrast case. Video: Intel Newsroom.",
+   "note_zh": "对应 Amber 清单中的“神经形态计算”：这是硅基而非活组织，作为对照收录。视频来自 Intel Newsroom。",
+   "keywords": [
+    "Hala Point",
+    "Loihi 2",
+    "neuromorphic computing",
+    "spiking neural networks",
+    "Sandia"
+   ],
+   "source_url": "https://www.sandia.gov/labnews/2024/04/18/1-15-billion-artificial-neurons-arrive-at-sandia/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=CPuaud9xi3U",
+    "credit": "Intel Newsroom"
+   },
+   "images": [],
+   "collections": [
+    "amber"
+   ],
+   "verified": "Sandia Lab News page + Intel Newsroom video 2026-12-17"
+  },
+  {
+   "id": "modha-2023-ibm-northpole",
+   "title": "Neural inference at the frontier of energy, space, and time",
+   "year": 2023,
+   "date": "2023-10-19",
+   "authors": "Dharmendra S. Modha, Filipp Akopyan, Alexander Andreopoulos, Rathinakumar Appuswamy … et al.",
+   "field": "organoid",
+   "sub": "platforms",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "brain-model",
+    "vision-model"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "description": "IBM's NorthPole is a brain-inspired inference chip that removes off-chip memory and intertwines compute with on-chip memory. On ResNet50, against a GPU on a comparable 12 nm process, it reports 25 times higher frames per second per watt, 5 times higher frames per second per transistor and 22 times lower latency, with similar results on Yolo-v4.",
+   "description_zh": "IBM 的 NorthPole 是一款受大脑启发的推理芯片，取消片外内存，把计算与片上存储交织在一起。在 ResNet50 上，与采用相近 12 纳米工艺的 GPU 相比，其每瓦帧率高 25 倍、每晶体管帧率高 5 倍、延迟低 22 倍；在 Yolo-v4 上结果类似。",
+   "idea_en": "Borrow the brain's trick of putting memory where the computing happens.",
+   "idea_zh": "借用大脑的诀窍：让存储和计算在同一个地方。",
+   "method": "Chip architecture and benchmark comparison on image classification and detection networks.",
+   "method_zh": "芯片架构设计，并在图像分类与检测网络上做基准比较。",
+   "note": "Neuromorphic contrast case (silicon). Image from IBM Research's own blog.",
+   "note_zh": "神经形态硅基对照案例。图片来自 IBM Research 官方博客。",
+   "keywords": [
+    "NorthPole",
+    "IBM",
+    "neuromorphic",
+    "in-memory computing",
+    "inference chip"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1126/science.adh1174",
+    "arxiv": "",
+    "doi": "10.1126/science.adh1174",
+    "pmid": "37856600",
+    "pmcid": "",
+    "venue": "Science 382",
+    "title": "Neural inference at the frontier of energy, space, and time"
+   },
+   "source_url": "https://research.ibm.com/blog/northpole-ibm-ai-chip",
+   "images": [
+    {
+     "url": "https://research.ibm.com/_next/image?url=https%3A%2F%2Fresearch-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud%2FNorthpole_1_8bfb301f9f.jpg&w=1200&q=75",
+     "kind": "og",
+     "credit": "IBM Research: NorthPole chip",
+     "licence": "© IBM Research, from the project page",
+     "source": "https://research.ibm.com/blog/northpole-ibm-ai-chip"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "verified": "crossref + pubmed abstract + IBM blog page 2026-12-17"
+  },
+  {
+   "id": "balci-2023-response-dishbrain",
+   "title": "A response to claims of emergent intelligence and sentience in a dish",
+   "year": 2023,
+   "date": "2023-03-01",
+   "authors": "Fuat Balci, Suliann Ben Hamed, Thomas Boraud, Sébastien Bouret … et al. (30 authors)",
+   "field": "organoid",
+   "sub": "ethics",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "culture"
+   ],
+   "signals": [],
+   "access": "in-vitro",
+   "description": "A letter from 30 neuroscientists responding to DishBrain (Kagan et al. 2022), arguing that describing cultured neurons playing Pong as showing 'intelligence' and 'sentience' overstates what the experiment shows.",
+   "description_zh": "30 位神经科学家对 DishBrain（Kagan 等 2022）的回应信，认为把会打 Pong 的培养神经元描述为具有“智能”和“感知/意识”夸大了实验所能说明的内容。",
+   "idea_en": "Learning a game is not sentience: words matter in this field.",
+   "idea_zh": "学会一个游戏不等于有感知：在这个领域，用词很重要。",
+   "method": "Peer commentary (NeuroView letter).",
+   "method_zh": "同行评论（NeuroView 来信）。",
+   "note": "Critiques the interpretation, not every tissue-interface result. No open-licence image.",
+   "note_zh": "批评的是对结果的解读，而不是否定所有组织接口研究。无开放许可图片。",
+   "keywords": [
+    "critique",
+    "sentience",
+    "DishBrain",
+    "over-claiming"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.neuron.2023.02.009",
+    "arxiv": "",
+    "doi": "10.1016/j.neuron.2023.02.009",
+    "pmid": "36863319",
+    "pmcid": "",
+    "venue": "Neuron 111:604–605",
+    "title": "A response to claims of emergent intelligence and sentience in a dish"
+   },
+   "source_url": "https://doi.org/10.1016/j.neuron.2023.02.009",
+   "images": [],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "balci2023dish",
+   "verified": "crossref + Semantic Scholar 2026-12-17"
+  },
+  {
+   "id": "nasem-2021-neural-organoids-chimeras",
+   "title": "The Emerging Field of Human Neural Organoids, Transplants, and Chimeras: Science, Ethics, and Governance",
+   "year": 2021,
+   "authors": "National Academies of Sciences, Engineering, and Medicine",
+   "field": "organoid",
+   "sub": "ethics",
+   "also": [
+    "society"
+   ],
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "organoid",
+    "human"
+   ],
+   "signals": [],
+   "access": "",
+   "description": "A US National Academies consensus report on human neural organoids, transplants into animals and chimeras, covering the state of the science and the ethical, legal and governance questions they raise, including consent and oversight.",
+   "description_zh": "美国国家科学院关于人神经类器官、向动物移植以及嵌合体的共识报告，梳理科学现状及其引发的伦理、法律与治理问题，包括知情同意与监管。",
+   "idea_en": "The reference policy report on what we owe donors, animals and organoids.",
+   "idea_zh": "关于我们对捐赠者、动物与类器官负有何种责任的参考性政策报告。",
+   "method": "Consensus study report by a National Academies committee.",
+   "method_zh": "美国国家科学院委员会的共识研究报告。",
+   "keywords": [
+    "governance",
+    "consent",
+    "chimeras",
+    "National Academies"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.17226/26078",
+    "arxiv": "",
+    "doi": "10.17226/26078",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "National Academies Press",
+    "title": "The Emerging Field of Human Neural Organoids, Transplants, and Chimeras: Science, Ethics, and Governance"
+   },
+   "source_url": "https://nap.nationalacademies.org/catalog/26078",
+   "images": [
+    {
+     "url": "https://nap.nationalacademies.org/cover/26078/450",
+     "kind": "og",
+     "credit": "National Academies Press, report cover",
+     "licence": "© National Academies Press, from the project page",
+     "source": "https://nap.nationalacademies.org/catalog/26078"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "nasem2021organoids",
+   "verified": "crossref 2026-12-17"
+  },
+  {
+   "id": "boyd-2026-consciousness-views-biocomputers",
+   "title": "Views on the distribution of consciousness influence ethical judgements toward brain organoids as biological computers: an exploratory study",
+   "year": 2026,
+   "date": "2026-07-08",
+   "authors": "Jonathan Lomax Boyd, Eric Allen Jensen, Aaron Michael Jensen, Nethanel Lipshitz",
+   "field": "organoid",
+   "sub": "ethics",
+   "also": [
+    "society"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human"
+   ],
+   "signals": [],
+   "access": "",
+   "description": "An exploratory public survey on organoid biocomputers found three clusters of respondents defined by how widely they think consciousness is distributed, and these clusters strongly predicted views on biocomputers' cognitive capacities and moral status. Respondents strongly supported research on biocomputers, and for some, support rose as biocomputers were seen as more conscious.",
+   "description_zh": "一项关于类器官生物计算机的探索性公众调查发现，受访者可按其认为“意识分布有多广”分成三类，而这三类能很好地预测他们对生物计算机认知能力和道德地位的看法。受访者普遍支持相关研究，而且对一部分人来说，生物计算机看起来越有意识，支持度反而越高。",
+   "idea_en": "People who think consciousness is everywhere judge biocomputers differently, sometimes more favourably.",
+   "idea_zh": "认为意识无处不在的人，对生物计算机的判断不同，有时甚至更支持。",
+   "method": "Online survey with latent cluster analysis.",
+   "method_zh": "在线问卷与潜在聚类分析。",
+   "note": "Evidence about public moral attribution, not about experience in the cells.",
+   "note_zh": "反映的是公众的道德归因，而非细胞是否真有体验。",
+   "keywords": [
+    "public attitudes",
+    "consciousness",
+    "moral status",
+    "biocomputers"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1093/nc/niag023",
+    "arxiv": "",
+    "doi": "10.1093/nc/niag023",
+    "pmid": "42422726",
+    "pmcid": "PMC13344105",
+    "venue": "Neuroscience of Consciousness 2026:niag023",
+    "title": "Views on the distribution of consciousness influence ethical judgements toward brain organoids as biological computers: an exploratory study"
+   },
+   "source_url": "https://doi.org/10.1093/nc/niag023",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d79d/13344105/299d56497db2/niag023f1.jpg",
+     "kind": "figure",
+     "credit": "Boyd et al. 2026, Neuroscience of Consciousness, Fig. 1",
+     "licence": "CC BY-NC 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13344105/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "boyd2026views",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  },
+  {
+   "id": "jackson-2025-uk-organoid-regulation",
+   "title": "Future challenges for UK regulation of brain organoid research",
+   "year": 2025,
+   "authors": "Emily Jackson",
+   "field": "organoid",
+   "sub": "ethics",
+   "also": [
+    "society"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid",
+    "human"
+   ],
+   "signals": [],
+   "access": "",
+   "description": "A legal analysis asking whether brain organoids raise new questions for UK law. If complex organoids became capable of consciousness or sentience, regulation that now protects tissue donors might need to protect the tissue itself; and implanting organoids into animals that gained significantly enhanced cognition might need further safeguards.",
+   "description_zh": "一篇法律分析，探讨脑类器官是否给英国法律带来新问题：如果复杂的类器官具备了意识或感知，现行主要保护组织捐赠者利益的监管可能需要转而保护组织本身；而若把类器官植入动物导致其认知能力显著增强，也可能需要额外的保护措施。",
+   "idea_en": "Today the law protects the donor; tomorrow it may have to protect the organoid.",
+   "idea_zh": "今天法律保护的是捐赠者，明天可能要保护类器官本身。",
+   "method": "Legal analysis of UK tissue and animal research regulation.",
+   "method_zh": "对英国组织研究与动物研究监管的法律分析。",
+   "note": "No figures in the article; card shows the title only.",
+   "note_zh": "文章无图；卡片仅显示标题。",
+   "keywords": [
+    "regulation",
+    "UK law",
+    "sentience",
+    "Human Tissue Act"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1093/medlaw/fwae047",
+    "arxiv": "",
+    "doi": "10.1093/medlaw/fwae047",
+    "pmid": "39724196",
+    "pmcid": "PMC11700601",
+    "venue": "Medical Law Review 33:fwae047",
+    "title": "Future challenges for UK regulation of brain organoid research"
+   },
+   "source_url": "https://doi.org/10.1093/medlaw/fwae047",
+   "images": [],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "jackson2025organoids",
+   "verified": "crossref + pubmed abstract 2026-12-17"
+  }
+ ],
+ "leads": [
+  {
+   "title": "Preconfigured neuronal firing sequences in human brain organoids (van der Molen et al., Nature Neuroscience 2025)",
+   "url": "https://doi.org/10.1038/s41593-025-02111-0",
+   "why": "Structured firing sequences emerge in organoids without experience; DNT vandermolen2025sequences. Belongs in organoid/models or codes; no open image found.",
+   "status": "open"
+  },
+  {
+   "title": "Developing a binary communication protocol between biological neural networks using virtual white matter (Khantan et al., J Neural Eng 2026)",
+   "url": "https://doi.org/10.1088/1741-2552/ae840f",
+   "why": "3-bit words sent between separate cultures (bit accuracy 75–90%, word >52%, chance 12.5%); DNT khantan2026binary. Not open licence, no image.",
+   "status": "open"
+  },
+  {
+   "title": "Long-Term Potentiation and Closed-Loop Learning in Paired Brain Organoids for CNS Drug Discovery (Rountree et al., bioRxiv 2025)",
+   "url": "https://doi.org/10.1101/2025.07.03.663054",
+   "why": "Paired organoids show LTP and improve in a Pac-Man-style maze with feedback; DNT rountree2025. Preprint, no image.",
+   "status": "open"
+  },
+  {
+   "title": "In vitro To In vivo: Bidirectional and High-Precision Generation of In Vitro and In Vivo Neuronal Spike Data (Shimono, bioRxiv 2025)",
+   "url": "https://doi.org/10.1101/2025.03.26.645366",
+   "why": "Transformer translating between slice and in vivo spiking; DNT shimono2026invivo. Fits organoid/models or transfer.",
+   "status": "open"
+  },
+  {
+   "title": "NUS Medicine, DayOne and Cortical Labs biological data center prototype in Singapore (2026)",
+   "url": "https://medicine.nus.edu.sg/news/nus-medicine-dayone-and-cortical-labs-unveil-biological-data-center-prototype-in-singapore/",
+   "why": "20-unit CL1 rack at NUS; page loads but content blocked to scripts, so not verified.",
+   "status": "open"
+  },
+  {
+   "title": "The Biological Computing Co. (TBC) neuron-derived AI model, AWS partnership (2026)",
+   "url": "https://www.tbc.co/press-releases/aws-partnership",
+   "why": "Company claims a neuron-derived optimizer for video generation; company-reported only.",
+   "status": "open"
+  },
+  {
+   "title": "Melloni & Dehaene (2026, Neuron): proposed cognitive tests of representation, memory and prediction for organoids",
+   "url": "https://biocomputers.co.uk/state-of-biocomputing-2026/",
+   "why": "Cited in a secondary review; primary paper not located/verified.",
+   "status": "open"
+  },
+  {
+   "title": "SpiNNaker2: A Large-Scale Neuromorphic System for Event-Based and Asynchronous Machine Learning (arXiv:2401.04491)",
+   "url": "https://arxiv.org/abs/2401.04491",
+   "why": "Third neuromorphic platform; left out to keep neuromorphic to two contrast cases.",
+   "status": "open"
+  },
+  {
+   "title": "Organoid-in-robot work from Tianjin University / SUSTech (MetaBOC, 2024)",
+   "url": "https://www.discovermagazine.com/meet-the-scientists-connecting-lab-grown-mini-brains-to-robots-384",
+   "why": "Mentioned in coverage of organoid robots; primary paper not checked.",
+   "status": "open"
+  },
+  {
+   "title": "Brain Organoid Computing – an Overview (arXiv:2503.19770)",
+   "url": "https://arxiv.org/abs/2503.19770",
+   "why": "Review of organoid computing; not checked.",
+   "status": "open"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Can a dish of brain cells be intelligent? Organoid intelligence, every experiment counted (Falkner 2026)",
+   "url": "https://doi.org/10.5281/zenodo.23909340",
+   "why_dropped": "could not verify: DOI returns 404 at Crossref/Zenodo",
+   "from": "dnt"
+  },
+  {
+   "title": "Indiana University news release on Brainoware (Dec 2023)",
+   "url": "https://news.iu.edu/",
+   "why_dropped": "original IU release page not found (old URL redirects to an unrelated story); used the co-author institution's (Cincinnati Children's) post for the image instead",
+   "from": "search"
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "batch": "groups-v3",
+ "orgs": [
+  {
+   "id": "weight-space-labs",
+   "name": "Weight Space Labs (St. Gallen)",
+   "type": "industry",
+   "fields": [
+    "weights",
+    "transfer"
+   ],
+   "people": [
+    "Damian Borth",
+    "Boris Knyazev",
+    "Urban Lutz",
+    "David Jin"
+   ],
+   "based": "St. Gallen, CH",
+   "based_zh": "圣加仑，瑞士",
+   "description": "A St. Gallen company (Weight Space Labs AG) building a foundation model of neural networks: a model trained not on text, images or code but on the weights of other networks. In December 2026 it released Theta, trained on 50,000 curated Hugging Face models.",
+   "description_zh": "一家位于圣加仑的公司（Weight Space Labs AG），正在构建“神经网络的基础模型”：不在文本、图像或代码上训练，而是在其他网络的权重上训练。2026 年 12 月发布了 Theta，在 5 万个精选的 Hugging Face 模型上训练。",
+   "note": "This is the 'whole weight lab' Amber named (she confirmed weightspacelabs.ai). Its research line runs from Borth's St. Gallen group: hyper-representations (NeurIPS 2021), model zoos (NeurIPS 2022), SANE (ICML 2024), NiNo (ICLR 2025), GeoSANE (CVPR 2026), WeightCLIP (ICML 2026), then Theta. Its founders also organised or steered the three weight-space workshops listed here. People listed are those with a Weight Space Labs affiliation on the Theta paper; Borth is President of the Board per the company's legal notice.",
+   "note_zh": "这就是 Amber 所说的 “whole weight lab”（她已确认是 weightspacelabs.ai）。它的研究脉络来自 Borth 在圣加仑的团队：超表征（NeurIPS 2021）、模型动物园（NeurIPS 2022）、SANE（ICML 2024）、NiNo（ICLR 2025）、GeoSANE（CVPR 2026）、WeightCLIP（ICML 2026），然后是 Theta。创始人还组织或指导了这里列出的三个权重空间研讨会。所列人员为 Theta 论文中署名 Weight Space Labs 的作者；据公司法律声明，Borth 为董事会主席。",
+   "known_for": [
+    "Theta: A Foundation Model of Neural Networks (2026)",
+    "SANE (ICML 2024)",
+    "WeightCLIP (ICML 2026)",
+    "GeoSANE (CVPR 2026)",
+    "NiNo (ICLR 2025)"
+   ],
+   "url": "https://weightspacelabs.ai/",
+   "image": {
+    "url": "local:data/shots/weightspacelabs-home.png",
+    "kind": "screenshot",
+    "credit": "https://weightspacelabs.ai/",
+    "licence": "Screenshot of https://weightspacelabs.ai/",
+    "source": "https://weightspacelabs.ai/"
+   },
+   "amber": true
+  },
+  {
+   "id": "hsg-aiml",
+   "name": "AIML Lab, University of St. Gallen · Damian Borth",
+   "type": "lab",
+   "fields": [
+    "weights",
+    "foundation"
+   ],
+   "people": [
+    "Damian Borth",
+    "Konstantin Schürholt",
+    "Damian Falk",
+    "Léo Meynent"
+   ],
+   "based": "St. Gallen, CH",
+   "based_zh": "圣加仑，瑞士",
+   "description": "The Artificial Intelligence and Machine Learning chair at the University of St. Gallen's Institute of Computer Science, working on representation learning, remote sensing and, since about 2019, learning from populations of trained networks (weight space learning).",
+   "description_zh": "圣加仑大学计算机科学研究所的人工智能与机器学习教席，研究表征学习、遥感，以及大约自 2019 年起的“从已训练网络群体中学习”（权重空间学习）。",
+   "note": "The academic home of the weight-space line behind Weight Space Labs. Read Hyper-Representations, the Model Zoos dataset, then SANE.",
+   "note_zh": "Weight Space Labs 背后这条权重空间研究脉络的学术根据地。先读 Hyper-Representations、Model Zoos 数据集，再读 SANE。",
+   "known_for": [
+    "Hyper-Representations (NeurIPS 2021)",
+    "Model Zoos (NeurIPS 2022)",
+    "SANE (ICML 2024)"
+   ],
+   "url": "https://hsg-aiml.github.io/",
+   "image": {
+    "url": "https://hsg-aiml.github.io/images/team.png",
+    "kind": "lab",
+    "credit": "HSG-AIML",
+    "licence": "© HSG-AIML, from the lab page",
+    "source": "https://hsg-aiml.github.io/"
+   }
+  },
+  {
+   "id": "maron-group",
+   "name": "Haggai Maron (Technion / NVIDIA Research)",
+   "type": "researcher",
+   "fields": [
+    "weights"
+   ],
+   "people": [
+    "Haggai Maron"
+   ],
+   "based": "Haifa and Tel Aviv, IL",
+   "based_zh": "海法与特拉维夫，以色列",
+   "description": "Assistant professor at the Technion and senior research scientist at NVIDIA Research, working on deep learning for objects with symmetry structure: sets, graphs, point clouds and weight spaces. Holds an ERC Starting Grant on Geometric Deep Learning for Neural Artifacts (2026).",
+   "description_zh": "以色列理工学院助理教授、NVIDIA Research 高级研究科学家，研究面向具有对称结构对象的深度学习：集合、图、点云与权重空间。获得 ERC 启动基金项目“面向神经制品的几何深度学习”（2026）。",
+   "note": "The symmetry side of weight space learning: DWSNets (ICML 2023) and Graph Metanetworks (ICLR 2024).",
+   "note_zh": "权重空间学习中关于对称性的一支：DWSNets（ICML 2023）与 Graph Metanetworks（ICLR 2024）。",
+   "known_for": [
+    "Equivariant Architectures for Learning in Deep Weight Spaces (ICML 2023)",
+    "Graph Metanetworks (ICLR 2024)"
+   ],
+   "url": "https://haggaim.github.io/",
+   "image": {
+    "url": "https://haggaim.github.io/images/haggai017.jpg",
+    "kind": "lab",
+    "credit": "Haggai Maron",
+    "licence": "© Haggai Maron, from the lab page",
+    "source": "https://haggaim.github.io/"
+   }
+  },
+  {
+   "id": "sakana-ai",
+   "name": "Sakana AI",
+   "type": "industry",
+   "fields": [
+    "weights"
+   ],
+   "people": [
+    "David Ha",
+    "Yujin Tang",
+    "Takuya Akiba"
+   ],
+   "based": "Tokyo, JP",
+   "based_zh": "东京，日本",
+   "description": "Tokyo AI company whose research includes evolutionary model merging and hypernetworks that generate LoRA adapters from text.",
+   "description_zh": "东京的 AI 公司，研究包括进化式模型合并，以及根据文字生成 LoRA 适配器的超网络。",
+   "note": "Read Evolutionary Optimization of Model Merging Recipes (Nature Machine Intelligence 2025) and Text-to-LoRA (ICML 2025). People listed are authors of those two papers.",
+   "note_zh": "读《Evolutionary Optimization of Model Merging Recipes》（Nature Machine Intelligence 2025）和 Text-to-LoRA（ICML 2025）。所列人员为这两篇论文的作者。",
+   "known_for": [
+    "Evolutionary Model Merge (2024)",
+    "Text-to-LoRA (ICML 2025)"
+   ],
+   "url": "https://sakana.ai/",
+   "image": {
+    "url": "https://sakana.ai/assets/home/sakana_ogp.png",
+    "kind": "og",
+    "credit": "Sakana AI",
+    "licence": "© Sakana AI, from the project page",
+    "source": "https://sakana.ai/"
+   }
+  },
+  {
+   "id": "wsl-workshop-iclr-2025",
+   "name": "ICLR 2025 Workshop on Weight Space Learning",
+   "type": "venue",
+   "fields": [
+    "weights"
+   ],
+   "based": "Singapore, 27 April 2025",
+   "based_zh": "新加坡，2025 年 4 月 27 日",
+   "description": "The first workshop to frame neural network weights as a new data modality: weight-space symmetries, model zoos, inferring model properties from weights, generating weights, merging and pruning.",
+   "description_zh": "第一个把神经网络权重当作一种新数据模态的研讨会：权重空间对称性、模型动物园、从权重推断模型属性、生成权重、合并与剪枝。",
+   "note": "Organised with Weight Space Labs' founders. Its second edition is the NeurIPS 2026 Neural Artifacts workshop.",
+   "note_zh": "Weight Space Labs 的创始人参与组织。第二届即 NeurIPS 2026 的 Neural Artifacts 研讨会。",
+   "url": "https://weight-space-learning.github.io/",
+   "image": {
+    "url": "local:data/shots/wsl-iclr2025.png",
+    "kind": "screenshot",
+    "credit": "https://weight-space-learning.github.io/",
+    "licence": "Screenshot of https://weight-space-learning.github.io/",
+    "source": "https://weight-space-learning.github.io/"
+   }
+  },
+  {
+   "id": "weight-symmetry-workshop-icml-2026",
+   "name": "ICML 2026 Workshop on Weight-Space Symmetries: from Foundations to Practical Applications",
+   "type": "venue",
+   "fields": [
+    "weights"
+   ],
+   "based": "Seoul, 10 July 2026",
+   "based_zh": "首尔，2026 年 7 月 10 日",
+   "description": "A workshop on the geometry of weight spaces shaped by architectural symmetries (neuron permutations, attention rotations, scaling, heads and experts) and their role in loss landscapes, model analysis, merging and learning from weights.",
+   "description_zh": "关于权重空间几何的研讨会：由架构对称性（神经元置换、注意力中的旋转、缩放、多头与专家）塑造的结构，及其在损失地形、模型分析、模型合并和从权重学习中的作用。",
+   "note": "Listed by Weight Space Labs among the workshops it organised or steered.",
+   "note_zh": "Weight Space Labs 将其列为自己组织或指导的研讨会之一。",
+   "url": "https://weightsymmetry.com/",
+   "image": {
+    "url": "local:data/shots/wsym-icml2026.png",
+    "kind": "screenshot",
+    "credit": "https://weightsymmetry.com/",
+    "licence": "Screenshot of https://weightsymmetry.com/",
+    "source": "https://weightsymmetry.com/"
+   }
+  },
+  {
+   "id": "neural-artifacts-workshop-neurips-2026",
+   "name": "NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality",
+   "type": "venue",
+   "fields": [
+    "weights",
+    "interp"
+   ],
+   "based": "Paris, 13 December 2026",
+   "based_zh": "巴黎，2026 年 12 月 13 日",
+   "description": "Second edition of the weight-space workshop, widened from weights to all 'neural artifacts' (gradients, intermediate representations, optimisation trajectories) and to datasets, benchmarks, model lineages and AI supply chains.",
+   "description_zh": "权重空间研讨会的第二届，范围从权重扩大到所有“神经制品”（梯度、中间表征、优化轨迹），以及数据集、基准、模型谱系与 AI 供应链。",
+   "note": "Held four days before this update. Weight Oracles was a spotlight here.",
+   "note_zh": "在本次更新前四天举行。Weight Oracles 是本届的焦点报告之一。",
+   "url": "https://artifactsasdata.org/",
+   "image": {
+    "url": "local:data/shots/neuralartifacts-neurips2026.png",
+    "kind": "screenshot",
+    "credit": "https://artifactsasdata.org/",
+    "licence": "Screenshot of https://artifactsasdata.org/",
+    "source": "https://artifactsasdata.org/"
+   }
+  },
+  {
+   "id": "marcello-ienca",
+   "name": "Marcello Ienca (Technical University of Munich)",
+   "type": "researcher",
+   "fields": [
+    "society"
+   ],
+   "people": [
+    "Marcello Ienca"
+   ],
+   "based": "Munich, DE",
+   "based_zh": "慕尼黑，德国",
+   "description": "Professor of Ethics of AI and Neuroscience at TUM, where he leads the Laboratory of Ethics of AI and Neuroscience and is Deputy Director of the Institute of Ethics in Medicine and Technology; President of the International Neuroethics Society since 2026.",
+   "description_zh": "慕尼黑工业大学 AI 与神经科学伦理教授，领导 AI 与神经科学伦理实验室，并任医学与技术伦理研究所副所长；自 2026 年起任国际神经伦理学会主席。",
+   "note": "With Roberto Andorno he proposed new human rights for the age of neurotechnology (2017); he also wrote the Council of Europe's 2021 neurotechnology report and the 'mental data' analysis of the GDPR.",
+   "note_zh": "他与 Roberto Andorno 在 2017 年提出了神经技术时代的新人权；还撰写了欧洲委员会 2021 年的神经技术报告，以及从 GDPR 角度分析“心理数据”的论文。",
+   "known_for": [
+    "Towards new human rights in the age of neuroscience and neurotechnology (2017)",
+    "On Neurorights (2021)",
+    "Council of Europe neurotechnology report (2021)"
+   ],
+   "url": "https://get.med.tum.de/en/people/marcello-ienca"
+  },
+  {
+   "id": "international-neuroethics-society",
+   "name": "International Neuroethics Society",
+   "type": "consortium",
+   "fields": [
+    "society"
+   ],
+   "based": "International",
+   "based_zh": "国际",
+   "description": "An association of students, scholars and professionals interested in neuroethics, holding an annual meeting (Neuroethics 2027 in Madrid, 7–9 April 2027).",
+   "description_zh": "一个由对神经伦理感兴趣的学生、学者和从业者组成的学会，每年举办年会（Neuroethics 2027 将于 2027 年 4 月 7–9 日在马德里举行）。",
+   "note": "The field's main society; Marcello Ienca is its President from 2026.",
+   "note_zh": "这一领域的主要学会；Marcello Ienca 自 2026 年起任主席。",
+   "url": "https://www.neuroethicssociety.org/",
+   "image": {
+    "url": "https://www.neuroethicssociety.org/wp-content/uploads/brand.png",
+    "kind": "lab",
+    "credit": "International Neuroethics Society",
+    "licence": "© International Neuroethics Society, from the lab page",
+    "source": "https://www.neuroethicssociety.org/"
+   }
+  },
+  {
+   "id": "eleos-ai",
+   "name": "Eleos AI Research",
+   "type": "lab",
+   "fields": [
+    "society"
+   ],
+   "people": [
+    "Robert Long",
+    "Rosie Campbell",
+    "Patrick Butlin"
+   ],
+   "based": "US (nonprofit)",
+   "based_zh": "美国（非营利）",
+   "description": "A nonprofit working to understand and address the potential moral status of AI systems: it researches AI consciousness and welfare, assesses frontier models and advises AI companies and policymakers.",
+   "description_zh": "一家非营利机构，致力于理解并应对 AI 系统可能具有的道德地位：研究 AI 意识与福利，评估前沿模型，并为 AI 公司和政策制定者提供建议。",
+   "note": "The model-welfare side of this field. Start with 'Taking AI Welfare Seriously' (Long et al. 2024) and 'Consciousness in Artificial Intelligence' (Butlin et al. 2023), both on this site.",
+   "note_zh": "这一领域中关于模型福利的一面。先读本站收录的《Taking AI Welfare Seriously》（Long 等，2024）和《Consciousness in Artificial Intelligence》（Butlin 等，2023）。",
+   "known_for": [
+    "Taking AI Welfare Seriously (2024)"
+   ],
+   "url": "https://eleosai.org/",
+   "image": {
+    "url": "https://eleosai.org/og-default.png",
+    "kind": "og",
+    "credit": "Eleos AI Research",
+    "licence": "© Eleos AI Research, from the project page",
+    "source": "https://eleosai.org/"
+   }
+  }
+ ]
+}

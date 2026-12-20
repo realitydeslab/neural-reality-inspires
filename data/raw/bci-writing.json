@@ -1,0 +1,4440 @@
+{
+ "batch": "bci-writing",
+ "works": [
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "96-microelectrode array in primary motor cortex; decoders turn ensemble spiking into cursor and device control.",
+   "method_zh": "初级运动皮层 96 通道微电极阵列；解码器把群体放电转换为光标与设备控制。",
+   "note": "One participant; the founding human paper of the BrainGate trials.",
+   "note_zh": "单一受试者；BrainGate 临床试验的奠基性人体论文。",
+   "keywords": [
+    "BrainGate",
+    "Utah array",
+    "neural cursor",
+    "tetraplegia"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/16838014/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/BrainGate.jpg",
+     "kind": "photo",
+     "credit": "PaulWicks, Wikimedia Commons (dummy BrainGate interface, Boston Museum of Science)",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:BrainGate.jpg"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "hochberg-2006-neuronal-ensemble-control",
+   "title": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia",
+   "year": 2006,
+   "authors": "Leigh R. Hochberg, Mijail D. Serruya, Gerhard M. Friehs, Jon A. Mukand … John P. Donoghue",
+   "field": "bci",
+   "sub": "motor",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "The first BrainGate participant (MN), three years after a spinal cord injury, had a 96-microelectrode array implanted in primary motor cortex. Decoded spiking gave him a 'neural cursor' to open simulated e-mail and operate a television, even while talking, and let him open and close a prosthetic hand.",
+   "description_zh": "BrainGate 的第一位受试者 MN 在脊髓损伤三年后，于初级运动皮层植入了 96 通道微电极阵列。解码出的放电活动成为一个“神经光标”：他能边聊天边打开模拟邮件、操作电视，还能控制假手开合。",
+   "idea_en": "Intended hand movement still drives motor cortex years after paralysis, and that is enough to move a cursor.",
+   "idea_zh": "瘫痪多年后，想象中的手部动作依然驱动运动皮层，足以移动一个光标。",
+   "paper": {
+    "url": "https://doi.org/10.1038/nature04970",
+    "arxiv": "",
+    "doi": "10.1038/nature04970",
+    "pmid": "16838014",
+    "pmcid": "",
+    "venue": "Nature",
+    "title": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "BrainGate2 trial; a 96-channel array in M1 drives a robotic arm and hand.",
+   "method_zh": "BrainGate2 试验；M1 中的 96 通道阵列驱动机械臂与机械手。",
+   "note": "Arm movements were slower and less accurate than an able-bodied person's.",
+   "note_zh": "机械臂动作比健全人慢，也不如其精准。",
+   "keywords": [
+    "BrainGate",
+    "robotic arm",
+    "reach and grasp"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/22596161/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "hochberg-2012-reach-and-grasp",
+   "title": "Reach and grasp by people with tetraplegia using a neurally controlled robotic arm",
+   "year": 2012,
+   "authors": "Leigh R. Hochberg, Daniel Bacher, Beata Jarosiewicz, Nicolas Y. Masse … John P. Donoghue",
+   "field": "bci",
+   "sub": "motor",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "robot"
+   ],
+   "description": "Two people with long-standing tetraplegia used signals from a small population of motor-cortex neurons, recorded with a 96-channel array, to make three-dimensional reach and grasp movements with a robotic arm. One participant, implanted five years earlier, used the arm to drink coffee from a bottle.",
+   "description_zh": "两位长期四肢瘫痪者利用 96 通道阵列记录到的少量运动皮层神经元信号，操控机械臂完成三维伸手与抓握。其中一位已植入五年的受试者用机械臂拿起瓶子喝到了咖啡。",
+   "idea_en": "A few dozen neurons, years after injury, can still steer a robot arm through 3D space.",
+   "idea_zh": "受伤多年后，几十个神经元仍能操控机械臂在三维空间中移动。",
+   "paper": {
+    "url": "https://doi.org/10.1038/nature11076",
+    "arxiv": "",
+    "doi": "10.1038/nature11076",
+    "pmid": "22596161",
+    "pmcid": "PMC3640850",
+    "venue": "Nature",
+    "title": "Reach and grasp by people with tetraplegia using a neurally controlled robotic arm"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ogBX18maUiM",
+    "credit": "Nature Video"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "Two 96-channel intracortical arrays in motor cortex; 13 weeks of training on 7-D arm control.",
+   "method_zh": "运动皮层两枚 96 通道皮层内阵列；13 周七维机械臂控制训练。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "Pittsburgh",
+    "7 DoF",
+    "prosthetic limb",
+    "Jan Scheuermann"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/23253623/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "collinger-2013-seven-dof-prosthetic-arm",
+   "title": "High-performance neuroprosthetic control by an individual with tetraplegia",
+   "year": 2013,
+   "authors": "Jennifer L. Collinger, Brian Wodlinger, John E. Downey, Wei Wang … Andrew B. Schwartz",
+   "field": "bci",
+   "sub": "motor",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "robot"
+   ],
+   "description": "A 52-year-old woman with tetraplegia received two 96-channel arrays in motor cortex and learned to control an anthropomorphic arm with seven degrees of freedom. She moved it freely on the second day of training; after 13 weeks her success rate on reaching tasks was 91.6% (chance 6.2%), and completion time fell from 148 s to 112 s.",
+   "description_zh": "一位 52 岁的四肢瘫痪女性在运动皮层植入两枚 96 通道阵列，学习控制七自由度的仿人机械臂。训练第二天她就能自由移动机械臂；13 周后，伸手任务成功率达 91.6%（随机水平 6.2%），完成时间从 148 秒降到 112 秒。",
+   "idea_en": "Seven-dimensional arm control from motor cortex, learned in days.",
+   "idea_zh": "从运动皮层获得七维机械臂控制，几天就能上手。",
+   "paper": {
+    "url": "https://doi.org/10.1016/S0140-6736(12)61816-9",
+    "arxiv": "",
+    "doi": "10.1016/S0140-6736(12)61816-9",
+    "pmid": "23253623",
+    "pmcid": "PMC3641862",
+    "venue": "The Lancet",
+    "title": "High-performance neuroprosthetic control by an individual with tetraplegia"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=76lIQtE8oDY",
+    "credit": "UPMC"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "Intracortical cursor decoders built on earlier pre-clinical and clinical decoder designs, tested on typing tasks.",
+   "method_zh": "基于此前临床前与临床研究的皮层内光标解码器，在打字任务中测试。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "BrainGate",
+    "typing",
+    "cursor",
+    "bits per second"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28220753/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ef6d/5319839/582d080033c4/elife-18554-fig1.jpg",
+     "kind": "figure",
+     "credit": "Pandarinath et al. 2017, eLife, Fig. 1",
+     "licence": "CC0 1.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5319839/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "pandarinath-2017-high-performance-communication",
+   "title": "High performance communication by people with paralysis using an intracortical brain-computer interface",
+   "year": 2017,
+   "authors": "Chethan Pandarinath, Paul Nuyujukian, Christine H. Blabe, Brittany L. Sorice … Jaimie M. Henderson",
+   "field": "bci",
+   "sub": "motor",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Three BrainGate participants with paralysis typed by moving and clicking a decoded cursor. Typing rates beat previous intracortical BCIs by a factor of 1.4–4.2 and information throughput by 2.2–4.0.",
+   "description_zh": "三位 BrainGate 瘫痪受试者通过解码光标的移动与点击来打字。打字速度比以往的皮层内脑机接口快 1.4–4.2 倍，信息吞吐量高 2.2–4.0 倍。",
+   "idea_en": "Point-and-click typing from motor cortex becomes fast enough to matter.",
+   "idea_zh": "靠运动皮层“指点点击”打字，第一次快到真正有用。",
+   "paper": {
+    "url": "https://doi.org/10.7554/eLife.18554",
+    "arxiv": "",
+    "doi": "10.7554/eLife.18554",
+    "pmid": "28220753",
+    "pmcid": "PMC5319839",
+    "venue": "eLife",
+    "title": "High performance communication by people with paralysis using an intracortical brain-computer interface"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9oka8hqsOzg",
+    "credit": "Stanford"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "Intracortical BCI decoding three independent finger groups, then mapping finger positions to game controls.",
+   "method_zh": "皮层内 BCI 分别解码三组手指，再把手指位置映射为游戏操作。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "finger decoding",
+    "video games",
+    "BrainGate2",
+    "quadcopter"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39833405/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4f36/11750708/c269c4a2c954/41591_2024_3341_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Willsey et al. 2025, Nature Medicine, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11750708/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "willsey-2025-finger-quadcopter",
+   "title": "A high-performance brain-computer interface for finger decoding and quadcopter game control in an individual with paralysis",
+   "year": 2025,
+   "authors": "Matthew S. Willsey, Nishal P. Shah, Donald T. Avansino, Nick V. Hahn … Jaimie M. Henderson",
+   "field": "bci",
+   "sub": "motor",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "A participant with tetraplegia continuously controlled three finger groups (four degrees of freedom), acquiring 76 targets per minute. Finger positions then flew a virtual quadcopter through obstacle courses, the participant's top restorative priority, and he reported a sense of recreation and social connection.",
+   "description_zh": "一位四肢瘫痪受试者连续控制三组手指（共四个自由度），每分钟命中 76 个目标。随后他用手指位置驾驶虚拟四旋翼飞行器穿越障碍赛道，这是他最想恢复的活动，并带来了娱乐感与社交连接感。",
+   "idea_en": "Decode fingers, not cursors, and let people play games with their friends again.",
+   "idea_zh": "解码的不是光标而是手指，让人重新和朋友一起玩游戏。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41591-024-03341-8",
+    "arxiv": "",
+    "doi": "10.1038/s41591-024-03341-8",
+    "pmid": "39833405",
+    "pmcid": "PMC11750708",
+    "venue": "Nature Medicine",
+    "title": "A high-performance brain-computer interface for finger decoding and quadcopter game control in an individual with paralysis"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "Retrospective analysis with a 'decoding signal-to-noise ratio' (dSNR) metric.",
+   "method_zh": "回顾性分析，提出“解码信噪比”（dSNR）指标。",
+   "note": "Peak performance was not consistent; three arrays exceeded 70% of able-bodied mouse control.",
+   "note_zh": "峰值表现并不稳定；只有三枚阵列超过健全人鼠标控制的 70%。",
+   "keywords": [
+    "BrainGate",
+    "Utah array",
+    "longevity",
+    "dSNR"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/43099185/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/BrainGate.jpg",
+     "kind": "photo",
+     "credit": "PaulWicks, Wikimedia Commons (dummy BrainGate interface, Boston Museum of Science)",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:BrainGate.jpg"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "hahn-2026-utah-arrays-20-years",
+   "title": "Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period",
+   "year": 2026,
+   "authors": "Nick V. Hahn, Elias Stein, BrainGate Consortium, John P. Donoghue … Francis R. Willett",
+   "field": "bci",
+   "sub": "motor",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "A 20-year look at BrainGate data: 2,289 sessions, 20 Utah arrays, 14 participants. On average arrays recorded spikes on 35.6% of electrodes with a 7-point decline over up to 7.3 years; 11 of 14 arrays gave meaningful movement decoding throughout, and decoding quality grew roughly logarithmically with electrode count.",
+   "description_zh": "对 BrainGate 二十年数据的系统回顾：2,289 次记录、20 枚 Utah 阵列、14 位受试者。平均 35.6% 的电极能记录到放电，最长 7.3 年内仅下降 7 个百分点；14 枚阵列中 11 枚在整个参与期间都能有效解码运动，解码质量随电极数大致呈对数增长。",
+   "idea_en": "How long do brain implants really keep working? The first long-run answer from 14 people.",
+   "idea_zh": "脑植入物到底能用多久？来自 14 个人的第一份长期答案。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41591-026-04530-3",
+    "arxiv": "",
+    "doi": "10.1038/s41591-026-04530-3",
+    "pmid": "43099185",
+    "pmcid": "PMC13863474",
+    "venue": "Nature Medicine",
+    "title": "Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [
+    "transfer"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "Human iBCI and monkey recordings during similar movements; direct and CCA-aligned latent transfer.",
+   "method_zh": "人类皮层内 BCI 与猴子在相似动作中的记录；直接解码与 CCA 对齐的潜在空间迁移。",
+   "note": "Listed in Digital Neural Transfer as rizzoglio2022 (the bioRxiv preprint 'Monkey-to-human transfer of brain-computer interface decoders').",
+   "note_zh": "在 Digital Neural Transfer 中以 rizzoglio2022（bioRxiv 预印本）收录。",
+   "keywords": [
+    "cross-species transfer",
+    "latent dynamics",
+    "CCA",
+    "EMG decoder"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37844567/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3ef6/10618714/4b09753e73d0/jnead038ef1_lr.jpg",
+     "kind": "figure",
+     "credit": "Rizzoglio et al. 2023, J. Neural Eng., Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10618714/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "rizzoglio-2023-monkey-to-human-decoders",
+   "title": "From monkeys to humans: observation-based EMG brain-computer interface decoders for humans with paralysis",
+   "year": 2023,
+   "authors": "Fabio Rizzoglio, Ege Altan, Xuan Ma, Kevin L. Bodkin … Lee E. Miller",
+   "field": "bci",
+   "sub": "motor",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "macaque"
+   ],
+   "description": "Because a paralysed BCI user cannot produce muscle activity, the team trained decoders to predict a monkey's EMG from a human user's motor-cortex activity. In a second approach, an EMG decoder trained only on monkey data was transferred to the human by aligning low-dimensional latent dynamics with canonical correlation analysis.",
+   "description_zh": "瘫痪的脑机接口用户无法产生肌肉活动，研究者便训练解码器，用人的运动皮层活动去预测猴子的肌电。另一种做法是：先完全用猴子数据训练肌电解码器，再用典型相关分析对齐低维潜在动力学，把它迁移给人类用户。",
+   "idea_en": "Borrow a monkey's muscles as the training target for a paralysed person's decoder.",
+   "idea_zh": "借猴子的肌肉，当作瘫痪者解码器的训练目标。",
+   "paper": {
+    "url": "https://doi.org/10.1088/1741-2552/ad038e",
+    "arxiv": "",
+    "doi": "10.1088/1741-2552/ad038e",
+    "pmid": "37844567",
+    "pmcid": "PMC10618714",
+    "venue": "Journal of Neural Engineering",
+    "title": "From monkeys to humans: observation-basedEMGbrain-computer interface decoders for humans with paralysis"
+   },
+   "dnt": "rizzoglio2022",
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "",
+   "method_zh": "",
+   "note": "Company and hospital reports, investigational; no peer-reviewed results yet.",
+   "note_zh": "来自公司与医院的报道，属于试验性研究；尚无同行评审结果。",
+   "keywords": [
+    "Neuralink",
+    "CONVOY",
+    "robotic arm",
+    "N1"
+   ],
+   "source_url": "https://neuralink.com/updates/convoy-study-launch/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "neuralink-2025-convoy-robotic-arm",
+   "title": "CONVOY Study: Neuralink robotic-arm control",
+   "year": 2025,
+   "date": "2025-11-11",
+   "authors": "Neuralink; Barrow Neurological Institute",
+   "field": "bci",
+   "sub": "motor",
+   "kind": "trial",
+   "status": "other",
+   "systems": [
+    "human",
+    "robot"
+   ],
+   "description": "Neuralink launched the CONVOY study in November 2024 to test whether people with a Telepathy implant can control an assistive robotic arm. In November 2025 Barrow Neurological Institute released a video of a participant controlling the arm by thought; Neuralink posted 'Robotic Arm Embodiment to Restore Physical Autonomy' in December 2026.",
+   "description_zh": "Neuralink 于 2024 年 11 月启动 CONVOY 研究，检验植入 Telepathy 的受试者能否用意念控制辅助机械臂。2025 年 11 月，Barrow 神经研究所发布了受试者用意念操控机械臂的视频；2026 年 12 月 Neuralink 又发布了“以机械臂具身恢复身体自主”的进展。",
+   "idea_en": "The same cursor implant, now driving a physical arm.",
+   "idea_zh": "同一个光标植入物，现在驱动一只真实的机械臂。",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=efeABhKBKg4",
+    "credit": "Barrow Neurological Institute"
+   },
+   "verified": "page neuralink.com/updates 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [
+    "decoding"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "Multi-unit recordings from motor cortex; real-time decoding of imagined sentences; safeguards against unintended decoding.",
+   "method_zh": "运动皮层多单元记录；实时解码想象中的句子；防止意外解码的保护机制。",
+   "note": "Invasive, 4 participants; raises mental-privacy questions taken up in the society field.",
+   "note_zh": "侵入式，4 位受试者；引出的心理隐私问题见“社会”领域。",
+   "keywords": [
+    "inner speech",
+    "mental privacy",
+    "speech BCI",
+    "motor intent"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40816265/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0d78/12360486/358aff533f92/nihms-2096625-f0001.jpg",
+     "kind": "figure",
+     "credit": "Kunz et al. 2025, Cell, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12360486/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "kunz-2025-inner-speech-motor-cortex",
+   "title": "Inner speech in motor cortex and implications for speech neuroprostheses",
+   "year": 2025,
+   "authors": "Erin M. Kunz, Benyamin Abramovich Krasa, Foram Kamdar, Donald T. Avansino … Francis R. Willett",
+   "field": "bci",
+   "sub": "speech",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Multi-unit recordings from four participants showed that inner speech is robustly represented in motor cortex and that imagined sentences can be decoded in real time. Inner and attempted speech were highly correlated but separable along a 'motor-intent' dimension; some free-form inner speech (during sequence recall and counting) could be decoded, and the authors demonstrate strategies that stop a speech BCI from decoding private inner speech.",
+   "description_zh": "对四位受试者的多单元记录显示，内言（心里默念）在运动皮层中有稳健的表征，想象中的句子可以被实时解码。内言与尝试说话高度相关，但可沿一个“运动意图”维度区分；在序列回忆和计数任务中，部分自由内言也能被解码。作者还展示了防止语音脑机接口意外解码私人内言的方法。",
+   "idea_en": "If a speech BCI can hear your inner voice, it needs a lock — and this paper builds one.",
+   "idea_zh": "如果语音脑机接口能“听到”你的内心声音，它就需要一把锁，这篇论文造了一把。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cell.2025.06.015",
+    "arxiv": "",
+    "doi": "10.1016/j.cell.2025.06.015",
+    "pmid": "40816265",
+    "pmcid": "PMC12360486",
+    "venue": "Cell",
+    "title": "Inner speech in motor cortex and implications for speech neuroprostheses"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "Intracortical recording in motor cortex; recurrent neural network decoder of attempted handwriting.",
+   "method_zh": "运动皮层皮层内记录；循环神经网络解码尝试书写的动作。",
+   "note": "Invasive, 1 participant (T5).",
+   "note_zh": "侵入式，1 位受试者（T5）。",
+   "keywords": [
+    "mindwriting",
+    "handwriting BCI",
+    "RNN",
+    "BrainGate2"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33981047/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "willett-2021-handwriting-bci",
+   "title": "High-performance brain-to-text communication via handwriting",
+   "year": 2021,
+   "authors": "Francis R. Willett, Donald T. Avansino, Leigh R. Hochberg, Jaimie M. Henderson, Krishna V. Shenoy",
+   "field": "bci",
+   "sub": "speech",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "A participant whose hand was paralysed by spinal cord injury imagined writing letters; a recurrent neural network decoded motor-cortex activity into text in real time. He typed 90 characters per minute with 94.1% raw online accuracy (over 99% offline with autocorrect), close to typical smartphone typing for his age group (115 characters per minute).",
+   "description_zh": "一位因脊髓损伤手部瘫痪的受试者想象自己在写字，循环神经网络把运动皮层活动实时解码成文字。他每分钟打出 90 个字符，在线原始准确率 94.1%（离线加自动纠错超过 99%），接近同龄人用智能手机打字的速度（每分钟 115 字符）。",
+   "idea_en": "Complex, curvy movements are easier to decode than straight cursor moves, so 'write' instead of 'point'.",
+   "idea_zh": "复杂的曲线动作比直线光标更好解码，所以与其“指点”，不如“书写”。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-021-03506-2",
+    "arxiv": "",
+    "doi": "10.1038/s41586-021-03506-2",
+    "pmid": "33981047",
+    "pmcid": "PMC8163299",
+    "venue": "Nature",
+    "title": "High-performance brain-to-text communication via handwriting"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mLF7B1Bwi4E",
+    "credit": "Wu Tsai Neurosciences Institute, Stanford"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "Intracortical microelectrode arrays; neural decoding of attempted speech into text with a language model.",
+   "method_zh": "皮层内微电极阵列；把尝试说话解码为文字，并结合语言模型。",
+   "note": "Invasive, 1 participant (T12).",
+   "note_zh": "侵入式，1 位受试者（T12）。",
+   "keywords": [
+    "speech BCI",
+    "ALS",
+    "phoneme decoding",
+    "large vocabulary"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37612500/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6918/10468393/656d04a49259/41586_2023_6377_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Willett et al. 2023, Nature, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468393/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "willett-2023-speech-neuroprosthesis",
+   "title": "A high-performance speech neuroprosthesis",
+   "year": 2023,
+   "authors": "Francis R. Willett, Erin M. Kunz, Chaofei Fan, Donald T. Avansino … Jaimie M. Henderson",
+   "field": "bci",
+   "sub": "speech",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "A participant who could no longer speak intelligibly because of ALS used intracortical arrays to produce text from attempted speech. Word error rate was 9.1% on a 50-word vocabulary and 23.8% on a 125,000-word vocabulary, at 62 words per minute, 3.4 times the previous record.",
+   "description_zh": "一位因渐冻症（ALS）已无法清晰说话的受试者，借助皮层内阵列把尝试说话转成文字。50 词词表的词错误率为 9.1%，12.5 万词大词表为 23.8%，速度每分钟 62 词，是此前纪录的 3.4 倍。",
+   "idea_en": "Spikes from a small patch of cortex are enough for large-vocabulary speech.",
+   "idea_zh": "一小块皮层的神经元放电，就足以支持大词汇量的语音解码。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-023-06377-x",
+    "arxiv": "",
+    "doi": "10.1038/s41586-023-06377-x",
+    "pmid": "37612500",
+    "pmcid": "PMC10468393",
+    "venue": "Nature",
+    "title": "A high-performance speech neuroprosthesis"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "method": "Subdural high-density ECoG; deep-learning word detection and classification plus a next-word language model.",
+   "method_zh": "硬膜下高密度 ECoG；深度学习检测与分类词语，加下一词预测语言模型。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "BRAVO trial",
+    "ECoG",
+    "anarthria",
+    "Chang lab"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34260835/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "moses-2021-speech-neuroprosthesis-anarthria",
+   "title": "Neuroprosthesis for Decoding Speech in a Paralyzed Person with Anarthria",
+   "year": 2021,
+   "authors": "David A. Moses, Sean L. Metzger, Jessie R. Liu, Gopala K. Anumanchipalli … Edward F. Chang",
+   "field": "bci",
+   "sub": "speech",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "A man unable to articulate speech after a brainstem stroke had a high-density ECoG array placed over speech sensorimotor cortex. Over 48 sessions (22 hours) with a 50-word vocabulary, sentences were decoded in real time at a median 15.2 words per minute with a 25.6% word error rate, using signals that stayed stable over 81 weeks.",
+   "description_zh": "一位脑干卒中后失去构音能力的男性，在言语感觉运动皮层表面植入了高密度 ECoG 阵列。在 48 次、共 22 小时的记录中（50 词词表），系统以每分钟 15.2 词的中位速度实时解码句子，词错误率 25.6%，信号在 81 周内保持稳定。",
+   "idea_en": "The first words decoded directly from the cortex of a person who cannot speak.",
+   "idea_zh": "第一次直接从一个不能说话的人的皮层中解码出词句。",
+   "paper": {
+    "url": "https://doi.org/10.1056/NEJMoa2027540",
+    "arxiv": "",
+    "doi": "10.1056/NEJMoa2027540",
+    "pmid": "34260835",
+    "pmcid": "PMC8972947",
+    "venue": "The New England Journal of Medicine",
+    "title": "Neuroprosthesis for Decoding Speech in a Paralyzed Person with Anarthria"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Jvhnp2AETNY",
+    "credit": "UCSF"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "method": "High-density ECoG over speech cortex; deep-learning models for text, speech audio and avatar animation.",
+   "method_zh": "言语皮层表面高密度 ECoG；深度学习模型分别输出文字、语音和数字人动画。",
+   "note": "Invasive, 1 participant (Ann).",
+   "note_zh": "侵入式，1 位受试者（Ann）。",
+   "keywords": [
+    "avatar",
+    "speech synthesis",
+    "ECoG",
+    "embodied communication"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37612505/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "metzger-2023-speech-avatar",
+   "title": "A high-performance neuroprosthesis for speech decoding and avatar control",
+   "year": 2023,
+   "authors": "Sean L. Metzger, Kaylo T. Littlejohn, Alexander B. Silva, David A. Moses … Edward F. Chang",
+   "field": "bci",
+   "sub": "speech",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "audio-model"
+   ],
+   "description": "High-density surface recordings from a woman with severe limb and vocal paralysis drove three outputs at once: text (median 78 words per minute, 25% word error rate), synthesized speech personalized to her pre-injury voice, and a talking facial avatar that also made non-speech gestures. Decoders reached high performance with less than two weeks of training.",
+   "description_zh": "一位四肢与发声严重瘫痪的女性，其皮层表面高密度记录同时驱动三种输出：文字（中位每分钟 78 词，词错误率 25%）、模仿她受伤前嗓音的合成语音，以及能说话、也能做非言语表情的面部数字人。解码器训练不到两周就达到高性能。",
+   "idea_en": "A BCI that gives back not just words, but a voice and a face.",
+   "idea_zh": "脑机接口还回来的不只是文字，还有声音和一张脸。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-023-06443-4",
+    "arxiv": "",
+    "doi": "10.1038/s41586-023-06443-4",
+    "pmid": "37612505",
+    "pmcid": "PMC10826467",
+    "venue": "Nature",
+    "title": "A high-performance neuroprosthesis for speech decoding and avatar control"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vL7yMn6kiMg",
+    "credit": "UCSF Neurosurgery"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "method": "ECoG; streaming RNN-T decoder with implicit speech detection.",
+   "method_zh": "ECoG；带隐式语音检测的流式 RNN-T 解码器。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "streaming",
+    "speech synthesis",
+    "RNN-T",
+    "Chang lab"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40164740/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://engineering.berkeley.edu/wp-content/uploads/2025/03/bravo3-chang-bci-2560px_NewCaption.jpg",
+     "kind": "press",
+     "credit": "UC Berkeley Engineering",
+     "licence": "© UC Berkeley Engineering, press image",
+     "source": "https://engineering.berkeley.edu/news/2025/03/brain-to-voice-neuroprosthesis-restores-naturalistic-speech/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "littlejohn-2025-streaming-brain-to-voice",
+   "title": "A streaming brain-to-voice neuroprosthesis to restore naturalistic communication",
+   "year": 2025,
+   "authors": "Kaylo T. Littlejohn, Cheol Jun Cho, Jessie R. Liu, Alexander B. Silva … Gopala K. Anumanchipalli",
+   "field": "bci",
+   "sub": "speech",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "audio-model"
+   ],
+   "description": "Recurrent neural network transducer models turned high-density speech-cortex recordings from a participant with anarthria into a continuous stream of fluent, large-vocabulary speech in her pre-injury voice, decoding in 80-ms increments. The framework also worked with single-unit recordings and electromyography.",
+   "description_zh": "研究用循环神经网络转导器（RNN-T），把一位构音障碍受试者的高密度言语皮层记录变成连续流畅、大词汇量的语音，并以她受伤前的嗓音输出，每 80 毫秒解码一次。该框架同样适用于单神经元记录和肌电。",
+   "idea_en": "Speech BCIs move from sentence-at-a-time to streaming, like a real conversation.",
+   "idea_zh": "语音脑机接口从“一句一句”走向“边想边说”的流式对话。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41593-025-01905-6",
+    "arxiv": "",
+    "doi": "10.1038/s41593-025-01905-6",
+    "pmid": "40164740",
+    "pmcid": "",
+    "venue": "Nature Neuroscience",
+    "title": "A streaming brain-to-voice neuroprosthesis to restore naturalistic communication"
+   },
+   "verified": "pubmed 2026-12-17",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=MGSoKGGbbXk",
+    "credit": "Berkeley Engineering"
+   }
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "method": "ECoG; syllable classifier shared between English and Spanish plus language models for each.",
+   "method_zh": "ECoG；英西共享的音节分类器，加两种语言各自的语言模型。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "bilingual",
+    "articulatory representation",
+    "transfer learning"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/38769157/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://neurosurgery.ucsf.edu/sites/g/files/tkssra11716/files/styles/cke_media_resize_medium/public/wysiwyg/News/2024/ChangEF_BilingualSpeechNeuroprothesisIllustration_1080x1350.jpg.webp?itok=F5cPr6Dv",
+     "kind": "press",
+     "credit": "UCSF Department of Neurological Surgery",
+     "licence": "© UCSF Department of Neurological Surgery, press image",
+     "source": "https://neurosurgery.ucsf.edu/node/5091"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "silva-2024-bilingual-speech-neuroprosthesis",
+   "title": "A bilingual speech neuroprosthesis driven by cortical articulatory representations shared between languages",
+   "year": 2024,
+   "authors": "Alexander B. Silva, Jessie R. Liu, Sean L. Metzger, Ilina Bhaya-Grossman … Edward F. Chang",
+   "field": "bci",
+   "sub": "speech",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "description": "ECoG from a Spanish–English bilingual with vocal-tract and limb paralysis was decoded into sentences in either language without him choosing the language. Decoding relied on articulatory representations shared across languages, and data recorded in one language improved decoding in the other.",
+   "description_zh": "一位西班牙语–英语双语者因声道与肢体瘫痪无法说话，研究者把他的 ECoG 解码成两种语言的句子，而且不需要他事先指定语言。解码依赖两种语言共享的发音表征，用一种语言记录的数据还能提升另一种语言的解码。",
+   "idea_en": "The mouth's motor code is shared across languages, so one decoder can speak two.",
+   "idea_zh": "嘴部运动编码跨语言共享，所以一个解码器能说两种语言。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41551-024-01207-5",
+    "arxiv": "",
+    "doi": "10.1038/s41551-024-01207-5",
+    "pmid": "38769157",
+    "pmcid": "PMC11554235",
+    "venue": "Nature Biomedical Engineering",
+    "title": "A bilingual speech neuroprosthesis driven by cortical articulatory representations shared between languages"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "Four microelectrode arrays (256 electrodes); decoded words shown on screen and spoken with text-to-speech in his pre-ALS voice.",
+   "method_zh": "四枚微电极阵列（256 个电极）；解码出的词显示在屏幕上，并用他患病前的声音朗读。",
+   "note": "Invasive, 1 participant (Casey Harrell); UC Davis Neuroprosthetics Lab, BrainGate2.",
+   "note_zh": "侵入式，1 位受试者（Casey Harrell）；UC Davis 神经假体实验室，BrainGate2。",
+   "keywords": [
+    "speech BCI",
+    "ALS",
+    "UC Davis",
+    "daily use"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39141853/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "card-2024-accurate-speech-neuroprosthesis",
+   "title": "An Accurate and Rapidly Calibrating Speech Neuroprosthesis",
+   "year": 2024,
+   "authors": "Nicholas S. Card, Maitreyee Wairagkar, Carrina Iacobacci, Xianda Hou … David M. Brandman",
+   "field": "bci",
+   "sub": "speech",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "A 45-year-old man with ALS received four arrays (256 electrodes) in left ventral precentral gyrus. On the first day of use the system reached 99.6% accuracy on a 50-word vocabulary after 30 minutes of calibration, and 90.2% on 125,000 words the next day; it sustained 97.5% accuracy over 8.4 months, and he used it for more than 248 hours of conversation at about 32 words per minute.",
+   "description_zh": "一位 45 岁的渐冻症男性在左侧腹侧中央前回植入四枚阵列（256 个电极）。使用第一天，仅用 30 分钟校准，50 词词表准确率就达到 99.6%；第二天 12.5 万词大词表达到 90.2%。8.4 个月内准确率保持在 97.5%，他用它进行了超过 248 小时的对话，速度约每分钟 32 词。",
+   "idea_en": "A speech BCI that works on day one and keeps working for months of daily conversation.",
+   "idea_zh": "第一天就能用、之后几个月天天能聊天的语音脑机接口。",
+   "paper": {
+    "url": "https://doi.org/10.1056/NEJMoa2314132",
+    "arxiv": "",
+    "doi": "10.1056/NEJMoa2314132",
+    "pmid": "39141853",
+    "pmcid": "PMC11328962",
+    "venue": "The New England Journal of Medicine",
+    "title": "An Accurate and Rapidly Calibrating Speech Neuroprosthesis"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=thPhBDVSxz0",
+    "credit": "UC Davis Health"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "Neural decoder trained without ground-truth speech; synthesized voice played back as closed-loop audio feedback.",
+   "method_zh": "在没有真实语音标签的情况下训练解码器；合成的声音作为闭环听觉反馈即时播放。",
+   "note": "Invasive, 1 participant. A 2026 bioRxiv follow-up, 'Brain2voice 2.0' (Wairagkar et al.), reports listener word error rate of 5.24% versus 43.75% for the previous state of the art (preprint).",
+   "note_zh": "侵入式，1 位受试者。2026 年 bioRxiv 后续工作“Brain2voice 2.0”报告听者词错误率为 5.24%，此前最佳为 43.75%（预印本）。",
+   "keywords": [
+    "brain-to-voice",
+    "prosody",
+    "singing",
+    "UC Davis"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40506548/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "wairagkar-2025-instantaneous-voice-synthesis",
+   "title": "An instantaneous voice-synthesis neuroprosthesis",
+   "year": 2025,
+   "authors": "Maitreyee Wairagkar, Nicholas S. Card, Tyler Singer-Clark, Xianda Hou … Sergey D. Stavisky",
+   "field": "bci",
+   "sub": "speech",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "audio-model"
+   ],
+   "description": "Decoding 256 microelectrodes in the ventral precentral gyrus of a man with ALS, the system synthesized his voice instantaneously with closed-loop audio feedback rather than producing text. It also decoded paralinguistic features, so he could change intonation and sing short melodies in real time.",
+   "description_zh": "系统解码一位渐冻症男性腹侧中央前回的 256 个微电极，即时合成他的声音并提供闭环听觉反馈，而不是先转成文字。它还能解码副语言特征，让他实时改变语调，甚至唱出简短的旋律。",
+   "idea_en": "From brain-to-text to brain-to-voice: you hear yourself as you speak, with intonation.",
+   "idea_zh": "从“脑到文字”到“脑到声音”：边说边听见自己，还带着语调。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-025-09127-3",
+    "arxiv": "",
+    "doi": "10.1038/s41586-025-09127-3",
+    "pmid": "40506548",
+    "pmcid": "PMC12369848",
+    "venue": "Nature",
+    "title": "An instantaneous voice-synthesis neuroprosthesis"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JQEXpsjK40g",
+    "credit": "UC Davis Health"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [
+    "decoding"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "Microelectrode arrays in SMG and S1; single-neuron tuning and linear classifiers, offline and online.",
+   "method_zh": "SMG 与 S1 的微电极阵列；单神经元调谐分析与线性分类器，离线与在线。",
+   "note": "Invasive, 2 participants, 8-word vocabulary; Caltech (Andersen lab).",
+   "note_zh": "侵入式，2 位受试者，8 词词表；加州理工 Andersen 实验室。",
+   "keywords": [
+    "internal speech",
+    "supramarginal gyrus",
+    "single neurons"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/38740984/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/29e8/11199147/7969ee01d857/41562_2024_1867_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Wandelt et al. 2024, Nature Human Behaviour, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11199147/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "wandelt-2024-internal-speech-smg",
+   "title": "Representation of internal speech by single neurons in human supramarginal gyrus",
+   "year": 2024,
+   "authors": "Sarah K. Wandelt, David A. Bjånes, Kelsie Pejsa, Brian Lee … Richard A. Andersen",
+   "field": "bci",
+   "sub": "speech",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Two participants with tetraplegia, implanted in supramarginal gyrus (SMG) and S1, internally spoke six words and two pseudowords. SMG neurons represented internal and vocalized speech; an online internal-speech BMI reached 79% and 23% accuracy for the two participants (chance 12.5%), while S1 responded only to vocalized speech.",
+   "description_zh": "两位四肢瘫痪受试者在缘上回（SMG）和初级体感皮层植入电极，在心里默念 6 个词和 2 个假词。SMG 神经元同时表征内言与出声说话；在线内言解码对两人分别达到 79% 和 23% 的准确率（随机 12.5%），而 S1 只对出声说话有反应。",
+   "idea_en": "Inner speech can be read outside motor cortex, in a region tied to phonetics.",
+   "idea_zh": "内言也能在运动皮层之外被读出，来自一个与语音编码相关的脑区。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41562-024-01867-y",
+    "arxiv": "",
+    "doi": "10.1038/s41562-024-01867-y",
+    "pmid": "38740984",
+    "pmcid": "PMC11199147",
+    "venue": "Nature Human Behaviour",
+    "title": "Representation of internal speech by single neurons in human supramarginal gyrus"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [
+    "writing"
+   ],
+   "signals": [
+    "ecog",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Fully implanted cortical recording linked to analogue modulation of epidural spinal-cord stimulation.",
+   "method_zh": "全植入式皮层记录，实时调节硬膜外脊髓刺激。",
+   "note": "Invasive, 1 participant (Gert-Jan Oskam).",
+   "note_zh": "侵入式，1 位受试者（Gert-Jan Oskam）。",
+   "keywords": [
+    "brain-spine interface",
+    "digital bridge",
+    "epidural stimulation",
+    "Courtine"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37225984/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3792/10232367/c5e6d991ec47/41586_2023_6094_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Lorach et al. 2023, Nature, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232367/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "lorach-2023-brain-spine-interface",
+   "title": "Walking naturally after spinal cord injury using a brain-spine interface",
+   "year": 2023,
+   "authors": "Henri Lorach, Andrea Galvez, Valeria Spagnolo, Felix Martel … Grégoire Courtine",
+   "field": "bci",
+   "sub": "spine",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "A 'digital bridge' linked fully implanted cortical recording to epidural stimulation of the lumbar spinal cord, letting a man with chronic tetraplegia stand, walk, climb stairs and cross complex terrain with natural control. The interface calibrated in minutes, stayed reliable for a year including home use, and rehabilitation with it let him walk with crutches even when it was switched off.",
+   "description_zh": "一座“数字桥梁”把全植入式皮层记录与腰段脊髓硬膜外刺激连在一起，让一位慢性四肢瘫痪的男性能自然地站立、行走、上楼梯、穿越复杂地形。系统几分钟即可校准，一年内（包括在家使用）保持稳定；借助它康复后，即使关掉系统，他也能拄拐行走。",
+   "idea_en": "Read the intention to walk from the cortex, write it into the spinal cord below the injury.",
+   "idea_zh": "从皮层读出走路的意图，再把它写进损伤下方的脊髓。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-023-06094-5",
+    "arxiv": "",
+    "doi": "10.1038/s41586-023-06094-5",
+    "pmid": "37225984",
+    "pmcid": "PMC10232367",
+    "venue": "Nature",
+    "title": "Walking naturally after spinal cord injury using a brain-spine interface"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dfDatjPZjJU",
+    "credit": "EPFL"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "BrainGate2 iBCI plus implanted FES and a motorised arm support.",
+   "method_zh": "BrainGate2 皮层内 BCI，加植入式功能性电刺激和电动手臂支架。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "FES",
+    "reanimation",
+    "BrainGate2",
+    "Cleveland"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28363483/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b541/5516547/a5def601c55a/nihms865513f1.jpg",
+     "kind": "figure",
+     "credit": "Ajiboye et al. 2017, The Lancet, Fig. 1 (author manuscript)",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5516547/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "ajiboye-2017-brain-controlled-fes",
+   "title": "Restoration of reaching and grasping movements through brain-controlled muscle stimulation in a person with tetraplegia: a proof-of-concept demonstration",
+   "year": 2017,
+   "authors": "A. Bolu Ajiboye, Francis R. Willett, Daniel R. Young, William D. Memberg … Robert F. Kirsch",
+   "field": "bci",
+   "sub": "spine",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "A 53-year-old man with a C4 spinal cord injury received two motor-cortex arrays and, months later, 36 percutaneous electrodes in his arm. Using his own cortical signals to drive functional electrical stimulation, he commanded single-joint and coordinated multi-joint movements of his own paralysed arm and hand.",
+   "description_zh": "一位 C4 脊髓损伤的 53 岁男性在运动皮层植入两枚阵列，几个月后又在手臂植入 36 个经皮电极。他用自己的皮层信号驱动功能性电刺激，指挥自己瘫痪的手臂和手完成单关节及多关节协调动作。",
+   "idea_en": "Not a robot arm: the person's own arm, reanimated by the brain's command.",
+   "idea_zh": "不是机械臂，而是被大脑指令重新唤醒的自己的手臂。",
+   "paper": {
+    "url": "https://doi.org/10.1016/S0140-6736(17)30601-3",
+    "arxiv": "",
+    "doi": "10.1016/S0140-6736(17)30601-3",
+    "pmid": "28363483",
+    "pmcid": "PMC5516547",
+    "venue": "The Lancet",
+    "title": "Restoration of reaching and grasping movements through brain-controlled muscle stimulation in a person with tetraplegia: a proof-of-concept demonstration"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Chronic intracortical array in motor cortex; machine-learning decoders drive a custom neuromuscular stimulation system.",
+   "method_zh": "运动皮层慢性皮层内阵列；机器学习解码器驱动定制的神经肌肉电刺激系统。",
+   "note": "Invasive, 1 participant (Ian Burkhart); Battelle and Ohio State.",
+   "note_zh": "侵入式，1 位受试者（Ian Burkhart）；Battelle 与俄亥俄州立大学。",
+   "keywords": [
+    "neural bypass",
+    "NeuroLife",
+    "FES sleeve"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/27074513/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "bouton-2016-neural-bypass",
+   "title": "Restoring cortical control of functional movement in a human with quadriplegia",
+   "year": 2016,
+   "authors": "Chad E. Bouton, Ammar Shaikhouni, Nicholas V. Annetta, Marcia A. Bockbrader … Ali R. Rezai",
+   "field": "bci",
+   "sub": "spine",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Machine-learning decoders turned motor-cortex activity of a man with cervical spinal cord injury into patterns for a high-resolution neuromuscular stimulation sleeve on his forearm. He achieved continuous cortical control of six wrist and hand motions and isolated finger movements, and his motor impairment improved from C5–C6 to C7–T1 level when using the system.",
+   "description_zh": "机器学习解码器把一位颈髓损伤男性的运动皮层活动，转换为前臂高分辨率神经肌肉电刺激袖套的刺激模式。他实现了对六种腕部与手部动作以及单指动作的连续皮层控制；使用系统时，运动功能从 C5–C6 水平提升到 C7–T1 水平。",
+   "idea_en": "An electronic 'neural bypass' around the injured spinal cord.",
+   "idea_zh": "绕过受损脊髓的电子“神经旁路”。",
+   "paper": {
+    "url": "https://doi.org/10.1038/nature17435",
+    "arxiv": "",
+    "doi": "10.1038/nature17435",
+    "pmid": "27074513",
+    "pmcid": "",
+    "venue": "Nature",
+    "title": "Restoring cortical control of functional movement in a human with quadriplegia"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=60fAjaRfwnU",
+    "credit": "Nature Video"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "method": "Rows and columns of a character matrix flash; the P300 evoked by the attended character is detected in EEG.",
+   "method_zh": "字符矩阵按行列闪烁；从 EEG 中检测被注意字符诱发的 P300。",
+   "note": "Founding paper of non-invasive BCI spelling; no open image available.",
+   "note_zh": "非侵入式脑机接口拼写的奠基论文；无可用的开放图片。",
+   "keywords": [
+    "P300 speller",
+    "ERP",
+    "oddball"
+   ],
+   "source_url": "https://doi.org/10.1016/0013-4694(88)90149-6",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/EEG_Recording_Cap.jpg",
+     "kind": "photo",
+     "credit": "Chris Hope, Wikimedia Commons",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:EEG_Recording_Cap.jpg"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "farwell-1988-p300-speller",
+   "title": "Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials",
+   "year": 1988,
+   "authors": "L. A. Farwell, E. Donchin",
+   "field": "bci",
+   "sub": "noninvasive",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "The original P300 speller: letters of a matrix flash in rows and columns, and the brain's P300 response to the attended letter, read from scalp EEG, selects it. It proposed event-related potentials as a 'mental prosthesis' for communication without movement.",
+   "description_zh": "最早的 P300 拼写器：字母矩阵按行列闪烁，被注意的字母诱发的 P300 脑电反应从头皮 EEG 中读出，用来选中这个字母。论文提出把事件相关电位当作无需运动的交流“心智假体”。",
+   "idea_en": "Attention alone, read as a scalp potential, can spell words.",
+   "idea_zh": "仅凭注意力，以头皮电位的形式，就能拼出单词。",
+   "paper": {
+    "url": "https://doi.org/10.1016/0013-4694(88)90149-6",
+    "arxiv": "",
+    "doi": "10.1016/0013-4694(88)90149-6",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Electroencephalography and Clinical Neurophysiology",
+    "title": "Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials"
+   },
+   "verified": "crossref 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "method": "Scalp EEG with an adaptive algorithm that focuses on the features each person controls best.",
+   "method_zh": "头皮 EEG，配合自适应算法，聚焦每个人最能控制的特征。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "EEG",
+    "sensorimotor rhythm",
+    "cursor control",
+    "Wadsworth"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/15585584/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Brain-computer_interface_experiment.jpg",
+     "kind": "photo",
+     "credit": "Laurens R. Krol, Wikimedia Commons",
+     "licence": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Brain-computer_interface_experiment.jpg"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "wolpaw-2004-noninvasive-2d-control",
+   "title": "Control of a two-dimensional movement signal by a noninvasive brain-computer interface in humans",
+   "year": 2004,
+   "authors": "Jonathan R. Wolpaw, Dennis J. McFarland",
+   "field": "bci",
+   "sub": "noninvasive",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Using scalp EEG rhythms and an adaptive algorithm, people including those with spinal cord injuries achieved two-dimensional point-to-point cursor control. Movement time, precision and accuracy were comparable to invasive BCIs reported in monkeys at the time.",
+   "description_zh": "借助头皮 EEG 节律和自适应算法，包括脊髓损伤者在内的受试者实现了二维点到点的光标控制。其移动时间、精度和准确率与当时猴子侵入式脑机接口的报告相当。",
+   "idea_en": "Multidimensional control without surgery, by letting the algorithm and the user adapt to each other.",
+   "idea_zh": "不开刀也能多维控制：算法和用户相互适应。",
+   "paper": {
+    "url": "https://doi.org/10.1073/pnas.0403504101",
+    "arxiv": "",
+    "doi": "10.1073/pnas.0403504101",
+    "pmid": "15585584",
+    "pmcid": "PMC535103",
+    "venue": "PNAS",
+    "title": "Control of a two-dimensional movement signal by a noninvasive brain-computer interface in humans"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "method": "Movement execution and motor imagery of individual fingers; deep neural network decoder with fine-tuning.",
+   "method_zh": "单指运动执行与运动想象；深度神经网络解码器并做微调。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "EEG",
+    "motor imagery",
+    "robotic hand",
+    "Bin He"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40588517/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9b86/12209421/8db9a0a64ff2/41467_2025_61064_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Ding et al. 2025, Nature Communications, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12209421/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "ding-2025-eeg-robotic-finger",
+   "title": "EEG-based brain-computer interface enables real-time robotic hand control at individual finger level",
+   "year": 2025,
+   "authors": "Yidan Ding, Chalisa Udompanyawit, Yisha Zhang, Bin He",
+   "field": "bci",
+   "sub": "noninvasive",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "robot"
+   ],
+   "description": "21 experienced able-bodied BCI users moved individual robotic fingers by executing or imagining finger movements. A fine-tuned deep network decoded scalp EEG in real time with 80.56% accuracy for two-finger and 60.61% for three-finger motor imagery.",
+   "description_zh": "21 位有经验的健全脑机接口用户通过执行或想象手指动作，控制机械手的单根手指。经过微调的深度网络实时解码头皮 EEG，两指运动想象准确率 80.56%，三指 60.61%。",
+   "idea_en": "Scalp EEG reaches individual fingers, a resolution once reserved for implants.",
+   "idea_zh": "头皮 EEG 也能控制到单根手指，这曾是植入式接口的专利。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-025-61064-x",
+    "arxiv": "",
+    "doi": "10.1038/s41467-025-61064-x",
+    "pmid": "40588517",
+    "pmcid": "PMC12209421",
+    "venue": "Nature Communications",
+    "title": "EEG-based brain-computer interface enables real-time robotic hand control at individual finger level"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "behaviour"
+   ],
+   "access": "non-invasive",
+   "method": "sEMG wristband; large-scale data collection; generic deep decoders for gestures, cursor and handwriting.",
+   "method_zh": "表面肌电腕带；大规模数据采集；面向手势、光标与手写的通用深度解码器。",
+   "note": "Peripheral neural signals (muscle), not brain activity; included as the consumer-scale end of non-invasive neural input.",
+   "note_zh": "读取的是外周神经–肌肉信号而非脑活动；作为消费级非侵入神经输入的代表收录。",
+   "keywords": [
+    "sEMG",
+    "wristband",
+    "Meta Reality Labs",
+    "generic decoder"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40702190/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d4d4/12443603/a6dbb239c5e1/41586_2025_9255_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Kaifosh et al. 2025, Nature, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12443603/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "kaifosh-2025-semg-neuromotor-interface",
+   "title": "A generic non-invasive neuromotor interface for human-computer interaction",
+   "year": 2025,
+   "authors": "Patrick Kaifosh, Thomas R. Reardon, CTRL-labs at Reality Labs",
+   "field": "bci",
+   "sub": "noninvasive",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Meta's CTRL-labs built a surface-EMG wristband and collected training data from thousands of participants to train decoders that generalize across people without per-user calibration. Test users reached 0.66 target acquisitions per second in continuous navigation, 0.88 gesture detections per second, and handwriting at 20.9 words per minute.",
+   "description_zh": "Meta 的 CTRL-labs 打造了表面肌电腕带，并从数千名参与者收集训练数据，训练出无需单独校准、可跨人泛化的解码器。测试用户在连续导航任务中每秒命中 0.66 个目标，离散手势每秒识别 0.88 次，手写速度达每分钟 20.9 词。",
+   "idea_en": "Read the motor command at the wrist instead of the brain, and scale it to everyone.",
+   "idea_zh": "不在大脑而在手腕读取运动指令，并让它适用于所有人。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-025-09255-w",
+    "arxiv": "",
+    "doi": "10.1038/s41586-025-09255-w",
+    "pmid": "40702190",
+    "pmcid": "PMC12443603",
+    "venue": "Nature",
+    "title": "A generic non-invasive neuromotor interface for human-computer interaction"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "Wireless implant with thousands of electrodes on fine threads in motor cortex; cursor control calibrated by imagined hand movement.",
+   "method_zh": "运动皮层中带数千电极细丝的无线植入体；通过想象手部动作校准光标控制。",
+   "note": "Company page; Neuralink devices are investigational and not FDA-approved. Participant counts and speeds (e.g. 'over 10 BPS') are company-reported, not peer-reviewed.",
+   "note_zh": "来自公司页面；Neuralink 设备属于试验性产品，未获 FDA 批准。受试者人数与速度（如“超过 10 BPS”）均为公司自报，未经同行评审。",
+   "keywords": [
+    "Neuralink",
+    "Telepathy",
+    "N1 Implant",
+    "PRIME",
+    "LINK pivotal study"
+   ],
+   "source_url": "https://neuralink.com/trials/device-control/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://neuralink.com/assets/static/cursor-test-poster.C40wTwpa.jpg",
+     "kind": "og",
+     "credit": "Neuralink",
+     "licence": "© Neuralink, from the project page",
+     "source": "https://neuralink.com/trials/device-control/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "neuralink-2026-telepathy-device-control",
+   "title": "Telepathy | Neuralink",
+   "year": 2026,
+   "authors": "Neuralink",
+   "field": "bci",
+   "sub": "devices",
+   "kind": "trial",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "Telepathy is Neuralink's investigational implant (N1 Implant, placed by the R1 surgical robot) for controlling a computer by thought in people with paralysis. The trial page lists an early feasibility study in Canada, the UK and the US and, since November 2026, the FDA-approved LINK pivotal study in adults with ALS, which Neuralink calls the first pivotal trial of an implantable BCI in the United States; Neuralink reports more than 30 implanted participants in its feasibility studies.",
+   "description_zh": "Telepathy 是 Neuralink 的试验性植入设备（N1 植入体，由 R1 手术机器人植入），让瘫痪者用意念控制电脑。试验页面列出了在加拿大、英国和美国进行的早期可行性研究，以及 2026 年 11 月获 FDA 批准、面向渐冻症成人的 LINK 关键性研究，Neuralink 称其为美国首个植入式脑机接口关键性试验；公司报告其可行性研究中已有 30 多位受试者接受植入。",
+   "idea_en": "Control a computer by imagining hand movements, now moving from feasibility to a pivotal trial.",
+   "idea_zh": "想象手部动作就能控制电脑，现在正从可行性研究走向关键性试验。",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ugflD5MQjZQ",
+    "credit": "Neuralink"
+   },
+   "verified": "page neuralink.com/trials/device-control + updates 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "method": "Endovascular stent-electrode array; wireless ECoG-like signals decoded into mouse clicks.",
+   "method_zh": "血管内支架电极阵列；无线传输的类 ECoG 信号被解码为鼠标点击。",
+   "note": "Invasive but minimally so (endovascular); 2 participants.",
+   "note_zh": "侵入式但创伤较小（血管内）；2 位受试者。",
+   "keywords": [
+    "Synchron",
+    "Stentrode",
+    "endovascular BCI"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33115813/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b588/7848062/6448c98578ef/neurintsurg-2020-016862f01.jpg",
+     "kind": "figure",
+     "credit": "Oxley et al. 2021, J NeuroIntervent Surg, Fig. 1",
+     "licence": "CC BY-NC 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7848062/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "oxley-2021-stentrode-first-in-human",
+   "title": "Motor neuroprosthesis implanted with neurointerventional surgery improves capacity for activities of daily living tasks in severe paralysis: first in-human experience",
+   "year": 2021,
+   "authors": "Thomas J. Oxley, Peter E. Yoo, Gil S. Rind, Stephen M. Ronayne … Nicholas L. Opie",
+   "field": "bci",
+   "sub": "devices",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Two people with ALS received Synchron's Stentrode, a stent-electrode array delivered through the veins into the superior sagittal sinus next to motor cortex, without opening the skull. Combined with an eye tracker, attempted-movement clicks let them text, shop online and manage finances; typing reached 13.81 and 20.10 correct characters per minute with about 93% click accuracy.",
+   "description_zh": "两位渐冻症患者植入了 Synchron 的 Stentrode：一种经静脉送入、贴近运动皮层的上矢状窦内支架电极阵列，无需开颅。配合眼动仪，用尝试动作产生的“点击”让他们能发短信、网购、管理财务；打字速度分别为每分钟 13.81 和 20.10 个正确字符，点击准确率约 93%。",
+   "idea_en": "Reach the brain through a blood vessel instead of a hole in the skull.",
+   "idea_zh": "不在颅骨上开孔，而是经血管到达大脑。",
+   "paper": {
+    "url": "https://doi.org/10.1136/neurintsurg-2020-016862",
+    "arxiv": "",
+    "doi": "10.1136/neurintsurg-2020-016862",
+    "pmid": "33115813",
+    "pmcid": "PMC7848062",
+    "venue": "Journal of NeuroInterventional Surgery",
+    "title": "Motor neuroprosthesis implanted with neurointerventional surgery improves capacity for activities of daily living tasks in severe paralysis: first in-human experience"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7Fiaew7nDmE",
+    "credit": "TED"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "method": "",
+   "method_zh": "",
+   "note": "Company-reported results presented at a conference; not yet a peer-reviewed paper.",
+   "note_zh": "公司报告并在会议上发布的结果，尚非同行评审论文。",
+   "keywords": [
+    "Synchron",
+    "COMMAND",
+    "IDE",
+    "safety"
+   ],
+   "source_url": "https://www.healio.com/news/neurology/20241004/no-serious-adverse-events-reported-with-synchron-braincomputer-interface-at-12-months",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.sanity.io/images/e828r2sn/production/f0d2685a7d7d3718f90179eac75db7a7e6990910-2400x1600.jpg?rect=0,170,2400,1260&w=1200&h=630&fm=jpg&q=80&fit=crop",
+     "kind": "og",
+     "credit": "Synchron",
+     "licence": "© Synchron, from the project page",
+     "source": "https://synchron.com/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "synchron-2024-command-study",
+   "title": "Synchron COMMAND early feasibility study",
+   "year": 2024,
+   "date": "2024-09-30",
+   "authors": "Synchron",
+   "field": "bci",
+   "sub": "devices",
+   "kind": "trial",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "COMMAND, the first FDA investigational-device-exemption study of a permanently implanted BCI, followed six people with severe paralysis for 12 months after Stentrode implantation. All six met the primary endpoint of freedom from device-related serious adverse events causing death or permanent increased disability; placement was reported accurate within 20 minutes. Data were presented at the 2024 Congress of Neurological Surgeons.",
+   "description_zh": "COMMAND 是 FDA 批准的首个永久植入式脑机接口试验性器械豁免（IDE）研究，对六位严重瘫痪者在植入 Stentrode 后随访 12 个月。六人全部达到主要终点：未出现导致死亡或永久性残疾加重的器械相关严重不良事件；植入定位据报 20 分钟内完成且准确。数据在 2024 年神经外科医师大会上发布。",
+   "idea_en": "Safety first: a year of an implanted BCI in six people without serious device harm.",
+   "idea_zh": "安全第一：六个人植入脑机接口一年，未出现严重器械伤害。",
+   "verified": "page healio.com 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [
+    "society"
+   ],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "method": "",
+   "method_zh": "",
+   "note": "Company announcement and press reports; raises questions of authorship and agency when an LLM drafts a BCI user's words.",
+   "note_zh": "来自公司公告与媒体报道；当大模型替脑机接口用户起草话语时，作者身份与自主性成为问题。",
+   "keywords": [
+    "Synchron",
+    "OpenAI",
+    "ChatGPT",
+    "LLM assistant",
+    "agency"
+   ],
+   "source_url": "https://www.cnbc.com/2024/07/16/neuralink-rival-synchron-is-using-openai-models-to-power-chat-feature.html",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.sanity.io/images/e828r2sn/production/f0d2685a7d7d3718f90179eac75db7a7e6990910-2400x1600.jpg?rect=0,170,2400,1260&w=1200&h=630&fm=jpg&q=80&fit=crop",
+     "kind": "og",
+     "credit": "Synchron",
+     "licence": "© Synchron, from the project page",
+     "source": "https://synchron.com/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "synchron-2024-openai-chat",
+   "title": "Synchron Announces Brain Computer Interface Chat Feature Powered by OpenAI",
+   "year": 2024,
+   "date": "2024-07-11",
+   "authors": "Synchron",
+   "field": "bci",
+   "sub": "devices",
+   "kind": "demo",
+   "status": "other",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "description": "Synchron added a chat feature built on OpenAI models that suggests replies a BCI user can pick while texting, taking text, audio and images as context. Mark, a 64-year-old with ALS implanted in August 2023, said it gives him 'choices of how you might respond'; the company says it shares no brain data with OpenAI.",
+   "description_zh": "Synchron 推出了基于 OpenAI 模型的聊天功能：在发消息时为脑机接口用户提供可选的回复建议，可以结合文字、语音和图片作为上下文。2023 年 8 月植入的 64 岁渐冻症患者 Mark 说，它让他“有几种不同的回复方式可选”；公司称不会与 OpenAI 共享任何脑数据。",
+   "idea_en": "When each selection is expensive, a language model proposes and the brain chooses.",
+   "idea_zh": "当每一次选择都很费力时，让语言模型提议、由大脑来挑选。",
+   "verified": "page cnbc.com + synchron.com/news 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [],
+   "access": "",
+   "method": "",
+   "method_zh": "",
+   "note": "A platform standard, not a study; any implanted or external BCI vendor can use it.",
+   "note_zh": "这是平台标准而非研究；任何植入式或外置脑机接口厂商都能使用。",
+   "keywords": [
+    "Apple",
+    "BCI HID",
+    "Switch Control",
+    "accessibility",
+    "Synchron"
+   ],
+   "source_url": "https://developer.apple.com/documentation/accessibility/brain-computer-interface-hid-reference-for-connecting-to-apple-platforms",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "apple-2025-bci-hid-protocol",
+   "title": "Brain-computer interface HID reference for connecting to Apple platforms",
+   "year": 2025,
+   "date": "2025-05",
+   "authors": "Apple",
+   "field": "bci",
+   "sub": "devices",
+   "kind": "tool",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "Apple's reference tells BCI makers how to present their device to an iPhone or iPad as a human interface device, so system assistive features like Switch Control and AssistiveTouch treat neural signals as a dedicated accessibility input. The descriptor can send button presses, pointer movement and custom neural data, and supports bidirectional communication so the BCI can switch decoding models based on context. Synchron demonstrated the first thought-controlled iPad using it in August 2025.",
+   "description_zh": "Apple 的这份参考规范告诉脑机接口厂商，如何让设备以“人机接口设备”（HID）的身份连接 iPhone 或 iPad，使“切换控制”和“辅助触控”等系统辅助功能把神经信号当作专门的无障碍输入。描述符可发送按键、指针移动和自定义神经数据，并支持双向通信，让脑机接口根据上下文切换解码模型。2025 年 8 月，Synchron 用它演示了第一台用意念控制的 iPad。",
+   "idea_en": "The BCI becomes an ordinary input device to the operating system, like a keyboard.",
+   "idea_zh": "脑机接口成为操作系统里一个普通的输入设备，就像键盘一样。",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=YK8r5vdpozA",
+    "credit": "Synchron BCI"
+   },
+   "verified": "page developer.apple.com 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "",
+   "method_zh": "",
+   "note": "Investigational device; company press release, one participant so far.",
+   "note_zh": "试验性器械；来自公司新闻稿，目前仅一位受试者。",
+   "keywords": [
+    "Paradromics",
+    "Connexus",
+    "Connect-One",
+    "speech restoration"
+   ],
+   "source_url": "https://paradromics.com/news/paradromics-completes-first-human-brain-computer-interface-bci-implantation/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://paradromics.com/wp-content/uploads/2026/06/MM-2026-BCI-IMPLANT-BCI13115-scaled.jpg",
+     "kind": "og",
+     "credit": "Paradromics",
+     "licence": "© Paradromics, from the project page",
+     "source": "https://paradromics.com/news/paradromics-completes-first-human-brain-computer-interface-bci-implantation/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "paradromics-2026-connect-one",
+   "title": "Paradromics and University of Michigan Complete First Connexus BCI Implantation",
+   "year": 2026,
+   "date": "2026-06-17",
+   "authors": "Paradromics; University of Michigan Health",
+   "field": "bci",
+   "sub": "devices",
+   "kind": "trial",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "The first participant in the Connect-One early feasibility study, a Michigan woman with difficulty speaking due to motor neuron disease, received Paradromics' Connexus BCI, an implantable high-density microelectrode array. The study will assess long-term use to restore speech and enable computer control; the FDA granted the investigational device exemption in November 2025, as reported.",
+   "description_zh": "Connect-One 早期可行性研究的第一位受试者，一位因运动神经元病而说话困难的密歇根女性，植入了 Paradromics 的 Connexus 脑机接口（一种植入式高密度微电极阵列）。研究将评估其长期用于恢复言语和控制电脑的效果；据报道，FDA 于 2025 年 11 月批准了试验性器械豁免。",
+   "idea_en": "A high-channel-count wireless implant built for speech, entering human trials.",
+   "idea_zh": "一款为言语恢复设计的高通道无线植入物进入人体试验。",
+   "verified": "page paradromics.com 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "method": "",
+   "method_zh": "",
+   "note": "Cleared as a cortical electrode for short-term use; the full wireless BCI remains investigational. Patient counts are company-reported.",
+   "note_zh": "以皮层电极获批，仅限短期使用；完整的无线脑机接口仍属试验性。患者人数为公司自报。",
+   "keywords": [
+    "Precision Neuroscience",
+    "Layer 7",
+    "thin-film ECoG",
+    "510(k)"
+   ],
+   "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242618",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.sanity.io/images/883wn8od/production/27b30ec3135c38d300a7ad288ad4d71b142bdcd1-1200x630.png?fm=webp&w=1200&q=75",
+     "kind": "og",
+     "credit": "Precision Neuroscience",
+     "licence": "© Precision Neuroscience, from the project page",
+     "source": "https://precisionneuro.io/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "precision-2025-layer7-fda-clearance",
+   "title": "Layer 7-T cortical interface: FDA 510(k) clearance",
+   "year": 2025,
+   "date": "2025-03-30",
+   "authors": "Precision Neuroscience",
+   "field": "bci",
+   "sub": "devices",
+   "kind": "device",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "The FDA cleared Precision Neuroscience's Layer 7-T, a thin-film cortical electrode array that sits on the brain surface without penetrating tissue, through the 510(k) pathway (K242618, decision 30 March 2025). Precision describes it as part of a removable, upgradable BCI and reports more than 100 implanted clinical-study patients.",
+   "description_zh": "FDA 通过 510(k) 途径（K242618，2025 年 3 月 30 日决定）批准了 Precision Neuroscience 的 Layer 7-T：一种贴在脑表面、不刺入组织的薄膜皮层电极阵列。Precision 称它是可取出、可升级的脑机接口的一部分，并报告已有 100 多位临床研究患者接受植入。",
+   "idea_en": "A brain interface that slides onto the cortex like a film, cleared for temporary use.",
+   "idea_zh": "像薄膜一样贴在皮层上的脑接口，获准临时使用。",
+   "verified": "page accessdata.fda.gov + precisionneuro.io 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "",
+   "method_zh": "",
+   "note": "Company page; numbers are company-reported.",
+   "note_zh": "来自公司页面；数字为公司自报。",
+   "keywords": [
+    "Blackrock Neurotech",
+    "Utah array",
+    "NeuroPort"
+   ],
+   "source_url": "https://blackrockneurotech.com/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://blackrockneurotech.com/wp-content/themes/edesign/webroot/images/og-image.png",
+     "kind": "og",
+     "credit": "Blackrock Neurotech",
+     "licence": "© Blackrock Neurotech, from the project page",
+     "source": "https://blackrockneurotech.com/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "blackrock-neurotech-neuroport",
+   "title": "Blackrock Neurotech",
+   "year": 2026,
+   "authors": "Blackrock Neurotech",
+   "field": "bci",
+   "sub": "devices",
+   "kind": "device",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "Blackrock Neurotech makes the Utah-array-based recording hardware used in most academic intracortical BCI studies, including BrainGate and the Pittsburgh touch-feedback work. The company reports 19+ years of human studies and more than 1,000 equipped labs.",
+   "description_zh": "Blackrock Neurotech 生产基于 Utah 阵列的记录硬件，大多数学术界皮层内脑机接口研究都在用它，包括 BrainGate 和匹兹堡的触觉反馈研究。公司称已有 19 年以上的人体研究，装备了 1,000 多个实验室。",
+   "idea_en": "The quiet hardware layer under most of the landmark BCI papers.",
+   "idea_zh": "大多数里程碑式脑机接口论文背后那层不显眼的硬件。",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EZRidin6wZY",
+    "credit": "Blackrock Neurotech"
+   },
+   "verified": "page blackrockneurotech.com 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "method": "",
+   "method_zh": "",
+   "note": "News report citing Beijing Daily and an academician's talk; not peer-reviewed; no open image.",
+   "note_zh": "新闻报道，引用《北京日报》与院士发言；未经同行评审；无可用开放图片。",
+   "keywords": [
+    "Beinao-1",
+    "NeuCyber",
+    "China",
+    "semi-invasive"
+   ],
+   "source_url": "https://english.casad.cas.cn/newsroom/ma/202607/t20260706_1176268.html",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://english.casad.cas.cn/newsroom/ma/202607/W020260706392773373744_ORIGIN.jpg",
+     "kind": "press",
+     "credit": "Chinese Academy of Sciences",
+     "licence": "© Chinese Academy of Sciences, press image",
+     "source": "https://english.casad.cas.cn/newsroom/ma/202607/t20260706_1176268.html"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "beinao-2026-beinao-1-implantations",
+   "title": "China's Beinao No.1 BCI System Completes 16 Implantations, Nationwide Hospital Trials Planned for 2027",
+   "year": 2026,
+   "date": "2026-07-06",
+   "authors": "Academic Divisions of the Chinese Academy of Sciences (news)",
+   "field": "bci",
+   "sub": "devices",
+   "kind": "trial",
+   "status": "other",
+   "systems": [
+    "human",
+    "robot"
+   ],
+   "description": "Beinao No.1, a semi-invasive BCI developed in Beijing, has completed 16 implantations, the longest over a year, with more than 55,000 hours of operation reported; patients have used it to move a robotic arm by thought. 36 implantations are planned for 2026, Beinao No.2 enters clinical validation in the second half of 2026, and pilot use in tertiary hospitals is planned for 2027.",
+   "description_zh": "北京研发的半侵入式脑机接口“北脑一号”已完成 16 例植入，最长超过一年，报告累计运行逾 55,000 小时；患者已能用意念操控机械臂。2026 年计划再植入 36 例，“北脑二号”将于 2026 年下半年进入临床验证，2027 年计划在三甲医院试点应用。",
+   "idea_en": "China's state-backed BCI programme moves from first implants to hospital roll-out.",
+   "idea_zh": "中国国家支持的脑机接口项目，正从首批植入走向医院推广。",
+   "verified": "page english.casad.cas.cn 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [
+    "writing"
+   ],
+   "signals": [
+    "ultrasound"
+   ],
+   "access": "non-invasive",
+   "method": "",
+   "method_zh": "",
+   "note": "Company announcement; no device or data published. 'Less invasive' is the company's own framing; molecular approaches may require gene delivery.",
+   "note_zh": "公司公告，尚未公开设备或数据。“侵入性更低”是公司自己的说法；分子方案可能需要基因递送。",
+   "keywords": [
+    "Merge Labs",
+    "OpenAI",
+    "ultrasound",
+    "molecular interface"
+   ],
+   "source_url": "https://merge.io/blog",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "merge-labs-2026-ultrasound-bci",
+   "title": "Introducing Merge Labs",
+   "year": 2026,
+   "date": "2026-01-15",
+   "authors": "Merge Labs",
+   "field": "bci",
+   "sub": "devices",
+   "kind": "project",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "Merge Labs, co-founded by Sam Altman, came out of stealth in January 2026 with a seed round led by OpenAI. It aims to 'connect with neurons using molecules instead of electrodes' and to 'transmit and receive information using deep-reaching modalities like ultrasound', avoiding implants in brain tissue.",
+   "description_zh": "由 Sam Altman 联合创立的 Merge Labs 于 2026 年 1 月公开亮相，种子轮由 OpenAI 领投。它的目标是“用分子而不是电极与神经元连接”，并“用超声等可深达脑部的方式收发信息”，避免向脑组织植入器件。",
+   "idea_en": "A bet that the high-bandwidth BCI of the future is molecular and acoustic, not electrical.",
+   "idea_zh": "押注未来的高带宽脑机接口是分子的、声学的，而不是电极的。",
+   "verified": "page merge.io + openai.com 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Intracortical microstimulation through a Utah array in occipital cortex; psychophysical mapping of phosphenes.",
+   "method_zh": "经枕叶 Utah 阵列进行皮层内微刺激；用心理物理方法测绘光幻视。",
+   "note": "Invasive, 1 participant (Berna Gómez), Miguel Hernández University with the University of Utah.",
+   "note_zh": "侵入式，1 位受试者（Berna Gómez）；西班牙米格尔·埃尔南德斯大学与犹他大学合作。",
+   "keywords": [
+    "visual prosthesis",
+    "phosphenes",
+    "Utah array"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34665780/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://healthcare.utah.edu/moran/sites/g/files/zrelqx331/files/migration/media/artificial-vision-paper-gomez.jpg",
+     "kind": "press",
+     "credit": "University of Utah Health, Moran Eye Center",
+     "licence": "© University of Utah Health, Moran Eye Center, press image",
+     "source": "https://healthcare.utah.edu/moran/news/2021/10/scientists-enable-blind-woman-see-simple-shapes-using-brain-implant"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "fernandez-2021-utah-array-visual-cortex",
+   "title": "Visual percepts evoked with an intracortical 96-channel microelectrode array inserted in human occipital cortex",
+   "year": 2021,
+   "authors": "Eduardo Fernández, Arantxa Alfaro, Cristina Soto-Sánchez, Pablo Gonzalez-Lopez … Richard A. Normann",
+   "field": "writing",
+   "sub": "vision",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "A 57-year-old woman with complete blindness had a 96-electrode Utah array in visual cortex for six months. Single-electrode thresholds averaged 66.8 μA and stayed stable; stimulating several electrodes together lowered thresholds and evoked discriminable phosphenes, letting her identify some letters and recognize object boundaries. Implantation and removal had no complications.",
+   "description_zh": "一位 57 岁的全盲女性在视觉皮层植入 96 电极 Utah 阵列，为期六个月。单电极刺激阈值平均 66.8 μA 且保持稳定；多电极同时刺激可降低阈值并诱发可区分的光幻视，让她辨认出部分字母和物体轮廓。植入与取出均无并发症。",
+   "idea_en": "Points of light written into visual cortex, one electrode at a time, start to add up to letters.",
+   "idea_zh": "一个电极一个电极地把光点写进视觉皮层，开始拼出字母。",
+   "paper": {
+    "url": "https://doi.org/10.1172/JCI151331",
+    "arxiv": "",
+    "doi": "10.1172/JCI151331",
+    "pmid": "34665780",
+    "pmcid": "PMC8631600",
+    "venue": "Journal of Clinical Investigation",
+    "title": "Visual percepts evoked with an intracortical 96-channel microelectrode array inserted in human occipital cortex"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "ecog",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Electrical stimulation of visual-cortex electrodes in dynamic sequences that trace a shape; participants report the form.",
+   "method_zh": "按动态顺序刺激视觉皮层电极，描出形状，由受试者报告所见。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "visual prosthesis",
+    "dynamic stimulation",
+    "letter recognition"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/32413298/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "beauchamp-2020-dynamic-stimulation-form-vision",
+   "title": "Dynamic Stimulation of Visual Cortex Produces Form Vision in Sighted and Blind Humans",
+   "year": 2020,
+   "authors": "Michael S. Beauchamp, Denise Oswalt, Ping Sun, Brett L. Foster … Daniel Yoshor",
+   "field": "writing",
+   "sub": "vision",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Instead of lighting many phosphenes at once like pixels, the team traced shapes across visual cortex by stimulating electrodes in a dynamic sequence. Sighted and blind participants recognized letter shapes predicted by the brain's map of visual space, and blind participants recognized up to 86 forms per minute.",
+   "description_zh": "研究者没有像像素那样同时点亮许多光幻视，而是按动态顺序刺激电极，在视觉皮层上“描画”形状。视力正常和失明的受试者都能认出与大脑视觉空间地图相符的字母形状，失明受试者每分钟最多识别 86 个形状。",
+   "idea_en": "Draw letters on the cortex the way you trace them on someone's palm.",
+   "idea_zh": "像在别人手心写字一样，在皮层上“写”出字母。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cell.2020.04.033",
+    "arxiv": "",
+    "doi": "10.1016/j.cell.2020.04.033",
+    "pmid": "32413298",
+    "pmcid": "PMC7331799",
+    "venue": "Cell",
+    "title": "Dynamic Stimulation of Visual Cortex Produces Form Vision in Sighted and Blind Humans"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=PYsq5r3-elg",
+    "credit": "Rice University De Lange Conferences (talk by co-author Daniel Yoshor)"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "1024 electrodes in V1 and V4; electrical microstimulation with behavioural report.",
+   "method_zh": "V1 与 V4 共 1024 个电极；电微刺激并用行为报告检验。",
+   "note": "Animal study; no open image available.",
+   "note_zh": "动物研究；无可用的开放图片。",
+   "keywords": [
+    "V1",
+    "V4",
+    "phosphenes",
+    "Roelfsema"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33273097/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "chen-2020-1024-channel-monkey-prosthesis",
+   "title": "Shape perception via a high-channel-count neuroprosthesis in monkey visual cortex",
+   "year": 2020,
+   "authors": "Xing Chen, Feng Wang, Eduardo Fernandez, Pieter R. Roelfsema",
+   "field": "writing",
+   "sub": "vision",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "macaque"
+   ],
+   "description": "A 1024-channel prosthesis in V1 and V4 of monkeys elicited phosphenes on hundreds of electrodes, located where the stimulated neurons' receptive fields predicted. Stimulating several electrodes together created patterns that the monkeys immediately recognized as simple shapes, motions or letters.",
+   "description_zh": "在猴子 V1 和 V4 区植入的 1024 通道假体，在数百个电极上诱发了光幻视，位置与受刺激神经元的感受野一致。同时刺激多个电极形成的图案，猴子能立刻认出是简单形状、运动或字母。",
+   "idea_en": "Scale a visual prosthesis to a thousand channels and letters appear.",
+   "idea_zh": "把视觉假体扩展到上千通道，字母就出现了。",
+   "paper": {
+    "url": "https://doi.org/10.1126/science.abd7435",
+    "arxiv": "",
+    "doi": "10.1126/science.abd7435",
+    "pmid": "33273097",
+    "pmcid": "",
+    "venue": "Science",
+    "title": "Shape perception via a high-channel-count neuroprosthesis in monkey visual cortex"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Open-label multicentre single-group trial (PRIMAvera); visual acuity with and without the glasses at 6 and 12 months.",
+   "method_zh": "开放标签多中心单组试验（PRIMAvera）；在 6 和 12 个月时比较戴与不戴眼镜的视力。",
+   "note": "Retinal rather than cortical; funded by Science Corporation. European approval is company-reported; not FDA-approved as of 2026.",
+   "note_zh": "作用于视网膜而非皮层；由 Science Corporation 资助。欧洲批准为公司公告；截至 2026 年未获 FDA 批准。",
+   "keywords": [
+    "PRIMA",
+    "retinal implant",
+    "AMD",
+    "Science Corporation"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/41124203/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/54c4/7618305/61e7b898f7d7/EMS207931-f001.jpg",
+     "kind": "figure",
+     "credit": "Holz et al. 2025, NEJM, Fig. 1 (Europe PMC author manuscript)",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618305/"
+    },
+    {
+     "url": "https://prima.science.xyz/share-preview.png",
+     "kind": "og",
+     "credit": "Science Corporation",
+     "licence": "© Science Corporation, from the project page",
+     "source": "https://science.xyz/technologies/prima/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "holz-2025-prima-subretinal-implant",
+   "title": "Subretinal Photovoltaic Implant to Restore Vision in Geographic Atrophy Due to AMD",
+   "year": 2025,
+   "date": "2025-10-20",
+   "authors": "Frank G. Holz, Yannick Le Mer, Mahiul M. K. Muqit, Lars-Olof Hattenbach … José-Alain Sahel",
+   "field": "writing",
+   "sub": "vision",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "PRIMA pairs a wireless subretinal photovoltaic implant with glasses that project near-infrared light onto it. In 38 people with geographic atrophy from AMD, 26 of the 32 assessed at 12 months (81%) had a clinically meaningful gain in visual acuity; 26 serious adverse events occurred in 19 participants, most resolving within two months. Science Corporation announced European approval to sell PRIMA in July 2026.",
+   "description_zh": "PRIMA 由无线视网膜下光伏植入体和向其投射近红外光的眼镜组成。在 38 位年龄相关性黄斑变性导致地图样萎缩的患者中，12 个月时接受评估的 32 人里有 26 人（81%）视力获得有临床意义的提升；19 人共发生 26 起严重不良事件，多数在两个月内缓解。Science Corporation 于 2026 年 7 月宣布 PRIMA 获欧洲上市批准。",
+   "idea_en": "Write images into the surviving retina with infrared light instead of wires.",
+   "idea_zh": "不用导线，用红外光把图像写进残存的视网膜。",
+   "paper": {
+    "url": "https://doi.org/10.1056/NEJMoa2501396",
+    "arxiv": "",
+    "doi": "10.1056/NEJMoa2501396",
+    "pmid": "41124203",
+    "pmcid": "PMC7618305",
+    "venue": "The New England Journal of Medicine",
+    "title": "Subretinal Photovoltaic Implant to Restore Vision in Geographic Atrophy Due to AMD"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "",
+   "method_zh": "",
+   "note": "Company announcement only; no published data. Breakthrough designation is not approval; timelines given in public statements have slipped.",
+   "note_zh": "仅为公司公告，没有公开数据。“突破性器械”认定不等于批准；公开表态中的时间表多次推迟。",
+   "keywords": [
+    "Neuralink",
+    "Blindsight",
+    "visual prosthesis"
+   ],
+   "source_url": "https://neuralink.com/updates/neuralink-receives-breakthrough-device-designation-for-blindsight/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://content.neuralink.com/images/updates/neuralink-receives-breakthrough-device-designation-for-blindsight/preview.jpg",
+     "kind": "og",
+     "credit": "Neuralink",
+     "licence": "© Neuralink, from the project page",
+     "source": "https://neuralink.com/updates/neuralink-receives-breakthrough-device-designation-for-blindsight/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "neuralink-2024-blindsight",
+   "title": "Neuralink Receives Breakthrough Device Designation for Blindsight",
+   "year": 2024,
+   "date": "2024-09-17",
+   "authors": "Neuralink",
+   "field": "writing",
+   "sub": "vision",
+   "kind": "device",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "Blindsight is Neuralink's planned visual-cortex implant for people with vision impairment, aiming to 'bring back sight to those who have lost it'. The FDA granted it Breakthrough Device designation in September 2024; as of December 2026 Neuralink's trials page lists no Blindsight study and no human implant had been announced.",
+   "description_zh": "Blindsight 是 Neuralink 计划中的视觉皮层植入物，面向视力障碍者，目标是“让失去视力的人重见光明”。FDA 于 2024 年 9 月授予其“突破性器械”认定；截至 2026 年 12 月，Neuralink 的试验页面没有列出 Blindsight 研究，也未宣布首例人体植入。",
+   "idea_en": "The same thread-electrode platform, turned from reading motor cortex to writing visual cortex.",
+   "idea_zh": "同一套细丝电极平台，从读取运动皮层转向写入视觉皮层。",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=FASMejN_5gs",
+    "credit": "Neuralink (Blindsight segment at 45:02)"
+   },
+   "verified": "page neuralink.com/updates 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "",
+   "method_zh": "",
+   "note": "Company page; not approved for commercial sale.",
+   "note_zh": "来自公司页面；尚未获准商业销售。",
+   "keywords": [
+    "Orion",
+    "Second Sight",
+    "Cortigent",
+    "Argus II"
+   ],
+   "source_url": "https://cortigent.com/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cortigent.com/wp-content/uploads/2026/09/orion-system.webp",
+     "kind": "og",
+     "credit": "Cortigent",
+     "licence": "© Cortigent, from the project page",
+     "source": "https://cortigent.com/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "cortigent-orion-visual-cortical-prosthesis",
+   "title": "Orion Visual Cortical Prosthesis System",
+   "year": 2026,
+   "authors": "Cortigent (formerly Second Sight)",
+   "field": "writing",
+   "sub": "vision",
+   "kind": "device",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "Orion combines a wearable camera, an external processor, a wireless implant and a 60-electrode array on the visual cortex, aiming to create useful visual perception without the eye or optic nerve. Cortigent reports that it completed a six-year US early feasibility study and holds FDA Breakthrough Device designation; it builds on the Argus II retinal prosthesis (more than 350 implants, marketed 2011–2019).",
+   "description_zh": "Orion 由可穿戴摄像头、外部处理器、无线植入体和贴在视觉皮层上的 60 电极阵列组成，旨在绕过眼睛和视神经产生有用的视觉。Cortigent 称其已完成为期六年的美国早期可行性研究，并获 FDA“突破性器械”认定；它延续了 Argus II 视网膜假体（植入超过 350 例，2011–2019 年上市）的经验。",
+   "idea_en": "Skip the eye entirely: camera in, cortex out.",
+   "idea_zh": "完全绕过眼睛：摄像头输入，皮层输出。",
+   "verified": "page cortigent.com 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Microelectrode arrays in S1 hand area; psychophysics of evoked percepts.",
+   "method_zh": "S1 手区微电极阵列；对诱发感觉做心理物理测试。",
+   "note": "Invasive, 1 participant (Nathan Copeland).",
+   "note_zh": "侵入式，1 位受试者（Nathan Copeland）。",
+   "keywords": [
+    "ICMS",
+    "somatosensory cortex",
+    "artificial touch"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/27738096/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "flesher-2016-icms-somatosensory-cortex",
+   "title": "Intracortical microstimulation of human somatosensory cortex",
+   "year": 2016,
+   "authors": "Sharlene N. Flesher, Jennifer L. Collinger, Stephen T. Foldes, Jeffrey M. Weiss … Robert A. Gaunt",
+   "field": "writing",
+   "sub": "touch",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Microstimulation in the hand area of somatosensory cortex in a man with long-term spinal cord injury evoked tactile sensations felt on specific locations of his hand, laid out somatotopically. Many felt natural (including pressure), appeared at low amplitudes, stayed stable for months, and grew in intensity with stimulus amplitude.",
+   "description_zh": "对一位长期脊髓损伤男性的体感皮层手区进行微刺激，诱发出定位于手上特定位置的触觉，并按躯体定位排列。许多感觉自然（包括压感），阈值低、数月稳定，强度随刺激幅度增加而增强。",
+   "idea_en": "The first artificial touch written directly into the human cortex.",
+   "idea_zh": "第一次把人工触觉直接写进人类皮层。",
+   "paper": {
+    "url": "https://doi.org/10.1126/scitranslmed.aaf8083",
+    "arxiv": "",
+    "doi": "10.1126/scitranslmed.aaf8083",
+    "pmid": "27738096",
+    "pmcid": "",
+    "venue": "Science Translational Medicine",
+    "title": "Intracortical microstimulation of human somatosensory cortex"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=75xslbT4QoU",
+    "credit": "TEDx Talks (talk by co-author Sliman Bensmaia)"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [
+    "bci"
+   ],
+   "signals": [
+    "intracortical",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Motor-cortex decoding plus intracortical microstimulation of somatosensory cortex; timed clinical upper-limb assessment.",
+   "method_zh": "运动皮层解码加体感皮层皮层内微刺激；用计时的临床上肢评估测试。",
+   "note": "Invasive, 1 participant.",
+   "note_zh": "侵入式，1 位受试者。",
+   "keywords": [
+    "bidirectional BCI",
+    "tactile feedback",
+    "robotic arm",
+    "Pittsburgh"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34016775/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "flesher-2021-tactile-bci-robotic-arm",
+   "title": "A brain-computer interface that evokes tactile sensations improves robotic arm control",
+   "year": 2021,
+   "authors": "Sharlene N. Flesher, John E. Downey, Jeffrey M. Weiss, Christopher L. Hughes … Robert A. Gaunt",
+   "field": "writing",
+   "sub": "touch",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "robot"
+   ],
+   "description": "A bidirectional BCI recorded motor cortex to drive a robotic arm and wrote tactile sensations into somatosensory cortex via microstimulation. With touch added to vision, the participant halved his trial times on a clinical upper-limb test (median 20.9 s to 10.2 s), mainly by spending less time trying to grasp.",
+   "description_zh": "一个双向脑机接口一边记录运动皮层来驱动机械臂，一边通过微刺激把触觉写入体感皮层。在视觉之外加上触觉后，受试者在临床上肢测试中的完成时间减半（中位数从 20.9 秒降到 10.2 秒），主要是抓握耗时变短。",
+   "idea_en": "Closing the loop with touch doubles the speed of a brain-controlled hand.",
+   "idea_zh": "用触觉闭合回路，脑控机械手的速度翻倍。",
+   "paper": {
+    "url": "https://doi.org/10.1126/science.abd0380",
+    "arxiv": "",
+    "doi": "10.1126/science.abd0380",
+    "pmid": "34016775",
+    "pmcid": "PMC8715714",
+    "venue": "Science",
+    "title": "A brain-computer interface that evokes tactile sensations improves robotic arm control"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EZRidin6wZY",
+    "credit": "Blackrock Neurotech"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Transversal multichannel intrafascicular electrodes in median and ulnar nerves; stimulation driven by prosthesis sensors.",
+   "method_zh": "正中神经与尺神经中的横向多通道束内电极；由假手传感器驱动刺激。",
+   "note": "Peripheral nerve rather than brain; invasive, 1 participant (EPFL / Scuola Superiore Sant'Anna).",
+   "note_zh": "刺激的是外周神经而非大脑；侵入式，1 位受试者（EPFL 与圣安娜高等学校）。",
+   "keywords": [
+    "bionic hand",
+    "peripheral nerve",
+    "sensory feedback",
+    "Micera"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/24500407/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "raspopovic-2014-bidirectional-hand-prosthesis",
+   "title": "Restoring natural sensory feedback in real-time bidirectional hand prostheses",
+   "year": 2014,
+   "authors": "Stanisa Raspopovic, Marco Capogrosso, Francesco Maria Petrini, Marco Bonizzato … Silvestro Micera",
+   "field": "writing",
+   "sub": "touch",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "robot"
+   ],
+   "description": "Intrafascicular electrodes in the median and ulnar nerves of an amputee delivered near-natural sensations driven by sensors on a robotic hand, while his grasp intentions were decoded in real time. Without seeing or hearing, he modulated grip force across three levels and identified the stiffness and shape of three objects.",
+   "description_zh": "在一位截肢者的正中神经和尺神经中植入束内电极，根据机械手传感器的信号传递接近自然的感觉，同时实时解码他的抓握意图。在看不见也听不见的情况下，他能在三个力度等级间调节握力，并辨认三个物体的软硬和形状。",
+   "idea_en": "Feel through a prosthetic hand by writing into the nerves that once served the real one.",
+   "idea_zh": "把感觉写进曾经服务于真手的神经，让假手也能“摸”到东西。",
+   "paper": {
+    "url": "https://doi.org/10.1126/scitranslmed.3006820",
+    "arxiv": "",
+    "doi": "10.1126/scitranslmed.3006820",
+    "pmid": "24500407",
+    "pmcid": "",
+    "venue": "Science Translational Medicine",
+    "title": "Restoring natural sensory feedback in real-time bidirectional hand prostheses"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QtPs8d4JbwY",
+    "credit": "EPFL"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Multi-electrode ICMS in S1 designed from the known encoding of tactile features.",
+   "method_zh": "依据已知的触觉特征编码，在 S1 设计多电极皮层内微刺激。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "ICMS",
+    "tactile shape",
+    "motion",
+    "Bensmaia"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39818881/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "valle-2025-tactile-edges-motion",
+   "title": "Tactile edges and motion via patterned microstimulation of the human somatosensory cortex",
+   "year": 2025,
+   "authors": "Giacomo Valle, Ali H. Alamri, John E. Downey, Robin Lienkämper … Sliman J. Bensmaia",
+   "field": "writing",
+   "sub": "touch",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Delivering microstimulation through several S1 electrodes with spatially patterned projected fields evoked the feeling of edges; more complex patterns encoded arbitrary tactile shapes. Spatiotemporal sequences produced a sense of motion across the skin whose speed and direction could be controlled, improving participants' use of brain-controlled bionic hands.",
+   "description_zh": "通过多个具有特定空间排布“投射野”的 S1 电极同时微刺激，可以诱发“边缘”的触感；更复杂的组合能编码任意触觉形状。按时空顺序刺激则能产生在皮肤上移动的感觉，速度和方向都可控制，提升了受试者使用脑控仿生手的能力。",
+   "idea_en": "From buzzes to shapes: patterned stimulation writes edges and motion onto the skin.",
+   "idea_zh": "从“嗡嗡声”到形状：图案化刺激在皮肤上写出边缘与运动。",
+   "paper": {
+    "url": "https://doi.org/10.1126/science.adq5978",
+    "arxiv": "",
+    "doi": "10.1126/science.adq5978",
+    "pmid": "39818881",
+    "pmcid": "PMC11994950",
+    "venue": "Science",
+    "title": "Tactile edges and motion via patterned microstimulation of the human somatosensory cortex"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=75xslbT4QoU",
+    "credit": "TEDx Talks (talk by senior author Sliman Bensmaia)"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Engineering review of cochlear implant subsystems and their evaluation.",
+   "method_zh": "对人工耳蜗各子系统及其评估的工程综述。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "cochlear implant",
+    "auditory prosthesis",
+    "neural prosthesis"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/19946565/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Cochlear_implant_user_%28cropped%29.jpg",
+     "kind": "photo",
+     "credit": "Hear hear!, Wikimedia Commons",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cochlear_implant_user_(cropped).jpg"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "zeng-2008-cochlear-implants-review",
+   "title": "Cochlear implants: system design, integration, and evaluation",
+   "year": 2008,
+   "authors": "Fan-Gang Zeng, Stephen Rebscher, William Harrison, Xiaoan Sun, Haihong Feng",
+   "field": "writing",
+   "sub": "hearing",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "A systems review of the cochlear implant, 'the most successful neural prosthesis', which by 2008 had given partial hearing to more than 120,000 people, half of them children who could develop nearly normal language. It walks through the speech processor, radio-frequency link, receiver-stimulator and electrode array, and the safety and reliability issues that shaped them.",
+   "description_zh": "一篇关于人工耳蜗的系统综述。人工耳蜗被称为“最成功的神经假体”，截至 2008 年已让 12 万多人恢复部分听力，其中一半是儿童，他们得以发展出接近正常的语言。文章逐一讲解言语处理器、射频链路、接收刺激器与电极阵列，以及塑造这些设计的安全性和可靠性问题。",
+   "idea_en": "The proof that writing coarse electrical patterns into nerves can give people language.",
+   "idea_zh": "一个有力的证明：向神经写入粗糙的电刺激模式，也能让人获得语言。",
+   "paper": {
+    "url": "https://doi.org/10.1109/RBME.2008.2008250",
+    "arxiv": "",
+    "doi": "10.1109/RBME.2008.2008250",
+    "pmid": "19946565",
+    "pmcid": "PMC2782849",
+    "venue": "IEEE Reviews in Biomedical Engineering",
+    "title": "Cochlear implants: system design, integration, and evaluation"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Multicentre prospective nonrandomized trial with repeated measures (CNC words, AzBio in noise).",
+   "method_zh": "多中心前瞻性非随机重复测量试验（CNC 单词、噪声中 AzBio 句子）。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "cochlear implant",
+    "speech understanding",
+    "older adults"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/32857113/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cochlear_implant_2.jpg",
+     "kind": "photo",
+     "credit": "Tiia Monto, Wikimedia Commons",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cochlear_implant_2.jpg"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "buchman-2020-cochlear-implant-hearing-aid-users",
+   "title": "Assessment of Speech Understanding After Cochlear Implantation in Adult Hearing Aid Users: A Nonrandomized Controlled Trial",
+   "year": 2020,
+   "authors": "Craig A. Buchman, Jacques A. Herzog, Jonathan L. McJunkin, Cameron C. Wick … CI532 Study Group",
+   "field": "writing",
+   "sub": "hearing",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "At 13 US centres, 96 adult hearing-aid users (median age 71) received a cochlear implant in one ear. By six months, word scores in quiet rose by 40.5 percentage points and sentence scores in noise by 24.1; 87 of 96 (91%) had a clinically important improvement in the implanted ear.",
+   "description_zh": "美国 13 个中心的 96 位成年助听器用户（中位年龄 71 岁）在一侧耳朵植入人工耳蜗。六个月时，安静环境下的单词得分提高 40.5 个百分点，噪声中的句子得分提高 24.1 个百分点；96 人中 87 人（91%）的植入耳获得有临床意义的改善。",
+   "idea_en": "Even for older adults who still use hearing aids, electrical hearing beats amplified hearing.",
+   "idea_zh": "即使对仍在用助听器的老年人，电刺激听觉也胜过放大的声音。",
+   "paper": {
+    "url": "https://doi.org/10.1001/jamaoto.2020.1584",
+    "arxiv": "",
+    "doi": "10.1001/jamaoto.2020.1584",
+    "pmid": "32857113",
+    "pmcid": "PMC7453346",
+    "venue": "JAMA Otolaryngology–Head & Neck Surgery",
+    "title": "Assessment of Speech Understanding After Cochlear Implantation in Adult Hearing Aid Users: A Nonrandomized Controlled Trial"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Retrospective case series with up to 10-year follow-up; open-set speech perception.",
+   "method_zh": "回顾性病例系列，最长随访 10 年；开放式言语感知测试。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "auditory brainstem implant",
+    "ABI",
+    "cochlear nucleus"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/19546832/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Anatomical_landmarks_in_auditory_brainstem_implant_surgery.jpg",
+     "kind": "photo",
+     "credit": "Wikimedia Commons",
+     "licence": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Anatomical_landmarks_in_auditory_brainstem_implant_surgery.jpg"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "colletti-2009-auditory-brainstem-implant",
+   "title": "Outcomes in nontumor adults fitted with the auditory brainstem implant: 10 years' experience",
+   "year": 2009,
+   "authors": "Vittorio Colletti, Robert Shannon, Marco Carner, Sheila Veronese … Liliana Colletti",
+   "field": "writing",
+   "sub": "hearing",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "When the auditory nerve is missing or destroyed, an auditory brainstem implant stimulates the cochlear nucleus directly. From 1997 to 2007, 112 patients in the authors' department received ABIs; adults without tumours scored 10–100% (average 59%) on open-set speech tests, while patients with tumours (neurofibromatosis type 2) averaged 10%.",
+   "description_zh": "当听神经缺失或被破坏时，听觉脑干植入（ABI）直接刺激耳蜗核。1997 至 2007 年间，作者所在科室共有 112 位患者接受 ABI；非肿瘤成人在开放式言语测试中得分 10%–100%（平均 59%），而肿瘤（神经纤维瘤病 2 型）患者平均仅 10%。",
+   "idea_en": "Skip the ear and the nerve: write sound straight into the brainstem.",
+   "idea_zh": "绕过耳朵和听神经，把声音直接写进脑干。",
+   "paper": {
+    "url": "https://doi.org/10.1097/MAO.0b013e3181a864f2",
+    "arxiv": "",
+    "doi": "10.1097/MAO.0b013e3181a864f2",
+    "pmid": "19546832",
+    "pmcid": "",
+    "venue": "Otology & Neurotology",
+    "title": "Outcomes in nontumor adults fitted with the auditory brainstem implant: 10 years' experience"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "stimulation",
+    "intracortical"
+   ],
+   "access": "invasive",
+   "method": "AAV-delivered ChReef in gerbil SGNs; LED-based oCIs versus acoustic and electrical stimulation; linear discriminant analysis.",
+   "method_zh": "AAV 递送 ChReef 至沙鼠螺旋神经节；比较 LED 光学耳蜗与声刺激、电刺激；线性判别分析。",
+   "note": "Animal study on the way to a clinical optical cochlear implant (Moser lab, Göttingen).",
+   "note_zh": "面向临床光学人工耳蜗的动物研究（哥廷根 Moser 实验室）。",
+   "keywords": [
+    "optical cochlear implant",
+    "optogenetics",
+    "ChReef",
+    "spectral resolution"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/42918880/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44321-026-00541-2/MediaObjects/44321_2026_541_Figa_HTML.png",
+     "kind": "figure",
+     "credit": "Albrecht et al. 2026, EMBO Molecular Medicine, synopsis figure",
+     "licence": "CC BY 4.0",
+     "source": "https://doi.org/10.1038/s44321-026-00541-2"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "albrecht-2026-multichannel-optical-cochlear-implant",
+   "title": "Multichannel optical cochlear implants enable spectrally distinct auditory activity",
+   "year": 2026,
+   "authors": "Niels Albrecht, Elisabeth Koert, Anna Vavakou, Lennart Roos … Tobias Moser",
+   "field": "writing",
+   "sub": "hearing",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "other-animal"
+   ],
+   "description": "Gerbils expressing the channelrhodopsin ChReef in spiral ganglion neurons were stimulated with optical cochlear implants of 5–10 green LEDs. Recordings in the inferior colliculus showed tonotopically ordered, spectrally distinct activity that resembled acoustic stimulation more closely than electrical implants did, with thresholds below 200 nJ.",
+   "description_zh": "研究者让沙鼠螺旋神经节神经元表达通道视紫红质 ChReef，再用含 5–10 个绿色 LED 的光学人工耳蜗刺激。下丘记录显示，光刺激产生按音调排列、频谱分明的活动，比电刺激更接近真实声音，阈值低于 200 nJ。",
+   "idea_en": "Light can be focused where current spreads, so optogenetic cochlear implants could hear in finer pitch.",
+   "idea_zh": "电流会扩散而光可以聚焦，所以光遗传人工耳蜗或许能分辨更细的音高。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s44321-026-00541-2",
+    "arxiv": "",
+    "doi": "10.1038/s44321-026-00541-2",
+    "pmid": "42918880",
+    "pmcid": "PMC13845079",
+    "venue": "EMBO Molecular Medicine",
+    "title": "Multichannel optical cochlear implants enable spectrally distinct auditory activity"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [
+    "bci"
+   ],
+   "signals": [
+    "ecog",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Beta-band LFP thresholding from the stimulating electrodes; UPDRS compared across aDBS, cDBS and random stimulation.",
+   "method_zh": "对刺激电极记录的 β 频段 LFP 设阈值；比较自适应、连续与随机刺激下的 UPDRS 评分。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "adaptive DBS",
+    "closed loop",
+    "Parkinson's disease",
+    "beta"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/23852650/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/058c/3886292/c6856fc5b997/ana0074-0449-f1.jpg",
+     "kind": "figure",
+     "credit": "Little et al. 2013, Annals of Neurology, Fig. 1",
+     "licence": "CC BY-NC-ND 3.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3886292/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "little-2013-adaptive-dbs",
+   "title": "Adaptive deep brain stimulation in advanced Parkinson disease",
+   "year": 2013,
+   "authors": "Simon Little, Alex Pogosyan, Spencer Neal, Baltazar Zavala … Peter Brown",
+   "field": "writing",
+   "sub": "dbs",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "In 8 people with Parkinson's disease, local field potentials from the DBS electrodes decided when stimulation of the subthalamic nucleus switched on. Motor scores improved by 50% (blinded) under adaptive DBS, 27% better than conventional continuous DBS, with 56% less stimulation time.",
+   "description_zh": "在 8 位帕金森病患者中，由 DBS 电极自身记录到的局部场电位决定何时开启丘脑底核刺激。自适应 DBS 使运动评分改善 50%（盲评），比传统连续 DBS 好 27%，刺激时间却减少 56%。",
+   "idea_en": "Stimulate only when the brain's own signal says the symptom is there.",
+   "idea_zh": "只在大脑自身信号显示症状出现时才刺激。",
+   "paper": {
+    "url": "https://doi.org/10.1002/ana.23951",
+    "arxiv": "",
+    "doi": "10.1002/ana.23951",
+    "pmid": "23852650",
+    "pmcid": "PMC3886292",
+    "venue": "Annals of Neurology",
+    "title": "Adaptive deep brain stimulation in advanced Parkinson disease"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "ecog",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Sensing-enabled DBS; data-driven biomarker selection; blinded randomized crossover of aDBS vs cDBS.",
+   "method_zh": "具感知功能的 DBS；数据驱动选择生物标志；自适应与连续 DBS 的盲法随机交叉比较。",
+   "note": "Invasive, 4 participants; UCSF.",
+   "note_zh": "侵入式，4 位受试者；加州大学旧金山分校。",
+   "keywords": [
+    "adaptive DBS",
+    "gamma",
+    "Parkinson's disease",
+    "UCSF"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39160351/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Typical_deep_brain_stimulation_setup.jpg",
+     "kind": "photo",
+     "credit": "Shamir R, Noecker A and McIntyre C, Wikimedia Commons",
+     "licence": "CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Typical_deep_brain_stimulation_setup.jpg"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "oehrn-2024-chronic-adaptive-dbs",
+   "title": "Chronic adaptive deep brain stimulation versus conventional stimulation in Parkinson's disease: a blinded randomized feasibility trial",
+   "year": 2024,
+   "authors": "Carina R. Oehrn, Stephanie Cernera, Lauren H. Hammer, Maria Shcherbakova … Philip A. Starr",
+   "field": "writing",
+   "sub": "dbs",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "In a blinded randomized cross-over pilot with four people with Parkinson's disease, stimulation-entrained gamma oscillations in the subthalamic nucleus or motor cortex served as personalized markers of high versus low dopamine states. Chronic adaptive DBS driven by these signals improved motor symptoms and quality of life compared with clinically optimized continuous DBS.",
+   "description_zh": "在一项针对四位帕金森病患者的盲法随机交叉试点中，丘脑底核或运动皮层中被刺激夹带的 γ 振荡，被用作个体化的高/低多巴胺状态标志。由这些信号驱动的慢性自适应 DBS，相比临床优化的连续 DBS，改善了运动症状和生活质量。",
+   "idea_en": "Personalized, data-chosen brain signals let DBS adapt at home, day and night.",
+   "idea_zh": "用数据为每个人选出脑信号，让 DBS 在日常生活中自动调节。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41591-024-03196-z",
+    "arxiv": "",
+    "doi": "10.1038/s41591-024-03196-z",
+    "pmid": "39160351",
+    "pmcid": "PMC11826929",
+    "venue": "Nature Medicine",
+    "title": "Chronic adaptive deep brain stimulation versus conventional stimulation in Parkinson's disease: a blinded randomized feasibility trial"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [
+    "bci"
+   ],
+   "signals": [
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "",
+   "method_zh": "",
+   "note": "Company press release; 'largest commercial launch of BCI' is Medtronic's claim.",
+   "note_zh": "公司新闻稿；“规模最大的脑机接口商业化”为美敦力的说法。",
+   "keywords": [
+    "Medtronic",
+    "BrainSense",
+    "Percept",
+    "adaptive DBS",
+    "FDA approval"
+   ],
+   "source_url": "https://news.medtronic.com/2025-02-24-Medtronic-earns-U-S-FDA-approval-for-the-worlds-first-Adaptive-deep-brain-stimulation-system-for-people-with-Parkinsons",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Typical_deep_brain_stimulation_setup.jpg",
+     "kind": "photo",
+     "credit": "Shamir R, Noecker A and McIntyre C, Wikimedia Commons",
+     "licence": "CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Typical_deep_brain_stimulation_setup.jpg"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "medtronic-2025-brainsense-adaptive-dbs",
+   "title": "Medtronic earns U.S. FDA approval for the world's first Adaptive deep brain stimulation system for people with Parkinson's",
+   "year": 2025,
+   "date": "2025-02-24",
+   "authors": "Medtronic",
+   "field": "writing",
+   "sub": "dbs",
+   "kind": "device",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "The FDA approved Medtronic's BrainSense Adaptive DBS, which adjusts stimulation in real time from brain activity sensed by the implanted Percept neurostimulator, for people with Parkinson's disease, after CE marking in January 2025. Medtronic cites the ADAPT-PD trial and calls it the largest commercial launch of brain-computer interface technology to date.",
+   "description_zh": "FDA 批准了美敦力的 BrainSense 自适应 DBS，用于帕金森病：它根据植入的 Percept 神经刺激器感知到的脑活动实时调整刺激，此前已于 2025 年 1 月获得欧盟 CE 认证。美敦力援引 ADAPT-PD 试验，并称这是迄今规模最大的脑机接口技术商业化。",
+   "idea_en": "Closed-loop brain stimulation becomes a standard clinical product.",
+   "idea_zh": "闭环脑刺激成为标准的临床产品。",
+   "verified": "page news.medtronic.com 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "ecog",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Multi-day intracranial recording and focal stimulation, then a chronic sensing-and-stimulation implant running biomarker-triggered therapy.",
+   "method_zh": "多日颅内记录与局部刺激，随后植入慢性感知–刺激装置，按生物标志触发治疗。",
+   "note": "n-of-1 study; generalization unknown.",
+   "note_zh": "单一受试者研究；能否推广尚不清楚。",
+   "keywords": [
+    "closed-loop DBS",
+    "depression",
+    "biomarker",
+    "UCSF"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34608328/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "scangos-2021-closed-loop-depression",
+   "title": "Closed-loop neuromodulation in an individual with treatment-resistant depression",
+   "year": 2021,
+   "authors": "Katherine W. Scangos, Ankit N. Khambhati, Patrick M. Daly, Ghassan S. Makhoul … Edward F. Chang",
+   "field": "writing",
+   "sub": "dbs",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Multi-day intracranial recording and focal stimulation first identified a personal, symptom-specific biomarker and a site where stimulation improved mood. A chronic sensing-and-stimulation device then delivered therapy only when the biomarker appeared, producing rapid and sustained improvement in one person's severe depression.",
+   "description_zh": "研究先用多日颅内记录与局部刺激，找到一位患者个人化的、与症状对应的生物标志，以及刺激后能改善情绪的位置。随后植入慢性感知–刺激设备，只在该标志出现时给予刺激，使她的重度抑郁迅速且持续地改善。",
+   "idea_en": "Find one person's depression signature, then stimulate only when it shows up.",
+   "idea_zh": "找到一个人抑郁的神经“指纹”，只在它出现时刺激。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41591-021-01480-w",
+    "arxiv": "",
+    "doi": "10.1038/s41591-021-01480-w",
+    "pmid": "34608328",
+    "pmcid": "PMC11219029",
+    "venue": "Nature Medicine",
+    "title": "Closed-loop neuromodulation in an individual with treatment-resistant depression"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=XCY8uQr2LKo",
+    "credit": "UC San Francisco (UCSF)"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "method": "Online feedback from fMRI decoders of orientation patterns in early visual cortex (decoded neurofeedback, DecNef).",
+   "method_zh": "基于早期视觉皮层朝向模式的 fMRI 解码在线反馈（解码神经反馈，DecNef）。",
+   "note": "The founding DecNef study, which Amber singled out. Non-invasive; the person only sees a feedback signal.",
+   "note_zh": "DecNef 的奠基研究，Amber 特别点名。非侵入式；受试者只看到一个反馈信号。",
+   "keywords": [
+    "DecNef",
+    "decoded neurofeedback",
+    "perceptual learning",
+    "ATR"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/22158821/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://bicr.atr.jp/decnef/wp-content/uploads/2010/07/3newfigures-J.jpg",
+     "kind": "og",
+     "credit": "ATR Brain Information Communication Research Laboratory",
+     "licence": "© ATR Brain Information Communication Research Laboratory, from the project page",
+     "source": "https://bicr.atr.jp/decnef/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "shibata-2011-decoded-neurofeedback",
+   "title": "Perceptual learning incepted by decoded fMRI neurofeedback without stimulus presentation",
+   "year": 2011,
+   "authors": "Kazuhisa Shibata, Takeo Watanabe, Yuka Sasaki, Mitsuo Kawato",
+   "field": "writing",
+   "sub": "neurofeedback",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Using online feedback from decoded fMRI signals, the team induced activity patterns in early visual cortex that corresponded to one orientation, without ever showing that orientation and without participants knowing what was to be learned. The induced activity alone caused perceptual learning specific to that orientation.",
+   "description_zh": "研究者利用解码 fMRI 信号的在线反馈，在早期视觉皮层中诱导出与某一朝向对应的活动模式；整个过程从未呈现这一朝向，受试者也不知道要学的是什么。仅靠被诱导出的脑活动，就产生了针对该朝向的知觉学习。",
+   "idea_en": "Write a pattern into the brain by rewarding it, and learning follows without the stimulus or awareness.",
+   "idea_zh": "通过奖励把一种模式“写”进大脑，无需刺激也无需觉察，学习随之发生。",
+   "paper": {
+    "url": "https://doi.org/10.1126/science.1212003",
+    "arxiv": "",
+    "doi": "10.1126/science.1212003",
+    "pmid": "22158821",
+    "pmcid": "PMC3297423",
+    "venue": "Science",
+    "title": "Perceptual learning incepted by decoded fMRI neurofeedback without stimulus presentation"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "method": "Hyperalignment-based fMRI decoding of feared categories; DecNef reward pairing.",
+   "method_zh": "基于超对齐的 fMRI 恐惧类别解码；DecNef 奖励配对。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "DecNef",
+    "fear",
+    "hyperalignment",
+    "exposure therapy"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29511106/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/36f7/5879705/528aef30789e/pnas.1721572115fig01.jpg",
+     "kind": "figure",
+     "credit": "Taschereau-Dumouchel et al. 2018, PNAS, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5879705/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "taschereau-dumouchel-2018-unconscious-fear-reduction",
+   "title": "Towards an unconscious neural reinforcement intervention for common fears",
+   "year": 2018,
+   "authors": "Vincent Taschereau-Dumouchel, Aurelio Cortese, Toshinori Chiba, J. D. Knotts, Mitsuo Kawato, Hakwan Lau",
+   "field": "writing",
+   "sub": "neurofeedback",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Instead of exposing people to spiders or snakes, the team paid them whenever their brains spontaneously produced the decoded representation of the feared animal, without conscious awareness. Decoders were built from surrogate participants via hyperalignment, and the training reduced physiological fear (skin conductance and amygdala responses).",
+   "description_zh": "研究者没有让受试者面对蜘蛛或蛇，而是在他们大脑无意识地自发出现所怕动物的解码表征时给予金钱奖励。解码器借助超对齐（hyperalignment）由“代理”受试者的数据构建，训练后生理恐惧反应（皮肤电与杏仁核反应）降低。",
+   "idea_en": "Exposure therapy without the exposure: reward the fear's neural pattern, not the encounter.",
+   "idea_zh": "不需暴露的暴露疗法：奖励的是恐惧的神经模式，而不是真正的接触。",
+   "paper": {
+    "url": "https://doi.org/10.1073/pnas.1721572115",
+    "arxiv": "",
+    "doi": "10.1073/pnas.1721572115",
+    "pmid": "29511106",
+    "pmcid": "PMC5879705",
+    "venue": "PNAS",
+    "title": "Towards an unconscious neural reinforcement intervention for common fears"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [
+    "bci"
+   ],
+   "signals": [
+    "ecog",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Classifier on intracranial recordings predicting recall; stimulation triggered by low predicted encoding.",
+   "method_zh": "基于颅内记录的分类器预测回忆；在预测编码较差时触发刺激。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "memory enhancement",
+    "closed loop",
+    "lateral temporal cortex",
+    "Kahana"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29410414/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ba4b/5802791/c7fdc92b6822/41467_2017_2753_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Ezzyat et al. 2018, Nature Communications, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5802791/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "ezzyat-2018-closed-loop-memory-stimulation",
+   "title": "Closed-loop stimulation of temporal cortex rescues functional networks and improves memory",
+   "year": 2018,
+   "authors": "Youssef Ezzyat, Paul A. Wanda, Deborah F. Levy, Allison Kadel … Michael J. Kahana",
+   "field": "writing",
+   "sub": "memory",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "In people with intracranial electrodes, a closed-loop system decoded from direct brain recordings when memory encoding was going poorly, and only then stimulated lateral temporal cortex. The stimulation rescued periods of poor encoding and improved later recall.",
+   "description_zh": "在植入颅内电极的人身上，一个闭环系统从脑记录中解码出何时记忆编码状态不佳，只在那时刺激外侧颞叶皮层。刺激挽救了编码不佳的时段，并提升了之后的回忆成绩。",
+   "idea_en": "Read the brain's memory state, and write only when it is about to forget.",
+   "idea_zh": "读出大脑的记忆状态，只在它快要遗忘时才写入。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-017-02753-0",
+    "arxiv": "",
+    "doi": "10.1038/s41467-017-02753-0",
+    "pmid": "29410414",
+    "pmcid": "PMC5802791",
+    "venue": "Nature Communications",
+    "title": "Closed-loop stimulation of temporal cortex rescues functional networks and improves memory"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "MIMO model of CA3→CA1 ensemble firing; model-derived stimulation during delayed match-to-sample trials.",
+   "method_zh": "CA3→CA1 群体放电的 MIMO 模型；在延迟匹配任务的样本阶段施加模型导出的刺激。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "memory prosthesis",
+    "hippocampus",
+    "MIMO model",
+    "CA1"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29589592/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "hampson-2018-hippocampal-memory-prosthesis",
+   "title": "Developing a hippocampal neural prosthetic to facilitate human memory encoding and recall",
+   "year": 2018,
+   "authors": "Robert E. Hampson, Dong Song, Brian S. Robinson, Dustin Fetterhoff … Sam A. Deadwyler",
+   "field": "writing",
+   "sub": "memory",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "A nonlinear multi-input, multi-output (MIMO) model learned how hippocampal CA3 firing predicts CA1 firing when a person successfully encodes a memory. Stimulating CA1 with the model's patterns during encoding improved short-term/working memory by 37%, and stimulated trials showed about 35% better short- and long-term retention.",
+   "description_zh": "一个非线性多输入多输出（MIMO）模型学习了在成功编码记忆时，海马 CA3 的放电如何预测 CA1 的放电。在编码阶段按模型输出的模式刺激 CA1，使短时/工作记忆提升 37%，受刺激试次的短期和长期保持也提高约 35%。",
+   "idea_en": "Write a person's own 'memory code' back into the hippocampus to help it store.",
+   "idea_zh": "把一个人自己的“记忆编码”写回海马，帮助它存下记忆。",
+   "paper": {
+    "url": "https://doi.org/10.1088/1741-2552/aaaed7",
+    "arxiv": "",
+    "doi": "10.1088/1741-2552/aaaed7",
+    "pmid": "29589592",
+    "pmcid": "PMC6576290",
+    "venue": "Journal of Neural Engineering",
+    "title": "Developing a hippocampal neural prosthetic to facilitate human memory encoding and recall"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=r8bix3d0tCs",
+    "credit": "ECE TUC (talk by co-author Theodore W. Berger)"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical",
+    "ecog",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Real-time slow-wave phase detection in MTL; phase-locked prefrontal stimulation during overnight sleep.",
+   "method_zh": "实时检测内侧颞叶慢波相位；在夜间睡眠中进行相位锁定的前额叶刺激。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "sleep",
+    "memory consolidation",
+    "closed-loop stimulation",
+    "slow waves"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37264156/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/faf5/10244181/b02a418a4b57/41593_2023_1324_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Geva-Sagiv et al. 2023, Nature Neuroscience, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10244181/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "geva-sagiv-2023-sleep-stimulation-memory",
+   "title": "Augmenting hippocampal-prefrontal neuronal synchrony during sleep enhances memory consolidation in humans",
+   "year": 2023,
+   "authors": "Maya Geva-Sagiv, Emily A. Mankin, Dawn Eliashiv, Shdema Epstein … Itzhak Fried",
+   "field": "writing",
+   "sub": "memory",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "During sleep, closed-loop deep brain stimulation of prefrontal cortex was timed to the active phases of slow waves in the medial temporal lobe. It enhanced sleep spindles and coupling between hippocampal ripples and thalamocortical oscillations, and improved overnight recognition memory; the same stimulation without precise timing did not help.",
+   "description_zh": "在睡眠中，对前额叶皮层的闭环深部刺激被精确对准内侧颞叶慢波的活跃相位。它增强了睡眠纺锤波以及海马涟漪与丘脑皮层振荡的耦合，并改善了过夜后的再认记忆；时机不精确的相同刺激则没有帮助。",
+   "idea_en": "Timing is everything: stimulate in rhythm with the sleeping brain to strengthen memories.",
+   "idea_zh": "时机就是一切：跟着睡眠中大脑的节律刺激，就能巩固记忆。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41593-023-01324-5",
+    "arxiv": "",
+    "doi": "10.1038/s41593-023-01324-5",
+    "pmid": "37264156",
+    "pmcid": "PMC10244181",
+    "venue": "Nature Neuroscience",
+    "title": "Augmenting hippocampal-prefrontal neuronal synchrony during sleep enhances memory consolidation in humans"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "eeg",
+    "stimulation"
+   ],
+   "access": "non-invasive",
+   "method": "EEG-based real-time detection of slow-oscillation phase; phase-locked auditory stimulation.",
+   "method_zh": "基于 EEG 的慢振荡相位实时检测；相位锁定的声音刺激。",
+   "note": "No open image available.",
+   "note_zh": "无可用的开放图片。",
+   "keywords": [
+    "closed-loop auditory stimulation",
+    "slow oscillation",
+    "sleep",
+    "memory"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/23583623/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "ngo-2013-auditory-closed-loop-sleep",
+   "title": "Auditory closed-loop stimulation of the sleep slow oscillation enhances memory",
+   "year": 2013,
+   "authors": "Hong-Viet V. Ngo, Thomas Martinetz, Jan Born, Matthias Mölle",
+   "field": "writing",
+   "sub": "memory",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Sounds played in phase with the up states of the <1 Hz slow oscillation during deep sleep enhanced the slow oscillation rhythm and phase-coupled spindles, and improved the consolidation of declarative memory. Sounds played out of phase had no effect.",
+   "description_zh": "在深睡眠中，与 <1 Hz 慢振荡“上态”同相播放的声音增强了慢振荡节律和与之相位耦合的纺锤波，并改善了陈述性记忆的巩固。异相播放的声音则无效。",
+   "idea_en": "A well-timed click can write into sleep, no electrodes needed.",
+   "idea_zh": "一个时机恰好的声音就能“写入”睡眠，无需电极。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.neuron.2013.03.006",
+    "arxiv": "",
+    "doi": "10.1016/j.neuron.2013.03.006",
+    "pmid": "23583623",
+    "pmcid": "",
+    "venue": "Neuron",
+    "title": "Auditory closed-loop stimulation of the sleep slow oscillation enhances memory"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [
+    "society"
+   ],
+   "signals": [
+    "behaviour",
+    "stimulation"
+   ],
+   "access": "non-invasive",
+   "method": "Wearable sensing at sleep onset; serial auditory incubation and dream reports.",
+   "method_zh": "入睡时的可穿戴感知；连续的声音孵化与梦境报告。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "Dormio",
+    "dream incubation",
+    "hypnagogia",
+    "MIT Media Lab"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/32480292/",
+   "code_url": "",
+   "demo_url": "https://www.media.mit.edu/projects/sleep-creativity/overview/",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://dam-prod.media.mit.edu/thumb/2018/04/17/dormio-01.1400x1400.jpg",
+     "kind": "og",
+     "credit": "MIT Media Lab",
+     "licence": "© MIT Media Lab, from the project page",
+     "source": "https://www.media.mit.edu/projects/sleep-creativity/overview/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "haar-horowitz-2020-dormio",
+   "title": "Dormio: A targeted dream incubation device",
+   "year": 2020,
+   "authors": "Adam Haar Horowitz, Tony J. Cunningham, Pattie Maes, Robert Stickgold",
+   "field": "writing",
+   "sub": "memory",
+   "kind": "device",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Dormio is a wearable electronic device that automatically delivers serial auditory dream incubations at sleep onset, presenting targeted information repeatedly during the hypnagogic period so it is incorporated into dream content, a protocol the authors call targeted dream incubation (TDI).",
+   "description_zh": "Dormio 是一种可穿戴电子设备，在入睡时自动进行连续的声音“梦境孵化”：在半梦半醒期反复呈现目标信息，让它进入梦的内容。作者把这一流程称为“定向梦境孵化”（TDI）。",
+   "idea_en": "An interface for the edge of sleep: put a theme into someone's dreams on cue.",
+   "idea_zh": "一种面向入睡边缘的接口：按提示把某个主题放进人的梦里。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.concog.2020.102938",
+    "arxiv": "",
+    "doi": "10.1016/j.concog.2020.102938",
+    "pmid": "32480292",
+    "pmcid": "PMC7590944",
+    "venue": "Consciousness and Cognition",
+    "title": "Dormio: A targeted dream incubation device"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=joYEbU2R57Q",
+    "credit": "ACM SIGCHI"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "behaviour",
+    "stimulation"
+   ],
+   "access": "non-invasive",
+   "method": "Controlled experiment: targeted dream incubation vs wake; dream reports and semantic-distance creativity measures.",
+   "method_zh": "对照实验：定向梦境孵化与清醒组比较；梦境报告与语义距离创造力测量。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "dream incubation",
+    "N1 sleep",
+    "creativity",
+    "Dormio"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37188795/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3f9c/10185495/8517b176ddc5/41598_2023_31361_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Haar Horowitz et al. 2023, Scientific Reports, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10185495/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "haar-horowitz-2023-dream-incubation-creativity",
+   "title": "Targeted dream incubation at sleep onset increases post-sleep creative performance",
+   "year": 2023,
+   "authors": "Adam Haar Horowitz, Kathleen Esfahany, Tomás Vega Gálvez, Pattie Maes … Robert Stickgold",
+   "field": "writing",
+   "sub": "memory",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Audio cues at sleep onset (N1) introduced a chosen theme into dreams. After a period of N1 sleep, people performed better on three theme-related creativity tasks than after wake, and successful dream incubation enhanced creative performance more than N1 sleep alone.",
+   "description_zh": "在入睡期（N1）播放的语音提示把选定主题带进梦里。经过一段 N1 睡眠后，人们在三项与该主题相关的创造力任务上的表现优于清醒组；而成功孵化出相关梦境，比单纯的 N1 睡眠更能提升创造力。",
+   "idea_en": "Steering what you dream about at sleep onset can make you more creative about it afterwards.",
+   "idea_zh": "在入睡时引导梦的内容，醒来后就能在这件事上更有创造力。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41598-023-31361-w",
+    "arxiv": "",
+    "doi": "10.1038/s41598-023-31361-w",
+    "pmid": "37188795",
+    "pmcid": "PMC10185495",
+    "venue": "Scientific Reports",
+    "title": "Targeted dream incubation at sleep onset increases post-sleep creative performance"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [
+    "society"
+   ],
+   "signals": [
+    "eeg",
+    "behaviour"
+   ],
+   "access": "non-invasive",
+   "method": "Questions delivered during polysomnographically verified REM sleep; answers via eye movements and facial muscle contractions.",
+   "method_zh": "在经多导睡眠图确认的 REM 期提问；通过眼动和面部肌肉收缩作答。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "lucid dreaming",
+    "REM sleep",
+    "two-way communication",
+    "interactive dreaming"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33607035/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/025a/8162929/7ff5c9f0b99d/nihms-1704833-f0001.jpg",
+     "kind": "figure",
+     "credit": "Konkoly et al. 2021, Current Biology, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "konkoly-2021-two-way-dream-communication",
+   "title": "Real-time dialogue between experimenters and dreamers during REM sleep",
+   "year": 2021,
+   "authors": "Karen R. Konkoly, Kristoffer Appel, Emma Chabani, Anastasia Mangiaruga … Ken A. Paller",
+   "field": "writing",
+   "sub": "memory",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Lucid dreamers in polysomnographically verified REM sleep perceived questions from experimenters, worked out simple answers, and answered with eye movements and facial muscle signals. Across 36 individuals, dreamers answered correctly on 29 occasions across 6 of them.",
+   "description_zh": "处于经多导睡眠图确认的 REM 睡眠中的清醒梦者，感知到实验者提出的问题、算出简单答案，并用眼动和面部肌肉信号作答。在 36 名受试者中，有 6 人共 29 次答对。",
+   "idea_en": "Dreams are not sealed off: you can ask a dreamer a question and get an answer back.",
+   "idea_zh": "梦并不是封闭的：你可以向做梦的人提问，并得到回答。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cub.2021.01.026",
+    "arxiv": "",
+    "doi": "10.1016/j.cub.2021.01.026",
+    "pmid": "33607035",
+    "pmcid": "PMC8162929",
+    "venue": "Current Biology",
+    "title": "Real-time dialogue between experimenters and dreamers during REM sleep"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Activity-dependent engram labelling with ChR2; optogenetic reactivation during fear conditioning.",
+   "method_zh": "依赖活动的印迹细胞 ChR2 标记；在恐惧条件化时光遗传再激活。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "false memory",
+    "engram",
+    "optogenetics",
+    "Tonegawa"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/23888038/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "ramirez-2013-false-memory",
+   "title": "Creating a false memory in the hippocampus",
+   "year": 2013,
+   "authors": "Steve Ramirez, Xu Liu, Pei-Ann Lin, Junghyup Suh … Susumu Tonegawa",
+   "field": "writing",
+   "sub": "optical",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "mouse"
+   ],
+   "description": "Dentate gyrus or CA1 cells active in one context were tagged with channelrhodopsin-2 and later reactivated with light while the mouse received a shock in a different context. Mice then froze in the original context, where they had never been shocked: an artificially written false fear memory.",
+   "description_zh": "研究者用通道视紫红质-2 标记小鼠在某一环境中活跃的齿状回或 CA1 细胞，之后在另一环境给予电击的同时用光重新激活这些细胞。结果小鼠在从未被电击过的原环境中出现僵住反应：一段被人工写入的虚假恐惧记忆。",
+   "idea_en": "Memories can be written, not just read: light can install a memory of something that never happened.",
+   "idea_zh": "记忆不仅可以被读出，也可以被写入：光能植入一段从未发生过的记忆。",
+   "paper": {
+    "url": "https://doi.org/10.1126/science.1239073",
+    "arxiv": "",
+    "doi": "10.1126/science.1239073",
+    "pmid": "23888038",
+    "pmcid": "",
+    "venue": "Science",
+    "title": "Creating a false memory in the hippocampus"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EXo3qA9V3eI",
+    "credit": "TED"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "eeg",
+    "stimulation"
+   ],
+   "access": "non-invasive",
+   "method": "Non-invasive stimulation frequency-tuned to each person's brain network dynamics; EEG phase-amplitude coupling and synchrony analysis.",
+   "method_zh": "按个体脑网络动态调谐频率的非侵入式刺激；EEG 相位–振幅耦合与同步分析。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "non-invasive stimulation",
+    "working memory",
+    "ageing",
+    "theta synchrony"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30962628/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://www.bu.edu/files/2019/04/electrostimulation-brain-comparison.jpg",
+     "kind": "press",
+     "credit": "Boston University",
+     "licence": "© Boston University, press image",
+     "source": "https://www.bu.edu/articles/2019/electrostimulation-can-improve-working-memory/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "reinhart-2019-working-memory-older-adults",
+   "title": "Working memory revived in older adults by synchronizing rhythmic brain circuits",
+   "year": 2019,
+   "authors": "Robert M. G. Reinhart, John A. Nguyen",
+   "field": "writing",
+   "sub": "noninvasive",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "In adults aged 60–76, 25 minutes of non-invasive stimulation tuned to each person's theta rhythm re-synchronized frontotemporal circuits. Working-memory performance improved rapidly, and the benefit outlasted the 50-minute post-stimulation period.",
+   "description_zh": "在 60–76 岁的成年人中，按每个人 θ 节律调谐的 25 分钟非侵入式刺激，使额颞回路重新同步。工作记忆成绩迅速提升，效果持续超过刺激后 50 分钟的观察期。",
+   "idea_en": "Re-tune an ageing brain's rhythms from outside the skull and memory comes back, at least for a while.",
+   "idea_zh": "从颅外重新调准衰老大脑的节律，记忆就能恢复，至少暂时如此。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41593-019-0371-x",
+    "arxiv": "",
+    "doi": "10.1038/s41593-019-0371-x",
+    "pmid": "30962628",
+    "pmcid": "PMC6486414",
+    "venue": "Nature Neuroscience",
+    "title": "Working memory revived in older adults by synchronizing rhythmic brain circuits"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "fmri",
+    "stimulation"
+   ],
+   "access": "non-invasive",
+   "method": "fcMRI-guided accelerated iTBS; open-label, MADRS remission.",
+   "method_zh": "功能连接 MRI 引导的加速 iTBS；开放标签，以 MADRS 缓解为指标。",
+   "note": "Open-label; the authors call for sham-controlled trials (see Cole 2022).",
+   "note_zh": "开放标签研究；作者呼吁进行假刺激对照试验（见 Cole 2022）。",
+   "keywords": [
+    "SAINT",
+    "SNT",
+    "TMS",
+    "iTBS",
+    "depression"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/32252538/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "cole-2020-saint-accelerated-tms",
+   "title": "Stanford Accelerated Intelligent Neuromodulation Therapy for Treatment-Resistant Depression",
+   "year": 2020,
+   "authors": "Eleanor J. Cole, Katy H. Stimpson, Brandon S. Bentzley, Merve Gulser … Nolan R. Williams",
+   "field": "writing",
+   "sub": "noninvasive",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "SAINT compresses TMS treatment for depression into five days: 50 sessions of intermittent theta-burst stimulation (1,800 pulses each), aimed with resting-state fMRI at the part of left dorsolateral prefrontal cortex most anticorrelated with subgenual cingulate. In this open-label study of 22 people, 19 of 21 (90.5%) reached remission.",
+   "description_zh": "SAINT 把抑郁症的 TMS 治疗压缩到五天：共 50 次间歇性 θ 爆发刺激（每次 1,800 个脉冲），并用静息态 fMRI 瞄准左背外侧前额叶中与膝下扣带回最反相关的位置。在这项 22 人的开放标签研究中，21 人中有 19 人（90.5%）达到缓解。",
+   "idea_en": "Personal targeting plus a high, fast dose turns weeks of TMS into days.",
+   "idea_zh": "个体化定位加上高剂量快速刺激，把数周的 TMS 疗程缩短到几天。",
+   "paper": {
+    "url": "https://doi.org/10.1176/appi.ajp.2019.19070720",
+    "arxiv": "",
+    "doi": "10.1176/appi.ajp.2019.19070720",
+    "pmid": "32252538",
+    "pmcid": "",
+    "venue": "American Journal of Psychiatry",
+    "title": "Stanford Accelerated Intelligent Neuromodulation Therapy for Treatment-Resistant Depression"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=BZBsDiq2cgc",
+    "credit": "Columbia Psychiatry (talk by Nolan Williams)"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "fmri",
+    "stimulation"
+   ],
+   "access": "non-invasive",
+   "method": "Randomized double-blind sham-controlled trial; MADRS at 4 weeks.",
+   "method_zh": "随机双盲假刺激对照试验；4 周时 MADRS 评分。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "SNT",
+    "SAINT",
+    "TMS",
+    "depression",
+    "RCT"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34711062/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "cole-2022-snt-randomized-trial",
+   "title": "Stanford Neuromodulation Therapy (SNT): A Double-Blind Randomized Controlled Trial",
+   "year": 2022,
+   "authors": "Eleanor J. Cole, Angela L. Phillips, Brandon S. Bentzley, Katy H. Stimpson … Nolan R. Williams",
+   "field": "writing",
+   "sub": "noninvasive",
+   "kind": "trial",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "A sham-controlled double-blind trial of the five-day accelerated, fMRI-targeted TMS protocol in treatment-resistant depression. At the interim analysis of 29 participants, depression scores four weeks after treatment fell by 52.5% with active stimulation versus 11.1% with sham.",
+   "description_zh": "一项针对难治性抑郁的双盲假刺激对照试验，检验五天加速、fMRI 定位的 TMS 方案。在 29 名受试者的中期分析中，治疗后四周抑郁评分在真刺激组下降 52.5%，假刺激组下降 11.1%。",
+   "idea_en": "The blinded test of SAINT: the effect survives a sham control.",
+   "idea_zh": "SAINT 的盲法检验：在假刺激对照下效果依然存在。",
+   "paper": {
+    "url": "https://doi.org/10.1176/appi.ajp.2021.20101429",
+    "arxiv": "",
+    "doi": "10.1176/appi.ajp.2021.20101429",
+    "pmid": "34711062",
+    "pmcid": "",
+    "venue": "American Journal of Psychiatry",
+    "title": "Stanford Neuromodulation Therapy (SNT): A Double-Blind Randomized Controlled Trial"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nDnqZdNwlXA",
+    "credit": "Magnus (with senior author Nolan Williams)"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "ultrasound",
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "method": "tFUS with EEG (median-nerve SEPs) and sensory discrimination tasks.",
+   "method_zh": "经颅聚焦超声结合 EEG（正中神经体感诱发电位）与辨别任务。",
+   "note": "No open image available.",
+   "note_zh": "无可用的开放图片。",
+   "keywords": [
+    "focused ultrasound",
+    "tFUS",
+    "somatosensory cortex"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/24413698/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "legon-2014-focused-ultrasound-s1",
+   "title": "Transcranial focused ultrasound modulates the activity of primary somatosensory cortex in humans",
+   "year": 2014,
+   "authors": "Wynn Legon, Tomokazu F. Sato, Alexander Opitz, Jerel Mueller … William J. Tyler",
+   "field": "writing",
+   "sub": "noninvasive",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Focused ultrasound aimed at human primary somatosensory cortex, with a beam 4.9 mm wide and 18 mm long, attenuated somatosensory evoked potentials and improved sensory discrimination. Moving the focus 1 cm forward or back abolished the effect.",
+   "description_zh": "把经颅聚焦超声对准人的初级体感皮层（声束横向 4.9 mm、轴向 18 mm），削弱了体感诱发电位并提高了感觉辨别能力。把焦点前后移动 1 cm，效果就消失了。",
+   "idea_en": "Sound, not current, can tune a few millimetres of human cortex.",
+   "idea_zh": "用声音而不是电流，就能调节人类皮层上几毫米的区域。",
+   "paper": {
+    "url": "https://doi.org/10.1038/nn.3620",
+    "arxiv": "",
+    "doi": "10.1038/nn.3620",
+    "pmid": "24413698",
+    "pmcid": "",
+    "venue": "Nature Neuroscience",
+    "title": "Transcranial focused ultrasound modulates the activity of primary somatosensory cortex in humans"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "ultrasound",
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "method": "fMRI and diffusion imaging to find targets; TUS to putamen, STN and IFC during a response-stopping task.",
+   "method_zh": "用 fMRI 与弥散成像确定靶点；在停止信号任务中对壳核、丘脑底核和下额叶施加超声刺激。",
+   "note": "No open image available.",
+   "note_zh": "无可用的开放图片。",
+   "keywords": [
+    "transcranial ultrasound",
+    "putamen",
+    "response inhibition",
+    "deep brain"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/35977493/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "nakajima-2022-ultrasound-putamen-stopping",
+   "title": "A causal role of anterior prefrontal-putamen circuit for response inhibition revealed by transcranial ultrasound stimulation in humans",
+   "year": 2022,
+   "authors": "Koji Nakajima, Takahiro Osada, Akitoshi Ogawa, Masaki Tanaka … Seiki Konishi",
+   "field": "writing",
+   "sub": "noninvasive",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Transcranial ultrasound reached deep into the human brain: stimulating the right anterior putamen, the subthalamic nucleus, or the connected anterior inferior frontal cortex each impaired people's ability to stop a response, showing that this prefrontal–putamen circuit causally supports stopping.",
+   "description_zh": "经颅超声深入人脑：分别刺激右侧前壳核、丘脑底核或与之相连的前下额叶皮层，都会损害人们停止动作的能力，表明这条前额叶–壳核通路在“刹车”中起因果作用。",
+   "idea_en": "Ultrasound can switch deep structures in and out of a task, without surgery.",
+   "idea_zh": "不开颅，超声就能让深部结构“参与”或“退出”一项任务。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.celrep.2022.111197",
+    "arxiv": "",
+    "doi": "10.1016/j.celrep.2022.111197",
+    "pmid": "35977493",
+    "pmcid": "",
+    "venue": "Cell Reports",
+    "title": "A causal role of anterior prefrontal-putamen circuit for response inhibition revealed by transcranial ultrasound stimulation in humans"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "ultrasound"
+   ],
+   "access": "non-invasive",
+   "method": "",
+   "method_zh": "",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "TUS",
+    "ITRUSST",
+    "guidelines",
+    "focused ultrasound"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39933226/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://itrusst.com/images/lab-session.jpg",
+     "kind": "og",
+     "credit": "ITRUSST",
+     "licence": "© ITRUSST, from the project page",
+     "source": "https://itrusst.com/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "murphy-2025-itrusst-tus-guide",
+   "title": "A practical guide to transcranial ultrasonic stimulation from the IFCN-endorsed ITRUSST consortium",
+   "year": 2025,
+   "authors": "Keith R. Murphy, Tulika Nandi, Benjamin Kop, Takahiro Osada … Til Ole Bergmann",
+   "field": "writing",
+   "sub": "noninvasive",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "A consensus guide from the ITRUSST consortium, endorsed by the International Federation of Clinical Neurophysiology, for running human transcranial ultrasonic stimulation well: ultrasound physics and parameters, lab equipment and transducers, experimental design and controls, safety planning, and combining TUS with imaging or electrophysiology.",
+   "description_zh": "由 ITRUSST 联盟编写、国际临床神经生理学联合会认可的人体经颅超声刺激实践指南：涵盖超声物理与参数、实验设备与换能器、实验设计与对照、安全规划，以及与成像或电生理的结合。",
+   "idea_en": "The field's shared rulebook for writing into deep brain with sound.",
+   "idea_zh": "用声音向深部大脑写入的领域通用手册。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.clinph.2025.01.004",
+    "arxiv": "",
+    "doi": "10.1016/j.clinph.2025.01.004",
+    "pmid": "39933226",
+    "pmcid": "",
+    "venue": "Clinical Neurophysiology",
+    "title": "A practical guide to transcranial ultrasonic stimulation from the IFCN-endorsed ITRUSST consortium"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [
+    "bci"
+   ],
+   "signals": [
+    "ultrasound",
+    "stimulation"
+   ],
+   "access": "non-invasive",
+   "method": "",
+   "method_zh": "",
+   "note": "Organisation's own description; no image on the site.",
+   "note_zh": "组织自述；网站无可用图片。",
+   "keywords": [
+    "Arbor Neuroscience",
+    "Forest Neurotech",
+    "FRO",
+    "ultrasound"
+   ],
+   "source_url": "https://www.arborneuroscience.org/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "arbor-neuroscience-ultrasound",
+   "title": "Arbor Neuroscience (formerly Forest Neurotech)",
+   "year": 2026,
+   "authors": "Arbor Neuroscience",
+   "field": "writing",
+   "sub": "noninvasive",
+   "kind": "project",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "A nonprofit Focused Research Organization in the Convergent Research family, building tools to intervene in brain circuits and measure how they respond. Arbor is the new name for Forest Neurotech; its ultrasound platform is the starting point, and it says its first studies are underway.",
+   "description_zh": "一家非营利的“聚焦研究组织”（属 Convergent Research 体系），开发干预脑回路并测量其反应的工具。Arbor 是 Forest Neurotech 的新名字；其超声平台是工作的起点，官网称首批研究已经开始。",
+   "idea_en": "An open, nonprofit bet on ultrasound as the next way to read and write the brain.",
+   "idea_zh": "一项以超声作为读写大脑新途径的开放、非营利押注。",
+   "verified": "page arborneuroscience.org 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "stimulation"
+   ],
+   "access": "non-invasive",
+   "method": "Modelling, physics phantoms and in-vivo mouse experiments with kHz fields.",
+   "method_zh": "建模、物理模型实验和小鼠在体实验（kHz 电场）。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "temporal interference",
+    "TI",
+    "deep brain stimulation",
+    "noninvasive"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28575667/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fbd6/6167940/cdfde756768d/fx1.jpg",
+     "kind": "figure",
+     "credit": "Grossman et al. 2017, Cell, graphical abstract",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5520675/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "grossman-2017-temporal-interference",
+   "title": "Noninvasive Deep Brain Stimulation via Temporally Interfering Electric Fields",
+   "year": 2017,
+   "authors": "Nir Grossman, David Bono, Nina Dedic, Suhasa B. Kodandaramaiah … Edward S. Boyden",
+   "field": "writing",
+   "sub": "noninvasive",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "mouse"
+   ],
+   "description": "Two high-frequency electric fields, each too fast to drive neurons, interfere to create an envelope at their difference frequency that neurons can follow. In mice this temporal interference stimulated the hippocampus without recruiting overlying cortex, and steering the currents evoked different movements.",
+   "description_zh": "两个频率都高到无法驱动神经元的电场相互干涉，产生一个以差频调制的包络，神经元能跟随这个包络。在小鼠中，这种“时间干涉”刺激了海马而没有激活其上方的皮层；改变电流配比还能诱发不同的动作。",
+   "idea_en": "Deep stimulation from the scalp, by letting two harmless fields beat against each other.",
+   "idea_zh": "让两个“无害”的电场互相拍频，就能从头皮刺激脑深部。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cell.2017.05.024",
+    "arxiv": "",
+    "doi": "10.1016/j.cell.2017.05.024",
+    "pmid": "28575667",
+    "pmcid": "PMC5520675",
+    "venue": "Cell",
+    "title": "Noninvasive Deep Brain Stimulation via Temporally Interfering Electric Fields"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "stimulation",
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "method": "Electric-field modelling, cadaver recordings, fMRI and memory tasks in healthy humans.",
+   "method_zh": "电场建模、尸体测量、健康人 fMRI 与记忆任务。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "temporal interference",
+    "hippocampus",
+    "episodic memory"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37857775/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/68c6/10620081/ba961903e2de/41593_2023_1456_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Violante et al. 2023, Nature Neuroscience, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10620081/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "violante-2023-temporal-interference-hippocampus",
+   "title": "Non-invasive temporal interference electrical stimulation of the human hippocampus",
+   "year": 2023,
+   "authors": "Ines R. Violante, Ketevan Alania, Antonino M. Cassarà, Esra Neufeld … Nir Grossman",
+   "field": "writing",
+   "sub": "noninvasive",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "The first human validation of temporal interference: modelling and cadaver measurements showed the stimulation could be focused in the hippocampus with little exposure of overlying cortex, and in healthy volunteers it modulated hippocampal activity in fMRI and improved the accuracy of episodic memory.",
+   "description_zh": "时间干涉刺激的首次人体验证：建模与尸体测量显示刺激可以聚焦到海马、对上方皮层影响很小；在健康志愿者中，它调节了 fMRI 中的海马活动，并提高了情景记忆的准确性。",
+   "idea_en": "Deep brain stimulation without surgery, now shown in people.",
+   "idea_zh": "不开颅的深部脑刺激，现在在人身上得到了证明。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41593-023-01456-8",
+    "arxiv": "",
+    "doi": "10.1038/s41593-023-01456-8",
+    "pmid": "37857775",
+    "pmcid": "PMC10620081",
+    "venue": "Nature Neuroscience",
+    "title": "Non-invasive temporal interference electrical stimulation of the human hippocampus"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "imaging",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "ChRmine + MultiSLM two-photon holographic stimulation with calcium imaging during orientation discrimination.",
+   "method_zh": "ChRmine 与 MultiSLM 双光子全息刺激，结合朝向辨别任务中的钙成像。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "holographic optogenetics",
+    "ChRmine",
+    "perception",
+    "Deisseroth"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/31320556/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://med.stanford.edu/news/all-news/2019/07/stanford-team-stimulates-neurons-to-induce-particular-perception/_jcr_content/_cq_featuredimage.coreimg.jpeg/1736929114494/deisseroth-karl-2017.jpeg",
+     "kind": "press",
+     "credit": "Stanford Medicine",
+     "licence": "© Stanford Medicine, press image",
+     "source": "https://med.stanford.edu/news/all-news/2019/07/stanford-team-stimulates-neurons-to-induce-particular-perception.html"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "marshel-2019-holographic-perception",
+   "title": "Cortical layer-specific critical dynamics triggering perception",
+   "year": 2019,
+   "authors": "James H. Marshel, Yoon Seok Kim, Timothy A. Machado, Sean Quirin … Karl Deisseroth",
+   "field": "writing",
+   "sub": "optical",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "mouse"
+   ],
+   "description": "With a new red-shifted opsin (ChRmine) and multiplexed multiphoton holography (MultiSLM), the team controlled individually chosen neurons across large volumes of mouse visual cortex. Stimulating a critical number of orientation-selective neurons recruited related neurons and made mice report the corresponding orientation, as if they had seen it.",
+   "description_zh": "借助新的红移视蛋白 ChRmine 和多路多光子全息（MultiSLM），研究者在小鼠视觉皮层的大体积范围内控制逐个选定的神经元。刺激达到临界数量的朝向选择性神经元，会招募相关神经元，并让小鼠报告相应的朝向，仿佛真的看到了它。",
+   "idea_en": "Write a percept neuron by neuron, and the animal behaves as if it saw it.",
+   "idea_zh": "逐个神经元地写入一个知觉，动物就会表现得像真的看见了。",
+   "paper": {
+    "url": "https://doi.org/10.1126/science.aaw5202",
+    "arxiv": "",
+    "doi": "10.1126/science.aaw5202",
+    "pmid": "31320556",
+    "pmcid": "PMC6711485",
+    "venue": "Science",
+    "title": "Cortical layer-specific critical dynamics triggering perception"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "imaging",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "Two-photon calcium imaging to find ensembles; holographic stimulation of pattern-completion neurons during a visual task.",
+   "method_zh": "双光子钙成像识别神经元集群；在视觉任务中全息刺激模式补全神经元。",
+   "note": "No open image available.",
+   "note_zh": "无可用的开放图片。",
+   "keywords": [
+    "neuronal ensembles",
+    "pattern completion",
+    "holographic optogenetics",
+    "Yuste"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/31257030/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "carrillo-reid-2019-holographic-ensembles",
+   "title": "Controlling Visually Guided Behavior by Holographic Recalling of Cortical Ensembles",
+   "year": 2019,
+   "authors": "Luis Carrillo-Reid, Shuting Han, Weijian Yang, Alejandro Akrouh, Rafael Yuste",
+   "field": "writing",
+   "sub": "optical",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "mouse"
+   ],
+   "description": "Using two-photon holographic optogenetics in mouse visual cortex, activating just two 'pattern completion' neurons recalled a whole behaviourally relevant ensemble and improved performance; even without any visual stimulus, this triggered the correct behavioural response.",
+   "description_zh": "在小鼠视觉皮层中使用双光子全息光遗传，仅激活两个“模式补全”神经元，就能唤起整个与行为相关的神经元集群并提升表现；即使没有任何视觉刺激，也能触发正确的行为反应。",
+   "idea_en": "Two neurons can be a key: touch them and a whole percept comes back.",
+   "idea_zh": "两个神经元就能成为钥匙：激活它们，整个知觉就会重现。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cell.2019.05.045",
+    "arxiv": "",
+    "doi": "10.1016/j.cell.2019.05.045",
+    "pmid": "31257030",
+    "pmcid": "PMC6747687",
+    "venue": "Cell",
+    "title": "Controlling Visually Guided Behavior by Holographic Recalling of Cortical Ensembles"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "imaging",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "All-optical read-write: two-photon imaging + two-photon optogenetic stimulation of hippocampal place cells during a VR task.",
+   "method_zh": "全光学读写：在 VR 任务中对海马位置细胞进行双光子成像与双光子光遗传刺激。",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "place cells",
+    "all-optical",
+    "hippocampus",
+    "Häusser"
+   ],
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33159859/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4ffb/7754708/814771e2a293/fx1.jpg",
+     "kind": "figure",
+     "credit": "Robinson et al. 2020, Cell, graphical abstract",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7754708/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "robinson-2020-place-cell-activation",
+   "title": "Targeted Activation of Hippocampal Place Cells Drives Memory-Guided Spatial Behavior",
+   "year": 2020,
+   "authors": "Nick T. M. Robinson, Lucie A. L. Descamps, Lloyd E. Russell, Moritz O. Buchholz … Michael Häusser",
+   "field": "writing",
+   "sub": "optical",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "mouse"
+   ],
+   "description": "An all-optical approach, combining two-photon calcium imaging and two-photon optogenetics, found and then selectively activated place cells that encoded behaviourally relevant locations in a virtual reality environment. Stimulating a small number of them was enough to bias mice's behaviour in a spatial memory task.",
+   "description_zh": "研究者用“全光学”方法（双光子钙成像结合双光子光遗传）在虚拟现实中找到编码行为相关位置的位置细胞，再选择性地激活它们。仅刺激少量这类细胞，就足以影响小鼠在空间记忆任务中的行为。",
+   "idea_en": "Write a 'you are here' signal into the hippocampal map and the animal acts on it.",
+   "idea_zh": "向海马地图写入一个“你在这里”的信号，动物就会据此行动。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cell.2020.09.061",
+    "arxiv": "",
+    "doi": "10.1016/j.cell.2020.09.061",
+    "pmid": "33159859",
+    "pmcid": "PMC7754708",
+    "venue": "Cell",
+    "title": "Targeted Activation of Hippocampal Place Cells Drives Memory-Guided Spatial Behavior"
+   },
+   "verified": "pubmed 2026-12-17"
+  },
+  {
+   "groups": [],
+   "also": [],
+   "signals": [
+    "stimulation"
+   ],
+   "access": "invasive",
+   "method": "",
+   "method_zh": "",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "Nobel Prize",
+    "optogenetics",
+    "channelrhodopsin",
+    "Deisseroth",
+    "Hegemann",
+    "Nagel"
+   ],
+   "source_url": "https://www.nobelprize.org/prizes/medicine/2026/press-release/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://www.nobelprize.org/uploads/2026/10/NP_POM_2026_3-2_01-1024x683.jpg",
+     "kind": "og",
+     "credit": "Nobel Prize Outreach",
+     "licence": "© Nobel Prize Outreach, from the project page",
+     "source": "https://www.nobelprize.org/prizes/medicine/2026/press-release/"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/2026-Nobel-Prize-Channelrhodopsin-Hegasy_Illustration.png",
+     "kind": "photo",
+     "credit": "Guido4, Wikimedia Commons",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:2026-Nobel-Prize-Channelrhodopsin-Hegasy_Illustration.png"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "nobel-2026-optogenetics",
+   "title": "The Nobel Prize in Physiology or Medicine 2026: light-gated ion channels and optogenetics",
+   "year": 2026,
+   "date": "2026-10-05",
+   "authors": "The Nobel Assembly at Karolinska Institutet",
+   "field": "writing",
+   "sub": "optical",
+   "kind": "project",
+   "status": "other",
+   "systems": [
+    "mouse",
+    "human"
+   ],
+   "description": "The 2026 Nobel Prize in Physiology or Medicine went to Karl Deisseroth, Peter Hegemann and Georg Nagel 'for their discoveries concerning light-gated ion channels and optogenetics', the toolset behind nearly every optical writing study in this sub-field.",
+   "description_zh": "2026 年诺贝尔生理学或医学奖授予 Karl Deisseroth、Peter Hegemann 和 Georg Nagel，以表彰他们“关于光门控离子通道与光遗传学的发现”。这一工具正是本子领域几乎所有光学写入研究的基础。",
+   "idea_en": "Writing into chosen neurons with light is now Nobel-recognised science.",
+   "idea_zh": "用光向选定神经元写入，如今已是获诺贝尔奖认可的科学。",
+   "verified": "page nobelprize.org 2026-12-17"
+  }
+ ],
+ "leads": [
+  {
+   "title": "A Brain-to-Brain Interface with a Flexible Neural Probe for Mouse Turning Control by Human Mind (2024)",
+   "url": "https://doi.org/10.1002/tee.23987",
+   "why": "DNT citekey ye2024turning: human EEG intent written into a mouse brain to steer turning; brain-to-brain writing.",
+   "status": "open",
+   "field": "transfer"
+  },
+  {
+   "title": "Intracortical microstimulation parameters modulate flight behavior in pigeon (2019)",
+   "url": "https://doi.org/10.31083/j.jin.2019.01.14",
+   "why": "DNT citekey pigeon2019: microstimulation steering an animal's flight; animal-cyborg writing.",
+   "status": "open",
+   "field": "transfer"
+  },
+  {
+   "title": "A company says it has turned pigeons into drones. Scientists are crying foul. (Neiry, 2026)",
+   "url": "https://www.inquirer.com/news/nation-world/pigeon-drone-russia-startup-biodrone-20261212.html",
+   "why": "DNT citekey neiry2026: company claim of brain-implant-steered pigeons; ethics and hype around animal BCIs.",
+   "status": "open",
+   "field": "society"
+  },
+  {
+   "title": "Fear reduction without fear through reinforcement of neural activity that bypasses conscious exposure (Koizumi et al., Nature Human Behaviour 2016)",
+   "url": "https://doi.org/10.1038/s41562-016-0006",
+   "why": "DecNef counter-conditioning of fear; companion to Taschereau-Dumouchel 2018. PubMed abstract not retrieved, so not added.",
+   "status": "open",
+   "field": "writing"
+  },
+  {
+   "title": "Noninvasive neuroimaging enhances continuous neural tracking for robotic device control (Edelman et al., Science Robotics 2019)",
+   "url": "https://doi.org/10.1126/scirobotics.aaw6844",
+   "why": "EEG BCI continuous control of a robotic arm; candidate for bci/noninvasive.",
+   "status": "open",
+   "field": "bci"
+  },
+  {
+   "title": "Neuralink speech (VOICE) trial and ALS speech results",
+   "url": "https://neuralink.com/trials/",
+   "why": "Neuralink's speech-restoration trial; details found only in conference abstracts and company posts, not verified here.",
+   "status": "open",
+   "field": "bci"
+  },
+  {
+   "title": "Neuralink: pretraining on 50,000 hours of unlabeled brain data",
+   "url": "https://neuralink.com/",
+   "why": "Company post on a self-supervised model trained on implant recordings; belongs with neural foundation models. Not verified here.",
+   "status": "open",
+   "field": "foundation"
+  },
+  {
+   "title": "Synchron Chiral brain foundation model",
+   "url": "https://synchron.com/",
+   "why": "Synchron's announced foundation model of human cognition from Stentrode data; company claim, not verified here.",
+   "status": "open",
+   "field": "foundation"
+  },
+  {
+   "title": "NeuroXess Mandarin speech BCI and reported NMPA approval (2026)",
+   "url": "https://www.neuroxess.com/",
+   "why": "Chinese ECoG speech BCI for Mandarin; reported regulatory approval in China, not verified here.",
+   "status": "open",
+   "field": "bci"
+  },
+  {
+   "title": "UCSF gait-adaptive deep brain stimulation for Parkinson's disease (Nature Medicine, 2026)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=adaptive+deep+brain+stimulation+gait+Parkinson",
+   "why": "Adaptive DBS tuned to walking; seen in UCSF coverage but paper not pinned down.",
+   "status": "open",
+   "field": "writing"
+  },
+  {
+   "title": "Closed-loop training of attention with real-time brain imaging (deBettencourt et al., Nature Neuroscience 2015)",
+   "url": "https://doi.org/10.1038/nn.3940",
+   "why": "Verified (PubMed 25664913): real-time fMRI feedback that makes the task harder when attention lapses. Left out of this batch only because no usable image was found; fits writing/neurofeedback.",
+   "status": "open",
+   "field": "writing"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "BrainNet: A Multi-Person Brain-to-Brain Interface for Direct Collaboration Between Brains",
+   "url": "https://doi.org/10.1038/s41598-019-41895-7",
+   "why_dropped": "duplicate of jiang-2019-brainnet (foundation-transfer batch); verified here too (PubMed 30992474)",
+   "from": "dnt"
+  },
+  {
+   "title": "Human Mind Control of Rat Cyborg's Continuous Locomotion with Wireless Brain-to-Brain Interface",
+   "url": "https://doi.org/10.1038/s41598-018-36885-0",
+   "why_dropped": "duplicate of zhang-2019-human-rat-cyborg (foundation-transfer batch)",
+   "from": "dnt"
+  },
+  {
+   "title": "A Brain-to-Brain Interface for Real-Time Sharing of Sensorimotor Information",
+   "url": "https://doi.org/10.1038/srep01319",
+   "why_dropped": "duplicate of paisvieira-2013-rat-brain-to-brain (foundation-transfer batch)",
+   "from": "dnt"
+  },
+  {
+   "title": "Optogenetic stimulation of a hippocampal engram activates fear memory recall",
+   "url": "https://doi.org/10.1038/nature11028",
+   "why_dropped": "duplicate of liu-2012-engram-recall (brains batch)",
+   "from": "search"
+  },
+  {
+   "title": "Induction of speech arrest and counting errors with rapid-rate transcranial magnetic stimulation (Pascual-Leone et al., Neurology 1991)",
+   "url": "https://doi.org/10.1212/wnl.41.5.697",
+   "why_dropped": "off-topic: old-v1 item (PubMed 2027485, verified); historical disruption study, weaker fit than SAINT/SNT for TMS writing, and no image available",
+   "from": "old-v1"
+  },
+  {
+   "title": "Neural population control via deep image synthesis (Bashivan et al., Science 2019)",
+   "url": "https://doi.org/10.1126/science.aav9436",
+   "why_dropped": "duplicate of bashivan-2019-neural-population-control (convergence-alignment batch)",
+   "from": "dnt"
+  }
+ ]
+}

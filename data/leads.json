@@ -1,0 +1,829 @@
+[
+ {
+  "title": "A Brain-to-Brain Interface with a Flexible Neural Probe for Mouse Turning Control by Human Mind (2024)",
+  "url": "https://doi.org/10.1002/tee.23987",
+  "why": "DNT citekey ye2024turning: human EEG intent written into a mouse brain to steer turning; brain-to-brain writing.",
+  "status": "open",
+  "field": "transfer",
+  "batch": "bci-writing"
+ },
+ {
+  "title": "Intracortical microstimulation parameters modulate flight behavior in pigeon (2019)",
+  "url": "https://doi.org/10.31083/j.jin.2019.01.14",
+  "why": "DNT citekey pigeon2019: microstimulation steering an animal's flight; animal-cyborg writing.",
+  "status": "open",
+  "field": "transfer",
+  "batch": "bci-writing"
+ },
+ {
+  "title": "A company says it has turned pigeons into drones. Scientists are crying foul. (Neiry, 2026)",
+  "url": "https://www.inquirer.com/news/nation-world/pigeon-drone-russia-startup-biodrone-20261212.html",
+  "why": "DNT citekey neiry2026: company claim of brain-implant-steered pigeons; ethics and hype around animal BCIs.",
+  "status": "open",
+  "field": "society",
+  "batch": "bci-writing"
+ },
+ {
+  "title": "Fear reduction without fear through reinforcement of neural activity that bypasses conscious exposure (Koizumi et al., Nature Human Behaviour 2016)",
+  "url": "https://doi.org/10.1038/s41562-016-0006",
+  "why": "DecNef counter-conditioning of fear; companion to Taschereau-Dumouchel 2018. PubMed abstract not retrieved, so not added.",
+  "status": "open",
+  "field": "writing",
+  "batch": "bci-writing"
+ },
+ {
+  "title": "Noninvasive neuroimaging enhances continuous neural tracking for robotic device control (Edelman et al., Science Robotics 2019)",
+  "url": "https://doi.org/10.1126/scirobotics.aaw6844",
+  "why": "EEG BCI continuous control of a robotic arm; candidate for bci/noninvasive.",
+  "status": "open",
+  "field": "bci",
+  "batch": "bci-writing"
+ },
+ {
+  "title": "Neuralink speech (VOICE) trial and ALS speech results",
+  "url": "https://neuralink.com/trials/",
+  "why": "Neuralink's speech-restoration trial; details found only in conference abstracts and company posts, not verified here.",
+  "status": "open",
+  "field": "bci",
+  "batch": "bci-writing"
+ },
+ {
+  "title": "Neuralink: pretraining on 50,000 hours of unlabeled brain data",
+  "url": "https://neuralink.com/",
+  "why": "Company post on a self-supervised model trained on implant recordings; belongs with neural foundation models. Not verified here.",
+  "status": "open",
+  "field": "foundation",
+  "batch": "bci-writing"
+ },
+ {
+  "title": "Synchron Chiral brain foundation model",
+  "url": "https://synchron.com/",
+  "why": "Synchron's announced foundation model of human cognition from Stentrode data; company claim, not verified here.",
+  "status": "open",
+  "field": "foundation",
+  "batch": "bci-writing"
+ },
+ {
+  "title": "NeuroXess Mandarin speech BCI and reported NMPA approval (2026)",
+  "url": "https://www.neuroxess.com/",
+  "why": "Chinese ECoG speech BCI for Mandarin; reported regulatory approval in China, not verified here.",
+  "status": "open",
+  "field": "bci",
+  "batch": "bci-writing"
+ },
+ {
+  "title": "UCSF gait-adaptive deep brain stimulation for Parkinson's disease (Nature Medicine, 2026)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/?term=adaptive+deep+brain+stimulation+gait+Parkinson",
+  "why": "Adaptive DBS tuned to walking; seen in UCSF coverage but paper not pinned down.",
+  "status": "open",
+  "field": "writing",
+  "batch": "bci-writing"
+ },
+ {
+  "title": "Closed-loop training of attention with real-time brain imaging (deBettencourt et al., Nature Neuroscience 2015)",
+  "url": "https://doi.org/10.1038/nn.3940",
+  "why": "Verified (PubMed 25664913): real-time fMRI feedback that makes the task harder when attention lapses. Left out of this batch only because no usable image was found; fits writing/neurofeedback.",
+  "status": "open",
+  "field": "writing",
+  "batch": "bci-writing"
+ },
+ {
+  "title": "Preserved neural dynamics across animals during learned behaviour (Safaie et al. 2023, Nature)",
+  "url": "https://doi.org/10.1038/s41586-023-06714-0",
+  "why": "Latent dynamics aligned across individual animals; field: convergence (brains), as the coordinator assigned.",
+  "status": "open",
+  "batch": "brains"
+ },
+ {
+  "title": "Shared and Distinct High-Dimensional Object Spaces in Human and Macaque Inferotemporal Cortex (DNT vanbree2026object)",
+  "url": "",
+  "why": "Cross-species object spaces; field: convergence. Extends Bao et al. 2020 (bao-2020-object-space-map).",
+  "status": "open",
+  "batch": "brains"
+ },
+ {
+  "title": "Foundation model of neural activity predicts response to new stimulus types (Wang et al. 2025, Nature)",
+  "url": "https://doi.org/10.1038/s41586-025-08829-y",
+  "why": "MICrONS digital twin; field: foundation. Pairs with microns-2025-functional-connectomics and ding-2025-like-to-like-wiring.",
+  "status": "open",
+  "batch": "brains"
+ },
+ {
+  "title": "Multi-level broad-yet-sparse input organization of LC-NE neurons revealed by multiplexed whole-brain EM reconstruction (Fish-X, bioRxiv 2025)",
+  "url": "https://doi.org/10.1101/2025.06.12.659365",
+  "why": "Whole-brain larval zebrafish EM with molecular annotation (176,810 cells per search summary, not yet checked against abstract); field: connectome/small.",
+  "status": "open",
+  "batch": "brains"
+ },
+ {
+  "title": "Fish Fire&Wire (Janelia/Google/Harvard) whole-brain activity + EM of the same larval zebrafish",
+  "url": "https://www.janelia.org/node/70289",
+  "why": "Function and connectome in one vertebrate brain; the ZAPBench fish. Peer-reviewed status unclear; field: connectome/small.",
+  "status": "open",
+  "batch": "brains"
+ },
+ {
+  "title": "The input–output connectivity of the cortico–thalamic–basal ganglia network and its molecular underpinnings (Yao et al. 2026, Nature Neuroscience)",
+  "url": "https://doi.org/10.1038/s41593-026-02525-4",
+  "why": "Second paper of the 16 Dec 2026 BICCN package; field: connectome/mammal.",
+  "status": "open",
+  "batch": "brains"
+ },
+ {
+  "title": "A Connectome of the Male Drosophila Ventral Nerve Cord (Takemura et al., eLife 2024)",
+  "url": "https://doi.org/10.7554/eLife.97769",
+  "why": "MANC; superseded in this batch by the full male CNS connectome (berg-2025-male-cns-connectome) but still the reference VNC dataset; field: connectome/fly.",
+  "status": "open",
+  "batch": "brains"
+ },
+ {
+  "title": "Other MICrONS April 2025 package papers (cell types, inhibitory connectivity, cortical column)",
+  "url": "https://www.microns-explorer.org/",
+  "why": "Companion papers to microns-2025-functional-connectomics; field: connectome/mammal.",
+  "status": "open",
+  "batch": "brains"
+ },
+ {
+  "title": "NIH BRAIN CONNECTS (whole mouse brain connectome programme)",
+  "url": "https://www.nih.gov/brain",
+  "why": "The NIH programme aiming at a mouse connectome; could not find a working programme page (old URL redirects), so not entered as a work.",
+  "status": "open",
+  "batch": "brains"
+ },
+ {
+  "title": "Eon Systems mouse emulation plans",
+  "url": "https://eon.systems/",
+  "why": "Press reports Eon plans to emulate a 70-million-neuron mouse brain within two years; company claim only.",
+  "status": "open",
+  "batch": "brains"
+ },
+ {
+  "title": "Local Intrinsic Dimension of Representations Predicts Alignment and Generalization in AI Models and Human Brain",
+  "url": "https://arxiv.org/abs/2601.22722",
+  "why": "convergence: ICML 2026 (per OpenAlex); lower local intrinsic dimension goes with stronger model-model and model-brain alignment. Verified, left out only because no open-licence image exists.",
+  "status": "open",
+  "batch": "convergence-alignment"
+ },
+ {
+  "title": "An Expanded Triple-N Dataset Reveals Hierarchical Dynamics and Cross-Species Correspondence from V1 to IT",
+  "url": "https://2026.visionsciences.org/presentation/?id=4266",
+  "why": "convergence/species: VSS 2026 poster with macaque V1-IT and human fMRI on 1,000 shared scenes; abstract only, wait for the full paper (DNT triplen2026).",
+  "status": "open",
+  "batch": "convergence-alignment"
+ },
+ {
+  "title": "Similarity of Neural Network Models: A Survey of Functional and Representational Measures",
+  "url": "https://arxiv.org/abs/2305.06329",
+  "why": "convergence/methods: ACM Computing Surveys 2025 survey of similarity measures; no usable image.",
+  "status": "open",
+  "batch": "convergence-alignment"
+ },
+ {
+  "title": "Deep problems with neural network models of human vision",
+  "url": "https://doi.org/10.1017/S0140525X22002813",
+  "why": "alignment/critique: Bowers et al., Behavioral and Brain Sciences; argues brain-prediction benchmarks do not test psychological hypotheses. No open image.",
+  "status": "open",
+  "batch": "convergence-alignment"
+ },
+ {
+  "title": "Inception loops discover what excites neurons most using deep predictive models",
+  "url": "https://doi.org/10.1038/s41593-019-0517-x",
+  "why": "alignment/tuning: Walker et al. 2019, model-synthesised most exciting inputs for mouse V1; no open image or author video found.",
+  "status": "open",
+  "batch": "convergence-alignment"
+ },
+ {
+  "title": "Better models of human high-level visual cortex emerge from natural language supervision with a large and diverse dataset",
+  "url": "https://doi.org/10.1038/s42256-023-00753-y",
+  "why": "alignment/vision: Wang et al. 2023 (CLIP explains up to R2 = 79% of voxel variance); no open image.",
+  "status": "open",
+  "batch": "convergence-alignment"
+ },
+ {
+  "title": "Inner speech in motor cortex and implications for speech neuroprostheses (Kunz et al., Cell 2025)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40816265/",
+  "why": "On Amber's list. Implanted intracortical arrays decoding inner speech; belongs with speech neuroprostheses. Mark collections amber there.",
+  "status": "open",
+  "field": "bci",
+  "batch": "decoding"
+ },
+ {
+  "title": "High-performance brain-to-text communication via handwriting (Willett et al., Nature 2021)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33981047/",
+  "why": "Old-v1 decoding candidate; invasive handwriting BCI.",
+  "status": "open",
+  "field": "bci",
+  "batch": "decoding"
+ },
+ {
+  "title": "A high-performance speech neuroprosthesis (Willett et al., Nature 2023)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37612500/",
+  "why": "Old-v1 candidate; invasive speech BCI.",
+  "status": "open",
+  "field": "bci",
+  "batch": "decoding"
+ },
+ {
+  "title": "A high-performance neuroprosthesis for speech decoding and avatar control (Metzger et al., Nature 2023)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37612505/",
+  "why": "Old-v1 candidate; invasive ECoG speech + avatar.",
+  "status": "open",
+  "field": "bci",
+  "batch": "decoding"
+ },
+ {
+  "title": "An Accurate and Rapidly Calibrating Speech Neuroprosthesis (Card et al., NEJM 2024)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39141853/",
+  "why": "Old-v1 candidate; invasive speech BCI.",
+  "status": "open",
+  "field": "bci",
+  "batch": "decoding"
+ },
+ {
+  "title": "Decoding motor imagery from the posterior parietal cortex of a tetraplegic human (Aflalo et al., Science 2015)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25999506/",
+  "why": "Old-v1 candidate for Amber's Intention row; invasive, so placed with BCIs. Cross-list to decoding/social if desired.",
+  "status": "open",
+  "field": "bci",
+  "batch": "decoding"
+ },
+ {
+  "title": "Walking naturally after spinal cord injury using a brain–spine interface (Lorach et al., Nature 2023)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37225984/",
+  "why": "Old-v1 candidate; brain-spine interface.",
+  "status": "open",
+  "field": "bci",
+  "batch": "decoding"
+ },
+ {
+  "title": "Neuralink Telepathy (device-control trial)",
+  "url": "https://neuralink.com/trials/device-control/",
+  "why": "On Amber's list; implanted BCI trial.",
+  "status": "open",
+  "field": "bci",
+  "batch": "decoding"
+ },
+ {
+  "title": "Perceptual learning incepted by decoded fMRI neurofeedback without stimulus presentation (Shibata et al., Science 2011)",
+  "url": "https://doi.org/10.1126/science.1212003",
+  "why": "Decoded neurofeedback (Amber's 2011 Science lead); belongs to writing/neurofeedback.",
+  "status": "open",
+  "field": "writing",
+  "batch": "decoding"
+ },
+ {
+  "title": "Human Replay Spontaneously Reorganizes Experience (Liu et al., Cell 2019)",
+  "url": "https://doi.org/10.1016/j.cell.2019.06.012",
+  "why": "Already in brains.json as liu-2019-human-replay (codes/memory). Suggest adding also: ['decoding'] there; it is a strong answer to Amber's Memory Decoding row (MEG decoding of replay sequences).",
+  "status": "open",
+  "field": "codes",
+  "batch": "decoding"
+ },
+ {
+  "title": "A massive 7T fMRI dataset to bridge cognitive neuroscience and artificial intelligence (Natural Scenes Dataset, Allen et al. 2022)",
+  "url": "https://naturalscenesdataset.org/",
+  "why": "Already in convergence-alignment.json as allen-2022-natural-scenes-dataset; it is the benchmark behind most decoding entries here (Takagi, MindEye, Brain-Diffuser, NSD-Imagery). Suggest adding also: ['decoding'] there.",
+  "status": "open",
+  "field": "alignment",
+  "batch": "decoding"
+ },
+ {
+  "title": "Universal Brain Model (Meta FAIR, 2026)",
+  "url": "https://github.com/facebookresearch/universal-brain",
+  "why": "Foundation model under the Brain Perception Decoder; belongs to foundation.",
+  "status": "open",
+  "field": "foundation",
+  "batch": "decoding"
+ },
+ {
+  "title": "Scaling laws for decoding images from brain activity (Banville et al., arXiv 2501.15322)",
+  "url": "https://arxiv.org/abs/2501.15322",
+  "why": "8 datasets, 84 volunteers, 498 h of EEG/MEG/3T/7T fMRI; log-linear scaling with data per subject. Verified, but no open-licence image (arXiv non-exclusive licence).",
+  "status": "open",
+  "field": "decoding",
+  "batch": "decoding"
+ },
+ {
+  "title": "Accurate decoding of natural sentences from non-invasive brain recordings (Brain2Qwerty v2, Meta 2026)",
+  "url": "https://ai.meta.com/research/publications/accurate-decoding-of-natural-sentences-from-non-invasive-brain-recordings/",
+  "why": "Meta research page lists a 2026 MEG sentence decoder; ai.meta.com blocks scripted checks and no arXiv id was found, so not verified here.",
+  "status": "open",
+  "field": "decoding",
+  "batch": "decoding"
+ },
+ {
+  "title": "Naturalistic Music Decoding from EEG Data via Latent Diffusion Models (Postolache et al., ICASSP 2025)",
+  "url": "https://arxiv.org/abs/2405.09062",
+  "why": "Non-invasive EEG music reconstruction on NMED-T; verified, no allowed image.",
+  "status": "open",
+  "field": "decoding",
+  "batch": "decoding"
+ },
+ {
+  "title": "Episodic memory retrieval success is associated with rapid replay of episode content (Wimmer et al., Nat Neurosci 2020)",
+  "url": "https://doi.org/10.1038/s41593-020-0649-z",
+  "why": "MEG replay during episodic retrieval, >60x compression; verified, no allowed image.",
+  "status": "open",
+  "field": "decoding",
+  "batch": "decoding"
+ },
+ {
+  "title": "Category-specific cortical activity precedes retrieval during memory search (Polyn et al., Science 2005)",
+  "url": "https://doi.org/10.1126/science.1117645",
+  "why": "Classic fMRI memory-reactivation decoding; verified, no allowed image.",
+  "status": "open",
+  "field": "decoding",
+  "batch": "decoding"
+ },
+ {
+  "title": "Detection of Brain Activation in Unresponsive Patients with Acute Brain Injury (Claassen et al., NEJM 2019)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31242361/",
+  "why": "Old-v1 candidate; EEG detects command following in 16 of 104 (15%) ICU patients; verified, left out for lack of an allowed image (Bodien 2024 covers the line).",
+  "status": "open",
+  "field": "decoding",
+  "batch": "decoding"
+ },
+ {
+  "title": "Willful Modulation of Brain Activity in Disorders of Consciousness (Monti et al., NEJM 2010)",
+  "url": "https://doi.org/10.1056/NEJMoa0905370",
+  "why": "54 patients, 5 could modulate activity, 1 answered yes/no; verified, mentioned in the note of owen-2006-detecting-awareness.",
+  "status": "open",
+  "field": "decoding",
+  "batch": "decoding"
+ },
+ {
+  "title": "Towards decoding inner speech from EEG and MEG (Csaky et al., bioRxiv 2025)",
+  "url": "https://www.biorxiv.org/content/10.1101/2025.10.13.682161",
+  "why": "Non-invasive inner speech decoding with mostly negative results; not yet verified via Crossref.",
+  "status": "open",
+  "field": "decoding",
+  "batch": "decoding"
+ },
+ {
+  "title": "Closed-loop training of attention with real-time brain imaging (deBettencourt et al., Nat Neurosci 2015)",
+  "url": "https://doi.org/10.1038/nn.3940",
+  "why": "Real-time fMRI decoding of attentional state used for feedback; verified, no allowed image; also fits writing/neurofeedback.",
+  "status": "open",
+  "field": "decoding",
+  "batch": "decoding"
+ },
+ {
+  "title": "Functional connectomics spanning multiple areas of mouse visual cortex (MICrONS)",
+  "url": "https://doi.org/10.1038/s41586-025-08790-w",
+  "why": "The MICrONS dataset behind the mouse digital-twin foundation model (wang-2025-mouse-foundation-model); belongs to connectome/mammal.",
+  "status": "open",
+  "field": "connectome",
+  "batch": "foundation-transfer"
+ },
+ {
+  "title": "Evolutionarily conserved neural dynamics across mice, monkeys, and humans (Codol et al., bioRxiv 2026)",
+  "url": "https://doi.org/10.64898/2026.03.06.709637",
+  "why": "Motor-cortex dynamics more conserved across species than across brain regions in one human; belongs to convergence/species (DNT codol2026).",
+  "status": "open",
+  "field": "convergence",
+  "batch": "foundation-transfer"
+ },
+ {
+  "title": "Neural population control via deep image synthesis (Bashivan et al., Science 2019)",
+  "url": "https://doi.org/10.1126/science.aav9436",
+  "why": "Model-synthesised images drive targeted macaque V4 sites; model-to-brain writing; belongs to alignment/tuning (DNT bashivan2019).",
+  "status": "open",
+  "field": "alignment",
+  "batch": "foundation-transfer"
+ },
+ {
+  "title": "Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI (Meta FAIR, Dec 2026)",
+  "url": "https://github.com/facebookresearch/brain-perception-decoder",
+  "why": "Fine-tunes the Universal Brain Model for fMRI-to-video/audio/text decoding; belongs to decoding/vision (DNT careil2026decoder).",
+  "status": "open",
+  "field": "decoding",
+  "batch": "foundation-transfer"
+ },
+ {
+  "title": "Beyond representational alignment with brain-guided language models for robust reasoning (Xiao, Du & Lin, NMI 2026)",
+  "url": "https://doi.org/10.1038/s42256-026-01278-w",
+  "why": "Brain-to-LLM transfer of intervention directions (+13 points across ten LLMs); belongs to alignment/tuning (DNT xiao2026reasoning).",
+  "status": "open",
+  "field": "alignment",
+  "batch": "foundation-transfer"
+ },
+ {
+  "title": "Sparse crosscoders for cross-layer features and model diffing (Anthropic, 2024)",
+  "url": "https://transformer-circuits.pub/2024/crosscoders/index.html",
+  "why": "Shared features across models/layers; belongs to interp.",
+  "status": "open",
+  "field": "interp",
+  "batch": "foundation-transfer"
+ },
+ {
+  "title": "A Brain-to-Brain Interface with a Flexible Neural Probe for Mouse Turning Control by Human Mind (Ye et al., 2024)",
+  "url": "https://doi.org/10.1002/tee.23987",
+  "why": "Human-to-mouse brain-to-brain control (DNT ye2024turning); only abstract-level evidence, not added.",
+  "status": "open",
+  "field": "transfer",
+  "batch": "foundation-transfer"
+ },
+ {
+  "title": "Hyper-Representations / SANE: learning from populations of neural network weights (Schürholt 2024)",
+  "url": "https://arxiv.org/abs/2410.05107",
+  "why": "Lineage of Theta weight-space models (DNT schurholt2024, sane2024).",
+  "status": "open",
+  "field": "transfer",
+  "batch": "foundation-transfer"
+ },
+ {
+  "title": "Sparse Crosscoders for Cross-Layer Features and Model Diffing (Lindsey et al. 2024)",
+  "url": "https://transformer-circuits.pub/2024/crosscoders/index.html",
+  "why": "Joint dictionaries across layers and across models; basis for model diffing. Field: interp/features (no image found).",
+  "status": "open",
+  "batch": "interp-society"
+ },
+ {
+  "title": "Gemma Scope 2: SAEs and transcoders for Gemma 3 (Google DeepMind)",
+  "url": "https://www.neuronpedia.org/",
+  "why": "Listed on Neuronpedia; primary page not verified in this pass. Field: interp/features.",
+  "status": "open",
+  "batch": "interp-society"
+ },
+ {
+  "title": "Looking Inward: Language Models Can Learn About Themselves by Introspection (Binder et al. 2024)",
+  "url": "https://arxiv.org/abs/2410.13787",
+  "why": "Behavioural introspection test (self-prediction) to pair with Lindsey 2025; arXiv licence not open, no image. Field: interp/states.",
+  "status": "open",
+  "batch": "interp-society"
+ },
+ {
+  "title": "Understanding intermediate layers using linear classifier probes (Alain & Bengio 2016)",
+  "url": "https://arxiv.org/abs/1610.01644",
+  "why": "Origin of linear probes; no open image. Field: interp/probing.",
+  "status": "open",
+  "batch": "interp-society"
+ },
+ {
+  "title": "Tracing Attention Computation Through Feature Interactions (Kamath et al. 2025)",
+  "url": "https://transformer-circuits.pub/2025/attention-qk/index.html",
+  "why": "Extends attribution graphs to attention (QK) circuits. Field: interp/circuits.",
+  "status": "open",
+  "batch": "interp-society"
+ },
+ {
+  "title": "Interpretability team priorities update (Lindsey, 3 Dec 2026) and Circuits Updates Oct/Dec 2026 (J++ lens, multilayer NLAs)",
+  "url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+  "why": "Most recent Anthropic direction-setting; could be added once read. Field: interp.",
+  "status": "open",
+  "batch": "interp-society"
+ },
+ {
+  "title": "A 'diff' tool for AI: Finding behavioral differences in new models (Anthropic, 13 Mar 2026)",
+  "url": "https://www.anthropic.com/research/diff-tool",
+  "why": "Model diffing for new model versions. Field: interp/features.",
+  "status": "open",
+  "batch": "interp-society"
+ },
+ {
+  "title": "Connectome-constrained networks predict neural activity across the fly visual system (Lappalainen et al. 2024)",
+  "url": "https://doi.org/10.1038/s41586-024-07939-3",
+  "why": "Model-to-animal predictions; belongs to the connectome field.",
+  "status": "open",
+  "batch": "interp-society"
+ },
+ {
+  "title": "The fly connectome reveals a path to the effectome (Pospisil et al. 2024)",
+  "url": "https://doi.org/10.1038/s41586-024-07982-0",
+  "why": "Perturbation-based causal estimation with a connectome prior; belongs to the connectome field.",
+  "status": "open",
+  "batch": "interp-society"
+ },
+ {
+  "title": "TechDispatch #1/2024: Neurodata (European Data Protection Supervisor)",
+  "url": "https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2024-06-03-techdispatch-12024-neurodata_en",
+  "why": "EU view: neurodata often falls under health or biometric special categories. Field: society/law.",
+  "status": "open",
+  "batch": "interp-society"
+ },
+ {
+  "title": "Council of Europe expert report on neurotechnology and Convention 108+ (2024)",
+  "url": "https://www.coe.int/en/web/data-protection/-/the-privacy-and-data-protection-implication-of-the-use-of-neurotechnology-and-neural-data-from-the-perspective-of-convention-108",
+  "why": "European expert proposals on neural data (page blocks scripts). Field: society/law.",
+  "status": "open",
+  "batch": "interp-society"
+ },
+ {
+  "title": "Even Chile's Neurorights Leave Inferred Mental Data in a Gray Zone (Lee, Stanford Law and Biosciences Blog, 27 Apr 2026)",
+  "url": "https://law.stanford.edu/2026/04/27/even-chiles-neurorights-leave-inferred-mental-data-in-a-gray-zone/",
+  "why": "Analysis of Girardi v. Emotiv and inferred data. Field: society/law.",
+  "status": "open",
+  "batch": "interp-society"
+ },
+ {
+  "title": "Contextual and combinatorial structure in sperm whale vocalisations (Sharma et al. 2024, Project CETI)",
+  "url": "https://www.nature.com/articles/s41467-024-47221-8",
+  "why": "Animal communication decoding; belongs to an animal-communication or codes field.",
+  "status": "open",
+  "batch": "interp-society"
+ },
+ {
+  "title": "Electrotonic structure and synapse arrangement across Drosophila visual neurons (Matsliah & Borst, bioRxiv 2026)",
+  "url": "https://doi.org/10.64898/2026.12.16.774666",
+  "why": "CC BY preprint posted in the week of 16 Dec 2026; full text and figures were not online yet when checked on 20 Dec. Field: connectome/fly.",
+  "status": "open",
+  "field": "connectome",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "One rule to wire them all: head direction rings and grid tori (Barry, de Cothi, Shipley, bioRxiv 2026)",
+  "url": "https://doi.org/10.64898/2026.12.18.775151",
+  "why": "CC BY preprint posted in the week of 16 Dec 2026; full text and figures were not online yet when checked on 20 Dec. Field: codes/space.",
+  "status": "open",
+  "field": "codes",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Calibrating a brain foundation model to individual viewers (Hauser, Kavak, Lee, Saggar, bioRxiv 2026)",
+  "url": "https://doi.org/10.64898/2026.12.10.772790",
+  "why": "Adapts TRIBE v2 to individuals (HCP and Spacetop data); CC BY, but no figure URL was reachable on 20 Dec. Field: foundation/universal.",
+  "status": "open",
+  "field": "foundation",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Encoding differences between left and right precentral gyrus in an individual with tetraplegia revealed by simultaneous neural control of two cursors (Ottenhoff et al., bioRxiv 2026)",
+  "url": "https://doi.org/10.64898/2026.12.09.769710",
+  "why": "BrainGate two-cursor control; CC BY-NC-ND preprint, abstract only read so far. Field: bci/motor.",
+  "status": "open",
+  "field": "bci",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Neural representations of cognition in Broca's area (Kunz et al., bioRxiv 2026)",
+  "url": "https://doi.org/10.64898/2026.12.07.772117",
+  "why": "Intracortical recordings from Broca's area by the inner-speech team; no open licence, so no figure. Field: codes/language or bci/speech.",
+  "status": "open",
+  "field": "codes",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "In-sensor reservoir computing using genetically modified neuronal cultures for image recognition (Monma et al., bioRxiv 2026)",
+  "url": "https://doi.org/10.64898/2026.12.15.774126",
+  "why": "Living neuronal cultures as an in-sensor reservoir; no open licence, no figure. Field: organoid/reservoir.",
+  "status": "open",
+  "field": "organoid",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Spontaneous Organization of Hopfield-Like Networks in Constrained Neuronal Cultures (Murota et al., bioRxiv 2026)",
+  "url": "https://doi.org/10.64898/2026.12.17.774719",
+  "why": "Attractor-like memory in patterned cultures; no open licence, no figure. Field: organoid/learning.",
+  "status": "open",
+  "field": "organoid",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Strong Optogenetic Activation of Macaque V1 is Inefficiently Converted into Perceptual Detection (Falkowska-Kisiel et al., bioRxiv 2026)",
+  "url": "https://doi.org/10.64898/2026.12.15.774211",
+  "why": "A limit on writing percepts into primate visual cortex with optogenetics; no open licence, no figure. Field: writing/optical.",
+  "status": "open",
+  "field": "writing",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Science Advances 'Connectomics turns 20' collection, 16 Dec 2026 (Dorkenwald, Wanner & Collman: Dense synapse-resolution connectomes: From fruit fly to zebrafish and mouse)",
+  "url": "https://doi.org/10.1126/sciadv.aeg8814",
+  "why": "Review set with 'The C. elegans connectome at 40: Where now?' (10.1126/sciadv.aei4901), 'Multiscale and multimodal connectomes of the mouse brain' (10.1126/sciadv.aej6508) and the editorial (10.1126/sciadv.aeo3006); science.org returned 403, so licences and abstracts could not be read.",
+  "status": "open",
+  "field": "connectome",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Deterministic three-dimensional neural microcircuits for biological computation (Wang et al., Science Advances 2026)",
+  "url": "https://doi.org/10.1126/sciadv.ael0460",
+  "why": "Engineered 3D neural microcircuits used for computation; science.org returned 403, abstract seen only through Crossref. Field: organoid/platforms.",
+  "status": "open",
+  "field": "organoid",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "From neuron morphology and projection maps to whole-brain circuit neuroscience (Mitra, Dong, Peng, Ascoli, Nature 2026)",
+  "url": "https://doi.org/10.1038/s41586-026-11366-x",
+  "why": "Companion Perspective to mitra-2026-mouse-brain-circuit-architecture; not open access, so no figure. Field: connectome/mammal.",
+  "status": "open",
+  "field": "connectome",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Discrete spatial navigation as a complement to point-and-click in brain-computer interfaces (Ali et al., J. Neural Eng. 2026)",
+  "url": "https://doi.org/10.1088/1741-2552/aecfae",
+  "why": "CC BY; a BCI control scheme beyond the cursor. The figure URLs on the IOP page could not be resolved. Field: bci/motor.",
+  "status": "open",
+  "field": "bci",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming (Wang et al., arXiv 2026)",
+  "url": "https://arxiv.org/abs/2612.29333",
+  "why": "Weight-space programming applied to robot policies; arXiv default licence and no project page found. Field: weights/edit.",
+  "status": "open",
+  "field": "weights",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data (Sobrecueva Menendez, arXiv 2026)",
+  "url": "https://arxiv.org/abs/2612.26234",
+  "why": "Another check on weight-space programming, with code and transcripts; not read in full. Field: weights/edit.",
+  "status": "open",
+  "field": "weights",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs (Krüger et al., arXiv 2026)",
+  "url": "https://arxiv.org/abs/2612.27474",
+  "why": "Which abilities an open-weight LLM needs to do weight-space programming; not read in full. Field: weights/edit.",
+  "status": "open",
+  "field": "weights",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Sampling a Language Model by Perturbing Its Weights (Gupta et al., arXiv 2026)",
+  "url": "https://arxiv.org/abs/2612.27227",
+  "why": "Weight perturbation as a sampling method; fit to weights/geometry not yet judged.",
+  "status": "open",
+  "field": "weights",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Are we aligned yet? (Dong, Pham, Mei, arXiv 2026; UniReps 2026 workshop)",
+  "url": "https://arxiv.org/abs/2612.27075",
+  "why": "A critique of brain-model alignment claims; CC BY-NC-ND and the arXiv HTML has no figures. Field: alignment/critique.",
+  "status": "open",
+  "field": "alignment",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share (Tzevelekou et al., arXiv 2026)",
+  "url": "https://arxiv.org/abs/2612.28320",
+  "why": "Workshop paper on what drives LLM-brain alignment in reading; not read in full. Field: alignment/language.",
+  "status": "open",
+  "field": "alignment",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "A Shared Vocabulary for Latent Thoughts: Training-Free Cross-Model Transfer of Intermediate Representations via Jacobian-Lens Directions (Serdyuk & Ischenko, arXiv 2026)",
+  "url": "https://arxiv.org/abs/2612.24054",
+  "why": "Cross-model transfer with Jacobian-lens directions; new and unreviewed, to weigh against zeng-2026-lossless-but-meaningless. Field: transfer/latent.",
+  "status": "open",
+  "field": "transfer",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Which neural network layers have stable representations? (Oral, Torre Tresols, Schütt, arXiv 2026)",
+  "url": "https://arxiv.org/abs/2612.24650",
+  "why": "Companion to oral-2026-bayescompare on the stability of representations across training runs. Field: convergence/methods.",
+  "status": "open",
+  "field": "convergence",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Intracranial recordings from different subjects as a geometry prior for reading natural sounds from human fMRI (Shalev & Tamir, arXiv 2026)",
+  "url": "https://arxiv.org/abs/2612.28496",
+  "why": "Uses ECoG geometry from other people to help fMRI sound decoding; the arXiv HTML has no figures. Field: decoding/sound.",
+  "status": "open",
+  "field": "decoding",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "A trainable world-model environment platform for embodied animal simulation (He, arXiv 2026)",
+  "url": "https://arxiv.org/abs/2612.23869",
+  "why": "Single-author platform paper for embodied animal models; fit to connectome/emulation not yet judged.",
+  "status": "open",
+  "field": "connectome",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Beware of creating digital hells: why decent treatment of AI matters for human safety (Belkin & Chen, Nature 2026)",
+  "url": "https://doi.org/10.1038/d41586-026-04044-5",
+  "why": "Nature comment on the treatment of AI systems; text not readable without a subscription. Field: society/minds.",
+  "status": "open",
+  "field": "society",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Whose self-schema? Distinguishing self-models from learned models of human self-report in AI (Acuña, PNAS 2026)",
+  "url": "https://doi.org/10.1073/pnas.2638367123",
+  "why": "On whether LLM self-reports reflect a self-model; pnas.org returned 403, abstract not read. Field: society/minds or interp/states.",
+  "status": "open",
+  "field": "society",
+  "batch": "latest-2026-12"
+ },
+ {
+  "title": "Ethics of brain emulations (Sandberg 2014, J Exp Theor Artif Intell 26(3):439–457)",
+  "url": "https://doi.org/10.1080/0952813X.2014.895113",
+  "why": "Key text on the moral status of emulations; metadata verified via Crossref but the abstract could not be read (publisher blocks scripts), so no entry was written.",
+  "status": "open",
+  "batch": "neuroethics"
+ },
+ {
+  "title": "Brain leaks and consumer neurotechnology (Ienca, Haselager, Emanuel 2018, Nature Biotechnology)",
+  "url": "https://doi.org/10.1038/nbt.4240",
+  "why": "Early warning about consumer EEG data; metadata verified via PubMed, but no abstract or full text could be read.",
+  "status": "open",
+  "batch": "neuroethics"
+ },
+ {
+  "title": "Eleos AI Research reports (Taking AI Welfare Seriously; Studying AI welfare empirically)",
+  "url": "https://eleosai.org/",
+  "why": "Model-welfare research nonprofit; the first report is already an entry (long-2024-taking-ai-welfare-seriously).",
+  "status": "open",
+  "batch": "neuroethics"
+ },
+ {
+  "title": "Preconfigured neuronal firing sequences in human brain organoids (van der Molen et al., Nature Neuroscience 2025)",
+  "url": "https://doi.org/10.1038/s41593-025-02111-0",
+  "why": "Structured firing sequences emerge in organoids without experience; DNT vandermolen2025sequences. Belongs in organoid/models or codes; no open image found.",
+  "status": "open",
+  "batch": "organoid"
+ },
+ {
+  "title": "Developing a binary communication protocol between biological neural networks using virtual white matter (Khantan et al., J Neural Eng 2026)",
+  "url": "https://doi.org/10.1088/1741-2552/ae840f",
+  "why": "3-bit words sent between separate cultures (bit accuracy 75–90%, word >52%, chance 12.5%); DNT khantan2026binary. Not open licence, no image.",
+  "status": "open",
+  "batch": "organoid"
+ },
+ {
+  "title": "Long-Term Potentiation and Closed-Loop Learning in Paired Brain Organoids for CNS Drug Discovery (Rountree et al., bioRxiv 2025)",
+  "url": "https://doi.org/10.1101/2025.07.03.663054",
+  "why": "Paired organoids show LTP and improve in a Pac-Man-style maze with feedback; DNT rountree2025. Preprint, no image.",
+  "status": "open",
+  "batch": "organoid"
+ },
+ {
+  "title": "In vitro To In vivo: Bidirectional and High-Precision Generation of In Vitro and In Vivo Neuronal Spike Data (Shimono, bioRxiv 2025)",
+  "url": "https://doi.org/10.1101/2025.03.26.645366",
+  "why": "Transformer translating between slice and in vivo spiking; DNT shimono2026invivo. Fits organoid/models or transfer.",
+  "status": "open",
+  "batch": "organoid"
+ },
+ {
+  "title": "NUS Medicine, DayOne and Cortical Labs biological data center prototype in Singapore (2026)",
+  "url": "https://medicine.nus.edu.sg/news/nus-medicine-dayone-and-cortical-labs-unveil-biological-data-center-prototype-in-singapore/",
+  "why": "20-unit CL1 rack at NUS; page loads but content blocked to scripts, so not verified.",
+  "status": "open",
+  "batch": "organoid"
+ },
+ {
+  "title": "The Biological Computing Co. (TBC) neuron-derived AI model, AWS partnership (2026)",
+  "url": "https://www.tbc.co/press-releases/aws-partnership",
+  "why": "Company claims a neuron-derived optimizer for video generation; company-reported only.",
+  "status": "open",
+  "batch": "organoid"
+ },
+ {
+  "title": "Melloni & Dehaene (2026, Neuron): proposed cognitive tests of representation, memory and prediction for organoids",
+  "url": "https://biocomputers.co.uk/state-of-biocomputing-2026/",
+  "why": "Cited in a secondary review; primary paper not located/verified.",
+  "status": "open",
+  "batch": "organoid"
+ },
+ {
+  "title": "SpiNNaker2: A Large-Scale Neuromorphic System for Event-Based and Asynchronous Machine Learning (arXiv:2401.04491)",
+  "url": "https://arxiv.org/abs/2401.04491",
+  "why": "Third neuromorphic platform; left out to keep neuromorphic to two contrast cases.",
+  "status": "open",
+  "batch": "organoid"
+ },
+ {
+  "title": "Organoid-in-robot work from Tianjin University / SUSTech (MetaBOC, 2024)",
+  "url": "https://www.discovermagazine.com/meet-the-scientists-connecting-lab-grown-mini-brains-to-robots-384",
+  "why": "Mentioned in coverage of organoid robots; primary paper not checked.",
+  "status": "open",
+  "batch": "organoid"
+ },
+ {
+  "title": "Brain Organoid Computing – an Overview (arXiv:2503.19770)",
+  "url": "https://arxiv.org/abs/2503.19770",
+  "why": "Review of organoid computing; not checked.",
+  "status": "open",
+  "batch": "organoid"
+ },
+ {
+  "title": "Circuit Insights: Towards Interpretability Beyond Activations (WeightLens, CircuitLens)",
+  "url": "https://arxiv.org/abs/2510.14936",
+  "why": "Interprets transcoder features directly from weights; venue not confirmed (arXiv default licence, no visual).",
+  "status": "open",
+  "batch": "weights"
+ },
+ {
+  "title": "Linear Mode Connectivity and the Lottery Ticket Hypothesis",
+  "url": "https://arxiv.org/abs/1912.05671",
+  "why": "ICML 2020; cited in the lottery-ticket note rather than as its own entry.",
+  "status": "open",
+  "batch": "weights"
+ },
+ {
+  "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+  "url": "https://arxiv.org/abs/2106.09685",
+  "why": "The low-rank weight update that Text-to-LoRA and DnD generate; generic fine-tuning method, left as a lead.",
+  "status": "open",
+  "batch": "weights"
+ }
+]

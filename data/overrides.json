@@ -1,0 +1,255 @@
+{
+ "patch_works": {
+  "beinao-2026-beinao-1-implantations": {
+   "images": []
+  },
+  "dorkenwald-2024-flywire-whole-brain": {
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ]
+  },
+  "eon-2026-embodied-fly": {
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ]
+  },
+  "bao-2020-object-space-map": {
+   "collections": [
+    "amber",
+    "start"
+   ]
+  },
+  "huth-2016-semantic-maps": {
+   "collections": [
+    "amber",
+    "start"
+   ]
+  },
+  "schrimpf-2021-neural-architecture-language": {
+   "collections": [
+    "start"
+   ]
+  },
+  "huh-2024-platonic-representation": {
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ]
+  },
+  "marcos-manchon-2026-platonic-human-brain": {
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ]
+  },
+  "banville-2026-universal-brain-model": {
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ]
+  },
+  "dascoli-2026-tribe-v2": {
+   "collections": [
+    "amber",
+    "start"
+   ]
+  },
+  "wang-2026-latent-bridge": {
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ]
+  },
+  "li-2026-neuroplato": {
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ]
+  },
+  "horikawa-2025-mind-captioning": {
+   "collections": [
+    "amber",
+    "start"
+   ]
+  },
+  "tang-2023-semantic-decoder": {
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ],
+   "also": [
+    "society"
+   ]
+  },
+  "kunz-2025-inner-speech-motor-cortex": {
+   "collections": [
+    "amber",
+    "start"
+   ]
+  },
+  "lorach-2023-brain-spine-interface": {
+   "collections": [
+    "start"
+   ]
+  },
+  "shibata-2011-decoded-neurofeedback": {
+   "collections": [
+    "amber",
+    "start"
+   ]
+  },
+  "templeton-2024-scaling-monosemanticity": {
+   "collections": [
+    "start"
+   ]
+  },
+  "lindsey-2025-biology-llm": {
+   "collections": [
+    "start"
+   ]
+  },
+  "kagan-2022-dishbrain": {
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ]
+  },
+  "schweiger-2026-pulse": {
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ]
+  },
+  "yuste-2017-four-ethical-priorities": {
+   "collections": [
+    "dnt",
+    "start"
+   ]
+  },
+  "knyazev-2026-theta": {
+   "title": "Theta: A Foundation Model of Neural Networks",
+   "year": 2026,
+   "authors": "Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, Léo Meynent, … Damian Borth",
+   "field": "weights",
+   "sub": "foundation",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "vision-model",
+    "llm",
+    "audio-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "also": [
+    "transfer"
+   ],
+   "description": "Weight Space Labs' Theta is a 3B-parameter model (with 200M and 1B versions) trained directly on the weights of 50,000 curated open-weight networks, selected from a pool of more than 3.2 million Hugging Face models (170B weight tokens). It encodes any network into a compact latent and decodes it back into working weights: 94% of models have their nearest latent neighbour in the same domain, a ResNet-50 compressed 2× and decoded reaches 60.4% ImageNet top-1 (67.4% after 10 latent refinement steps; original 76.3%), and a small CIFAR-10 CNN reaches 66% test accuracy in 2.8× fewer steps by moving through the latent space than with Adam.",
+   "description_zh": "Weight Space Labs 的 Theta 是一个 30 亿参数的模型（另有 2 亿和 10 亿参数版本），直接在 5 万个精选开放权重网络的权重上训练，这些网络选自 Hugging Face 上超过 320 万个模型（共 1700 亿个权重 token）。它把任意网络编码成紧凑的潜表示，再解码回可用的权重：94% 的模型在潜空间中的最近邻来自同一领域；ResNet-50 压缩 2 倍后解码，ImageNet top-1 为 60.4%，在潜空间精修 10 步后为 67.4%（原模型 76.3%）；一个小型 CIFAR-10 CNN 在潜空间中移动，达到 66% 测试准确率所需步数比在权重上用 Adam 少 2.8 倍。",
+   "idea_en": "Learn from the networks themselves, the way image models learn from pixels.",
+   "idea_zh": "像图像模型从像素中学习一样，从网络本身学习。",
+   "method": "Variational autoencoder over tokenised weights with symmetry handling; pretraining on a curated Hugging Face model zoo; embedding, reconstruction, refinement and latent optimisation tests.",
+   "method_zh": "在切分为 token 的权重上训练变分自编码器，并处理权重对称性；在精选的 Hugging Face 模型动物园上预训练；测试嵌入、重建、精修与潜空间优化。",
+   "keywords": [
+    "Theta",
+    "Weight Space Labs",
+    "foundation model of weights",
+    "latent optimisation"
+   ],
+   "source_url": "https://weightspacelabs.ai/theta/",
+   "code_url": "https://github.com/weightspacelabs/theta",
+   "demo_url": "",
+   "data_url": "https://huggingface.co/collections/weightspacelabs/theta",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.25075v1/teaser.png",
+     "kind": "figure",
+     "credit": "Knyazev et al. 2026, arXiv:2612.25075, Fig. 1",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2612.25075"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ],
+   "verified": "arxiv abs + project page 2026-12-17",
+   "date": "2026-12-08",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.25075",
+    "arxiv": "2612.25075",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Theta: A Foundation Model of Neural Networks"
+   },
+   "note": "Released 8 December 2026 (project page); arXiv preprint 15 December 2026. Numbers are the lab's own and not yet peer-reviewed. This is the 'whole weight lab' work Amber pointed to. Moved here from Representation Transfer, where the first build had filed it.",
+   "note_zh": "2026 年 12 月 8 日发布（项目页），arXiv 预印本于 12 月 15 日上线。数字来自该实验室自己的报告，尚未经同行评审。这就是 Amber 所说的 “whole weight lab” 的工作。 首版构建曾把它放在“表征迁移”下，现移到这里。",
+   "groups": [
+    "weight-space-labs",
+    "hsg-aiml"
+   ]
+  },
+  "long-2024-taking-ai-welfare-seriously": {
+   "sub": "models"
+  },
+  "butlin-2023-consciousness-in-ai": {
+   "sub": "models"
+  },
+  "anthropic-2025-model-welfare": {
+   "sub": "models"
+  },
+  "meng-2022-rome": {
+   "also": [
+    "weights"
+   ]
+  },
+  "ainsworth-2022-git-re-basin": {
+   "also": [
+    "weights"
+   ]
+  },
+  "sturb-2025-wbe-ai-welfare": {
+   "also": [
+    "interp",
+    "society"
+   ]
+  },
+  "nasem-2021-neural-organoids-chimeras": {
+   "also": [
+    "society"
+   ]
+  },
+  "boyd-2026-consciousness-views-biocomputers": {
+   "also": [
+    "society"
+   ]
+  },
+  "jackson-2025-uk-organoid-regulation": {
+   "also": [
+    "society"
+   ]
+  },
+  "hartung-2023-baltimore-declaration": {
+   "also": [
+    "society"
+   ]
+  }
+ }
+}

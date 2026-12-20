@@ -2,7 +2,7 @@
 
 A map of neural representation across animal brains, human neuroscience and AI models, compiled by Reality Design Lab: connectomes and whole-brain emulation, neural codes, brain–model alignment, representational convergence (the Platonic hypothesis), brain foundation models, representation transfer between models and brains, brain decoding, brain–computer interfaces, brain stimulation and writing, interpretability as the neuroscience of models, neural organoids and biological computing, and neurorights. Every entry was checked against its source (arXiv, Crossref, PubMed or the work's own page).
 
-https://neural.reality.design · 2026-12-17 · 520 works · 103 groups & people
+https://neural.reality.design · 2026-12-20 · 542 works · 103 groups & people
 
 ## How an AI assistant should use this file
 
@@ -119,6 +119,15 @@ The complete adult and larval Drosophila connectomes and the models built direct
 
 Cubic-millimetre reconstructions of mouse and human cortex that join structure to recorded function.
 
+#### The input–output connectivity of the cortico–thalamic–basal ganglia network and its molecular underpinnings — Shenqin Yao, Hannah Choi, Eric M. Li, Nicholas A. Lusk, … Hongkui Zeng (2026)
+- Type: Paper · Status: Peer-reviewed · Access: In vitro · Systems: Mouse
+- Idea: The cortico–thalamic–basal ganglia loop is built from five parallel modules, and its wiring can be tied to transcriptomic cell types.
+- What: A mesoscale input–output connectome of the mouse cortico–thalamic–basal ganglia network, related to transcriptomic cell types. Extending the Allen Mouse Brain Connectivity Atlas, the team generated 851 standardised retrograde monosynaptic rabies virus tracing experiments and integrated them with earlier anterograde data. The network is reciprocal, modular and hierarchical: five corresponding cortical, thalamic and striatal modules form parallel subnetworks with integrative nodes. Retrograde labelling with sequencing revealed previously unrecognised projection-specific cell types in visual cortex and superior colliculus.
+- How: 851 standardised retrograde monosynaptic rabies tracing experiments integrated with earlier anterograde tracing, compared with a spatial transcriptomic cell-type map, and checked by retrograde labelling with sequencing.
+- Note: Open access (CC BY-NC-ND 4.0), online 9 Dec 2026; a companion to the BICCN circuit paper of 16 Dec 2026 (mitra-2026-mouse-brain-circuit-architecture). Mesoscale tracing, not synapse resolution.
+- Paper: https://doi.org/10.1038/s41593-026-02525-4 (Nature Neuroscience) doi:10.1038/s41593-026-02525-4
+- Page: https://www.nature.com/articles/s41593-026-02525-4
+
 #### Connecting single-cell transcriptomes to projectomes in the mouse visual cortex — Staci A. Sorensen, Nathan W. Gouwens, Yun Wang, … Hongkui Zeng (2026)
 - Type: Paper · Status: Peer-reviewed · Access: In vitro · Systems: Mouse
 - Idea: Read a neuron's genes and you can guess where its axon goes.
@@ -127,6 +136,15 @@ Cubic-millimetre reconstructions of mouse and human cortex that join structure t
 - Note: Published the day before this entry was written; the package figure of 25,000 neurons comes from the Allen Institute release.
 - Paper: https://doi.org/10.1038/s41586-026-10424-8 (Nature) doi:10.1038/s41586-026-10424-8
 - Page: https://alleninstitute.org/news/the-largest-most-detailed-3d-wiring-diagram-of-the-mouse-brain-to-date-reconstructs-around-25-000-neurons
+
+#### The neuronal circuit architecture of mouse brains — Partha P. Mitra, Carolina Tecuatl, Linus Manubens-Gil, Chris Mezias, … Giorgio A. Ascoli (2026)
+- Type: Paper · Status: Peer-reviewed · Access: In vitro · Systems: Mouse
+- Idea: A mammalian brain's wiring can be charted at whole-brain scale by putting tracer injections, single-neuron reconstructions and cell-type maps into one coordinate space.
+- What: The BRAIN Initiative Cell Census Network's integrative summary of its circuit mapping across the whole mouse brain: projection mapping, reconstructions of single axons and dendrites, and distributions of cell bodies, all with cell-type specificity. It brings about 10^4 tracer injections and about 10^5 single-neuron reconstructions into one common space with atlas annotations, extends the consortium's earlier pilot in motor cortex to the entire brain, and releases the datasets freely together with multimodal reference atlases.
+- How: Consortium-wide light-microscopy pipelines: anterograde and retrograde tracer injections, sparse labelling with whole-brain imaging and single-neuron tracing, and cell-type density mapping, all registered to common reference atlases.
+- Note: Open access (CC BY 4.0), published 16 Dec 2026 with a companion Perspective (doi:10.1038/s41586-026-11366-x) and with Yao et al. in Nature Neuroscience (yao-2026-cortico-thalamic-basal-ganglia). This is mesoscale and single-neuron light microscopy, not a synapse-resolution connectome; compare the MICrONS entries. The image is Fig. 4, which carries no third-party credit line.
+- Paper: https://doi.org/10.1038/s41586-026-11381-y (Nature) doi:10.1038/s41586-026-11381-y
+- Page: https://www.nature.com/articles/s41586-026-11381-y
 
 #### Combinatorial protein barcodes enable self-correcting neuron tracing with nanoscale molecular context — Sung Yun Park, Arlo Sheridan, Bobae An, … Andrew C. Payne (2025)
 - Type: Tool / method · Status: Preprint · Access: In vitro · Systems: Mouse
@@ -713,6 +731,24 @@ Concept cells, replay and the codes of episodic memory.
 
 Neuropixels, mesoscale imaging and brain-wide maps that record thousands of neurons at once.
 
+#### An electrophysiological atlas of the mouse brain — Alon Saguy, Han Yu, Pranav Rai, Kateryna Bougrova, … International Brain Laboratory (2026)
+- Type: Dataset · Status: Preprint · Access: Invasive · Systems: Mouse
+- Idea: Gene expression, cell types and connectivity each have a brain-wide reference atlas; electrical activity should have one too.
+- What: The Electrophysiological Reference Atlas (ElectRA) is a brain-wide atlas of electrical signatures in the mouse brain, built from 956 Neuropixels recordings across 12 laboratories of the International Brain Laboratory. It maps local field potential and action potential features throughout the brain, together with the distribution of single-neuron phenotypes at each location. The atlas recovers anatomical boundaries, predicts features in held-out recordings, and can identify where a probe sits from its electrophysiology alone.
+- How: Local field potential, action potential and waveform features extracted from standardised Neuropixels recordings in 12 laboratories and mapped to common brain coordinates; models predict the features of held-out recordings and the location of a probe.
+- Note: Preprint (CC BY 4.0), posted 15 Dec 2026. The abstract announces public release of the dataset, trained models, pipelines and interactive tools. Builds on the IBL brain-wide map (ibl-2025-brain-wide-map).
+- Paper: https://doi.org/10.64898/2026.12.12.773144 (bioRxiv) doi:10.64898/2026.12.12.773144
+- Page: https://www.biorxiv.org/content/10.64898/2026.12.12.773144v1
+
+#### An information budget for neural decoding — Michael X Cohen (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Human
+- Idea: Before asking how well a decoder works, compute how much information the recording could contain at all.
+- What: Decoding accuracy serves as evidence for neural representations, as the goal of brain-computer interfaces and as the premise of neural-data regulation, yet it mixes how much information a recording holds with how well a decoder extracts it. This paper proposes a decoding information budget that follows an explicit neural code from spikes to electrodes and computes what an ideal observer could know at each stage. It separates the losses due to measurement physics, instrument noise, unrelated brain and body activity, decoders and training data, and differences between people, and converts information into the recording time needed for a given accuracy.
+- How: Simulations combine biophysical transfer kernels with a realistic head model for EEG and near-field models for ECoG and intracortical recordings; released as a Python package in which every assumption is an explicit parameter.
+- Note: Single-author preprint (CC BY 4.0), posted 15 Dec 2026; a simulation framework, not new recordings. Useful as a ceiling when reading the decoding and BCI entries, and for debates about what neural data can reveal.
+- Paper: https://arxiv.org/abs/2612.25541 (arXiv preprint)
+- Code: https://github.com/mikexcohen/ephysbudget
+
 #### A brain-wide map of neural activity during complex behaviour — International Brain Laboratory, Leenoy Meshulam, Dora Angelaki, … et al. (2025)
 - Type: Dataset · Status: Peer-reviewed · Access: Invasive · Systems: Mouse
 - Idea: One task, twelve labs, 279 brain areas: a standard map of a decision.
@@ -847,6 +883,17 @@ Task-optimised networks as models of the primate ventral stream.
 ### Language models & the language network
 
 Next-word prediction, LLM embeddings and human language cortex.
+
+#### Generative causal testing bridges data-driven models and scientific theories in language neuroscience — Richard J. Antonello, Chandan Singh, Shailee Jain, Aliyah Hsu, … Alexander G. Huth (2026)
+- Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Language model
+- Idea: Let an LLM turn a brain encoding model into a hypothesis in plain language, then generate the stimuli that test it.
+- What: Generative causal testing (GCT) turns LLM-based encoding models of the brain into statements that can be tested. An LLM writes a short natural-language explanation of what drives each voxel or region of interest, then writes new stories built to drive it, and follow-up fMRI experiments check the prediction. In three participants, each with 20 hours of story-listening fMRI, the explanations held for single voxels and for cortical regions, including newly identified micro-ROIs in prefrontal cortex, and explanatory accuracy tracked the predictive power and stability of the underlying models.
+- How: Voxelwise encoding models fitted on LLM activations for 20 hours of narrative listening per participant; an LLM summarises each model into an explanation and writes stories to drive it; follow-up fMRI in the same participants tests the prediction.
+- Note: Open access (CC BY 4.0). First posted as arXiv:2410.00812 in October 2024 and published in Nature Neuroscience on 16 Dec 2026. Three participants only.
+- Paper: https://doi.org/10.1038/s41593-026-02526-3 (Nature Neuroscience) doi:10.1038/s41593-026-02526-3
+- Page: https://www.nature.com/articles/s41593-026-02526-3
+- Code: https://github.com/microsoft/automated-brain-explanations
+- Data: https://openneuro.org/datasets/ds003020
 
 #### Larger language models better align with neural representations of natural language — Zhuoqiao Hong, Haocheng Wang, Zaid Zada, Harshvardhan Gazula et al. (… Uri Hasson, Samuel Nastase, Ariel Goldstein) (2026)
 - Type: Paper · Status: Peer-reviewed · Access: Invasive · Systems: Human, Language model
@@ -1336,6 +1383,14 @@ How similarity is measured, and when it misleads.
 - Page: https://github.com/mlbio-epfl/Aristotelian
 - Code: https://github.com/mlbio-epfl/Aristotelian
 
+#### Comparing Neural Network Representations with Bayesian Prior Predictive Distributions — Sezan Oral, Heiko H. Schütt (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Vision model
+- Idea: Two representations are similar if linear readouts drawn from a prior would behave alike on them.
+- What: BayesCompare compares two networks' representations through the prior predictive distributions of linear readouts from them, using metrics or divergences between probability distributions. On six ImageNet-1k architectures it is tested against RSA, CKA and other measures. Some BayesCompare metrics retrieve the matching layer across five instances of an architecture better than all existing methods, and results stay highly reliable with only 50 input images, where RSA is the least consistent. On agreement with functional similarity (linear probe predictions) it performs like existing methods, while Jaccard distance and unbiased CKA do noticeably better.
+- How: Prior predictive distributions of linear readouts compared with distribution metrics and divergences; tested on layer retrieval, gradual change across depth, consistency across image sets and agreement with functional similarity, on six ImageNet-1k architectures.
+- Note: Preprint (CC BY 4.0), posted 15 Dec 2026. A new option next to RSA and CKA; the paper also reports where it does not win (agreement with functional similarity).
+- Paper: https://arxiv.org/abs/2612.24517 (arXiv preprint)
+
 #### Model-brain comparison using inter-animal transforms — Imran Thobani, Javier Sagastuy-Breña, Aran Nayebi, Jacob S. Prince, Rosa Cao, Daniel L. K. Yamins (2025)
 - Type: Paper · Status: Peer-reviewed · Systems: Mouse, Human, Vision model
 - Idea: Map a model to a brain only as loosely as you would map one animal to another.
@@ -1392,6 +1447,15 @@ Large models pre-trained on brain recordings: EEG and fMRI foundation models, sp
 ### EEG & MEG foundation models
 
 Self-supervised models of scalp and magnetic recordings.
+
+#### MIND-EEG: Scaling EEG Foundation Models with 800k Hours of Heterogeneous Data — Zhige Chen, Zehao Liu, Chengxuan Qin, Rui Yang, Kay Chen Tan, Jibin Wu (2026)
+- Type: Model · Status: Preprint · Access: Non-invasive · Systems: Human, Brain model
+- Idea: EEG foundation models do scale: more pretraining data and more parameters both improve downstream generalisation.
+- What: MIND-EEG is a topography-aware EEG foundation model pretrained on about 800,000 hours of heterogeneous EEG from 353 datasets, which the authors call the largest reported multi-domain pretraining corpus for a general-purpose EEG model. Across 20 downstream datasets and 20 comparison models it scores highest in both cross-subject and within-subject evaluation. Growing the pretraining data from 56k to 800k hours adds 3.5% cross-subject balanced accuracy, and growing the model from 18M to 108M parameters adds 5.1%.
+- How: A topography-aware model pretrained on about 800,000 hours of EEG from 353 datasets; scaling experiments vary the data (56k to 800k hours) and the parameters (18M to 108M); evaluation on 20 downstream datasets.
+- Note: Preprint posted 15 Dec 2026. The abstract promises code and pretrained checkpoints at mind.eeg.fm. arXiv default licence, so no paper figure: the image is from the project page.
+- Paper: https://arxiv.org/abs/2612.24072 (arXiv preprint)
+- Page: https://mind.eeg.fm
 
 #### BrainOmni: A Brain Foundation Model for Unified EEG and MEG Signals — Qinfan Xiao, Ziyun Cui, Chi Zhang, Siqi Chen, et al. (2025)
 - Type: Model · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Brain model
@@ -1498,6 +1562,14 @@ Pre-trained models of whole-brain BOLD dynamics.
 ### Spiking & population models
 
 Models trained across many animals, sessions and brain areas of single-neuron data.
+
+#### Pretraining on 50,000 Hours of Unlabeled Brain Data — Neuralink (2026)
+- Type: Model · Access: Invasive · Systems: Human, Brain model
+- Idea: Thousands of hours of everyday, unlabeled implant recordings can pretrain an encoder that makes decoders more accurate and far longer-lived.
+- What: Neuralink describes self-supervised encoders pretrained on the unlabeled recordings its trial participants have streamed, more than 50,000 hours in total; the first participant alone has over 9,000 hours, or 22.4 billion spikes. Each participant-specific encoder uses a Mamba backbone and a Perceiver-based input that treats spikes as tokens, and is trained by spatially masked auto-Poisson regression: half the channels predict the other half. The company reports that six participants reached personal records, three passed its previous record of 10.39 bits per second and one reached 11.32 BPS, and that some decoders stayed usable for over three weeks without recalibration.
+- How: Participant-specific encoders with a Mamba backbone and a Perceiver-based input that treats spikes as tokens, trained by spatially masked auto-Poisson regression; decoders are then fitted on the embeddings.
+- Note: Company engineering post of 1 Oct 2026; all numbers are self-reported and not peer-reviewed. Models are still per participant: the post says decoders built from multi-participant models are not yet better in online use, though a model trained only on P9's data transferred to P2 with 99% of the weights frozen.
+- Page: https://neuralink.com/updates/pretraining-on-50000-hours/
 
 #### Multi-session, multi-task neural decoding from distinct cell-types and brain regions — Mehdi Azabou, Krystal Xuejing Pan, Vinam Arora, Ian Jarratt Knight, Eva L. Dyer, Blake Aaron Richards (2025)
 - Type: Model · Status: Peer-reviewed · Access: In silico · Systems: Mouse, Brain model
@@ -1763,6 +1835,14 @@ Models talking through hidden states and KV caches instead of text.
 - How: Structural alignment, cache mapping and calibration to preserve receiver behaviour.
 - Note: No open-licence image available.
 - Paper: https://arxiv.org/abs/2609.32259 (arXiv preprint)
+
+#### Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs — Qinglin Zeng, Jusheng Zhang, Luozhang Xu, Jiangqi Huang, … Keze Wang (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: Passing activations between agents without loss is not passing meaning: the receiver must be able to use what arrives.
+- What: A line of work lets LLM agents communicate through latent signals (KV-caches, hidden states, embeddings, fused caches) instead of text and reports gains in speed and accuracy. The Latent Channel Utility diagnostic combines causal ablation, decodability and attention probes across four channel types, two model families and seven tasks. Training-free channels are inert: ablating or shuffling them leaves accuracy unchanged, their contents decode to question-independent placeholders, and the receiver barely attends to them. Only a trained channel carries decodable information, and it is fragile: its effect flips sign across tasks, it never beats simply using the stronger model, and its gains vanish once the baseline may use a chain of thought.
+- How: Latent Channel Utility reads causal ablation, decodability and attention utilisation through a usable-information lens, under configurations matched against text-based and single-agent baselines.
+- Note: Preprint posted 17 Dec 2026; the arXiv comment says it is accepted at AAAI 2027. arXiv default licence and no project page found, so the card has no image. A counterweight to the latent-communication entries in this field.
+- Paper: https://arxiv.org/abs/2612.28783 (arXiv preprint (accepted at AAAI 2027))
 
 #### Cache-to-Cache: Direct Semantic Communication Between Large Language Models — Tianyu Fu, Zihan Min, Hanling Zhang, Jichao Yan, … Yu Wang (2025)
 - Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model
@@ -2179,6 +2259,15 @@ Continuous language, captions and semantics from non-invasive recordings.
 - Paper: https://doi.org/10.1016/j.cub.2025.01.024 (Current Biology) doi:10.1016/j.cub.2025.01.024
 - Page: https://news.utexas.edu/2025/02/06/improved-brain-decoder-holds-promise-for-communication-in-people-with-aphasia/
 
+#### Towards decoding inner speech from EEG and MEG — Richard Csaky, Mats W.J. van Es, Oiwi Parker Jones, Mark Woolrich (2025)
+- Type: Paper · Status: Preprint · Access: Non-invasive · Systems: Human
+- Idea: With non-invasive recordings, silent reading can be decoded but genuine inner speech mostly cannot, even with many trials per person.
+- What: A mostly negative result on decoding inner speech without surgery. A few participants each gave a large number of trials in three paradigms (silent reading, repetitive inner speech and generative inner speech), recorded with EEG and MEG. Silent reading could be decoded at 30–40% accuracy across 5 words, but both kinds of inner speech stayed mostly at chance, which ruled out transfer learning between tasks. A comparison in 3 participants found optically pumped magnetometers comparable to EEG but below conventional MEG.
+- How: Many trials per participant over multiple sessions in three paradigms, with EEG and MEG and several decoding methods; a 3-participant comparison of silent-reading decoding across EEG, Elekta and CTF MEG, and optically pumped magnetometers.
+- Note: Preprint (CC BY 4.0), posted 14 Oct 2025. A useful negative result to read next to the intracortical inner-speech entries; the authors offer the dataset for its large number of trials per participant. Fig. 1 of the preprint is a third-party figure, so the image is Fig. 2.
+- Paper: https://doi.org/10.1101/2025.10.13.682161 (bioRxiv) doi:10.1101/2025.10.13.682161
+- Page: https://www.biorxiv.org/content/10.1101/2025.10.13.682161v1
+
 #### Mind captioning: Evolving descriptive text of mental content from human brain activity — Tomoyasu Horikawa (2025)
 - Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Language model
 - Idea: Evolve a sentence until it matches what the visual brain holds: words for nonverbal thought.
@@ -2560,6 +2649,22 @@ Intracortical control of cursors, robot arms and hands.
 ### Speech & handwriting
 
 Neuroprostheses that restore speech, inner speech and writing.
+
+#### A 72-Hour Engineering Sprint for Translating Thought to Speech — Neuralink (2026)
+- Type: Demo · Access: Invasive · Systems: Human
+- Idea: A speech BCI becomes usable day to day through interface details that can only be found by building next to the person who uses it.
+- What: Neuralink engineers spent 72 hours at the home of a participant in the company's VOICE study, prototyping speech-BCI features and testing each one with him. They built neural voice activity detection that starts and stops decoding without a button press, real-time visualisations of implant signals, a 'Hey Neuralink' trigger for a Grok computer-use agent, an iOS keyboard that routes BCI dictation into any app, a faster editing flow, a lock-screen entry point, and phone-call integration that injects BCI-generated speech into the call's microphone stream, all around the Bloom mobile app.
+- Note: Company engineering post of 29 Oct 2026 with screen recordings; it reports no decoding accuracy or speed, and results of the VOICE study itself remain unpublished.
+- Page: https://neuralink.com/updates/72-hour-voice-hackathon/
+
+#### Few-Shot Cross-Day Neural Decoding of Attempted Handwriting — Yue Chen, Menghan Li, Tatsuo S. Okubo (2026)
+- Type: Paper · Status: Peer-reviewed · Access: Invasive · Systems: Human
+- Idea: Train the decoder backbone on pooled sessions first, then meta-learn a small input aligner that adapts to a new day from a few sentences.
+- What: FALCON H2 is a few-shot benchmark for decoding attempted handwriting from one participant's intracortical recordings, with three calibration sentences per held-out session. The authors compare the usual joint training with session-specific input layers against a two-stage alternative. A GRU trained on pooled sessions with no session-specific layers cuts word error rate after language-model decoding from 26.99% to 12.10% without using calibration labels. Freezing that backbone and meta-learning the initialisation of a compact input aligner (a MAML variant) reaches 7.41% with three calibration sentences.
+- How: A GRU decoder trained on pooled sessions without session-specific layers; a frozen backbone plus a MAML variant for a compact input aligner; evaluated on FALCON H2 with three calibration sentences per held-out session.
+- Note: CC BY 4.0; the arXiv comment says it is accepted at NeurIPS 2026. One participant and one task, as the authors state. It addresses the day-to-day drift that the handwriting BCI (willett-2021-handwriting-bci) has to be recalibrated for.
+- Paper: https://arxiv.org/abs/2612.25948 (NeurIPS 2026)
+- Code: https://github.com/CIBR-Okubo-Lab/FALCON_H2
 
 #### A streaming brain-to-voice neuroprosthesis to restore naturalistic communication — Kaylo T. Littlejohn, Cheol Jun Cho, Jessie R. Liu, Alexander B. Silva … Gopala K. Anumanchipalli (2025)
 - Type: Paper · Status: Peer-reviewed · Access: Invasive · Systems: Human, Speech / audio model
@@ -3082,6 +3187,15 @@ Non-invasive neuromodulation, from the cortex to deep targets.
 - Video: https://www.youtube.com/watch?v=1pFdLK7cox0
 - Page: https://www.arborneuroscience.org/
 
+#### Transcranial ultrasound neuromodulation of a human white matter tract — Dylan Curtin, Juhi Walinjkar, Elsa F. Fouragnan, Joshua J. Hendrikse, James P. Coxon (2026)
+- Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human
+- Idea: Focused ultrasound can causally modulate a human white matter tract without surgery.
+- What: Transcranial ultrasound stimulation (TUS) aimed at a white matter tract instead of grey matter. In a within-subject study, 15 healthy adults received 5 Hz repetitive TUS targeted at the left corticospinal tract at the level of the superior internal capsule, with the same tract in the opposite hemisphere and the ipsilateral motor cortex as comparison targets. Stimulating the tract increased corticomotor excitability and I-wave facilitation, whereas stimulating motor cortex reduced intracortical inhibition. The size of the changes depended jointly on ultrasound pressure and white matter microstructure (fractional anisotropy).
+- How: Within-subject study in 15 healthy adults: 5 Hz repetitive TUS to the left corticospinal tract, with the opposite tract and the ipsilateral motor cortex as comparison targets; motor neurophysiology measures and diffusion tractography.
+- Note: Published in PNAS on 17 Dec 2026 (CC BY-NC-ND). The image is Fig. 2 of the CC BY 4.0 bioRxiv preprint of the same study (doi:10.1101/2025.11.10.687582), first posted on 11 Nov 2025 under the title 'Transcranial ultrasound stimulation induces white matter plasticity in the human corticospinal tract'.
+- Paper: https://doi.org/10.1073/pnas.2601066123 (PNAS) doi:10.1073/pnas.2601066123
+- Page: https://www.biorxiv.org/content/10.1101/2025.11.10.687582v2
+
 #### A practical guide to transcranial ultrasonic stimulation from the IFCN-endorsed ITRUSST consortium — Keith R. Murphy, Tulika Nandi, Benjamin Kop, Takahiro Osada … Til Ole Bergmann (2025)
 - Type: Review / perspective · Status: Peer-reviewed · Access: Non-invasive · Systems: Human
 - Idea: The field's shared rulebook for writing into deep brain with sound.
@@ -3223,6 +3337,15 @@ Sparse autoencoders and the features they find.
 - Paper: https://www.goodfire.com/research/interpretability-for-alzheimers-detection (Goodfire Research)
 - Page: https://www.goodfire.com/research/interpretability-for-alzheimers-detection
 
+#### Cross-Architecture Model Diffing with Crosscoders: Unsupervised Discovery of Differences Between LLMs — Thomas Jiralerspong, Trenton Bricken (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: A diff tool for models: learn a shared feature dictionary across two different architectures and look at the features only one model has.
+- What: Earlier model diffing compared a model with its own fine-tune; this Anthropic Fellows project extends it to models with entirely different architectures. A Dedicated Feature Crosscoder (DFC) learns a shared dictionary and reserves features for each model, so that features only one model has stand out. Comparing open-weight models, it surfaced a 'Chinese Communist Party alignment' feature in Qwen3-8B and DeepSeek-R1-0528-Qwen3-8B, an 'American exceptionalism' feature in Llama-3.1-8B-Instruct and a 'copyright refusal' feature exclusive to GPT-OSS-20B, each acting like a switch for the behaviour.
+- How: Dedicated Feature Crosscoders trained on pairs of open-weight models (Llama-3.1-8B-Instruct, Qwen3-8B, GPT-OSS-20B, DeepSeek-R1-0528-Qwen3-8B); model-exclusive features are validated as switches for behaviour.
+- Note: arXiv:2602.11729 (12 Feb 2026, CC BY 4.0), with the Anthropic research post 'A "diff" tool for AI' of 13 Mar 2026. The authors call it a high-recall screening tool: one diff surfaces thousands of features, few of them matter, and the method does not say whether a behaviour was trained in on purpose. Builds on lindsey-2024-crosscoders.
+- Paper: https://arxiv.org/abs/2602.11729 (arXiv preprint)
+- Page: https://www.anthropic.com/research/diff-tool
+
 #### Neurons as an Interpretable Basis — Curt Tigges, Matthew Kowal, Thomas McGrath, Owen Lewis, Nick Cammarata (2026)
 - Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
 - Idea: Before learning a new basis, check whether the model's own neurons are already sparse and readable.
@@ -3231,6 +3354,15 @@ Sparse autoencoders and the features they find.
 - Note: Company research post, not peer-reviewed.
 - Paper: https://www.goodfire.com/research/neurons-as-an-interpretable-basis (Goodfire Research)
 - Page: https://www.goodfire.com/research/neurons-as-an-interpretable-basis
+
+#### Executable annotations of SAE features — Aditya N. Singh (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: Annotate an SAE feature with a small executable detector over tokens and context, and score it at the feature's true firing rate.
+- What: Sparse autoencoder (SAE) features are used through their text descriptions, but those are scored on balanced accuracy while features fire at a prevalence near 10^-4. Rescored at natural prevalence, LLM descriptions fall to 0.01–0.05 F1 and describe concepts 40–200× more common than the feature. The paper instead annotates each feature with an executable Boolean detector, a monotone linear threshold function over (offset, token) literals. These annotations beat LLM descriptions on the field's own benchmarks and score about 5–24× higher at natural prevalence; 147k features across three GemmaScope dictionaries were annotated and evaluated in 7 hours with no LLM in the pipeline.
+- How: A monotone linear threshold function over (offset, token) literals is learned for every feature of three GemmaScope dictionaries and evaluated as a per-token detector on held-out text; the same method is applied unchanged to a protein language model.
+- Note: Preprint (CC BY 4.0), posted 17 Dec 2026; the arXiv comment says it is accepted at ICLR 2027. On a protein language model the method recovers zinc-finger spacing, Kelch repeats and P-loop motifs.
+- Paper: https://arxiv.org/abs/2612.29416 (arXiv preprint (accepted at ICLR 2027))
+- Code: https://github.com/ansingh1214/feature-dissection
 
 #### Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet — Adly Templeton, Tom Conerly, Jonathan Marcus, Jack Lindsey, … Tom Henighan (2024)
 - Type: Paper · Status: Preprint · Access: In silico · Systems: Language model, Multimodal model
@@ -3314,6 +3446,15 @@ Tracing the computations a model actually performs.
 - Page: https://www.anthropic.com/research/open-source-circuit-tracing
 - Code: https://github.com/safety-research/circuit-tracer
 
+#### Tracing Attention Computation Through Feature Interactions — Harish Kamath, Emmanuel Ameisen, Isaac Kauvar, Rodrigo Luger, … Jack Lindsey (2025)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: Explain an attention pattern as interactions between query-side and key-side features, and put that into the attribution graph.
+- What: Extends attribution graphs so that they also explain where attention heads look. QK attributions describe each attention head's score as a bilinear function of feature activations at the query and key positions, and the contribution of each head to the graph's edges is added to the graph. Case studies confirm earlier hypotheses, for example that query-side 'X' features interact with key-side 'preceded by X' features in induction, and reveal new mechanisms such as concordance/discordance heads that sanity-check statements, and several heuristics running in parallel even in simple prompts.
+- How: QK attributions decompose attention scores into bilinear terms over feature activations; head contributions are attached to attribution-graph edges; case studies on induction, opposites and multiple-choice prompts.
+- Note: Transformer Circuits Thread, published 31 July 2025. Fills the attention gap left by ameisen-2025-circuit-tracing and lindsey-2025-biology-llm; the authors call the case studies first attempts.
+- Paper: https://transformer-circuits.pub/2025/attention-qk/index.html (Transformer Circuits Thread)
+- Page: https://transformer-circuits.pub/2025/attention-qk/index.html
+
 #### Towards Automated Circuit Discovery for Mechanistic Interpretability — Arthur Conmy, Augustine N. Mavor-Parker, Aengus Lynch, Stefan Heimersheim, … Adrià Garriga-Alonso (2023)
 - Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model
 - Idea: Circuit discovery as automated pruning of the computational graph.
@@ -3366,6 +3507,23 @@ What is linearly readable from activations, and world models inside.
 - How: Dynamical-systems analysis of the J-lens; validation on open LLMs, a Bayes filter and a toy transformer.
 - Note: From Ila Fiete's computational neuroscience group: a neuroscience-style theory of an interpretability instrument.
 - Paper: https://arxiv.org/abs/2610.31955 (arXiv preprint)
+
+#### Evaluating and Improving Natural Language Autoencoders — Marco Bazzani, Dan Mossing (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: Measure NLAs on auditing tasks, then let them read many layers and positions instead of a single activation.
+- What: Natural language autoencoders (NLAs) turn an LLM's activations into text explanations. This Anthropic Fellows project builds evaluations from auditing tasks: can an NLA surface latent knowledge, tell whether the model was misled by a hint, and catch a silent fabrication? It also extends NLAs to read activations from many layers and to pool the preceding context through a learned attention layer, which makes explanations more sensitive to details of the text and reduces false claims. On Qwen3-8B the improved NLA beats the original recipe on most evaluations, and reinforcement learning beyond roughly the first 100 steps brings steeply diminishing returns.
+- How: Auditing-based evaluations (latent knowledge, misleading hints, silent fabrication) and NLA extensions: multi-layer inputs, learned attention pooling over the context, factuality supervision and position-averaged activations; tested on Qwen3-8B.
+- Note: arXiv:2611.19507 (CC BY 4.0), v1 14 Nov 2026 and v2 11 Dec 2026; summarised in Anthropic's Circuits Updates of December 2026, which says the multi-layer and attention-pooling changes are now used internally. Follow-up to fraser-taliente-2026-natural-language-autoencoders. The arXiv HTML has no figures, so the image is the code repository card.
+- Paper: https://arxiv.org/abs/2611.19507 (arXiv preprint)
+- Page: https://transformer-circuits.pub/2026/december-update/index.html
+- Code: https://github.com/safety-research/nla-release
+
+#### Interpretability team priorities update — Jack Lindsey (2026)
+- Type: Project / programme · Access: In silico · Systems: Language model
+- Idea: Interpretability effort is moving from fully reverse-engineering models to tools that catch and explain misaligned behaviour now.
+- What: Jack Lindsey sets out how Anthropic's interpretability team has moved from a long-term agenda of fully decomposing models into interpretable components towards work meant to help AI safety now or within 6 to 18 months. The reasons given: black-box monitoring weakens as more reasoning goes unverbalised, alignment incidents call for forensic root-cause analysis, alignment training often generalises poorly, and decoding activations into text (natural language autoencoders and the Jacobian, template and oracle lenses) is proving tractable and already feeds white-box monitors run in production. Global mechanistic understanding has proven difficult, while locating the mechanisms behind specific misaligned behaviours is tractable.
+- Note: A direction-setting post published 3 Dec 2026, not a research result. It says white-box monitors are not yet reliable enough to be a primary line of defence. The page has no image, so the card shows the title only. Read with fraser-taliente-2026-natural-language-autoencoders and ostrow-2026-jacobian-lens-theory.
+- Page: https://transformer-circuits.pub/2026/priorities-update/index.html
 
 #### Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers — Adam Karvonen, James Chua, Clément Dumas, Kit Fraser-Taliente, … Samuel Marks (2025)
 - Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
@@ -3848,6 +4006,14 @@ Hypernetworks, diffusion over parameters and prompt-to-weights generators.
 
 Rewriting facts, adding task vectors and merging models directly in weight space.
 
+#### Can Weight-Space Programming Replace GRPO for LLM Post-Training? — Kuiye Ding, Zhen Huang, Han Chen, Ying Zhang, Lu Qin, Hanchen Wang (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: Much of weight-space programming's reported gain is format and stopping repair, not better reasoning.
+- What: Tests whether weight-space programming (WSP), in which an LLM agent edits another model's weights directly without gradients, can replace reinforcement learning for post-training. WSP and GRPO are compared under a matched protocol on four reasoning benchmarks, with a Format-Content Split that separates recovering unparsed correct answers from real content gains. WSP turns out to be format and termination repair: on questions whose base answer was already parsed it improves 1 of 20 settings, against 12 for GRPO. Most of its gain comes from rescaling the embeddings of one or two tokens, and constrained decoding with no weight change matches it.
+- How: WSP and GRPO compared under a matched protocol across language models and four reasoning benchmarks, with a Format-Content Split, ablations of the edits, a constrained-decoding baseline and cross-task transfer tests.
+- Note: Preprint (CC BY 4.0), posted 16 Dec 2026. A critical follow-up to takehi-2026-weight-space-programming; read the two together.
+- Paper: https://arxiv.org/abs/2612.25872 (arXiv preprint)
+
 #### Evolutionary Optimization of Model Merging Recipes — Takuya Akiba, Makoto Shing, Yujin Tang, Qi Sun, David Ha (2025)
 - Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model, Multimodal model
 - Idea: Let evolution find the recipe for mixing models.
@@ -3926,6 +4092,14 @@ Interpretability from the parameters themselves: weight-sparse models, parameter
 - Note: Builds on Gao et al. 2025's weight-sparse models.
 - Paper: https://arxiv.org/abs/2607.02964 (arXiv preprint)
 - Page: https://weightpedia.org/individual-parameters-in-sparse-transformers/
+
+#### LLMs can discover symbolic features by looking at the weights of trained neural networks — Sebastian Johann Wetzel, Andreas Athenodorou, Adam Lantos (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: An LLM with numerical tools can read human-understandable symbolic features straight from a trained network's weights.
+- What: Asks whether an LLM can read scientific concepts straight out of network weights. Given only the weights and the activation functions of eight supervised classifiers and twelve unsupervised scalar embedding models trained on scientific data, the LLM (GPT 6.1 sol ultra, with numerical tools) reconstructs the networks and recovers decision boundaries, symmetry invariants and conserved quantities, which are checked against human symbolic-gradient analyses. It struggles when the training data have ambiguous ground truths and when several features interact inside one network.
+- How: The LLM receives only the weights and activation functions of small networks trained on scientific data; its interpretations are compared with human symbolic-gradient analyses.
+- Note: Preprint (CC BY 4.0), posted 15 Dec 2026. The networks read here are small scientific models, far from the scale of the weight-space foundation models elsewhere in this field.
+- Paper: https://arxiv.org/abs/2612.24624 (arXiv preprint)
 
 #### Bilinear MLPs enable weight-based mechanistic interpretability — Michael T. Pearce, Thomas Dooms, Alice Rigg, Jose M. Oramas, Lee Sharkey (2025)
 - Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model, Vision model
@@ -4158,6 +4332,14 @@ Cultured neurons and organoids learning games and control tasks.
 - Note: eLife reviewed preprint; all hardware and software open.
 - Paper: https://doi.org/10.7554/eLife.112316.1 (eLife reviewed preprint 112316) doi:10.7554/eLife.112316.1
 - Page: https://elifesciences.org/reviewed-preprints/112316
+
+#### Stimulus-Evoked Network Dynamics in Human Cortical Organoids: An Invariant Synchronous Response, Frequency-Dependent Bidirectional Plasticity, and the Reproducibility of Organoid Intelligence — Esmaeil S. Nadimi, Anne W. Mikkelsen, Vinay C. Gogineni, Jan-Matthias Braun, … Helle Bogetofte (2026)
+- Type: Paper · Status: Preprint · Access: In vitro · Systems: Organoid
+- Idea: Whether an organoid seems to learn from stimulation depends on the stimulation regime, so plasticity cannot be assumed to be stable.
+- What: Organoid intelligence assumes that stimulus-evoked plasticity is a stable, reliable property of the tissue. The authors test this directly in human cortical organoids on high-density microelectrode arrays. Under both stimulation regimes the evoked response was a fast, near-synchronous, network-wide burst with no measurable outward propagation. The direction of plasticity depended on the regime: bursts of ten pulses at 1 kHz progressively depressed and spatially contracted the response, while bursts of ten pulses at 20 Hz facilitated it.
+- How: Human cortical organoids on high-density microelectrode arrays, two burst regimes that differ in intra-burst frequency, and a graph-computational framework that quantifies how evoked signals propagate.
+- Note: Preprint (CC0 1.0), posted 15 Dec 2026. A caution for the organoid-learning entries: the same tissue shows depression or facilitation depending on the stimulation regime.
+- Paper: https://arxiv.org/abs/2612.24080 (arXiv preprint)
 
 #### Drug treatment alters performance in a neural microphysiological system of information processing — Bradley Watmuff, Forough Habibollahi, Candice Desouza, Moein Khajehnejad … Brett J. Kagan (2025)
 - Type: Paper · Status: Peer-reviewed · Access: In vitro · Systems: Cultured neurons, Human
@@ -4603,6 +4785,13 @@ Statutes, court rulings and international recommendations on neural data and neu
 - How: Amendment to the Colorado Privacy Act.
 - Note: The identification-purpose qualifier leaves open whether non-identifying neural representations are covered.
 - Page: https://leg.colorado.gov/bills/hb24-1058
+
+#### TechDispatch #1/2024 - Neurodata — European Data Protection Supervisor (2024)
+- Type: Law / policy · Systems: Human
+- Idea: Under EU law neurodata will usually be special-category personal data, and some uses of it should simply not happen.
+- What: The European Union's data protection supervisor explains what neurodata are, how they are collected and used, and what EU law requires. It warns that certain uses of neurodata pose unacceptable risks to fundamental rights and are likely unlawful under EU law, and states that neurodata often constitute special categories of personal data (biometric data or data concerning health), whose processing is prohibited in principle with limited exceptions. It also ties the topic to the AI Act, which bans manipulative AI and emotion recognition systems at school and in the workplace.
+- Note: Published 3 June 2024; an explainer and a position, not binding law. For the UK regulator's view see ico-2023-tech-futures-neurotechnology.
+- Page: https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2024-06-03-techdispatch-12024-neurodata_en
 
 #### Impact, opportunities and challenges of neurotechnology with regard to the promotion and protection of all human rights — UN Human Rights Council Advisory Committee (A/HRC/57/61) (2024)
 - Type: Law / policy · Access: In silico · Systems: Human

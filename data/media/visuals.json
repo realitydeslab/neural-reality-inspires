@@ -1,0 +1,260 @@
+{
+ "arbor-neuroscience-ultrasound": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=1pFdLK7cox0",
+   "credit": "Sumner Norman (co-founder, Forest Neurotech), Ultrasound BCIs, Vision Weekend US 2024, Foresight Institute"
+  }
+ },
+ "merge-labs-2026-ultrasound-bci": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=pikqK66AM_8",
+   "credit": "Sumner Norman (Merge Labs), Brain Interfaces Beyond Electrodes, Deep Tech Week SF 2026"
+  }
+ },
+ "codol-2026-conserved-dynamics-species": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=mwXClvInHDk",
+   "credit": "Juan A. Gallego (senior author) on neural manifolds and latent dynamics, Brain Inspired podcast BI 234"
+  }
+ },
+ "shen-2026-brain-ai-convergent-evolution": {
+  "images": [
+   {
+    "url": "https://raw.githubusercontent.com/FloyedShen/BrainAlign/main/figures/overview.png",
+    "kind": "og",
+    "credit": "Shen et al. 2026, BrainAlign overview figure (authors' code repository)",
+    "licence": "© the authors, from the project repository",
+    "source": "https://github.com/FloyedShen/BrainAlign"
+   }
+  ]
+ },
+ "yun-2026-heterofold": {
+  "images": [
+   {
+    "url": "local:data/shots/yun-2026-heterofold-fig3.png",
+    "kind": "figure",
+    "credit": "Yun et al. 2026, arXiv:2609.32259, Fig. 3 (HeteroFold overview), rendered from the arXiv source",
+    "licence": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2609.32259"
+   }
+  ]
+ },
+ "behnam-2026-bridgekv": {
+  "images": [
+   {
+    "url": "local:data/shots/behnam-2026-bridgekv-fig2.png",
+    "kind": "figure",
+    "credit": "Behnam et al. 2026, arXiv:2611.11761, Fig. 2 (BridgeKV components), rendered from the arXiv source",
+    "licence": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2611.11761"
+   }
+  ]
+ },
+ "bhattacharjee-2025-fiduciary-ai-brain": {
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Nita_A_Farahany_in_2016.png",
+    "kind": "photo",
+    "credit": "Nita A. Farahany (co-author) in 2016; World Economic Forum, via Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nita_A_Farahany_in_2016.png"
+   }
+  ]
+ },
+ "benchetrit-2024-meg-image-decoding": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=K2bFXRPj75k",
+   "credit": "Jean-Rémi King (senior author), The unreasonable effectiveness of artificial intelligence in the neurosciences, Casina Pio IV"
+  }
+ },
+ "maiorca-2024-inverse-relative-projection": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=yj--paX6ZT4",
+   "credit": "Luca Moschella (co-author), Relative Representations Enable Zero-Shot Latent Space Communication, Munich NLP"
+  }
+ },
+ "dascoli-2024-723-participants": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=WpwUZds7GEk",
+   "credit": "Jean-Rémi King (senior author), The AI That Can Read Your Mind, StarTalk"
+  }
+ },
+ "siletti-2023-human-brain-cell-types": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=Q54Lqjqh9GM",
+   "credit": "Sten Linnarsson (senior author), Towards an atlas of the human brain, Human Cell Atlas"
+  }
+ },
+ "sucholutsky-2023-getting-aligned": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=lJASP7Ir2po",
+   "credit": "Ilia Sucholutsky (first author), How and why we should study representational alignment, Thinking About Thinking"
+  }
+ },
+ "nakajima-2022-ultrasound-putamen-stopping": {
+  "images": [
+   {
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2211124722010142-fx1_lrg.jpg",
+    "kind": "figure",
+    "credit": "Nakajima et al. 2022, Cell Reports, graphical abstract",
+    "licence": "CC BY-NC-ND 4.0",
+    "source": "https://doi.org/10.1016/j.celrep.2022.111197"
+   }
+  ]
+ },
+ "paulk-2022-neuropixels-human": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=Ws6cc2GH7Ho",
+   "credit": "Sydney Cash & Angelique Paulk (authors), Neuropixels & Other Recording Technologies, The CNTR Podcast"
+  }
+ },
+ "witvliet-2021-worm-connectomes-development": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=YN_uMXZriZM",
+   "credit": "Talk: Connectomes across development reveal principles of brain maturation in C. elegans, Neuromatch Conference"
+  }
+ },
+ "chen-2020-1024-channel-monkey-prosthesis": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=Jw-og-3-eTI",
+   "credit": "Pieter Roelfsema (senior author) presents research on a brain prosthesis for the blind, Human Brain Project, Brain Matters ep. 2"
+  }
+ },
+ "carrillo-reid-2019-holographic-ensembles": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=QRr_2PuzTZU",
+   "credit": "Rafael Yuste (senior author), Can You See a Thought? Neuronal Ensembles as Emergent Units of Cortical Function, IBM Research"
+  }
+ },
+ "walker-2019-inception-loops": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=bennjYVhfHk",
+   "credit": "Andreas Tolias (senior author), Inception Loops in Vision, NeuroNexus webinar"
+  }
+ },
+ "hildebrand-2017-zebrafish-whole-brain-em": {
+  "images": [
+   {
+    "url": "https://dmg5c1valy4me.cloudfront.net/wp-content/uploads/2017/05/09140438/figure.png",
+    "kind": "press",
+    "credit": "Reconstructed myelinated axons in a 5.5 dpf larval zebrafish; Harvard MCB news, First nanoscale rendering of an entire vertebrate brain",
+    "licence": "© Harvard University, Department of Molecular and Cellular Biology, press image",
+    "source": "https://www.mcb.harvard.edu/research/first-nanoscale-rendering-entire-vertebrate-brain/"
+   }
+  ]
+ },
+ "ienca-2017-new-human-rights": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=Unh6ugfyLOg",
+   "credit": "Marcello Ienca (first author), New Human Rights to Protect People from the Risks of Novel Neurotechnologies, Nootralize"
+  }
+ },
+ "dikker-2017-classroom-synchrony": {
+  "images": [
+   {
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982217304116-gr1_lrg.jpg",
+    "kind": "figure",
+    "credit": "Dikker et al. 2017, Current Biology, Fig. 1 (classroom EEG design)",
+    "licence": "CC BY-NC-ND 4.0",
+    "source": "https://doi.org/10.1016/j.cub.2017.04.002"
+   }
+  ],
+  "video": {
+   "url": "https://www.youtube.com/watch?v=z6oJnIbhXTQ",
+   "credit": "Suzanne Dikker (first author), Synchrony in the Real World, socialBRIDGES"
+  }
+ },
+ "saarimaki-2016-basic-emotions": {
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Riitta_Hari.jpg/1280px-Riitta_Hari.jpg",
+    "kind": "photo",
+    "credit": "Riitta Hari (co-author); photo by Teemu Rajala, via Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Riitta_Hari.jpg"
+   }
+  ]
+ },
+ "samaha-2016-alpha-attention-focus": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=_fiGemTdpMs",
+   "credit": "Bradley Postle (senior author), Cognitive Neuroscience of Visual Attention and Working Memory, UCLA Brain Mapping Center"
+  }
+ },
+ "hinton-2015-distillation": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=asZoedN31VE",
+   "credit": "Geoffrey Hinton (first author), Distillation and the brain, Neuromatch"
+  }
+ },
+ "legon-2014-focused-ultrasound-s1": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=fJuYnrDXnwk",
+   "credit": "Wynn Legon (first author), Human applications of ultrasound neuromodulation"
+  }
+ },
+ "ngo-2013-auditory-closed-loop-sleep": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=AUoHrAP_ncM",
+   "credit": "Auditory Closed-Loop Stimulation of Sleep Slow Oscillations, Cell Press"
+  }
+ },
+ "mante-2013-context-dependent-computation": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=9W8fzCYDdPA",
+   "credit": "Valerio Mante (first author), The Neurotheory Forum, World Wide Neuro"
+  }
+ },
+ "churchland-2012-rotational-dynamics": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=aFkwFTI8RnQ",
+   "credit": "Mark Churchland (first author), Understanding Large-Scale Neural Computations, Kempner Institute at Harvard"
+  }
+ },
+ "mesgarani-2012-attended-speaker": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=phVemr2-T8c",
+   "credit": "Nima Mesgarani (first author), Robust Representation of Attended Speech in Human Brain, CLSP Johns Hopkins"
+  }
+ },
+ "haxby-2011-hyperalignment": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=HEEpEHnyn38",
+   "credit": "James Haxby (first author), A Common Model of Information Spaces in Human Cortex, MIND Summer School"
+  }
+ },
+ "taube-1990-head-direction-cells": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=1IQGGLMvea8",
+   "credit": "Jeffrey Taube (first author), Are Head Direction Cell Responses Commutative in 3D?, MIND Summer School 2019"
+  }
+ },
+ "guo-2026-sae-cortical-semantic-topography": {
+  "images": [
+   {
+    "url": "local:data/shots/guo-2026-sae-fig1.png",
+    "kind": "figure",
+    "credit": "Guo, Wu & Yiu 2026, arXiv:2605.23035, Fig. 1 (five-stage pipeline), cropped from the arXiv PDF",
+    "licence": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2605.23035"
+   }
+  ]
+ },
+ "cao-2026-eeg-sae-perturbation": {
+  "images": [
+   {
+    "url": "local:data/shots/cao-2026-eeg-sae-fig2.png",
+    "kind": "figure",
+    "credit": "Cao, Li & Zhu 2026, arXiv:2609.34091, Fig. 2 (alpha/sham ratios), cropped from the arXiv PDF",
+    "licence": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2609.34091"
+   }
+  ]
+ },
+ "thobani-2025-inter-animal-transforms": {
+  "video": {
+   "url": "https://www.youtube.com/watch?v=vT-3kV89Rhk",
+   "credit": "CCN 2025 contributed talks, Representational Alignment session; includes Imran Thobani, Model-brain comparison using inter-animal transforms"
+  }
+ }
+}

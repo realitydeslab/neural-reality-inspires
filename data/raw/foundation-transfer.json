@@ -1,0 +1,4204 @@
+{
+ "batch": "foundation-transfer",
+ "works": [
+  {
+   "also": [],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "LaBraM",
+    "EEG foundation model",
+    "neural tokenizer",
+    "masked modelling"
+   ],
+   "source_url": "https://github.com/935963004/LaBraM",
+   "code_url": "https://github.com/935963004/LaBraM",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://github.com/935963004/LaBraM/raw/main/labram.png",
+     "kind": "og",
+     "credit": "LaBraM authors (GitHub repository)",
+     "licence": "© LaBraM authors (GitHub repository), from the project page",
+     "source": "https://github.com/935963004/LaBraM"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "jiang-2024-labram",
+   "title": "Large Brain Model for Learning Generic Representations with Tremendous EEG Data in BCI",
+   "year": 2024,
+   "date": "2024-05-29",
+   "authors": "Wei-Bang Jiang, Li-Ming Zhao, Bao-Liang Lu",
+   "field": "foundation",
+   "sub": "eeg",
+   "kind": "model",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "LaBraM cuts EEG from any electrode montage into channel patches, learns a vector-quantised neural tokenizer by predicting the neural spectrum, then pre-trains a Transformer to predict the codes of masked patches. It was pre-trained on about 2,500 hours of EEG from around 20 datasets and beat the compared methods on abnormality detection, event-type classification, emotion recognition and gait prediction.",
+   "description_zh": "LaBraM 把任意电极布局的 EEG 切成通道片段，先通过预测神经频谱训练一个向量量化的“神经分词器”，再让 Transformer 预测被遮盖片段的编码。模型在约 20 个数据集、约 2,500 小时的 EEG 上预训练，在异常检测、事件类型分类、情绪识别和步态预测上均超过对比方法。",
+   "idea_en": "Treat EEG like language: tokenize it, mask it, predict it.",
+   "idea_zh": "像对待语言一样对待脑电：分词、遮盖、预测。",
+   "method": "Channel-patch tokenization, VQ neural tokenizer, masked code prediction with a Transformer.",
+   "method_zh": "通道片段分词、向量量化神经分词器，以及 Transformer 的遮盖编码预测。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2405.18765",
+    "arxiv": "2405.18765",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2024",
+    "title": "Large Brain Model for Learning Generic Representations with Tremendous EEG Data in BCI"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "note": "Intracranial recordings from epilepsy patients; the 'EEG & MEG' sub-field is used here for electrophysiology in general.",
+   "note_zh": "数据来自癫痫患者的颅内记录；此处把它归入“EEG 与 MEG”，泛指电生理信号。",
+   "keywords": [
+    "BrainBERT",
+    "sEEG",
+    "intracranial",
+    "self-supervised"
+   ],
+   "source_url": "https://github.com/czlwang/BrainBERT",
+   "code_url": "https://github.com/czlwang/BrainBERT",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://opengraph.githubassets.com/150a2b5ba47caf5636bb9413d8d0d463d5229bb6355b2e880286c83217bee810/czlwang/BrainBERT",
+     "kind": "og",
+     "credit": "BrainBERT authors (GitHub repository)",
+     "licence": "© BrainBERT authors (GitHub repository), from the project page",
+     "source": "https://github.com/czlwang/BrainBERT"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "wang-2023-brainbert",
+   "title": "BrainBERT: Self-supervised representation learning for intracranial recordings",
+   "year": 2023,
+   "date": "2023-02-28",
+   "authors": "Christopher Wang, Vighnesh Subramaniam, Adam Uri Yaari, Gabriel Kreiman, et al.",
+   "field": "foundation",
+   "sub": "eeg",
+   "kind": "model",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "BrainBERT is a Transformer pre-trained without labels on a large corpus of intracranial recordings, using super-resolution spectrograms and audio-style masking. It decodes with higher accuracy from less labelled data, generalises to new subjects with electrodes in new positions, and the authors use it to compare the intrinsic dimensionality of computation across brain areas.",
+   "description_zh": "BrainBERT 是在大量无标注颅内记录上预训练的 Transformer，输入是超分辨率频谱图，训练方式借鉴了语音模型的遮盖策略。它用更少的标注数据实现更高的解码准确率，能迁移到电极位置不同的新被试，作者还用它比较了不同脑区计算的内在维度。",
+   "idea_en": "A BERT for the inside of the skull: pre-train once, decode many things.",
+   "idea_zh": "颅内信号的 BERT：预训练一次，解码多种内容。",
+   "method": "Masked spectrogram pre-training on unannotated intracranial (sEEG) data, then fine-tuning for decoding.",
+   "method_zh": "在无标注颅内（sEEG）数据上做遮盖频谱预训练，再微调用于解码。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2302.14367",
+    "arxiv": "2302.14367",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2023",
+    "title": "BrainBERT: Self-supervised representation learning for intracranial recordings"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "BIOT",
+    "biosignal Transformer",
+    "cross-dataset"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2305.10351v1/figure/bst.jpg",
+     "kind": "figure",
+     "credit": "Yang et al. 2023, arXiv:2305.10351, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2305.10351"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "yang-2023-biot",
+   "title": "BIOT: Cross-data Biosignal Learning in the Wild",
+   "year": 2023,
+   "date": "2023-05-10",
+   "authors": "Chaoqi Yang, M. Brandon Westover, Jimeng Sun",
+   "field": "foundation",
+   "sub": "eeg",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "BIOT turns biosignals with mismatched channels, different lengths and missing values into uniform 'biosignal sentences' by tokenising each channel into fixed-length segments with channel and relative position embeddings. On CHB-MIT seizure detection the plain model gains 3% balanced accuracy over baselines, and pre-training on other data sources adds up to 4% more.",
+   "description_zh": "BIOT 把通道不一致、长度不同、存在缺失的生物信号统一成“生物信号句子”：每个通道切成定长片段，再加上通道嵌入和相对位置嵌入。在 CHB-MIT 癫痫检测任务上，基础模型的平衡准确率比基线高 3%，用其他数据源预训练后还能再提高最多 4%。",
+   "idea_en": "Make every recording, whatever its channels, read like a sentence.",
+   "idea_zh": "无论有几个通道，都让每段记录读起来像一个句子。",
+   "method": "Per-channel segment tokens flattened into one sequence for a Transformer; evaluated on EEG, ECG and activity signals.",
+   "method_zh": "把各通道片段展平为一个序列交给 Transformer；在 EEG、心电和运动传感信号上评估。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2305.10351",
+    "arxiv": "2305.10351",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "BIOT: Cross-data Biosignal Learning in the Wild"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "CBraMod",
+    "criss-cross attention",
+    "EEG foundation model"
+   ],
+   "source_url": "https://github.com/wjq-learning/CBraMod",
+   "code_url": "https://github.com/wjq-learning/CBraMod",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://github.com/wjq-learning/CBraMod/raw/main/figure/model.png",
+     "kind": "og",
+     "credit": "CBraMod authors (GitHub repository)",
+     "licence": "© CBraMod authors (GitHub repository), from the project page",
+     "source": "https://github.com/wjq-learning/CBraMod"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "wang-2025-cbramod",
+   "title": "CBraMod: A Criss-Cross Brain Foundation Model for EEG Decoding",
+   "year": 2024,
+   "date": "2024-12-10",
+   "authors": "Jiquan Wang, Sha Zhao, Zhiling Luo, Yangxuan Zhou, et al.",
+   "field": "foundation",
+   "sub": "eeg",
+   "kind": "model",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "CBraMod models the spatial and temporal structure of EEG separately with two parallel 'criss-cross' attention streams and uses an asymmetric conditional positional encoding so it adapts to different electrode formats. Pre-trained by masked patch reconstruction on a very large EEG corpus, it was evaluated on up to 10 downstream BCI tasks across 12 public datasets.",
+   "description_zh": "CBraMod 用两条并行的“十字交叉”注意力分别建模 EEG 的空间和时间依赖，并用非对称条件位置编码适配不同电极格式。模型通过遮盖片段重建在超大规模 EEG 语料上预训练，并在 12 个公开数据集、最多 10 个下游脑机接口任务上评估。",
+   "idea_en": "Space and time in EEG are different; attend to them separately.",
+   "idea_zh": "脑电的空间和时间是两回事，就分开去关注。",
+   "method": "Criss-cross Transformer with parallel spatial and temporal attention, masked EEG reconstruction pre-training.",
+   "method_zh": "空间与时间注意力并行的十字交叉 Transformer，遮盖式 EEG 重建预训练。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2412.07236",
+    "arxiv": "2412.07236",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2025",
+    "title": "CBraMod: A Criss-Cross Brain Foundation Model for EEG Decoding"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "eeg",
+    "ecog"
+   ],
+   "access": "non-invasive",
+   "note": "Mixes invasive and non-invasive data; no project image found, so the card is typographic.",
+   "note_zh": "数据混合了侵入式与非侵入式记录；没有找到可用的项目图片，卡片以文字显示。",
+   "keywords": [
+    "BrainWave",
+    "clinical EEG",
+    "iEEG",
+    "foundation model"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "yuan-2024-brainwave",
+   "title": "BrainWave: A Brain Signal Foundation Model for Clinical Applications",
+   "year": 2024,
+   "date": "2024-02-15",
+   "authors": "Zhizhang Yuan, Fanqi Shen, Meng Li, Yuguo Yu, et al.",
+   "field": "foundation",
+   "sub": "eeg",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "BrainWave is presented as the first foundation model for both invasive and non-invasive electrical brain recordings, pre-trained on more than 40,000 hours (13.79 TB) of data from about 16,000 individuals. The authors report state-of-the-art diagnosis of neurological disorders, zero-shot transfer across recording conditions and diseases, and few-shot classification without fine-tuning.",
+   "description_zh": "BrainWave 被称为第一个同时面向侵入式与非侵入式脑电记录的基础模型，在约 16,000 人、超过 40,000 小时（13.79 TB）的数据上预训练。作者报告它在神经疾病诊断上达到最优，能在不同记录条件和疾病间零样本迁移，并可不微调做小样本分类。",
+   "idea_en": "One model for scalp and intracranial EEG, aimed at the clinic.",
+   "idea_zh": "一个模型同时覆盖头皮脑电和颅内脑电，目标是临床。",
+   "method": "Masked modelling on pooled scalp and intracranial EEG; evaluated on clinical diagnosis tasks.",
+   "method_zh": "在合并的头皮与颅内脑电上做遮盖建模，在临床诊断任务上评估。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2402.10251",
+    "arxiv": "2402.10251",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "BrainWave: A Brain Signal Foundation Model for Clinical Applications"
+   },
+   "dnt": "brainwave2024",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "REVE",
+    "EEG foundation model",
+    "4D positional encoding",
+    "25,000 subjects"
+   ],
+   "source_url": "https://brain-bzh.github.io/reve/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://brain-bzh.github.io/reve/static/images/architecture.png",
+     "kind": "og",
+     "credit": "REVE authors",
+     "licence": "© REVE authors, from the project page",
+     "source": "https://brain-bzh.github.io/reve/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "elouahidi-2025-reve",
+   "title": "REVE: A Foundation Model for EEG -- Adapting to Any Setup with Large-Scale Pretraining on 25,000 Subjects",
+   "year": 2025,
+   "date": "2025-10-24",
+   "authors": "Yassine El Ouahidi, Jonathan Lys, Philipp Thölke, Nicolas Farrugia, et al.",
+   "field": "foundation",
+   "sub": "eeg",
+   "kind": "model",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "REVE adds a 4D positional encoding so one model can take EEG of any length and any electrode arrangement. It was pre-trained with masked autoencoding on over 60,000 hours of EEG from 92 datasets and 25,000 subjects, and reached state-of-the-art results on 10 downstream tasks including motor imagery, seizure detection, sleep staging, cognitive load and emotion.",
+   "description_zh": "REVE 引入四维位置编码，让同一个模型能接收任意时长、任意电极布局的 EEG。它用遮盖自编码在 92 个数据集、25,000 名被试、超过 60,000 小时的脑电上预训练，在运动想象、癫痫检测、睡眠分期、认知负荷和情绪等 10 个下游任务上取得最优结果。",
+   "idea_en": "Encode where each electrode sits, and any headset becomes readable.",
+   "idea_zh": "把每个电极的位置编码进去，任何脑电帽都能读。",
+   "method": "Masked autoencoder with 4D (x, y, z, time) positional encoding; linear probing and fine-tuning on 10 tasks.",
+   "method_zh": "带四维（x、y、z、时间）位置编码的遮盖自编码器；在 10 个任务上做线性探测和微调。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2510.21585",
+    "arxiv": "2510.21585",
+    "doi": "10.52202/085713-0760",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2025",
+    "title": "REVE: A Foundation Model for EEG -- Adapting to Any Setup with Large-Scale Pretraining on 25,000 Subjects"
+   },
+   "dnt": "reve2025",
+   "verified": "arxiv abs page 2026-12-17; crossref 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "eeg",
+    "meg"
+   ],
+   "access": "non-invasive",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "BrainOmni",
+    "MEG",
+    "EEG",
+    "BrainTokenizer"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2505.18185v3/stage1.png",
+     "kind": "figure",
+     "credit": "Xiao et al. 2025, arXiv:2505.18185, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2505.18185"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "xiao-2025-brainomni",
+   "title": "BrainOmni: A Brain Foundation Model for Unified EEG and MEG Signals",
+   "year": 2025,
+   "date": "2025-05-18",
+   "authors": "Qinfan Xiao, Ziyun Cui, Chi Zhang, Siqi Chen, et al.",
+   "field": "foundation",
+   "sub": "eeg",
+   "kind": "model",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "BrainOmni is presented as the first foundation model across both EEG and MEG. Its BrainTokenizer quantises spatiotemporal activity into discrete codes with a sensor encoder that knows each sensor's layout, orientation and type; it was pre-trained on 1,997 hours of EEG and 656 hours of MEG, generalises to unseen devices, and joint EEG–MEG training improved both modalities.",
+   "description_zh": "BrainOmni 被称为第一个同时覆盖 EEG 和 MEG 的基础模型。它的 BrainTokenizer 借助一个了解传感器位置、朝向和类型的传感器编码器，把时空脑活动量化成离散编码；模型在 1,997 小时 EEG 和 656 小时 MEG 上预训练，能泛化到未见过的设备，而且 EEG 与 MEG 联合训练对两种模态都有提升。",
+   "idea_en": "Electric and magnetic views of the same currents, one tokenizer.",
+   "idea_zh": "同一股电流的电学与磁学视角，用一个分词器统一。",
+   "method": "Sensor-aware discrete tokenizer, then self-supervised pre-training on pooled public EEG and MEG.",
+   "method_zh": "感知传感器属性的离散分词器，再在合并的公开 EEG 与 MEG 数据上自监督预训练。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2505.18185",
+    "arxiv": "2505.18185",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2025",
+    "title": "BrainOmni: A Brain Foundation Model for Unified EEG and MEG Signals"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "BrainLM",
+    "fMRI foundation model",
+    "UK Biobank"
+   ],
+   "source_url": "https://github.com/vandijklab/BrainLM",
+   "code_url": "https://github.com/vandijklab/BrainLM",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://github.com/vandijklab/BrainLM/raw/main/figures/brainlm_overview.png",
+     "kind": "og",
+     "credit": "van Dijk Lab (GitHub repository)",
+     "licence": "© van Dijk Lab (GitHub repository), from the project page",
+     "source": "https://github.com/vandijklab/BrainLM"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "ortegacaro-2024-brainlm",
+   "title": "BrainLM: A foundation model for brain activity recordings",
+   "year": 2024,
+   "authors": "Josue Ortega Caro, Antonio Henrique de Oliveira Fonseca, Syed Rizvi, Matteo Rosati, … David van Dijk",
+   "field": "foundation",
+   "sub": "fmri",
+   "kind": "model",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "BrainLM is a masked-prediction model of brain activity dynamics trained on 6,700 hours of fMRI. Fine-tuned, it predicts clinical variables such as age, anxiety and PTSD and forecasts future brain states, generalising to cohorts it never saw; zero-shot, it recovers intrinsic functional networks from raw fMRI without network labels.",
+   "description_zh": "BrainLM 是一个用遮盖预测训练的脑活动动态模型，训练数据为 6,700 小时 fMRI。微调后，它能预测年龄、焦虑、PTSD 等临床变量并预测未来的脑状态，还能泛化到训练时没见过的队列；零样本时，它无需网络标签就能从原始 fMRI 中找出内在功能网络。",
+   "idea_en": "A language model whose words are moments of whole-brain BOLD.",
+   "idea_zh": "一个以全脑 BOLD 时刻为“词”的语言模型。",
+   "method": "Masked autoencoding of parcellated fMRI time series, then fine-tuning and zero-shot analyses.",
+   "method_zh": "对分区后的 fMRI 时间序列做遮盖自编码，再做微调和零样本分析。",
+   "paper": {
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/029ce70401321de3808b3ac39e1ab167-Abstract-Conference.html",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2024",
+    "title": "BrainLM: A foundation model for brain activity recordings"
+   },
+   "dnt": "brainlm2024",
+   "verified": "ICLR proceedings page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "note": "NeurIPS 2024 spotlight.",
+   "note_zh": "NeurIPS 2024 Spotlight 论文。",
+   "keywords": [
+    "Brain-JEPA",
+    "JEPA",
+    "fMRI",
+    "brain gradient positioning"
+   ],
+   "source_url": "https://github.com/Eric-LRL/Brain-JEPA",
+   "code_url": "https://github.com/Eric-LRL/Brain-JEPA",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2409.19407v1/fig1.png",
+     "kind": "figure",
+     "credit": "Dong et al. 2024, arXiv:2409.19407, Fig. 1",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2409.19407"
+    },
+    {
+     "url": "https://github.com/Eric-LRL/Brain-JEPA/raw/main/assets/framework.png",
+     "kind": "og",
+     "credit": "Brain-JEPA authors (GitHub repository)",
+     "licence": "© Brain-JEPA authors (GitHub repository), from the project page",
+     "source": "https://github.com/Eric-LRL/Brain-JEPA"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "dong-2024-brain-jepa",
+   "title": "Brain-JEPA: Brain Dynamics Foundation Model with Gradient Positioning and Spatiotemporal Masking",
+   "year": 2024,
+   "date": "2024-09-28",
+   "authors": "Zijian Dong, Ruilin Li, Yilei Wu, Thuan Tinh Nguyen, et al.",
+   "field": "foundation",
+   "sub": "fmri",
+   "kind": "model",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "Brain-JEPA applies the Joint-Embedding Predictive Architecture to fMRI: it predicts the representations of masked brain regions and time windows rather than raw signal. Two ideas make this work, Brain Gradient Positioning (a functional coordinate system for brain parcels) and spatiotemporal masking; the model reached state-of-the-art demographic prediction, disease diagnosis/prognosis and trait prediction, and generalised across ethnic groups better than earlier brain models.",
+   "description_zh": "Brain-JEPA 把联合嵌入预测架构（JEPA）用于 fMRI：它预测被遮盖脑区和时间窗的表征，而不是原始信号。两个关键设计是“脑梯度定位”（为脑分区建立功能坐标系）和时空遮盖；模型在人口学预测、疾病诊断与预后、特质预测上达到最优，在不同族群间的泛化也优于以往的脑模型。",
+   "idea_en": "Predict the meaning of the missing brain, not its pixels.",
+   "idea_zh": "预测缺失脑区的“含义”，而不是它的像素。",
+   "method": "JEPA-style latent prediction on fMRI with gradient-based positional encoding and spatiotemporal masking; fine-tuning and linear probing.",
+   "method_zh": "在 fMRI 上做 JEPA 式潜表示预测，配合基于功能梯度的位置编码与时空遮盖；评估微调与线性探测。",
+   "paper": {
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/9c3828adf1500f5de3c56f6550dfe43c-Abstract-Conference.html",
+    "arxiv": "2409.19407",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2024",
+    "title": "Brain-JEPA: Brain Dynamics Foundation Model with Gradient Positioning and Spatiotemporal Masking"
+   },
+   "verified": "NeurIPS proceedings page and arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "SwiFT",
+    "Swin Transformer",
+    "4D fMRI"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2307.05916v2/architecture_v3.png",
+     "kind": "figure",
+     "credit": "Kim et al. 2023, arXiv:2307.05916, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2307.05916"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "kim-2023-swift",
+   "title": "SwiFT: Swin 4D fMRI Transformer",
+   "year": 2023,
+   "date": "2023-07-12",
+   "authors": "Peter Yongho Kim, Junbeom Kwon, Sunghwan Joo, Sangyoon Bae, et al.",
+   "field": "foundation",
+   "sub": "fmri",
+   "kind": "model",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "SwiFT learns directly from 4D fMRI volumes, without hand-crafted features, using 4D windowed self-attention. Trained on HCP, ABCD and UK Biobank resting-state data, it predicted sex, age and cognitive intelligence better than prior models, and contrastive self-supervised pre-training further improved downstream performance.",
+   "description_zh": "SwiFT 用四维窗口自注意力直接从 4D fMRI 体数据学习，不依赖手工特征。在 HCP、ABCD 和 UK Biobank 静息态数据上，它对性别、年龄和认知智力的预测优于以往模型，基于对比损失的自监督预训练还能进一步提升下游表现。",
+   "idea_en": "Skip the parcellation: let attention read the raw 4D scan.",
+   "idea_zh": "跳过脑分区，让注意力直接读原始 4D 扫描。",
+   "method": "Swin Transformer extended to 4D windows over fMRI volumes; contrastive pre-training; integrated-gradient attribution.",
+   "method_zh": "把 Swin Transformer 扩展到 fMRI 的四维窗口；对比式预训练；用积分梯度做归因。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2307.05916",
+    "arxiv": "2307.05916",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2023",
+    "title": "SwiFT: Swin 4D fMRI Transformer"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "NeuroSTORM",
+    "fMRI foundation model",
+    "clinical"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2506.11167v2/fmri_v13.png",
+     "kind": "figure",
+     "credit": "Wang et al. 2025, arXiv:2506.11167, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2506.11167"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "wang-2025-neurostorm",
+   "title": "Towards a general-purpose foundation model for fMRI analysis",
+   "year": 2025,
+   "date": "2025-06-11",
+   "authors": "Cheng Wang, Yu Jiang, Zhihao Peng, Chenxin Li, … et al.",
+   "field": "foundation",
+   "sub": "fmri",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "NeuroSTORM learns from raw 4D fMRI volumes and was pre-trained on 28.65 million fMRI frames from over 50,000 subjects aged 5 to 100 across many centres. It outperformed existing methods on five downstream tasks (demographic and phenotype prediction, diagnosis, re-identification, state classification) and gave the best diagnosis on two multi-hospital cohorts with 17 diagnoses.",
+   "description_zh": "NeuroSTORM 直接从原始 4D fMRI 学习，预训练数据为多中心、5 到 100 岁、超过 50,000 名被试的 2,865 万帧 fMRI。它在人口学与表型预测、疾病诊断、被试再识别和状态分类五类下游任务上都优于现有方法，并在两个包含 17 种诊断的多医院队列上取得最好的诊断表现。",
+   "idea_en": "Scale fMRI pre-training to 50,000 people and drop the preprocessing pipeline.",
+   "idea_zh": "把 fMRI 预训练扩到 5 万人，同时甩掉繁琐的预处理流程。",
+   "method": "Spatiotemporal model on 4D volumes with lightweight task adaptation.",
+   "method_zh": "在 4D 体数据上的时空模型，配合轻量级任务适配。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2506.11167",
+    "arxiv": "2506.11167",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Towards a general-purpose foundation model for fMRI analysis"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "Brain Harmony",
+    "BrainHarmonix",
+    "sMRI",
+    "fMRI",
+    "multimodal"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2509.24693v1/Figure-1.png",
+     "kind": "figure",
+     "credit": "Dong et al. 2025, arXiv:2509.24693, Fig. 1",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2509.24693"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "dong-2025-brain-harmony",
+   "title": "Brain Harmony: A Multimodal Foundation Model Unifying Morphology and Function into 1D Tokens",
+   "year": 2025,
+   "date": "2025-09-29",
+   "authors": "Zijian Dong, Ruilin Li, Joanna Su Xian Chong, Niousha Dehestani, et al.",
+   "field": "foundation",
+   "sub": "fmri",
+   "kind": "model",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "BrainHarmonix compresses brain structure (T1 MRI) and function (fMRI time series) into one compact set of continuous 1D tokens. It was pre-trained on 64,594 T1-weighted volumes and 70,933 fMRI time series, handles fMRI with different repetition times, and outperformed earlier approaches on neurodevelopmental and neurodegenerative disorder classification and cognition prediction.",
+   "description_zh": "BrainHarmonix 把大脑结构（T1 MRI）和功能（fMRI 时间序列）压缩成同一组紧凑的连续一维 token。模型在 64,594 个 T1 加权体数据和 70,933 条 fMRI 时间序列上预训练，能处理不同重复时间（TR）的 fMRI，在神经发育与神经退行性疾病分类和认知预测上都优于以往方法。",
+   "idea_en": "Function follows structure, so encode both into one latent brain.",
+   "idea_zh": "功能追随结构，那就把两者编码进同一个潜在大脑。",
+   "method": "Separate structural and functional encoders aligned geometrically, then fused through shared 'brain hub' tokens.",
+   "method_zh": "结构与功能编码器先做几何预对齐，再通过共享的“脑枢纽” token 融合。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2509.24693",
+    "arxiv": "2509.24693",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2025",
+    "title": "Brain Harmony: A Multimodal Foundation Model Unifying Morphology and Function into 1D Tokens"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "in-silico",
+   "note": "The ancestor of NDT2 and NDT3.",
+   "note_zh": "NDT2 与 NDT3 的前身。",
+   "keywords": [
+    "NDT",
+    "Neural Data Transformer",
+    "motor cortex",
+    "spiking"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2108.01210v1/fig_1_schematic_labeled.png",
+     "kind": "figure",
+     "credit": "Ye & Pandarinath 2021, arXiv:2108.01210, Fig. 1",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2108.01210"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "ye-2021-ndt",
+   "title": "Representation learning for neural population activity with Neural Data Transformers",
+   "year": 2021,
+   "date": "2021-08-02",
+   "authors": "Joel Ye, Chethan Pandarinath",
+   "field": "foundation",
+   "sub": "spikes",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "macaque",
+    "brain-model"
+   ],
+   "description": "The Neural Data Transformer (NDT) models neural population spiking without recurrence. On synthetic dynamical systems and monkey motor cortex during reaching it matched state-of-the-art recurrent models, while its 3.9 ms inference was more than 6 times faster than recurrent baselines, within the loop time of real-time BCIs.",
+   "description_zh": "Neural Data Transformer（NDT）不用循环结构来建模神经元群体放电。在合成动力系统和猴子伸手任务中的运动皮层数据上，它的效果与最好的循环模型相当，而 3.9 毫秒的推理比循环基线快 6 倍以上，满足实时脑机接口的回路时间。",
+   "idea_en": "Population dynamics without recurrence: the Transformer enters spike modelling.",
+   "idea_zh": "不靠循环也能建模群体动力学：Transformer 进入放电建模。",
+   "method": "Masked Transformer on binned spike counts, compared with LFADS-style RNNs.",
+   "method_zh": "在分箱放电计数上训练遮盖式 Transformer，与 LFADS 类循环网络比较。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2108.01210",
+    "arxiv": "2108.01210",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Representation learning for neural population activity with Neural Data Transformers"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "NDT2",
+    "iBCI",
+    "multi-context pretraining"
+   ],
+   "source_url": "https://github.com/joel99/context_general_bci",
+   "code_url": "https://github.com/joel99/context_general_bci",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://opengraph.githubassets.com/8bf33fcd993af1f2dba613ce564bbfce7a2d45e32e45c004d3b9ea12cd70eaa2/joel99/context_general_bci",
+     "kind": "og",
+     "credit": "Joel Ye (GitHub repository)",
+     "licence": "© Joel Ye (GitHub repository), from the project page",
+     "source": "https://github.com/joel99/context_general_bci"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "ye-2023-ndt2",
+   "title": "Neural Data Transformer 2: Multi-context Pretraining for Neural Spiking Activity",
+   "year": 2023,
+   "date": "2023-09-22",
+   "authors": "Joel Ye, Jennifer L. Collinger, Leila Wehbe, Robert Gaunt",
+   "field": "foundation",
+   "sub": "spikes",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "macaque",
+    "brain-model"
+   ],
+   "description": "NDT2 is a spatiotemporal Transformer for intracortical spiking that is pre-trained across sessions, subjects and tasks of motor BCI datasets despite the context-dependent shifts that usually prevent pooling. Pre-training lets it adapt quickly to new contexts in downstream decoding, a step towards pretrained networks for iBCI control.",
+   "description_zh": "NDT2 是面向皮层内放电的时空 Transformer，它跨越运动脑机接口数据集中的不同记录、不同被试和不同任务进行预训练，克服了通常阻碍数据合并的情境漂移。预训练使它在下游解码中能快速适应新情境，为预训练网络用于皮层内脑机接口控制铺路。",
+   "idea_en": "Pool every session and subject, and let pre-training absorb the drift.",
+   "idea_zh": "把所有记录和被试合在一起，让预训练吸收数据漂移。",
+   "method": "Multi-context masked pre-training over monkey and human motor BCI datasets, then decoding fine-tuning.",
+   "method_zh": "在猴子与人类运动脑机接口数据上做多情境遮盖预训练，再微调解码。",
+   "paper": {
+    "url": "https://doi.org/10.1101/2023.09.18.558113",
+    "arxiv": "",
+    "doi": "10.1101/2023.09.18.558113",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv",
+    "title": "Neural Data Transformer 2: Multi-context Pretraining for Neural Spiking Activity"
+   },
+   "verified": "crossref + bioRxiv API 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "intracortical",
+    "behaviour"
+   ],
+   "access": "invasive",
+   "note": "Preprint; includes data from human iBCI participants.",
+   "note_zh": "预印本；包含人类皮层内脑机接口被试的数据。",
+   "keywords": [
+    "NDT3",
+    "generalist decoder",
+    "scaling",
+    "motor BCI"
+   ],
+   "source_url": "https://github.com/joel99/ndt3",
+   "code_url": "https://github.com/joel99/ndt3",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://github.com/joel99/ndt3/raw/main/static/ndt3_thumbnail_horizontal.png",
+     "kind": "og",
+     "credit": "NDT3 authors (GitHub repository)",
+     "licence": "© NDT3 authors (GitHub repository), from the project page",
+     "source": "https://github.com/joel99/ndt3"
+    },
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9366/11838490/e6dcb1644780/nihpp-2025.02.02.634313v1-f0001.jpg",
+     "kind": "figure",
+     "credit": "Ye et al. 2025, bioRxiv 2025.02.02.634313, Fig. 1",
+     "licence": "CC BY-NC 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11838490/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "ye-2025-ndt3",
+   "title": "A Generalist Intracortical Motor Decoder",
+   "year": 2025,
+   "date": "2025-02-06",
+   "authors": "Joel Ye, Fabio Rizzoglio, Adam Smoulder, Hongwei Mao, … Robert Gaunt",
+   "field": "foundation",
+   "sub": "spikes",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "macaque",
+    "brain-model"
+   ],
+   "description": "NDT3 is an autoregressive Transformer pre-trained on 2,000 hours of intracortical spiking paired with diverse motor covariates from over 30 monkeys and humans. It improved decoding on 8 downstream tasks and generalised across a variety of neural distribution shifts, but the authors also report that scaling alone seems unlikely to overcome sensor variability and stereotyped outputs in neural datasets.",
+   "description_zh": "NDT3 是一个自回归 Transformer，在来自 30 多只猴子和多名人类被试、共 2,000 小时、配有多种运动变量的皮层内放电数据上预训练。它改善了 8 个下游解码任务，并能应对多种神经数据分布漂移；但作者也指出，单靠扩大规模似乎难以克服传感器差异和输出刻板化的问题。",
+   "idea_en": "A motor foundation model, and an honest account of where scaling stalls.",
+   "idea_zh": "一个运动解码基础模型，也坦白说明了规模化在哪里停滞。",
+   "method": "Autoregressive pre-training on spikes and behaviour across monkeys and human iBCI participants; scaling analysis.",
+   "method_zh": "在猴子与人类皮层内脑机接口被试的放电和行为数据上做自回归预训练，并分析规模效应。",
+   "paper": {
+    "url": "https://doi.org/10.1101/2025.02.02.634313",
+    "arxiv": "",
+    "doi": "10.1101/2025.02.02.634313",
+    "pmid": "39975007",
+    "pmcid": "PMC11838490",
+    "venue": "bioRxiv",
+    "title": "A Generalist Intracortical Motor Decoder"
+   },
+   "verified": "pubmed 39975007 + crossref 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "intracortical",
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "POYO",
+    "spike tokenization",
+    "PerceiverIO",
+    "multi-session"
+   ],
+   "source_url": "https://poyo-brain.github.io/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://poyo-brain.github.io/assets/tasks-04.png",
+     "kind": "og",
+     "credit": "POYO authors",
+     "licence": "© POYO authors, from the project page",
+     "source": "https://poyo-brain.github.io/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "azabou-2023-poyo",
+   "title": "A Unified, Scalable Framework for Neural Population Decoding",
+   "year": 2023,
+   "date": "2023-10-24",
+   "authors": "Mehdi Azabou, Vinam Arora, Venkataramana Ganesh, Ximeng Mao, et al.",
+   "field": "foundation",
+   "sub": "spikes",
+   "kind": "model",
+   "status": "peer-reviewed",
+   "systems": [
+    "macaque",
+    "brain-model"
+   ],
+   "description": "POYO tokenises individual spikes and uses cross-attention with a PerceiverIO backbone to build a latent tokenisation of population activity, so recordings with different neurons can share one model. The pre-trained model covers seven nonhuman primates, 158 sessions, over 27,373 neural units and over 100 hours of recordings, and adapts few-shot to new sessions with unknown neuron correspondence.",
+   "description_zh": "POYO 把单个放电事件当作 token，再用交叉注意力和 PerceiverIO 骨干构造群体活动的潜在 token，使记录到不同神经元的数据能共用一个模型。预训练覆盖 7 只非人灵长类、158 次记录、超过 27,373 个神经单元和 100 多小时数据，并能以少量标注适应神经元对应关系未知的新记录。",
+   "idea_en": "Make each spike a token, and neurons stop needing fixed identities.",
+   "idea_zh": "让每一个放电都成为 token，神经元就不再需要固定编号。",
+   "method": "Spike tokenization, PerceiverIO latent bottleneck, multi-session pre-training, few-shot unit-embedding adaptation.",
+   "method_zh": "放电分词、PerceiverIO 潜在瓶颈、多记录预训练，以及小样本单元嵌入适配。",
+   "paper": {
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/8ca113d122584f12a6727341aaf58887-Abstract-Conference.html",
+    "arxiv": "2310.16046",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2023",
+    "title": "A Unified, Scalable Framework for Neural Population Decoding"
+   },
+   "verified": "NeurIPS proceedings page and arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "imaging",
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "POYO+",
+    "calcium imaging",
+    "Allen Brain Observatory",
+    "multi-task decoding"
+   ],
+   "source_url": "https://poyo-plus.github.io/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://poyo-plus.github.io/assets/decoder_poyo_plus.png",
+     "kind": "og",
+     "credit": "POYO+ authors",
+     "licence": "© POYO+ authors, from the project page",
+     "source": "https://poyo-plus.github.io/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "azabou-2025-poyo-plus",
+   "title": "Multi-session, multi-task neural decoding from distinct cell-types and brain regions",
+   "year": 2025,
+   "authors": "Mehdi Azabou, Krystal Xuejing Pan, Vinam Arora, Ian Jarratt Knight, Eva L. Dyer, Blake Aaron Richards",
+   "field": "foundation",
+   "sub": "spikes",
+   "kind": "model",
+   "status": "peer-reviewed",
+   "systems": [
+    "mouse",
+    "brain-model"
+   ],
+   "description": "POYO+ extends POYO to calcium imaging time series, to recordings spanning several brain areas and cell types, and to a multi-task decoder for regression, classification and segmentation. Trained on the Allen Institute's Brain Observatory two-photon dataset, covering over 100,000 neurons in 6 areas of the mouse brain.",
+   "description_zh": "POYO+ 把 POYO 扩展到钙成像时间序列、跨多个脑区和细胞类型的记录，并加入可做回归、分类和分割的多任务解码器。它在 Allen 研究所 Brain Observatory 双光子数据上训练，覆盖小鼠 6 个脑区的 10 万多个神经元。",
+   "idea_en": "One decoder that reads many cell types, many areas, many tasks.",
+   "idea_zh": "一个解码器读懂多种细胞类型、多个脑区、多种任务。",
+   "method": "POYO architecture with value projection for regular time series and a multi-task output decoder.",
+   "method_zh": "在 POYO 架构上加入面向规则时间序列的数值投影和多任务输出解码器。",
+   "paper": {
+    "url": "https://openreview.net/forum?id=IuU0wcO0mo",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2025",
+    "title": "Multi-session, multi-task neural decoding from distinct cell-types and brain regions"
+   },
+   "verified": "project page (BibTeX, abstract) 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "imaging",
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "Neuroformer",
+    "generative pretraining",
+    "two-photon",
+    "connectivity inference"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2311.00136v4/model_arch_2_5.png",
+     "kind": "figure",
+     "credit": "Antoniades et al. 2023, arXiv:2311.00136, model figure",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2311.00136"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "antoniades-2023-neuroformer",
+   "title": "Neuroformer: Multimodal and Multitask Generative Pretraining for Brain Data",
+   "year": 2023,
+   "date": "2023-10-31",
+   "authors": "Antonis Antoniades, Yiyi Yu, Joseph Canzano, William Wang, Spencer LaVere Smith",
+   "field": "foundation",
+   "sub": "spikes",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "mouse",
+    "brain-model"
+   ],
+   "description": "Neuroformer recasts cellular-resolution spiking data as autoregressive spatiotemporal generation with a multimodal, multitask GPT-style model. On simulated circuits it predicted activity and inferred the underlying connectivity including its direction; pre-trained on mouse visual cortex data, it predicted the animal's behaviour after only few-shot fine-tuning.",
+   "description_zh": "Neuroformer 把细胞分辨率的放电数据重新表述为自回归的时空生成问题，使用多模态、多任务的 GPT 式模型。在模拟回路上，它既能预测活动，也能推断出底层连接（包括方向）；在小鼠视觉皮层数据上预训练后，只需少量微调就能预测动物行为。",
+   "idea_en": "Generate the next spike, and circuit structure falls out.",
+   "idea_zh": "生成下一个放电，回路结构便随之浮现。",
+   "method": "Autoregressive Transformer over spike tokens plus stimulus and behaviour modalities; ablations of joint training.",
+   "method_zh": "在放电 token 与刺激、行为多模态上的自回归 Transformer，并做联合训练的消融。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2311.00136",
+    "arxiv": "2311.00136",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Neuroformer: Multimodal and Multitask Generative Pretraining for Brain Data"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "neuropixels",
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "MtM",
+    "IBL",
+    "Neuropixels",
+    "multi-region"
+   ],
+   "source_url": "https://ibl-mtm.github.io/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2407.14668v2/mtm_figure_2_edits.png",
+     "kind": "figure",
+     "credit": "Zhang et al. 2024, arXiv:2407.14668, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2407.14668"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "zhang-2024-universal-translator",
+   "title": "Towards a \"universal translator\" for neural dynamics at single-cell, single-spike resolution",
+   "year": 2024,
+   "date": "2024-07-19",
+   "authors": "Yizi Zhang, Yanchen Wang, Donato Jimenez-Beneto, Zixuan Wang, … et al.",
+   "field": "foundation",
+   "sub": "spikes",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "mouse",
+    "brain-model"
+   ],
+   "description": "This multi-task-masking (MtM) approach alternately masks and reconstructs activity across time steps, neurons and brain regions to build a foundation model for spiking data across areas. Tested on the International Brain Laboratory repeated-site Neuropixels data from 48 animals and sessions, it improved single-neuron and region-level prediction, forward prediction and behaviour decoding, and training on multiple animals improved generalisation to unseen animals.",
+   "description_zh": "这种“多任务遮盖”（MtM）方法在时间步、神经元和脑区之间轮流遮盖并重建活动，目标是建立跨脑区的放电基础模型。在 International Brain Laboratory 48 只动物、48 次记录的重复位点 Neuropixels 数据上，它改进了单神经元与脑区层面的活动预测、前向预测和行为解码，多动物训练还提升了对未见动物的泛化。",
+   "idea_en": "Mask neurons, time and regions in turn, and the model learns to translate between them.",
+   "idea_zh": "轮流遮盖神经元、时间和脑区，模型就学会在它们之间“翻译”。",
+   "method": "Self-supervised multi-task masking on IBL Neuropixels recordings, compared with NDT-style baselines.",
+   "method_zh": "在 IBL Neuropixels 记录上做自监督多任务遮盖，并与 NDT 类基线比较。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2407.14668",
+    "arxiv": "2407.14668",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Towards a \"universal translator\" for neural dynamics at single-cell, single-spike resolution"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "intracortical",
+    "neuropixels"
+   ],
+   "access": "in-silico",
+   "note": "NeurIPS 2025 workshop paper (Foundation Models for the Brain and Body).",
+   "note_zh": "NeurIPS 2025 研讨会论文（Foundation Models for the Brain and Body）。",
+   "keywords": [
+    "Neural Pile",
+    "spiking dataset",
+    "scaling"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "https://huggingface.co/datasets/eminorhan/neural-pile-primate",
+   "images": [
+    {
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/datasets/eminorhan/neural-pile-primate.png",
+     "kind": "og",
+     "credit": "Emin Orhan (Hugging Face dataset page)",
+     "licence": "© Emin Orhan (Hugging Face dataset page), from the project page",
+     "source": "https://huggingface.co/datasets/eminorhan/neural-pile-primate"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "orhan-2025-neural-pile",
+   "title": "The Neural Pile: 476 billion tokens of broad-coverage spiking neural activity data",
+   "year": 2025,
+   "authors": "Emin Orhan, Feiyi Wang",
+   "field": "foundation",
+   "sub": "spikes",
+   "kind": "dataset",
+   "status": "preprint",
+   "systems": [
+    "macaque",
+    "mouse",
+    "rat",
+    "brain-model"
+   ],
+   "description": "The Neural Pile is a curated collection of spiking activity from primates and rodents: 34B uncompressed tokens from primates and 441B from rodents. It ships with a held-out test split as a neural-prediction benchmark and baseline 8B-parameter models with a 131k-token context pre-trained on the data.",
+   "description_zh": "Neural Pile 是一个精心整理的灵长类与啮齿类放电数据集合：灵长类 340 亿、啮齿类 4,410 亿未压缩 token。它附带一个独立测试集作为神经活动预测基准，并发布了在其上预训练、80 亿参数、上下文长度 131k token 的基线模型。",
+   "idea_en": "A Pile for neuroscience: enough spikes to train an LLM-sized model.",
+   "idea_zh": "神经科学的 Pile：足以训练大模型规模的放电数据。",
+   "method": "Aggregation and tokenisation of public spiking datasets; next-token baselines.",
+   "method_zh": "汇集并分词公开放电数据，训练下一 token 预测基线。",
+   "paper": {
+    "url": "https://neurips.cc/virtual/2025/132685",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2025 Workshop: Foundation Models for the Brain and Body",
+    "title": "The Neural Pile: 476 billion tokens of broad-coverage spiking neural activity data"
+   },
+   "dnt": "neuralpile2025",
+   "verified": "NeurIPS virtual page 2026-12-17"
+  },
+  {
+   "also": [
+    "alignment"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "note": "Winner of Algonauts 2025; the predecessor of TRIBE v2.",
+   "note_zh": "Algonauts 2025 冠军，TRIBE v2 的前身。",
+   "keywords": [
+    "TRIBE",
+    "Algonauts 2025",
+    "brain encoding",
+    "Meta FAIR"
+   ],
+   "source_url": "https://github.com/facebookresearch/algonauts-2025",
+   "code_url": "https://github.com/facebookresearch/algonauts-2025",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://opengraph.githubassets.com/48bdf5aec1ed3e8df94b08356f243024a612d49f02cd10b07520dbba2c3a3ba9/facebookresearch/algonauts-2025",
+     "kind": "og",
+     "credit": "Meta FAIR (GitHub repository)",
+     "licence": "© Meta FAIR (GitHub repository), from the project page",
+     "source": "https://github.com/facebookresearch/algonauts-2025"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "dascoli-2025-tribe",
+   "title": "TRIBE: TRImodal Brain Encoder for whole-brain fMRI response prediction",
+   "year": 2025,
+   "date": "2025-07-29",
+   "authors": "Stéphane d'Ascoli, Jérémy Rapin, Yohann Benchetrit, Hubert Banville, Jean-Rémi King",
+   "groups": [],
+   "field": "foundation",
+   "sub": "universal",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "multimodal-model",
+    "brain-model"
+   ],
+   "description": "TRIBE is a network trained to predict brain responses to stimuli across modalities, cortical areas and individuals: it combines pretrained text, audio and video foundation models and a Transformer over time to predict fMRI responses to videos. It won first place in the Algonauts 2025 brain encoding competition by a significant margin; ablations show unimodal models predict their own sensory networks but the multimodal model wins in high-level associative cortex.",
+   "description_zh": "TRIBE 被训练来跨模态、跨皮层区域、跨个体预测大脑对刺激的反应：它把预训练的文本、音频和视频基础模型的表征合在一起，再用 Transformer 处理时间，预测人看视频时的 fMRI 反应。它以明显优势获得 Algonauts 2025 脑编码竞赛第一名；消融实验显示，单模态模型能预测各自对应的感觉网络，但在高级联合皮层中，多模态模型全面胜出。",
+   "idea_en": "Feed the brain model what the brain gets: picture, sound and words together.",
+   "idea_zh": "给脑模型和大脑一样的输入：画面、声音和语言同时进来。",
+   "method": "Frozen video, audio and text encoders, a temporal Transformer and subject-specific outputs, trained on the Algonauts 2025 movie fMRI.",
+   "method_zh": "冻结的视频、音频、文本编码器，加上时间 Transformer 和被试专属输出层，在 Algonauts 2025 看电影 fMRI 上训练。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2507.22229",
+    "arxiv": "2507.22229",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "TRIBE: TRImodal Brain Encoder for whole-brain fMRI response prediction"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [
+    "alignment"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "note": "Meta FAIR, released 26 March 2026 with code, weights (CC BY-NC 4.0) and an interactive demo; arXiv version posted 5 May 2026.",
+   "note_zh": "Meta FAIR 于 2026 年 3 月 26 日发布，附代码、权重（CC BY-NC 4.0）和交互演示；arXiv 版本于 2026 年 5 月 5 日上线。",
+   "keywords": [
+    "TRIBE v2",
+    "in-silico neuroscience",
+    "digital twin",
+    "brain encoding",
+    "Meta FAIR"
+   ],
+   "source_url": "https://ai.meta.com/research/publications/a-foundation-model-of-vision-audition-and-language-for-in-silico-neuroscience/",
+   "code_url": "https://github.com/facebookresearch/tribev2",
+   "demo_url": "https://aidemos.atmeta.com/tribev2/",
+   "data_url": "https://huggingface.co/facebook/tribev2",
+   "images": [
+    {
+     "url": "local:data/shots/foundation-transfer-tribev2-demo.png",
+     "kind": "screenshot",
+     "credit": "https://aidemos.atmeta.com/tribev2/",
+     "licence": "Screenshot of https://aidemos.atmeta.com/tribev2/",
+     "source": "https://aidemos.atmeta.com/tribev2/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "dascoli-2026-tribe-v2",
+   "title": "A foundation model of vision, audition, and language for in-silico neuroscience",
+   "year": 2026,
+   "date": "2026-03-26",
+   "authors": "Stéphane d'Ascoli, Jérémy Rapin, Yohann Benchetrit, Teon Brooks, … Jean-Rémi King",
+   "field": "foundation",
+   "sub": "universal",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "multimodal-model",
+    "brain-model"
+   ],
+   "description": "TRIBE v2 is a tri-modal (video, audio, language) foundation model that predicts human brain activity, trained on a unified dataset of over 1,000 hours of fMRI from 720 subjects. It predicts high-resolution responses to new stimuli, tasks and subjects with several-fold gains over linear encoding models, recovers classic results when run on seminal visual and neuro-linguistic paradigms in silico, and its latent features map the topography of multisensory integration.",
+   "description_zh": "TRIBE v2 是一个三模态（视频、音频、语言）基础模型，用来预测人脑活动，训练数据是统一整理的、720 名被试超过 1,000 小时的 fMRI。它能对新刺激、新任务和新被试预测高分辨率的脑反应，准确率比传统线性编码模型高出数倍；在计算机内重跑经典视觉和神经语言学实验时，它复现了几十年实证研究确立的结果；其潜在特征还揭示了多感觉整合在皮层上的精细分布。",
+   "idea_en": "A brain you can run experiments on before you scan anyone.",
+   "idea_zh": "一个在扫描任何人之前就能先拿来做实验的大脑。",
+   "method": "Pretrained video, audio and language encoders feeding a Transformer that maps onto the cortical surface; in-silico replication of classic paradigms.",
+   "method_zh": "预训练的视频、音频、语言编码器接入 Transformer，映射到皮层表面；在计算机内复现经典实验范式。",
+   "paper": {
+    "url": "https://ai.meta.com/research/publications/a-foundation-model-of-vision-audition-and-language-for-in-silico-neuroscience/",
+    "arxiv": "2605.04326",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Meta FAIR / arXiv preprint",
+    "title": "A foundation model of vision, audition, and language for in-silico neuroscience"
+   },
+   "verified": "Meta publication page (WebFetch) + arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [
+    "transfer"
+   ],
+   "signals": [
+    "eeg",
+    "meg",
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "note": "Meta FAIR preprint (9 Dec 2026). Human data only: no animal recordings or single-neuron spiking. Code is MIT; released weights (CC BY-NC 4.0) are smaller versions trained on a subset of studies. This is what Amber calls the 'universal brain model'.",
+   "note_zh": "Meta FAIR 预印本（2026 年 12 月 9 日）。只用人类数据，不含动物记录和单神经元放电。代码为 MIT 许可；公开的权重（CC BY-NC 4.0）是只用部分研究数据训练的较小版本。即 Amber 所说的“universal brain model”。",
+   "keywords": [
+    "Universal Brain Model",
+    "UBM",
+    "NeuralBench",
+    "EEG",
+    "MEG",
+    "iEEG",
+    "fMRI",
+    "fNIRS",
+    "Meta FAIR"
+   ],
+   "source_url": "https://github.com/facebookresearch/universal-brain",
+   "code_url": "https://github.com/facebookresearch/universal-brain",
+   "demo_url": "https://aidemos.atmeta.com/universal-brain/",
+   "data_url": "https://huggingface.co/facebook/universal-brain-base",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/facebookresearch/universal-brain/main/assets/hero_paper.webp",
+     "kind": "og",
+     "credit": "Meta FAIR (GitHub repository)",
+     "licence": "© Meta FAIR (GitHub repository), from the project page",
+     "source": "https://github.com/facebookresearch/universal-brain"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "banville-2026-universal-brain-model",
+   "title": "Universal Brain Model: a unified architecture to scale with human brain activity",
+   "year": 2026,
+   "date": "2026-12-09",
+   "authors": "Hubert Banville, Stéphane d'Ascoli, Simon Dahan, Julien Gadonneix, … Jean-Rémi King",
+   "field": "foundation",
+   "sub": "universal",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "Universal Brain Model is presented as the first foundation model to unify five human recording modalities (EEG, MEG, intracranial EEG, fMRI and fNIRS), trained on more than 100,000 hours of recordings from over 35,000 individuals with self-supervised and supervised objectives. Compared with 60 models on NeuralBench (74 tasks across the five devices), it had the highest overall score on every device and was top-3 on 73% of task–device pairs, and performance grew regularly with model size and compute.",
+   "description_zh": "Universal Brain Model 被称为第一个统一五种人类脑记录方式（EEG、MEG、颅内脑电、fMRI 和 fNIRS）的基础模型，用自监督和监督目标在超过 35,000 人、10 万多小时的记录上训练。在 NeuralBench（覆盖五种设备的 74 个任务）上与 60 个模型比较，它在每种设备上的总分都是第一，在 73% 的任务–设备组合中排进前三，而且性能随模型规模和算力稳定增长。",
+   "idea_en": "One encoder for every way we record the human brain.",
+   "idea_zh": "一个编码器，读懂我们记录人脑的每一种方式。",
+   "method": "Device-specific tokenizers feed one shared Transformer encoder, pre-trained by masked reconstruction and stimulus-embedding prediction, evaluated on the NeuralBench suite.",
+   "method_zh": "各设备专属的分词器接入同一个共享 Transformer 编码器，用遮盖重建和刺激嵌入预测预训练，在 NeuralBench 上评估。",
+   "paper": {
+    "url": "https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Meta FAIR preprint",
+    "title": "Universal Brain Model: a unified architecture to scale with human brain activity"
+   },
+   "dnt": "banville2026universal",
+   "verified": "paper PDF p.1 (pdftotext) + GitHub README 2026-12-17"
+  },
+  {
+   "also": [
+    "alignment"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "note": "TRIBE (Meta FAIR) won this challenge.",
+   "note_zh": "TRIBE（Meta FAIR）赢得了这次挑战赛。",
+   "keywords": [
+    "Algonauts 2025",
+    "CNeuroMod",
+    "brain encoding challenge"
+   ],
+   "source_url": "https://algonautsproject.com/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "gifford-2025-algonauts-2025",
+   "title": "The Algonauts Project 2025 Challenge: How the Human Brain Makes Sense of Multimodal Movies",
+   "year": 2024,
+   "date": "2024-12-31",
+   "authors": "Alessandro T. Gifford, Domenic Bersch, Marie St-Laurent, Basile Pinsard, … et al.",
+   "field": "foundation",
+   "sub": "universal",
+   "kind": "dataset",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "multimodal-model"
+   ],
+   "description": "The 2025 Algonauts challenge, run with the Courtois Project on Neuronal Modelling (CNeuroMod), asked teams to build multimodal brain encoding models that generalise beyond their training distribution, trained on the largest dataset of fMRI responses to movie watching available at the time. A public leaderboard gave directly comparable results, and the winning models were presented at CCN 2025.",
+   "description_zh": "Algonauts 2025 挑战赛与 Courtois 神经建模项目（CNeuroMod）合作，要求参赛者建立能泛化到训练分布之外的多模态脑编码模型，训练数据是当时最大的看电影 fMRI 数据集。公开排行榜让结果可以直接比较，获胜模型在 CCN 2025 上展示。",
+   "idea_en": "A public race to predict the brain watching movies.",
+   "idea_zh": "一场公开竞赛：预测正在看电影的大脑。",
+   "method": "Shared CNeuroMod movie fMRI, held-out out-of-distribution test films, automatic leaderboard.",
+   "method_zh": "共享 CNeuroMod 看电影 fMRI，留出分布外的测试影片，自动更新排行榜。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2501.00504",
+    "arxiv": "2501.00504",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "The Algonauts Project 2025 Challenge: How the Human Brain Makes Sense of Multimodal Movies"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=KvLDpsIO2eg",
+    "credit": "Alessandro Gifford - Neuroscience Projects"
+   },
+   "verified": "arxiv abs page 2026-12-17; YouTube oEmbed 2026-12-17"
+  },
+  {
+   "also": [
+    "connectome"
+   ],
+   "signals": [
+    "imaging",
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "note": "Part of the MICrONS programme.",
+   "note_zh": "MICrONS 计划的一部分。",
+   "keywords": [
+    "digital twin",
+    "mouse visual cortex",
+    "MICrONS",
+    "foundation model"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/66de/11981942/f684b2bc3021/41586_2025_8829_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Wang et al. 2025, Nature 640, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11981942/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "wang-2025-mouse-foundation-model",
+   "title": "Foundation model of neural activity predicts response to new stimulus types",
+   "year": 2025,
+   "date": "2025-04-09",
+   "authors": "Eric Y. Wang, Paul G. Fahey, Zhuokun Ding, Stelios Papadopoulos, … Andreas S. Tolias",
+   "field": "foundation",
+   "sub": "twins",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "mouse",
+    "brain-model"
+   ],
+   "description": "The authors recorded large amounts of visual cortex activity from multiple mice and trained a foundation model that predicts neuronal responses to arbitrary natural videos. It generalised to new mice with minimal training and to new stimulus domains such as coherent motion and noise patterns, and its learned features also predicted anatomical cell types, dendritic features and connectivity in the MICrONS functional connectomics dataset.",
+   "description_zh": "作者从多只小鼠的视觉皮层采集了大量神经活动，训练出一个能预测神经元对任意自然视频反应的基础模型。它只需少量训练就能推广到新小鼠，也能推广到相干运动、噪声图案等新的刺激类型；模型学到的特征还能在 MICrONS 功能连接组数据中预测解剖细胞类型、树突特征和神经元连接。",
+   "idea_en": "A digital twin of mouse visual cortex that works on stimuli it never saw.",
+   "idea_zh": "一个小鼠视觉皮层的数字孪生，对没见过的刺激也有效。",
+   "method": "Shared core network trained on two-photon recordings from many mice watching natural videos, with per-animal readouts; tested out of domain and against MICrONS anatomy.",
+   "method_zh": "在多只观看自然视频的小鼠双光子记录上训练共享核心网络，每只动物有独立读出层；在分布外刺激和 MICrONS 解剖数据上检验。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-025-08829-y",
+    "arxiv": "",
+    "doi": "10.1038/s41586-025-08829-y",
+    "pmid": "40205215",
+    "pmcid": "PMC11981942",
+    "venue": "Nature 640, 470–477",
+    "title": "Foundation model of neural activity predicts response to new stimulus types"
+   },
+   "dnt": "wang2025mouse",
+   "verified": "pubmed 40205215 + crossref 2026-12-17"
+  },
+  {
+   "also": [
+    "alignment"
+   ],
+   "signals": [
+    "imaging"
+   ],
+   "access": "in-silico",
+   "note": "An early template for in-silico experiments with digital twins. No open-licence image available.",
+   "note_zh": "用数字孪生做计算机内实验的早期范例。没有可用的开放许可图片。",
+   "keywords": [
+    "inception loops",
+    "most exciting inputs",
+    "MEI",
+    "closed loop"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "featured": false,
+   "id": "walker-2019-inception-loops",
+   "title": "Inception loops discover what excites neurons most using deep predictive models",
+   "year": 2019,
+   "date": "2019-11-04",
+   "authors": "Edgar Y. Walker, Fabian H. Sinz, Erick Cobos, Taliah Muhammad, … Andreas S. Tolias",
+   "field": "foundation",
+   "sub": "twins",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "mouse",
+    "brain-model"
+   ],
+   "description": "Inception loops close the circle between recording and modelling: a deep network trained on thousands of mouse V1 neurons predicts their responses to new natural images and is then used to synthesise each neuron's 'most exciting input'. These MEIs had complex features common in natural scenes rather than Gabor-like patterns, and when shown back to the same neurons in vivo they drove them significantly better than control stimuli.",
+   "description_zh": "“Inception loops”把记录和建模连成闭环：先用数千个小鼠 V1 神经元的数据训练深度网络，让它预测神经元对新自然图像的反应，再用它为每个神经元合成“最兴奋输入”（MEI）。这些 MEI 带有自然场景中常见的复杂特征，而不是 Gabor 样图案；回放给同一批神经元时，它们引起的反应显著强于对照刺激。",
+   "idea_en": "Ask the model what a neuron wants to see, then show it to the real neuron.",
+   "idea_zh": "先问模型这个神经元最想看什么，再把它给真实神经元看。",
+   "method": "CNN response model from two-photon recordings, gradient-based stimulus synthesis, closed-loop in-vivo verification.",
+   "method_zh": "基于双光子记录的 CNN 反应模型、基于梯度的刺激合成，以及闭环在体验证。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41593-019-0517-x",
+    "arxiv": "",
+    "doi": "10.1038/s41593-019-0517-x",
+    "pmid": "31686023",
+    "pmcid": "",
+    "venue": "Nature Neuroscience 22, 2060–2065",
+    "title": "Inception loops discover what excites neurons most using deep predictive models"
+   },
+   "verified": "pubmed 31686023 + crossref 2026-12-17"
+  },
+  {
+   "also": [
+    "alignment"
+   ],
+   "signals": [
+    "imaging",
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "Sensorium",
+    "benchmark",
+    "mouse V1",
+    "system identification"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2305.19654v2/Figures/sensorium_2023_schematic.png",
+     "kind": "figure",
+     "credit": "Turishcheva et al. 2023, arXiv:2305.19654, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://arxiv.org/html/2305.19654"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "turishcheva-2023-sensorium",
+   "title": "The Dynamic Sensorium competition for predicting large-scale mouse visual cortex activity from videos",
+   "year": 2023,
+   "date": "2023-05-31",
+   "authors": "Polina Turishcheva, Paul G. Fahey, Laura Hansel, Rachel Froebe, … et al.",
+   "field": "foundation",
+   "sub": "twins",
+   "kind": "dataset",
+   "status": "preprint",
+   "systems": [
+    "mouse",
+    "brain-model"
+   ],
+   "description": "Sensorium 2023 is a benchmark competition for dynamic models of mouse visual cortex: a new dataset from the primary visual cortex of ten mice with responses from over 78,000 neurons to over 2 hours of video per neuron, plus behavioural data. A bonus track scores models on out-of-domain stimuli whose statistics differ from training.",
+   "description_zh": "Sensorium 2023 是针对小鼠视觉皮层动态模型的基准竞赛：新数据集来自 10 只小鼠的初级视觉皮层，包含 78,000 多个神经元对每个神经元 2 小时以上视频的反应，以及行为数据。附加赛道用统计特性与训练集不同的分布外刺激来评分。",
+   "idea_en": "A shared yardstick for building digital twins of visual cortex.",
+   "idea_zh": "为视觉皮层数字孪生提供一把公共的尺子。",
+   "method": "Two-photon recordings during video viewing, public baseline models, held-out and out-of-distribution test tracks.",
+   "method_zh": "看视频时的双光子记录，公开基线模型，留出测试与分布外测试赛道。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2305.19654",
+    "arxiv": "2305.19654",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "The Dynamic Sensorium competition for predicting large-scale mouse visual cortex activity from videos"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [
+    "codes"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "relational neural control",
+    "in silico",
+    "visual cortex",
+    "encoding models"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/gifale95/RNC",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://opengraph.githubassets.com/42a9cf4678d745a9ee617f962b60c4310e11d23d31091582d6afc37fcc0726c3/gifale95/RNC",
+     "kind": "og",
+     "credit": "Alessandro Gifford (GitHub repository)",
+     "licence": "© Alessandro Gifford (GitHub repository), from the project page",
+     "source": "https://github.com/gifale95/RNC"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "gifford-2024-relational-neural-control",
+   "title": "In silico discovery of representational relationships across visual cortex",
+   "year": 2024,
+   "date": "2024-11-16",
+   "authors": "Alessandro T. Gifford, Maya A. Jastrzębowska, Johannes J. D. Singer, Radoslaw M. Cichy",
+   "field": "foundation",
+   "sub": "twins",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "Relational neural control (RNC) uses encoding models to generate in-silico fMRI responses of visual areas to large numbers of images, searching for images that align or disentangle the responses of two areas. This revealed a network-level pattern in which shared versus unique content depends on cortical distance, category selectivity and hierarchy position, and the in-silico discoveries were then validated with in-vivo fMRI from independent subjects.",
+   "description_zh": "关系神经控制（RNC）借助编码模型，在计算机内为大量图像生成各视觉区的 fMRI 反应，搜索能让两个脑区反应一致或分离的图像。结果显示，脑区间共享或独有的表征内容取决于皮层距离、类别选择性和在视觉层级中的位置；这些计算机内的发现随后在独立被试的真实 fMRI 中得到验证。",
+   "idea_en": "Search a model of the brain for the images that pull two areas apart, then check in real brains.",
+   "idea_zh": "在脑模型里搜索能把两个脑区“拉开”的图像，再到真实大脑里核对。",
+   "method": "Trained fMRI encoding models generate in-silico responses; image search finds controlling images; a new fMRI experiment validates the predictions.",
+   "method_zh": "用训练好的 fMRI 编码模型生成计算机内反应，搜索具有控制作用的图像，再用新的 fMRI 实验验证预测。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2411.10872",
+    "arxiv": "2411.10872",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature Human Behaviour (2025)",
+    "title": "In silico discovery of representational relationships across visual cortex"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "The origin of model stitching (published at CVPR 2015). No open-licence image available.",
+   "note_zh": "模型拼接方法的源头（后发表于 CVPR 2015）。没有可用的开放许可图片。",
+   "keywords": [
+    "model stitching",
+    "equivalence",
+    "equivariance",
+    "CNN"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "lenc-2014-equivariance-equivalence",
+   "title": "Understanding image representations by measuring their equivariance and equivalence",
+   "year": 2014,
+   "date": "2014-11-21",
+   "authors": "Karel Lenc, Andrea Vedaldi",
+   "field": "transfer",
+   "sub": "stitching",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model"
+   ],
+   "description": "Lenc and Vedaldi asked whether two image representations, such as two differently trained CNNs, capture the same information, and tested it empirically by inserting trainable 'stitching' layers between them. The same toolkit measured equivariance and invariance, showing at which CNN layers certain geometric invariances appear.",
+   "description_zh": "Lenc 和 Vedaldi 提出一个问题：两种图像表征（例如两个训练方式不同的 CNN）是否捕获了相同的信息？他们在网络之间插入可训练的“拼接层”来做实证检验。同一套方法还度量了等变性与不变性，指出 CNN 在哪些层获得某些几何不变性。",
+   "idea_en": "If one network's layer can be plugged into another's, they share a representation.",
+   "idea_zh": "如果一个网络的某层能接到另一个网络上继续工作，它们就共享表征。",
+   "method": "Learned linear maps (stitching layers) between CNN layers, plus equivariance maps for input transformations.",
+   "method_zh": "在 CNN 层之间学习线性映射（拼接层），并为输入变换学习等变映射。",
+   "paper": {
+    "url": "https://arxiv.org/abs/1411.5908",
+    "arxiv": "1411.5908",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Understanding image representations by measuring their equivariance and equivalence"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [
+    "convergence"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "Shows what CKA-style similarity scores miss. No open-licence image available.",
+   "note_zh": "揭示了 CKA 一类相似度分数看不到的东西。没有可用的开放许可图片。",
+   "keywords": [
+    "model stitching",
+    "representation similarity",
+    "stitching connectivity"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "bansal-2021-model-stitching",
+   "title": "Revisiting Model Stitching to Compare Neural Representations",
+   "year": 2021,
+   "date": "2021-06-14",
+   "authors": "Yamini Bansal, Preetum Nakkiran, Boaz Barak",
+   "field": "transfer",
+   "sub": "stitching",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "description": "Bansal and colleagues connect the bottom layers of one frozen network to the top layers of another through a single trainable layer, and use the result to compare representations. Good networks of the same architecture trained very differently (supervised vs self-supervised) stitch together without loss, representations learned with more data, width or training can be plugged into weaker models to improve them, and SGD minima show 'stitching connectivity'.",
+   "description_zh": "Bansal 等人把一个冻结网络的底层通过一个可训练层接到另一个冻结网络的上层，用这种“拼接模型”比较表征。结果显示：同一架构、训练方式截然不同（监督与自监督）的好网络可以无损拼接；用更多数据、更宽网络或更长训练学到的表征可以“插入”较弱的模型并提升其性能；SGD 得到的极小值之间存在“拼接连通性”。",
+   "idea_en": "Similarity as substitutability: can one network's front half drive another's back half?",
+   "idea_zh": "把相似性定义为可替换性：一个网络的前半段能否驱动另一个网络的后半段？",
+   "method": "Freeze two models, train a 1×1 conv or linear stitch between layer k of A and layer k+1 of B, measure accuracy drop.",
+   "method_zh": "冻结两个模型，在 A 的第 k 层与 B 的第 k+1 层之间训练 1×1 卷积或线性拼接层，测量准确率下降。",
+   "paper": {
+    "url": "https://proceedings.neurips.cc/paper/2021/hash/01ded4259d101feb739b06c399e9cd9c-Abstract.html",
+    "arxiv": "2106.07682",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2021",
+    "title": "Revisiting Model Stitching to Compare Neural Representations"
+   },
+   "dnt": "bansal2021",
+   "verified": "NeurIPS proceedings page and arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [
+    "convergence"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "ICLR 2023, notable top 5%.",
+   "note_zh": "ICLR 2023 论文，入选前 5% 的 notable 论文。",
+   "keywords": [
+    "relative representations",
+    "anchors",
+    "latent space communication",
+    "zero-shot stitching"
+   ],
+   "source_url": "https://github.com/lucmos/relreps",
+   "code_url": "https://github.com/lucmos/relreps",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://github.com/lucmos/relreps/raw/main/data/assets/teaser.gif",
+     "kind": "og",
+     "credit": "Moschella et al. (GitHub repository)",
+     "licence": "© Moschella et al. (GitHub repository), from the project page",
+     "source": "https://github.com/lucmos/relreps"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "moschella-2023-relative-representations",
+   "title": "Relative representations enable zero-shot latent space communication",
+   "year": 2022,
+   "date": "2022-09-30",
+   "authors": "Luca Moschella, Valentino Maiorca, Marco Fumero, Antonio Norelli, Francesco Locatello, Emanuele Rodolà",
+   "field": "transfer",
+   "sub": "stitching",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model",
+    "llm"
+   ],
+   "description": "Independently trained networks embed data differently, but the angles between encodings stay stable. Moschella and colleagues therefore represent each sample by its similarity to a fixed set of anchor samples, which makes latent spaces invariant to isometries and rescaling without extra training and enables zero-shot model stitching across images, text and graphs.",
+   "description_zh": "独立训练的网络对数据的嵌入各不相同，但编码之间的夹角却保持稳定。Moschella 等人因此用“与一组固定锚点样本的相似度”来表示每个样本，使潜空间对等距变换和缩放保持不变，无需额外训练，就能在图像、文本和图数据上实现零样本模型拼接。",
+   "idea_en": "Describe every point by how it relates to shared anchors, and different models start speaking the same language.",
+   "idea_zh": "用每个点与共享锚点的关系来描述它，不同模型就开始说同一种语言。",
+   "method": "Cosine similarity to anchor embeddings as the representation; zero-shot stitching of encoders and decoders.",
+   "method_zh": "以与锚点嵌入的余弦相似度作为表征；对编码器与解码器做零样本拼接。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2209.15430",
+    "arxiv": "2209.15430",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2023",
+    "title": "Relative representations enable zero-shot latent space communication"
+   },
+   "dnt": "moschella2023",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "No open-licence image available.",
+   "note_zh": "没有可用的开放许可图片。",
+   "keywords": [
+    "latent space translation",
+    "relative projection",
+    "zero-shot stitching"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "maiorca-2024-inverse-relative-projection",
+   "title": "Latent Space Translation via Inverse Relative Projection",
+   "year": 2024,
+   "date": "2024-06-21",
+   "authors": "Valentino Maiorca, Luca Moschella, Marco Fumero, Francesco Locatello, Emanuele Rodolà",
+   "field": "transfer",
+   "sub": "stitching",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model",
+    "llm",
+    "multimodal-model"
+   ],
+   "description": "This work combines the two routes to latent communication, mapping to a shared relative space and directly translating between spaces, by inverting the angle-preserving relative projection. Assuming decoders are scale-invariant, the relative space becomes an intermediary, which allowed zero-shot stitching between arbitrary pre-trained text and image encoders and their classifiers, even across modalities.",
+   "description_zh": "这项工作把实现潜空间通信的两条路线结合起来：映射到共享的相对空间，以及在空间之间直接翻译。做法是对保角的相对投影求逆。在解码器对尺度不变的假设下，相对空间成了中转站，从而能在任意预训练的文本与图像编码器及其分类器之间做零样本拼接，甚至跨越模态。",
+   "idea_en": "Go through the shared relative space and come back out in someone else's coordinates.",
+   "idea_zh": "先进入共享的相对空间，再从另一个模型的坐标系里出来。",
+   "method": "Project to anchor-relative space, invert into the target space, test translation accuracy and cross-modal stitching.",
+   "method_zh": "投影到锚点相对空间，再逆映射到目标空间；测试翻译准确率与跨模态拼接。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2406.15057",
+    "arxiv": "2406.15057",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Latent Space Translation via Inverse Relative Projection"
+   },
+   "dnt": "maiorca2024",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "model stitching",
+    "vision foundation models",
+    "CLIP",
+    "DINOv2",
+    "SigLIP 2"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2603.12433v3/stitch_demo.png",
+     "kind": "figure",
+     "credit": "Mai et al. 2026, arXiv:2603.12433, stitching figure",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2603.12433"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "mai-2026-stitching-foundation-era",
+   "title": "Revisiting Model Stitching In the Foundation Model Era",
+   "year": 2026,
+   "date": "2026-03-12",
+   "authors": "Zheda Mai, Ke Zhang, Fu-En Wang, Zixiao Ken Wang, … Cheng-Hao Kuo",
+   "field": "transfer",
+   "sub": "stitching",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model",
+    "multimodal-model"
+   ],
+   "description": "Are heterogeneous vision foundation models such as CLIP, DINOv2 and SigLIP 2 stitchable? With conventional training of the stitch layer they lose accuracy, especially at shallow stitch points, but a simple feature-matching loss at the target model's penultimate layer makes them reliably stitchable, and at deep stitch points the stitched model can beat either parent. The authors turn this into a VFM Stitch Tree that shares early layers across models for multimodal LLMs.",
+   "description_zh": "CLIP、DINOv2、SigLIP 2 这类异构视觉基础模型能拼接吗？用常规方法训练拼接层时会损失准确率，浅层拼接尤甚；但只要在目标模型的倒数第二层加一个简单的特征匹配损失，它们就能稳定地拼接，而在深层拼接点上，拼出来的模型甚至能超过任何一个原模型。作者据此提出 VFM Stitch Tree，让多模态大模型中的多个视觉模型共享前几层。",
+   "idea_en": "Stitching grows up from a probe into a recipe for combining models.",
+   "idea_zh": "拼接从一种探针，变成了组合模型的实用配方。",
+   "method": "Systematic protocol over stitch points, stitch-layer families, losses and tasks; penultimate-layer feature matching.",
+   "method_zh": "对拼接位置、拼接层类型、损失和任务做系统性实验；在倒数第二层做特征匹配。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2603.12433",
+    "arxiv": "2603.12433",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "CVPR 2026",
+    "title": "Revisiting Model Stitching In the Foundation Model Era"
+   },
+   "dnt": "stitch2026",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "Git Re-Basin",
+    "permutation symmetry",
+    "model merging",
+    "linear mode connectivity"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2209.04836v6/mnist_mlp_loss_contour.png",
+     "kind": "figure",
+     "credit": "Ainsworth et al. 2022, arXiv:2209.04836, loss-landscape figure",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2209.04836"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "ainsworth-2022-git-re-basin",
+   "title": "Git Re-Basin: Merging Models modulo Permutation Symmetries",
+   "year": 2022,
+   "date": "2022-09-11",
+   "authors": "Samuel K. Ainsworth, Jonathan Hayase, Siddhartha Srinivasa",
+   "field": "transfer",
+   "sub": "stitching",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model"
+   ],
+   "description": "Hidden units in a network can be permuted without changing its function. Ainsworth and colleagues give three algorithms that permute one model's units into alignment with a reference model, after which the two can be merged in weight space; they show the first zero-barrier linear mode connectivity between independently trained ResNets on CIFAR-10, and discuss counterexamples to the single-basin idea.",
+   "description_zh": "网络的隐藏单元可以重新排列而不改变功能。Ainsworth 等人提出三种算法，把一个模型的单元重新排列，与参考模型对齐，之后两个模型就能在权重空间合并；他们首次展示了在 CIFAR-10 上独立训练的 ResNet 之间零势垒的线性模式连通，也讨论了“单一盆地”假设的反例。",
+   "idea_en": "Two independently trained networks may be the same network with the neurons shuffled.",
+   "idea_zh": "两个独立训练的网络，可能只是同一个网络把神经元换了个顺序。",
+   "method": "Activation matching, weight matching and straight-through estimation to find permutations; linear interpolation between aligned weights.",
+   "method_zh": "用激活匹配、权重匹配和直通估计寻找排列；在对齐后的权重之间线性插值。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2209.04836",
+    "arxiv": "2209.04836",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Git Re-Basin: Merging Models modulo Permutation Symmetries"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "NIPS 2014 Deep Learning Workshop. Distillation transfers behaviour through outputs, not internal representations. No open-licence image available.",
+   "note_zh": "NIPS 2014 深度学习研讨会论文。蒸馏通过输出而不是内部表征来迁移行为。没有可用的开放许可图片。",
+   "keywords": [
+    "knowledge distillation",
+    "dark knowledge",
+    "teacher–student",
+    "model compression"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "hinton-2015-distillation",
+   "title": "Distilling the Knowledge in a Neural Network",
+   "year": 2015,
+   "date": "2015-03-09",
+   "authors": "Geoffrey Hinton, Oriol Vinyals, Jeff Dean",
+   "field": "transfer",
+   "sub": "small",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model",
+    "audio-model"
+   ],
+   "description": "Knowledge distillation compresses what a cumbersome model or an ensemble knows into a single model that is cheaper to deploy, by training it on the large model's softened outputs. Hinton, Vinyals and Dean report surprising results on MNIST and a significant improvement to the acoustic model of a heavily used commercial system, and introduce ensembles of specialist models for confusable classes.",
+   "description_zh": "知识蒸馏把一个笨重模型或模型集成所掌握的知识压缩进一个更便于部署的单一模型，方法是让小模型学习大模型“软化”后的输出。Hinton、Vinyals 和 Dean 在 MNIST 上得到出人意料的结果，并显著改进了一个被大量使用的商用系统的声学模型；他们还提出由专家模型组成、专门区分易混类别的集成。",
+   "idea_en": "The large model's near-misses carry knowledge; teach them to the small one.",
+   "idea_zh": "大模型的“差一点就对了”也是知识，把它教给小模型。",
+   "method": "Train a student on the teacher's temperature-softened output distribution.",
+   "method_zh": "让学生模型拟合教师模型经温度软化后的输出分布。",
+   "paper": {
+    "url": "https://arxiv.org/abs/1503.02531",
+    "arxiv": "1503.02531",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NIPS 2014 Deep Learning Workshop",
+    "title": "Distilling the Knowledge in a Neural Network"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "weak-to-strong generalization",
+    "superalignment",
+    "OpenAI",
+    "GPT-4"
+   ],
+   "source_url": "https://openai.com/index/weak-to-strong-generalization/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/1tCf4AONiCc3OkX47FmFy0/f95e25993d309257c631c4e64b699685/weak-to-strong-generalization.jpg?w=1600&h=900&fit=fill",
+     "kind": "og",
+     "credit": "OpenAI",
+     "licence": "© OpenAI, from the project page",
+     "source": "https://openai.com/index/weak-to-strong-generalization/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "burns-2023-weak-to-strong",
+   "title": "Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision",
+   "year": 2023,
+   "date": "2023-12-14",
+   "authors": "Collin Burns, Pavel Izmailov, Jan Hendrik Kirchner, Bowen Baker, … et al.",
+   "field": "transfer",
+   "sub": "small",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "OpenAI's superalignment team asked whether a weak model's supervision can elicit the full capabilities of a much stronger one, using GPT-4-family models on NLP, chess and reward modelling. Strong models fine-tuned on weak labels consistently outperformed their supervisors, but naive fine-tuning did not recover full capability; with a GPT-2-level supervisor and an auxiliary confidence loss, GPT-4 recovered close to GPT-3.5-level performance on NLP tasks.",
+   "description_zh": "OpenAI 超级对齐团队研究：弱模型的监督能否激发强得多的模型的全部能力？他们在 NLP、国际象棋和奖励建模任务上使用 GPT-4 系列模型。用弱标签微调的强模型稳定地超过了它的“老师”，但朴素微调无法恢复全部能力；在 GPT-2 级别的监督加上辅助置信度损失后，GPT-4 在 NLP 任务上恢复到接近 GPT-3.5 的水平。",
+   "idea_en": "The reverse direction: can a small model teach a big one without capping it?",
+   "idea_zh": "反方向：小模型能否教大模型，而不把它拉低到自己的水平？",
+   "method": "Fine-tune strong pretrained models on labels from weaker models; measure the fraction of the performance gap recovered.",
+   "method_zh": "用较弱模型生成的标签微调强预训练模型，衡量恢复了多少性能差距。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2312.09390",
+    "arxiv": "2312.09390",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "DNT reads this as the paper Amber described when she asked about translating a large model into a small one; per DNT's reading the receiver is Qwen3.5-4B and recovers only part of the large model's advantage. No open-licence image available.",
+   "note_zh": "DNT 认为这就是 Amber 描述的那篇（“大模型 translate 到小模型”）；按 DNT 的阅读，接收者是 Qwen3.5-4B，只恢复了大模型优势的一部分。没有可用的开放许可图片。",
+   "keywords": [
+    "Latent Bridge",
+    "POND",
+    "large-to-small",
+    "KV bridge",
+    "prefill"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "wang-2026-latent-bridge",
+   "title": "Latent Bridge: Asking for Help Without Words",
+   "year": 2026,
+   "date": "2026-11-16",
+   "authors": "Qichao Wang, Tingyu Qu, Pengcheng Wu, Yiran Zhong, … Steven Hoi",
+   "field": "transfer",
+   "sub": "small",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "POND (Prefill-Only, No-Decode) lets a frozen large sender only read the prompt while a small receiver does all the generating: a trainable bridge maps the sender's hidden states to extra attention keys and values for the receiver, and an optional review lets the sender re-read the partial answer. Across reasoning and coding benchmarks it improved the receiver with senders from different families, with GLM-5.3 giving gains comparable to Qwen3.8-Max for a Qwen receiver, and it transferred from math and coding to general-knowledge tasks without extra training.",
+   "description_zh": "POND（只预填充、不解码）让冻结的大模型只负责读入提示，所有生成都交给小模型：一个可训练的“桥”把大模型的隐藏状态映射为小模型额外的注意力键和值，还可以让大模型定期复读小模型已写的部分。在推理和代码基准上，来自不同模型家族的发送者都提升了接收者；对 Qwen 接收者而言，GLM-5.3 带来的提升与 Qwen3.8-Max 相当。只在数学和代码上训练的桥，也能直接迁移到通识任务。",
+   "idea_en": "The big model reads, the small model writes, and they talk in activations.",
+   "idea_zh": "大模型读，小模型写，它们之间用激活交流。",
+   "method": "Frozen sender prefill, learned bridge from final-layer hidden states to receiver KV entries, jointly fine-tuned small Qwen receiver.",
+   "method_zh": "冻结的发送者做预填充，学习从最后一层隐藏状态到接收者 KV 条目的桥，并联合微调小型 Qwen 接收者。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.21301",
+    "arxiv": "2611.21301",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Latent Bridge: Asking for Help Without Words"
+   },
+   "dnt": "wang2026pond",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "The 70B → 1B speed-ups (up to 33.86×) come from a serving simulation, not measurement. No open-licence image available.",
+   "note_zh": "70B → 1B 的加速（最高 33.86 倍）来自服务仿真，而非实测。没有可用的开放许可图片。",
+   "keywords": [
+    "BridgeKV",
+    "KV cache translation",
+    "prefill–decode",
+    "large-to-small"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "behnam-2026-bridgekv",
+   "title": "BridgeKV: Large-Model Prefill and Small-Model Decoding for LLM Inference via KV Cache Translation",
+   "year": 2026,
+   "date": "2026-11-09",
+   "authors": "Payman Behnam, Debopam Sanyal, Pranav Ponnusamy, Kusum Meda Ravi, … Alexey Tumanov",
+   "field": "transfer",
+   "sub": "small",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "BridgeKV uses a larger model for the compute-heavy prefill and a smaller model of the same family for decoding, with a lightweight KV-stitching module that translates the large model's prompt cache into the small model's layout. Across six model pairs and five datasets it beat parameter-matched fine-tuned small models in all 30 settings and closed up to 80% of the quality gap; Llama-3.1-8B → Llama-3.2-1B ran 3.0× faster than the large model alone on one A40 GPU.",
+   "description_zh": "BridgeKV 让大模型承担计算密集的预填充，同家族的小模型负责解码，中间用一个轻量的 KV 拼接模块把大模型的提示缓存翻译成小模型的缓存格式。在 6 对模型、5 个数据集上，它在全部 30 个设置中都超过参数量相同的微调小模型，最多弥合 80% 的质量差距；在一块 A40 GPU 上，Llama-3.1-8B → Llama-3.2-1B 的请求速度比单用大模型快 3.0 倍。",
+   "idea_en": "Let the big model understand the prompt and the small one write the answer.",
+   "idea_zh": "让大模型理解提示，让小模型写出答案。",
+   "method": "Frozen models; learned layer mixing and separate nonlinear key/value maps trained on cache alignment and next-token agreement, optional LoRA stage.",
+   "method_zh": "两个模型都冻结；学习层间混合以及键、值各自的非线性映射，以缓存对齐和下一 token 一致为目标训练，可选 LoRA 阶段。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.11761",
+    "arxiv": "2611.11761",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "BridgeKV: Large-Model Prefill and Small-Model Decoding for LLM Inference via KV Cache Translation"
+   },
+   "dnt": "behnam2026",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "context mobility",
+    "cross-model KV sharing",
+    "Llama",
+    "Qwen"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2608.30963v1/Overall.png",
+     "kind": "figure",
+     "credit": "Li et al. 2026, arXiv:2608.30963, overview figure",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2608.30963"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "li-2026-context-reuse-layer",
+   "title": "A Universal Context-Reuse Layer for Cross-Model KV Sharing",
+   "year": 2026,
+   "date": "2026-08-31",
+   "authors": "Yi Li, Dongming Jiang, Yi Zhao, Bingzhe Li",
+   "field": "transfer",
+   "sub": "small",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "This paper translates the KV state of one model into a form another model can consume, even across scale, architecture, tokenizer and family. Qwen2.5-7B → Qwen2.5-1.5B raised LongBench2 accuracy from 27.59% to 34.48%; in a cross-family Llama3.1-70B → Qwen2.5-7B handoff, accuracy was 44.0% against 45.7% for native Qwen2.5-7B while measured latency fell from 899 ms to 138 ms.",
+   "description_zh": "这篇论文把一个模型的 KV 状态翻译成另一个模型可以直接使用的形式，即使两者在规模、架构、分词器和家族上都不同。Qwen2.5-7B → Qwen2.5-1.5B 把 LongBench2 准确率从 27.59% 提高到 34.48%；在跨家族的 Llama3.1-70B → Qwen2.5-7B 交接中，准确率为 44.0%（原生 Qwen2.5-7B 为 45.7%），实测延迟从 899 毫秒降到 138 毫秒。",
+   "idea_en": "Context as a portable object: one model reads it, another inherits it.",
+   "idea_zh": "把上下文变成可携带的对象：一个模型读过，另一个模型直接继承。",
+   "method": "Learned KV translation between source and target models, within and across families; accuracy, perplexity and latency.",
+   "method_zh": "在源模型与目标模型之间学习 KV 翻译，覆盖同家族与跨家族；评估准确率、困惑度与延迟。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2608.30963",
+    "arxiv": "2608.30963",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "A Universal Context-Reuse Layer for Cross-Model KV Sharing"
+   },
+   "dnt": "li2026reuse",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "KV cache transfer",
+    "ridge regression",
+    "prefill reuse",
+    "Qwen3"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2608.03893v1/figures/pipeline_overview.drawio.png",
+     "kind": "figure",
+     "credit": "Heo et al. 2026, arXiv:2608.03893, pipeline figure",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2608.03893"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "heo-2026-cross-model-kv",
+   "title": "Cross-Model KV Cache Transfer in LLM Families: A Closed-Form Linear Mapping for Prefill Reuse",
+   "year": 2026,
+   "date": "2026-08-04",
+   "authors": "Taekyung Heo, Rasoul Shafipour, Ritchie Zhao, Maximilian Golub, … Bita Darvish Rouhani",
+   "field": "transfer",
+   "sub": "small",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "When a deployment switches between sizes in a model family, the receiver can reuse the source's KV cache instead of re-reading the prompt. KV caches turn out to be largely linear across matched pairs (on Qwen3 14B → 32B one source layer explains 56% of key variance, 79% with several layers), and a per-head closed-form ridge mapper fitted on 500 sequences retains 73–98% of standalone accuracy on four of six pairs while two degrade sharply; a nonlinear MLP recovers up to +37 points of HellaSwag retention on the failures.",
+   "description_zh": "当系统在同一家族不同大小的模型之间切换时，接收模型可以直接复用源模型的 KV 缓存，而不必重新读入提示。研究发现，匹配模型对之间的 KV 缓存大体是线性相关的（Qwen3 14B → 32B 中，单个源层能解释目标键 56% 的方差，多层时达 79%）。用 500 条序列拟合的逐头闭式岭回归映射，在 6 对模型中有 4 对保留了 73–98% 的原生准确率，另 2 对明显退化；对失败的模型对，非线性 MLP 最多把 HellaSwag 保留率提高 37 个百分点。",
+   "idea_en": "Between sizes of the same model family, a cache is mostly a linear translation away.",
+   "idea_zh": "同一家族不同规模的模型之间，缓存大多只差一个线性翻译。",
+   "method": "Select top-k predictive source layers, strip RoPE from keys, fit closed-form ridge regression per head.",
+   "method_zh": "挑选最具预测力的 k 个源层，去掉键上的 RoPE，再逐头拟合闭式岭回归。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2608.03893",
+    "arxiv": "2608.03893",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Cross-Model KV Cache Transfer in LLM Families: A Closed-Form Linear Mapping for Prefill Reuse"
+   },
+   "dnt": "heo2026",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "ICLR 2026. A later causal audit (cheng-2026-latent-audit) found no example-specific transfer through C2C's released projector on its tests.",
+   "note_zh": "ICLR 2026。后来的因果审计（cheng-2026-latent-audit）在其测试中没有发现 C2C 公开投影器传递了针对具体样本的信息。",
+   "keywords": [
+    "Cache-to-Cache",
+    "C2C",
+    "KV cache",
+    "latent communication",
+    "multi-LLM"
+   ],
+   "source_url": "https://fuvty.github.io/C2C_Project_Page/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://fuvty.github.io/C2C_Project_Page/static/images/scheme.png",
+     "kind": "og",
+     "credit": "C2C authors",
+     "licence": "© C2C authors, from the project page",
+     "source": "https://fuvty.github.io/C2C_Project_Page/"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "fu-2025-cache-to-cache",
+   "title": "Cache-to-Cache: Direct Semantic Communication Between Large Language Models",
+   "year": 2025,
+   "date": "2025-10-03",
+   "authors": "Tianyu Fu, Zihan Min, Hanling Zhang, Jichao Yan, … Yu Wang",
+   "field": "transfer",
+   "sub": "latent",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "description": "Cache-to-Cache (C2C) lets one LLM pass meaning to another without writing text: a neural network projects the source model's KV cache and fuses it into the target's, with a learnable gate choosing which target layers benefit. C2C reached 6.4–14.2% higher average accuracy than the individual models, about 3.1–5.4% more than text-based communication, and an average 2.5× latency speed-up.",
+   "description_zh": "Cache-to-Cache（C2C）让一个大模型不用写出文字就把意义传给另一个：一个神经网络把源模型的 KV 缓存投影并融合到目标模型的缓存中，可学习的门控决定哪些目标层受益。C2C 的平均准确率比单个模型高 6.4–14.2%，比文本通信高约 3.1–5.4%，平均延迟快 2.5 倍。",
+   "idea_en": "Models can skip the words and hand over their working memory.",
+   "idea_zh": "模型之间可以跳过文字，直接交接“工作记忆”。",
+   "method": "Learned projector and gated fusion between source and target KV caches over shared input.",
+   "method_zh": "在共享输入上，于源与目标 KV 缓存之间学习投影器和门控融合。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2510.03215",
+    "arxiv": "2510.03215",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2026",
+    "title": "Cache-to-Cache: Direct Semantic Communication Between Large Language Models"
+   },
+   "dnt": "fu2025",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "Latent Cache Flow",
+    "LCF",
+    "agent communication",
+    "KV compression"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2605.22863v2/Efficiency-Flexibility.png",
+     "kind": "figure",
+     "credit": "Rossi et al. 2026, arXiv:2605.22863, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2605.22863"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "rossi-2026-latent-cache-flow",
+   "title": "Latent Cache Flow: Model-to-Model Communication Without Text",
+   "year": 2026,
+   "date": "2026-05-19",
+   "authors": "Maximillian Rossi, Prajwal Raghunath, Eugene Wu",
+   "field": "transfer",
+   "sub": "latent",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Latent Cache Flow (LCF) jointly translates and compresses keys and values, shrinking the adapter to about 4% of C2C's size, and transmits a summary of the new information the receiver lacks so the two agents need not share context. A pruned 13 MB adapter beat C2C's 956 MB adapter in shared-context settings; with different contexts LCF improved F1 by 7.5% and exact match by 23% while running 8.5× faster than text.",
+   "description_zh": "Latent Cache Flow（LCF）对键和值联合翻译与压缩，把适配器缩小到 C2C 的约 4%，并只传递接收者尚不知道的新信息摘要，因此两个智能体不必共享同一上下文。剪枝后 13 MB 的适配器在共享上下文设置下胜过 956 MB 的 C2C；在上下文不同的情况下，LCF 的 F1 提高 7.5%、精确匹配提高 23%，速度是文本通信的 8.5 倍。",
+   "idea_en": "Send only what the other model does not already know.",
+   "idea_zh": "只发送对方模型还不知道的东西。",
+   "method": "Compressed joint KV adapter with position-free summary transfer between agents.",
+   "method_zh": "压缩的联合 KV 适配器，在智能体之间传递与位置无关的摘要。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2605.22863",
+    "arxiv": "2605.22863",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Latent Cache Flow: Model-to-Model Communication Without Text"
+   },
+   "dnt": "lcf2026",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "XKV",
+    "heterogeneous LLMs",
+    "dual cache",
+    "latent communication"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2608.20617v1/fig_pairwise_quality_latency_heatmaps.png",
+     "kind": "figure",
+     "credit": "Liu et al. 2026, arXiv:2608.20617, quality–latency heatmaps",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2608.20617"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "liu-2026-xkv",
+   "title": "Dual-Cache Latent Space Communication between Heterogeneous Language Models",
+   "year": 2026,
+   "date": "2026-08-20",
+   "authors": "Jiyao Liu, Qi Zhang, Yaoyi Jia, Ziwen Kan, Song Wang",
+   "field": "transfer",
+   "sub": "latent",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "XKV pools both the sharer's and the receiver's caches with learned-query attention, mixes them into a compact joint memory across layers (with a learned map between different depths), and lets every receiver cache position retrieve its own residual in the receiver's native KV geometry. Both models stay frozen and may differ in family, depth, head count and tokenizer; across 45 dataset–model-pair settings XKV had the best macro score, beat LCF-X on every dataset and text communication on four of five, with 76% fewer trained parameters.",
+   "description_zh": "XKV 用可学习查询的注意力同时汇聚发送方和接收方的缓存，跨层混合成紧凑的联合记忆（用一个学习到的映射对齐不同深度），再让接收方的每个缓存位置按自身 KV 几何取回各自的残差。两个模型都保持冻结，可以在家族、深度、头数和分词器上都不同；在 45 个数据集–模型对设置中，XKV 宏平均得分最高，在每个数据集上都超过 LCF-X，在五个数据集中的四个上超过文本通信，且训练参数少 76%。",
+   "idea_en": "Let the receiver look up what it needs in a memory built from both minds.",
+   "idea_zh": "让接收方在由双方共同构成的记忆里查找自己需要的东西。",
+   "method": "Dual-cache pooling, layer-token self-attention with a learned layer map, per-position gated residual decoding.",
+   "method_zh": "双缓存汇聚、带学习层映射的层 token 自注意力，以及逐位置门控残差解码。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2608.20617",
+    "arxiv": "2608.20617",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Dual-Cache Latent Space Communication between Heterogeneous Language Models"
+   },
+   "dnt": "liu2026xkv",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "dense latent communication",
+    "multi-agent",
+    "KV alignment",
+    "Mistral",
+    "Qwen3"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2606.13594v3/teaser_1.png",
+     "kind": "figure",
+     "credit": "Chen et al. 2026, arXiv:2606.13594, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2606.13594"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "chen-2026-dense-latent",
+   "title": "See What I See, Know What I Think: Dense Latent Communication Across Heterogeneous Agents",
+   "year": 2026,
+   "date": "2026-06-11",
+   "authors": "Siyi Chen, Xiaoyan Zhang, Meng Wu, Shaowen Xiang, … Qing Qu",
+   "field": "transfer",
+   "sub": "latent",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "This study asks how an agent uses internal states shared by another, with or without seeing what the other observed. A controlled self-communication study showed that pruning the cache hurts far more when the receiver lacks the information; guided by this, dense cross-model cache alignment improved in-domain accuracy over text across six directed Qwen3 pairs with fewer estimated FLOPs, and carried information across separate observations and from Mistral to Qwen.",
+   "description_zh": "这项研究考察一个智能体如何使用另一个智能体分享的内部状态，以及它是否看到了对方所观察的信息。受控的“自我通信”实验显示，当接收方缺少相应信息时，剪枝缓存造成的损害要大得多；据此设计的稠密跨模型缓存对齐，在 6 对有向 Qwen3 模型上以更少的估计计算量超过了文本通信的域内准确率，并能跨越多个独立观察、从 Mistral 向 Qwen 传递信息。",
+   "idea_en": "A shared cache matters most when it carries what the receiver could not see.",
+   "idea_zh": "当共享缓存携带的是接收方看不到的信息时，它才最重要。",
+   "method": "Positional disentanglement and KV-group transforms, reconstruction then generation training.",
+   "method_zh": "位置解耦与 KV 组变换，先做重建训练再做生成训练。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2606.13594",
+    "arxiv": "2606.13594",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "See What I See, Know What I Think: Dense Latent Communication Across Heterogeneous Agents"
+   },
+   "dnt": "chen2026dense",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [
+    "interp"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "No open-licence image available.",
+   "note_zh": "没有可用的开放许可图片。",
+   "keywords": [
+    "causal audit",
+    "latent communication",
+    "KV relay",
+    "controls"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "cheng-2026-latent-audit",
+   "title": "When Does Latent Communication Pay? A Causal Audit of Relayed KV Caches in Multi-Agent LLMs",
+   "year": 2026,
+   "date": "2026-08-05",
+   "authors": "Jiaming Cheng, Subhransu Das, Rajiv Ramnath",
+   "field": "transfer",
+   "sub": "latent",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Multi-agent systems that relay KV caches credit their gains to exchanged 'latent thoughts'. This audit swaps the relayed cache for mismatched, zeroed and moment-matched random ones: when the receiver needs the sender's private information the true cache reads at ceiling (100% vs 23–25% for irrelevant relays), but when it does not, a pre-registered protocol finds equivalence within 2.8 points. In one cell zeroing the relay cost 14.7 points while a mismatched cache cost only 0.4, and delivered channels ranged from full (LatentMAS) to partial (KVComm) to no detected example-specific transfer (C2C's released projector).",
+   "description_zh": "通过中继 KV 缓存协作的多智能体系统，常把收益归功于交换了“潜在思想”。这项审计把被中继的缓存换成错配样本的、清零的和矩匹配随机的缓存：当接收者需要发送者的私有信息时，真实缓存的效果达到上限（100%，而无关中继只有 23–25%）；当接收者不需要时，预注册实验显示差异在 2.8 分以内、可视为等价。在某个设置中，清零中继损失 14.7 分，而换成错配缓存只损失 0.4 分；各系统实际传递的内容从完整（LatentMAS）、部分（KVComm）到检测不到样本特异性传递（C2C 公开的投影器）不等。",
+   "idea_en": "A big effect from a cache is not proof that a thought was transmitted.",
+   "idea_zh": "缓存带来大的效果，并不能证明真的传递了“想法”。",
+   "method": "Deranged, zeroed and random-cache controls under need/no-need regimes; TOST equivalence tests across model families.",
+   "method_zh": "在需要与不需要私有信息两种情况下，用错配、清零和随机缓存做对照；跨模型家族做 TOST 等价检验。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2608.04893",
+    "arxiv": "2608.04893",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "When Does Latent Communication Pay? A Causal Audit of Relayed KV Caches in Multi-Agent LLMs"
+   },
+   "dnt": "cheng2026audit",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "No open-licence image available.",
+   "note_zh": "没有可用的开放许可图片。",
+   "keywords": [
+    "Mixture-of-Translators",
+    "KV cache translation",
+    "Llama",
+    "Gemma",
+    "Qwen"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "lee-2026-mixture-of-translators",
+   "title": "KV Cache Translation across Heterogeneous Large Language Models",
+   "year": 2026,
+   "date": "2026-07-31",
+   "authors": "Jin-woo Lee, Minkyung Song, Junghyun Oh, Seunghoon Han, … Sungsu Lim",
+   "field": "transfer",
+   "sub": "latent",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Mixture-of-Translators (MoT) maps context KV caches from a source LLM into a target LLM's cache space with several translator modules and token-level routing, plus a context-correction loss that aligns the replayed target trajectory with the native one. Across Llama, Gemma and Qwen it reached 57.6% average accuracy and 0.42 F1, recovering 95.0% and 120.6% of native target performance, and it identified two failure modes: error propagation from early injection and too little correction after late injection.",
+   "description_zh": "Mixture-of-Translators（MoT）用多个翻译模块和逐 token 路由，把源模型的上下文 KV 缓存映射到目标模型的缓存空间，并用“上下文校正损失”让重放的目标轨迹贴近原生轨迹。在 Llama、Gemma 和 Qwen 之间，它的平均准确率为 57.6%、F1 为 0.42，分别恢复了目标模型原生表现的 95.0% 和 120.6%；论文还指出两种失败模式：过早注入导致误差传播，过晚注入则来不及校正。",
+   "idea_en": "Different tokens need different translators between model families.",
+   "idea_zh": "在不同模型家族之间，不同的 token 需要不同的“翻译”。",
+   "method": "Token-routed mixture of KV translators with a context-correction loss; injection-depth analysis.",
+   "method_zh": "按 token 路由的 KV 翻译器混合，配合上下文校正损失；分析注入深度。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2607.28979",
+    "arxiv": "2607.28979",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "KV Cache Translation across Heterogeneous Large Language Models"
+   },
+   "dnt": "lee2026mot",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "No open-licence image available.",
+   "note_zh": "没有可用的开放许可图片。",
+   "keywords": [
+    "HeteroFold",
+    "prefill-free",
+    "cross-family KV transfer"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "yun-2026-heterofold",
+   "title": "Prefill-Free Cross-Family KV Cache Transfer for Heterogeneous Multi-Agent LLMs",
+   "year": 2026,
+   "date": "2026-09-26",
+   "authors": "Vincent-Daniel Yun, Woosang Lim, Haneul Yoo, Sungjoo Yoo, … Sai Praneeth Karimireddy",
+   "field": "transfer",
+   "sub": "latent",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "HeteroFold transfers a sender's KV cache to a receiver from another model family without the receiver re-reading the context, handling differences in tokenization, depth and KV representation while both models stay frozen. Across six transfer directions it had the best cache-transfer performance on all four long-context benchmarks, matched text communication on a multi-agent benchmark, and at 32K context Llama-3.1-8B → Ministral-3-14B was 10.7× faster than native prefill.",
+   "description_zh": "HeteroFold 把发送者的 KV 缓存交给另一家族的接收者，接收者无需重新读入上下文；它在两个模型都冻结的情况下处理分词、深度和 KV 表示上的差异。在 6 个迁移方向上，它在全部 4 个长上下文基准上取得最好的缓存迁移表现，在多智能体基准上与文本通信持平；在 32K 上下文下，Llama-3.1-8B → Ministral-3-14B 比原生预填充快 10.7 倍。",
+   "idea_en": "Hand over the context, not the text, even across model families.",
+   "idea_zh": "交接的是上下文本身而不是文字，即使跨越模型家族。",
+   "method": "Structural alignment, cache mapping and calibration to preserve receiver behaviour.",
+   "method_zh": "结构对齐、缓存映射和校准，以保持接收者的行为。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2609.32259",
+    "arxiv": "2609.32259",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Prefill-Free Cross-Family KV Cache Transfer for Heterogeneous Multi-Agent LLMs"
+   },
+   "dnt": "yun2026",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "Same-architecture baseline for the wider cross-family bridges; a version appeared at NSDI 2026 under a different title.",
+   "note_zh": "为更大跨度的跨家族桥接提供同架构基线；另有一版以不同标题发表于 NSDI 2026。",
+   "keywords": [
+    "DroidSpeak",
+    "KV cache sharing",
+    "fine-tuned variants",
+    "serving"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2411.02820v4/system.png",
+     "kind": "figure",
+     "credit": "Liu et al. 2024, arXiv:2411.02820, system figure",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2411.02820"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "liu-2024-droidspeak",
+   "title": "DroidSpeak: KV Cache Sharing for Cross-LLM Communication and Multi-LLM Serving",
+   "year": 2024,
+   "date": "2024-11-05",
+   "authors": "Yuhan Liu, Yuyang Huang, Jiayi Yao, Shaoting Feng, … Esha Choukse",
+   "field": "transfer",
+   "sub": "latent",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "DroidSpeak lets one LLM reuse the prefix KV cache produced by a different LLM of the same architecture, as in agentic systems with several fine-tuned variants. After studying when sharing hurts quality, it selectively recomputes a few layers and reuses the rest, reaching up to 4× throughput and about 3.1× faster prefill with negligible loss in F1, Rouge-L or code similarity.",
+   "description_zh": "DroidSpeak 让一个大模型复用另一个同架构大模型生成的前缀 KV 缓存，适用于多个微调变体协同工作的智能体系统。在分析了共享何时会损害质量之后，它只重算少数几层、复用其余各层，实现最高 4 倍吞吐量和约 3.1 倍的预填充加速，F1、Rouge-L 和代码相似度几乎没有损失。",
+   "idea_en": "Siblings fine-tuned from the same base can mostly share a memory.",
+   "idea_zh": "从同一基座微调出的“兄弟模型”，大部分记忆可以共享。",
+   "method": "Layer-wise sensitivity study of cross-model KV reuse; selective recomputation pipelined with cache loading.",
+   "method_zh": "逐层分析跨模型 KV 复用的敏感性；选择性重算并与缓存加载流水化。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2411.02820",
+    "arxiv": "2411.02820",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "DroidSpeak: KV Cache Sharing for Cross-LLM Communication and Multi-LLM Serving"
+   },
+   "dnt": "liu2026droid",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "ICML 2026 spotlight. The causal audit (cheng-2026-latent-audit) found its native relay carried example-specific information.",
+   "note_zh": "ICML 2026 Spotlight。因果审计（cheng-2026-latent-audit）发现它的原生中继确实传递了样本特异的信息。",
+   "keywords": [
+    "LatentMAS",
+    "latent collaboration",
+    "multi-agent",
+    "hidden states"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/Gen-Verse/LatentMAS",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2511.20639v4/LatentMAS-hero_1.png",
+     "kind": "figure",
+     "credit": "Zou et al. 2025, arXiv:2511.20639, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2511.20639"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "zou-2025-latentmas",
+   "title": "Latent Collaboration in Multi-Agent Systems",
+   "year": 2025,
+   "date": "2025-11-25",
+   "authors": "Jiaru Zou, Ruizhong Qiu, Gaotang Li, Xiyuan Yang, … et al.",
+   "field": "transfer",
+   "sub": "latent",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "description": "LatentMAS is a training-free framework in which LLM agents think in last-layer hidden embeddings instead of text and share a latent working memory that passes each agent's internal representations on without re-encoding. Across 9 benchmarks in math, science, commonsense and code it outperformed single agents and text-based multi-agent systems, with up to 14.6% higher accuracy, 70.8–83.7% fewer output tokens and 4–4.3× faster inference.",
+   "description_zh": "LatentMAS 是一个无需训练的框架：各个大模型智能体用最后一层隐藏嵌入而不是文字来“思考”，并通过共享的潜在工作记忆把各自的内部表征直接传下去，无需重新编码。在数学、科学、常识和代码共 9 个基准上，它优于单智能体和基于文本的多智能体系统，准确率最高提升 14.6%，输出 token 减少 70.8–83.7%，端到端推理快 4–4.3 倍。",
+   "idea_en": "Agents that never speak, only share thoughts.",
+   "idea_zh": "从不开口、只分享想法的智能体。",
+   "method": "Auto-regressive latent thought generation plus a shared latent working memory across agents.",
+   "method_zh": "自回归生成潜在思想，并在智能体之间共享潜在工作记忆。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2511.20639",
+    "arxiv": "2511.20639",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2026",
+    "title": "Latent Collaboration in Multi-Agent Systems"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [
+    "convergence",
+    "interp"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "universal sparse autoencoders",
+    "USAE",
+    "cross-model concepts",
+    "interpretability"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2502.03714v2/images/big_picture_v6.jpg",
+     "kind": "figure",
+     "credit": "Thasarathan et al. 2025, arXiv:2502.03714, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2502.03714"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "thasarathan-2025-universal-saes",
+   "title": "Universal Sparse Autoencoders: Interpretable Cross-Model Concept Alignment",
+   "year": 2025,
+   "date": "2025-02-06",
+   "authors": "Harrish Thasarathan, Julian Forsyth, Thomas Fel, Matthew Kowal, Konstantinos G. Derpanis",
+   "field": "transfer",
+   "sub": "features",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "description": "A universal sparse autoencoder (USAE) is a single overcomplete SAE that ingests activations from any of several pretrained models and decodes them to approximate the activations of any other, so its dictionary captures concepts shared across tasks, architectures and datasets. Across vision models it found coherent universal concepts from colours and textures up to parts and objects, and enabled coordinated activation maximisation across models.",
+   "description_zh": "通用稀疏自编码器（USAE）是一个过完备的 SAE，可以吃进多个预训练模型中任意一个的激活，并解码出其他任意模型的激活，因此它的字典捕获的是跨任务、跨架构、跨数据集共享的概念。在视觉模型上，它找到了从颜色、纹理到部件、物体的连贯普遍概念，还能跨模型做协同的激活最大化。",
+   "idea_en": "One dictionary of concepts that every model can be written in.",
+   "idea_zh": "一本概念字典，所有模型都能用它来书写。",
+   "method": "Shared SAE trained to reconstruct each model's activations from any other's; cross-model co-firing analysis.",
+   "method_zh": "训练一个共享 SAE，用任一模型的激活重建其他模型的激活；分析跨模型共同激活。",
+   "paper": {
+    "url": "https://proceedings.mlr.press/v267/thasarathan25a.html",
+    "arxiv": "2502.03714",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2025 (PMLR 267)",
+    "title": "Universal Sparse Autoencoders: Interpretable Cross-Model Concept Alignment"
+   },
+   "dnt": "thasarathan2025",
+   "verified": "PMLR page and arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [
+    "interp"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "model stitching",
+    "SAE transfer",
+    "steering vectors",
+    "residual stream"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2506.06609v3/new_notation_fig1.png",
+     "kind": "figure",
+     "credit": "Chen et al. 2025, arXiv:2506.06609, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2506.06609"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "chen-2025-transferring-linear-features",
+   "title": "Transferring Linear Features Across Language Models With Model Stitching",
+   "year": 2025,
+   "date": "2025-06-07",
+   "authors": "Alan Chen, Jack Merullo, Alessandro Stolfo, Ellie Pavlick",
+   "field": "transfer",
+   "sub": "features",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "description": "Affine maps between the residual streams of language models of different sizes transfer represented features cheaply. Small and large models learn similar spaces, so an SAE trained on a small model and transferred to a large one as initialisation made SAE training runs 50% cheaper; transferred probes and steering vectors recovered ground-truth performance, while semantic and structural features transferred noticeably differently.",
+   "description_zh": "在不同规模语言模型的残差流之间学习仿射映射，就能低成本地迁移其中表示的特征。小模型和大模型学到的空间相似，因此把在小模型上训练的 SAE 迁移到大模型作为初始化，可让 SAE 训练成本降低 50%；迁移过去的探针和引导向量能恢复真实表现，但语义特征和结构特征的迁移效果明显不同。",
+   "idea_en": "Train the expensive interpretability tool on the small model, then carry it up.",
+   "idea_zh": "昂贵的可解释性工具先在小模型上训练，再搬到大模型上。",
+   "method": "Affine residual-stream stitching between model sizes; transfer of SAE weights, probes and steering vectors.",
+   "method_zh": "在不同规模模型的残差流之间做仿射拼接；迁移 SAE 权重、探针和引导向量。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2506.06609",
+    "arxiv": "2506.06609",
+    "doi": "10.52202/085713-1621",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2025",
+    "title": "Transferring Linear Features Across Language Models With Model Stitching"
+   },
+   "dnt": "chen2025transfer",
+   "verified": "arxiv abs page 2026-12-17; crossref 2026-12-17"
+  },
+  {
+   "also": [
+    "convergence"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "Single-author preprint with five models; treat the 1.7B threshold as exploratory.",
+   "note_zh": "单作者预印本，只有 5 个模型；1.7B 阈值应视为探索性结论。",
+   "keywords": [
+    "steering transfer",
+    "sparse autoencoders",
+    "scale threshold",
+    "Platonic Representation Hypothesis"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2608.05164v1/figures/fig2_method_ranking.png",
+     "kind": "figure",
+     "credit": "Agarwal 2026, arXiv:2608.05164, Fig. 2",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2608.05164"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "agarwal-2026-cross-architecture-steering",
+   "title": "Cross-Architecture Steering Transfer in Language Models: A Systematic Empirical Study",
+   "year": 2026,
+   "date": "2026-05-26",
+   "authors": "Ayushi Agarwal",
+   "field": "transfer",
+   "sub": "features",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Five open-weight models (0.8B–8B, two lineages) each got an SAE across 15 semantic domains, and alignment was tested across all 20 directed pairs. At 1.7B parameters and above, 47–49% of cross-model feature pairs validated, and cross-model steering vectors won 71.0% of comparisons against 68.0% for native vectors; alignment degraded sharply below 0.8B, a suggestive scale threshold.",
+   "description_zh": "作者为 5 个开源模型（0.8B–8B，两个架构谱系）在 15 个语义领域各训练一个 SAE，并在全部 20 个有向模型对之间检验对齐。在 1.7B 参数及以上，47–49% 的跨模型特征对通过验证，跨模型引导向量的胜率为 71.0%，略高于同模型原生向量的 68.0%；低于 0.8B 时对齐急剧下降，提示存在规模阈值。",
+   "idea_en": "Shared geometry becomes steerable only above a certain size.",
+   "idea_zh": "共享的几何结构，要到一定规模以上才能拿来“驾驶”别的模型。",
+   "method": "Per-model SAEs, Procrustes alignment, cross-model steering win rates.",
+   "method_zh": "逐模型训练 SAE，用 Procrustes 对齐，比较跨模型引导的胜率。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2608.05164",
+    "arxiv": "2608.05164",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Cross-Architecture Steering Transfer in Language Models: A Systematic Empirical Study"
+   },
+   "dnt": "agarwal2026",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [
+    "convergence"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "vec2vec",
+    "embedding translation",
+    "Platonic Representation Hypothesis",
+    "security"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/rjha18/vec2vec",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2505.12540v4/diagram.png",
+     "kind": "figure",
+     "credit": "Jha et al. 2025, arXiv:2505.12540, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2505.12540"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "jha-2025-vec2vec",
+   "title": "Harnessing the Universal Geometry of Embeddings",
+   "year": 2025,
+   "date": "2025-05-18",
+   "authors": "Rishi Jha, Collin Zhang, Vitaly Shmatikov, John X. Morris",
+   "field": "transfer",
+   "sub": "features",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "vec2vec translates text embeddings from one vector space to another without any paired data, access to the encoders, or predefined matches, by going through a universal latent representation of the kind the Platonic Representation Hypothesis predicts. The translations reach high cosine similarity across models with different architectures, sizes and training data, and an adversary holding only embedding vectors could extract enough to classify documents and infer attributes.",
+   "description_zh": "vec2vec 不需要任何配对数据、不需要访问编码器、也不需要预先给定的对应关系，就能把文本嵌入从一个向量空间翻译到另一个，途径是一个柏拉图表征假说所预言的那种通用潜表示。在架构、参数量和训练数据都不同的模型之间，翻译结果都达到很高的余弦相似度；只拿到嵌入向量的攻击者就能提取足以做文档分类和属性推断的信息。",
+   "idea_en": "If all embeddings share a hidden geometry, you can translate them without a dictionary, and so can an attacker.",
+   "idea_zh": "如果所有嵌入共享隐藏的几何结构，就能不用词典去翻译它们，攻击者也能。",
+   "method": "Unsupervised translation of embeddings to and from a shared universal latent space, with no paired data.",
+   "method_zh": "在没有配对数据的情况下，把嵌入无监督地翻译进、翻译出一个共享的通用潜空间。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2505.12540",
+    "arxiv": "2505.12540",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Harnessing the Universal Geometry of Embeddings"
+   },
+   "dnt": "morris2025",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [
+    "interp"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "steering vector transfer",
+    "AI safety",
+    "backdoor removal",
+    "activation mapping"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2503.04429v4/activation_transfer.png",
+     "kind": "figure",
+     "credit": "Oozeer et al. 2025, arXiv:2503.04429, Fig. 1",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://arxiv.org/html/2503.04429"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "oozeer-2025-activation-interventions-transfer",
+   "title": "Activation Space Interventions Can Be Transferred Between Large Language Models",
+   "year": 2025,
+   "date": "2025-03-06",
+   "authors": "Narmeen Oozeer, Dhruv Nathawani, Nirmalendu Prakash, Michael Lan, … et al.",
+   "field": "transfer",
+   "sub": "features",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "description": "Learned mappings between models' shared activation spaces let safety interventions move from one model to another: steering vectors for backdoor removal and for refusing harmful prompts transferred and changed outputs predictably, across Llama, Qwen and Gemma, so smaller models can be used to align larger ones. Autoencoder mappings between base and fine-tuned models also worked as 'lightweight safety switches'.",
+   "description_zh": "在模型共享的激活空间之间学习映射，就能把安全干预从一个模型搬到另一个：用于移除后门和拒绝有害提示的引导向量在 Llama、Qwen 和 Gemma 之间迁移后，能以可预期的方式改变输出，因此可以用小模型去对齐大模型。基座模型与微调模型之间的自编码器映射还能充当“轻量安全开关”。",
+   "idea_en": "Align the small model, then carry the fix across to the large one.",
+   "idea_zh": "先对齐小模型，再把修正搬到大模型上。",
+   "method": "Autoencoder and affine maps between residual streams; transfer of steering vectors on backdoor and refusal tasks.",
+   "method_zh": "在残差流之间学习自编码器与仿射映射；在后门与拒答任务上迁移引导向量。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2503.04429",
+    "arxiv": "2503.04429",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2025",
+    "title": "Activation Space Interventions Can Be Transferred Between Large Language Models"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "note": "Technical report from Weight Space Labs and the University of St.Gallen, not peer-reviewed.",
+   "note_zh": "Weight Space Labs 与圣加仑大学的技术报告，未经同行评审。",
+   "keywords": [
+    "Theta",
+    "weight space",
+    "hyper-representations",
+    "model of models"
+   ],
+   "source_url": "https://weightspacelabs.ai/theta/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/foundation-transfer-theta.png",
+     "kind": "screenshot",
+     "credit": "https://weightspacelabs.ai/theta/",
+     "licence": "Screenshot of https://weightspacelabs.ai/theta/",
+     "source": "https://weightspacelabs.ai/theta/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "knyazev-2026-theta",
+   "title": "Introducing Theta: The first foundation model of neural networks",
+   "year": 2026,
+   "date": "2026-12-08",
+   "authors": "Boris Knyazev, Urban Lutz, Damian Falk, David Jin, … Damian Borth",
+   "field": "transfer",
+   "sub": "features",
+   "kind": "model",
+   "status": "other",
+   "systems": [
+    "vision-model",
+    "llm"
+   ],
+   "description": "Theta learns from networks themselves by encoding and decoding model weights directly: a 3B-parameter model trained on 50,000 curated open-weight models selected from over 3.2 million on Hugging Face, compressing each 256-weight token to a 128-dimensional latent. A reconstructed ImageNet ResNet-50 reaches 60.4% top-1 accuracy (original 76.3%), rising to 67.4% after 10 refinement steps.",
+   "description_zh": "Theta 直接从网络本身学习，对模型权重进行编码和解码：这是一个 30 亿参数的模型，训练数据是从 Hugging Face 上 320 多万个模型中精选的 5 万个开源权重模型，每个 256 维权重 token 被压缩成 128 维潜向量。重建后的 ImageNet ResNet-50 top-1 准确率为 60.4%（原模型 76.3%），经过 10 步细化后升到 67.4%。",
+   "idea_en": "Treat whole networks as data, and translate between them in weight space.",
+   "idea_zh": "把整个网络当作数据，在权重空间里在网络之间做翻译。",
+   "method": "Autoencoder over tokenised weights of many trained networks, with latent-space refinement.",
+   "method_zh": "在大量已训练网络的分词化权重上训练自编码器，并在潜空间中细化。",
+   "dnt": "knyazev2026",
+   "verified": "project page 2026-12-17"
+  },
+  {
+   "also": [
+    "decoding"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "note": "Kamitani lab. The authors frame it as a foundation for brain-to-brain communication.",
+   "note_zh": "Kamitani 实验室。作者把它视为脑–脑通信的基础。",
+   "keywords": [
+    "neural code conversion",
+    "functional alignment",
+    "Kamitani",
+    "image reconstruction"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e018/12286860/2c7434b1bfe3/43588_2025_826_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Wang et al. 2025, Nature Computational Science 5, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12286860/"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "wang-2025-neural-code-conversion",
+   "title": "Inter-individual and inter-site neural code conversion without shared stimuli",
+   "year": 2025,
+   "date": "2025-07-11",
+   "authors": "Haibao Wang, Jun Kai Ho, Fan L. Cheng, Shuntaro C. Aoki, … Yukiyasu Kamitani",
+   "field": "transfer",
+   "sub": "brains",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "description": "Functional alignment between people usually needs both to see the same stimuli. This neural code conversion method instead optimises the conversion so that the content represented by converted brain activity matches the original, using hierarchical DNN features as the shared content space. Conversion accuracy was comparable to shared-stimulus methods, and converted activity decoded with the target person's pre-trained decoder gave image reconstructions that rival within-person decoding, even across sites and with limited data.",
+   "description_zh": "人与人之间的功能对齐通常要求两人看过相同的刺激。这种神经编码转换方法改为优化转换参数，使转换后的脑活动所表征的内容与原始活动一致，并以深度网络的层级特征作为共享的内容空间。其转换准确率与使用共享刺激的方法相当；把转换后的活动交给目标被试预先训练好的解码器，得到的图像重建可与个体内解码相媲美，即使跨不同扫描地点、训练样本有限也是如此。",
+   "idea_en": "Translate one person's brain into another's through what both brains represent, not what both saw.",
+   "idea_zh": "通过两个大脑所表征的内容、而不是两人看过的东西，把一个人的大脑“翻译”成另一个人的。",
+   "method": "Converter trained on a content-representation loss in DNN feature space; evaluated by decoding and image reconstruction with target decoders.",
+   "method_zh": "在深度网络特征空间用内容表征损失训练转换器；用目标被试的解码器做解码与图像重建来评估。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s43588-025-00826-5",
+    "arxiv": "",
+    "doi": "10.1038/s43588-025-00826-5",
+    "pmid": "40646318",
+    "pmcid": "PMC12286860",
+    "venue": "Nature Computational Science 5, 534–546",
+    "title": "Inter-individual and inter-site neural code conversion without shared stimuli"
+   },
+   "dnt": "wang2024conversion",
+   "verified": "pubmed 40646318 + crossref 2026-12-17"
+  },
+  {
+   "also": [
+    "foundation"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "JEPA",
+    "cross-subject alignment",
+    "NSD",
+    "self-supervised fMRI"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2610.40280v1/resources/pipeline.png",
+     "kind": "figure",
+     "credit": "Jassim et al. 2026, arXiv:2610.40280, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2610.40280"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "jassim-2026-cross-subject-jepa",
+   "title": "Latent Prediction Yields Cross-Subject Alignable Representations in Sensory-Evoked fMRI",
+   "year": 2026,
+   "date": "2026-10-29",
+   "authors": "Serwan Jassim, Victoria Bosch, Daniel Anthes, Elia Bruni, Tim Kietzmann",
+   "field": "transfer",
+   "sub": "brains",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "Participant-specific JEPA encoders are trained on Natural Scenes Dataset fMRI alone, never seeing the images. Their embeddings support brain captioning and image reconstruction competitively with supervised pipelines, and encoders trained independently for different people can be aligned fully unsupervised, without images or shared stimuli, after which a decoding head trained on one person works on another without fine-tuning and keeps most of its within-subject performance.",
+   "description_zh": "作者只用 Natural Scenes Dataset 的 fMRI 数据为每位被试训练 JEPA 编码器，编码器从未见过刺激图像。所得嵌入在脑描述生成和图像重建上能与参数量大的监督流程竞争；为不同被试独立训练的编码器还能在没有图像、没有共享刺激的情况下完全无监督地对齐，之后为一个人训练的解码头无需微调即可用于另一个人，并保留大部分个体内表现。",
+   "idea_en": "Brains trained on themselves end up in spaces that can be lined up across people.",
+   "idea_zh": "只用自身数据训练的大脑表征，最终落在可以跨人对齐的空间里。",
+   "method": "Self-supervised JEPA per participant on NSD, unsupervised cross-participant alignment, transfer of captioning and reconstruction heads.",
+   "method_zh": "在 NSD 上为每位被试做自监督 JEPA 训练，无监督跨被试对齐，再迁移描述生成与重建解码头。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2610.40280",
+    "arxiv": "2610.40280",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Latent Prediction Yields Cross-Subject Alignable Representations in Sensory-Evoked fMRI"
+   },
+   "dnt": "jassim2026",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [
+    "bci"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "note": "Published version of the bioRxiv preprint 'Monkey-to-human transfer of brain-computer interface decoders' (2022), which reported human transfer within 90% of within-monkey cross-session accuracy. One human participant.",
+   "note_zh": "bioRxiv 预印本《Monkey-to-human transfer of brain-computer interface decoders》（2022）的正式发表版；预印本报告人类迁移效果达到猴子跨记录准确率的 90% 以内。只有一名人类被试。",
+   "keywords": [
+    "cross-species transfer",
+    "iBCI",
+    "latent dynamics",
+    "CCA",
+    "EMG decoder"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3ef6/10618714/4b09753e73d0/jnead038ef1_lr.jpg",
+     "kind": "figure",
+     "credit": "Rizzoglio et al. 2023, J. Neural Eng. 20, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10618714/"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "rizzoglio-2023-monkeys-to-humans",
+   "title": "From monkeys to humans: observation-based EMG brain–computer interface decoders for humans with paralysis",
+   "year": 2023,
+   "date": "2023-11-01",
+   "authors": "Fabio Rizzoglio, Ege Altan, Xuan Ma, Kevin L. Bodkin, … Lee E. Miller",
+   "field": "transfer",
+   "sub": "brains",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "macaque"
+   ],
+   "description": "Can muscle activity recorded from a surrogate be the training target for a paralysed person's intracortical BCI? An EMG decoder trained only on monkey data was transferred to a human iBCI user after aligning the human's low-dimensional latent motor-cortex signals to the monkey's with canonical correlation analysis. Both direct and transfer decoding gave accurate EMG predictions between two monkeys and from a monkey to a human.",
+   "description_zh": "能否用另一个体的肌肉活动来训练瘫痪者的皮层内脑机接口？作者先只用猴子数据训练一个肌电（EMG）解码器，再用典型相关分析把人类被试运动皮层的低维潜在信号对齐到猴子的潜在信号上，从而把解码器迁移给人类使用者。无论直接解码还是迁移解码，在两只猴子之间、以及从猴子到人类，都能准确预测肌电活动。",
+   "idea_en": "A motor decoder trained in a monkey can work in a human once their latent dynamics are aligned.",
+   "idea_zh": "只要对齐潜在动力学，在猴子身上训练的运动解码器就能用在人身上。",
+   "method": "Latent factors of motor cortex, CCA alignment across individuals and species, EMG decoders trained on the source animal.",
+   "method_zh": "提取运动皮层潜在因子，用 CCA 跨个体、跨物种对齐，在源动物上训练 EMG 解码器。",
+   "paper": {
+    "url": "https://doi.org/10.1088/1741-2552/ad038e",
+    "arxiv": "",
+    "doi": "10.1088/1741-2552/ad038e",
+    "pmid": "37844567",
+    "pmcid": "PMC10618714",
+    "venue": "Journal of Neural Engineering 20(5), 056040",
+    "title": "From monkeys to humans: observation-based EMG brain–computer interface decoders for humans with paralysis"
+   },
+   "dnt": "rizzoglio2022",
+   "verified": "crossref + pubmed 37844567 + bioRxiv API 2026-12-17"
+  },
+  {
+   "also": [
+    "foundation",
+    "convergence"
+   ],
+   "signals": [
+    "eeg",
+    "meg",
+    "fmri"
+   ],
+   "access": "in-silico",
+   "note": "DNT reads the full paper: with calibration, macaque predictions reach 47.5–51.2% noise-normalised correlation against 64.8–68.2% for an image-only model. Mouse results use an earlier adapted version.",
+   "note_zh": "DNT 读过全文：经校准后，对猕猴的预测达到 47.5–51.2% 的噪声归一化相关，而仅用图像的模型为 64.8–68.2%。小鼠结果来自较早的适配版本。",
+   "keywords": [
+    "NeuroPlato",
+    "cross-species",
+    "THINGS",
+    "EEG",
+    "MEG",
+    "macaque MUA"
+   ],
+   "source_url": "https://neuroplato.github.io",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://neuroplato.github.io/assets/fig/overview_data_tasks.png",
+     "kind": "og",
+     "credit": "NeuroPlato authors",
+     "licence": "© NeuroPlato authors, from the project page",
+     "source": "https://neuroplato.github.io"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "li-2026-neuroplato",
+   "title": "A foundation model of visual brain activity across modalities and species",
+   "year": 2026,
+   "date": "2026-12-15",
+   "authors": "Dongyang Li, Fan Ye, Liyuan Wang, Xiaoxuan Jia",
+   "field": "transfer",
+   "sub": "brains",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "macaque",
+    "mouse",
+    "brain-model"
+   ],
+   "description": "NeuroPlato aligns visual stimuli and neural recordings in one shared space, pre-training a neural backbone from scratch on EEG, MEG, fMRI, multi-unit activity and local field potentials across 4.4 million human and macaque trials. With repetition-averaged embeddings it retrieves the right image among 200 in 96.3% of cases on THINGS-EEG2 and 81.2% on THINGS-MEG, and it predicts neuronal responses in two held-out macaques from human recordings without fitting a readout to the target animal; object representations align across humans and macaques.",
+   "description_zh": "NeuroPlato 把视觉刺激和神经记录对齐到同一个共享空间，在 440 万个人类与猕猴试次上从头预训练神经骨干网络，数据涵盖 EEG、MEG、fMRI、多单元活动和局部场电位。使用重复平均的嵌入时，它在 THINGS-EEG2 上从 200 张候选图中检索到正确图像的比例为 96.3%，在 THINGS-MEG 上为 81.2%；它还能用人类记录预测两只未参与训练的猕猴的神经元反应，而无需为目标动物拟合读出层。人类与猕猴的物体表征彼此对齐。",
+   "idea_en": "Read a monkey's neurons from a human's brain scan, through a shared visual space.",
+   "idea_zh": "借助共享的视觉空间，从人的脑扫描读出猴子的神经元。",
+   "method": "Contrastive stimulus–neural alignment across five recording types and two species; cross-species prediction with electrode descriptors and unlabelled target data.",
+   "method_zh": "在五种记录方式、两个物种上做刺激–神经对比对齐；用电极描述和无标签目标数据做跨物种预测。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.24909",
+    "arxiv": "2612.24909",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "A foundation model of visual brain activity across modalities and species"
+   },
+   "dnt": "li2026neuroplato",
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [
+    "foundation"
+   ],
+   "signals": [
+    "eeg",
+    "fmri",
+    "neuropixels"
+   ],
+   "access": "in-silico",
+   "note": "Project report from the Beijing Academy of Artificial Intelligence; no paper or independent validation found; data hours and model size not stated. Mouse tokenizer released.",
+   "note_zh": "北京智源人工智能研究院的项目报告；未找到论文或独立验证，也未给出数据时长和模型规模。小鼠分词器已发布。",
+   "keywords": [
+    "Brainμ",
+    "BAAI",
+    "multimodal",
+    "cross-species",
+    "mixture of experts"
+   ],
+   "source_url": "https://baai-brain-inspired-group.github.io/Brainmu-webpage/",
+   "code_url": "https://github.com/BAAI-Brain-Inspired-Group/Brainmu",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://baai-brain-inspired-group.github.io/Brainmu-webpage/assets/model_arch.png",
+     "kind": "og",
+     "credit": "BAAI Brainμ team",
+     "licence": "© BAAI Brainμ team, from the project page",
+     "source": "https://baai-brain-inspired-group.github.io/Brainmu-webpage/"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "brainmu-2026-neuroscience-foundation-model",
+   "title": "Building a Neuroscience Foundation Model Through Pretrained Multi-Modal World Models",
+   "year": 2026,
+   "authors": "Brainμ team, BrainToken consortium (BAAI)",
+   "field": "transfer",
+   "sub": "brains",
+   "kind": "model",
+   "status": "other",
+   "systems": [
+    "human",
+    "macaque",
+    "mouse",
+    "brain-model"
+   ],
+   "description": "Brainμ converts neural signals from 11 modalities in humans, macaques and mice into discrete tokens and feeds them to a mixture-of-experts model that combines new species-specific brain experts with pretrained language, vision, audio and video experts under one next-token objective. The project page claims any-to-any translation between neural modalities and between brain activity and sensory representations, and reports that more neural modalities yield systematic gains.",
+   "description_zh": "Brainμ 把人类、猕猴和小鼠共 11 种模态的神经信号转换成离散 token，送入一个混合专家模型：新训练的物种专属脑专家与预训练的语言、视觉、音频、视频专家共用同一个下一 token 预测目标。项目页称它能在神经模态之间、以及在脑活动与感觉表征之间做任意方向的翻译，并报告神经模态越多样，性能提升越系统。",
+   "idea_en": "Tokenise every species' brain signals and let one world model translate among them.",
+   "idea_zh": "把各物种的脑信号都变成 token，让一个世界模型在它们之间翻译。",
+   "method": "Neural tokenizers, species-specific experts plus pretrained non-neural experts, shared next-token prediction.",
+   "method_zh": "神经分词器、物种专属专家加预训练非神经专家，共享下一 token 预测。",
+   "dnt": "brainmu",
+   "verified": "project page 2026-12-17"
+  },
+  {
+   "also": [
+    "convergence"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "note": "The classic method behind most functional alignment between people. No open-licence image available.",
+   "note_zh": "多数跨人功能对齐方法背后的经典方法。没有可用的开放许可图片。",
+   "keywords": [
+    "hyperalignment",
+    "functional alignment",
+    "ventral temporal cortex",
+    "common model"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "amber"
+   ],
+   "featured": false,
+   "id": "haxby-2011-hyperalignment",
+   "title": "A Common, High-Dimensional Model of the Representational Space in Human Ventral Temporal Cortex",
+   "year": 2011,
+   "date": "2011-10-20",
+   "authors": "James V. Haxby, J. Swaroop Guntupalli, Andrew C. Connolly, Yaroslav O. Halchenko, … Peter J. Ramadge",
+   "field": "transfer",
+   "sub": "brains",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Hyperalignment maps each person's fMRI voxel patterns into a common model space whose dimensions are response-tuning functions shared across individuals. Fitted on movie viewing, it found 35 common response-tuning functions; between-subject classification in the common space far exceeded anatomical alignment and matched within-subject classification.",
+   "description_zh": "超对齐（hyperalignment）把每个人的 fMRI 体素模式映射到一个公共模型空间，其维度是不同个体共有的反应调谐函数。在看电影的数据上拟合后，它找到了 35 个共同的反应调谐函数；在公共空间中做跨被试分类，效果远超解剖对齐，并与被试内分类相当。",
+   "idea_en": "Different brains, same representational space, once you rotate them right.",
+   "idea_zh": "不同的大脑，只要旋转得当，就落在同一个表征空间里。",
+   "method": "Hyperalignment of response-pattern vectors measured during movie viewing into a common model space; between-subject classification on two category-perception experiments.",
+   "method_zh": "把看电影时测得的反应模式向量超对齐到公共模型空间；在两个类别知觉实验上做跨被试分类。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.neuron.2011.08.026",
+    "arxiv": "",
+    "doi": "10.1016/j.neuron.2011.08.026",
+    "pmid": "22017997",
+    "pmcid": "PMC3201764",
+    "venue": "Neuron 72(2), 404–416",
+    "title": "A Common, High-Dimensional Model of the Representational Space in Human Ventral Temporal Cortex"
+   },
+   "verified": "crossref + pubmed 22017997 2026-12-17"
+  },
+  {
+   "also": [
+    "codes",
+    "convergence"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "latent dynamics",
+    "cross-individual decoding",
+    "motor cortex",
+    "striatum"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/60c6/10665198/67fb5a38c88d/41586_2023_6714_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Safaie et al. 2023, Nature 623, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10665198/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "safaie-2023-preserved-dynamics",
+   "title": "Preserved neural dynamics across animals performing similar behaviour",
+   "year": 2023,
+   "date": "2023-11-08",
+   "authors": "Mostafa Safaie, Joanna C. Chang, Junchol Park, Lee E. Miller, … Juan A. Gallego",
+   "field": "transfer",
+   "sub": "brains",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "macaque",
+    "mouse"
+   ],
+   "description": "Recordings from monkey and mouse motor cortex show that the latent neural dynamics of individuals of the same species are surprisingly preserved when they perform similar behaviour, including when planning movements without overt behaviour. These shared dynamics allowed planned and ongoing movement to be decoded across different individuals, extended to the dorsal striatum, and network models showed behavioural similarity is necessary but not sufficient for them.",
+   "description_zh": "对猴子和小鼠运动皮层的记录显示，同一物种的不同个体在完成相似行为时，其潜在神经动力学惊人地一致，即使只是在计划动作、尚未真正运动时也是如此。这种共享的动力学让研究者能跨个体解码计划中的和正在进行的运动，也延伸到背侧纹状体；神经网络模型表明，行为相似是这种保持的必要而非充分条件。",
+   "idea_en": "Your motor cortex and mine may run the same dynamics, so a decoder can move between us.",
+   "idea_zh": "你的运动皮层和我的可能跑着同样的动力学，所以解码器可以在我们之间迁移。",
+   "method": "Latent dynamics of motor-cortex and striatal populations aligned across animals; cross-individual decoding; neural network models.",
+   "method_zh": "提取运动皮层和纹状体群体的潜在动力学并跨动物对齐；跨个体解码；神经网络建模。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-023-06714-0",
+    "arxiv": "",
+    "doi": "10.1038/s41586-023-06714-0",
+    "pmid": "37938772",
+    "pmcid": "PMC10665198",
+    "venue": "Nature 623, 765–771",
+    "title": "Preserved neural dynamics across animals performing similar behaviour"
+   },
+   "dnt": "safaie2023",
+   "verified": "pubmed 37938772 + crossref 2026-12-17"
+  },
+  {
+   "also": [
+    "convergence"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "note": "bioRxiv preprint (CC licence) with no extractable figure here.",
+   "note_zh": "bioRxiv 预印本（CC 许可），此处未能提取图片。",
+   "keywords": [
+    "cross-species",
+    "human–macaque",
+    "fMRI translation",
+    "functional alignment"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "braunlich-2026-human-monkey-translation",
+   "title": "Translating functional brain activity between humans and monkeys",
+   "year": 2026,
+   "date": "2026-10-02",
+   "authors": "K. Braunlich, M. Duyck, S. Duffield, K. Behel, C. I. Baker, B. R. Conway",
+   "field": "transfer",
+   "sub": "brains",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "macaque"
+   ],
+   "description": "The authors collected dense fMRI in macaques and humans with the same movies, static image sequences and tasks, and built a multivariate method that aligns neural representations in time and space to translate brain responses between individuals and species. It revealed a broadly conserved hierarchy of retinotopic visual areas and whole-brain correspondence, but higher-order macaque areas shared more information with lower-order human areas, especially during movies, and it pointed to possible macaque precursors of human theory-of-mind and reading regions.",
+   "description_zh": "作者用相同的电影、静态图像序列和任务，在猕猴和人类身上采集密集 fMRI，并开发了一种在时间和空间上对齐神经表征的多变量方法，在个体之间、物种之间翻译脑反应。结果显示视网膜拓扑视觉区的层级和全脑对应在两物种间大体保守，但猕猴的高级脑区与人类的较低级脑区共享更多信息（看电影时尤甚）；研究还找到了人类心理理论区和阅读区在猕猴脑中可能的前身。",
+   "idea_en": "A dictionary between monkey and human cortex, written from the same movies.",
+   "idea_zh": "用同样的电影，编出一本猴脑与人脑之间的词典。",
+   "method": "Matched naturalistic and task fMRI in both species; temporal and spatial alignment of multivariate responses.",
+   "method_zh": "两个物种使用匹配的自然刺激与任务 fMRI；对多变量反应做时间与空间对齐。",
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.10.01.755966",
+    "arxiv": "",
+    "doi": "10.64898/2026.10.01.755966",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv",
+    "title": "Translating functional brain activity between humans and monkeys"
+   },
+   "dnt": "translation2026",
+   "verified": "crossref + bioRxiv API 2026-12-17"
+  },
+  {
+   "also": [
+    "bci",
+    "writing"
+   ],
+   "signals": [
+    "eeg",
+    "stimulation"
+   ],
+   "access": "non-invasive",
+   "note": "Each transmission carries a single binary decision (rotate or not).",
+   "note_zh": "每次传输只承载一个二元决定（转或不转）。",
+   "keywords": [
+    "BrainNet",
+    "brain-to-brain interface",
+    "EEG",
+    "TMS",
+    "mutual information"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/acd6/6467884/63d234fd327a/41598_2019_41895_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Jiang et al. 2019, Scientific Reports 9, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6467884/"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "jiang-2019-brainnet",
+   "title": "BrainNet: A Multi-Person Brain-to-Brain Interface for Direct Collaboration Between Brains",
+   "year": 2019,
+   "authors": "Linxing Jiang, Andrea Stocco, Darby M. Losey, Justin A. Abernethy, Chantel S. Prat, Rajesh P. N. Rao",
+   "field": "transfer",
+   "sub": "brains",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "BrainNet links three people with EEG readout and TMS delivery: two 'Senders' decide whether to rotate a block in a Tetris-like game, and their decisions are delivered by occipital magnetic stimulation to a 'Receiver' who cannot see the screen and acts through an EEG interface. Five groups of three reached an average accuracy of 0.813, and when noise was injected into one Sender, Receivers learned which Sender was more reliable from the transmitted signals alone.",
+   "description_zh": "BrainNet 用 EEG 读取、TMS 写入把三个人连接起来：两名“发送者”决定是否旋转一个类似俄罗斯方块游戏中的方块，他们的决定通过枕叶磁刺激传给看不到屏幕的“接收者”，接收者再通过 EEG 接口执行操作。5 个三人组的平均准确率为 0.813；当向其中一名发送者的信号注入噪声时，接收者仅凭传入大脑的信息就学会了分辨哪位发送者更可靠。",
+   "idea_en": "A social network of brains, with a measurable channel capacity.",
+   "idea_zh": "一个由大脑组成的社交网络，信道容量可以测量。",
+   "method": "Real-time EEG decoding of the Senders' decisions, occipital TMS to deliver them to the Receiver, mutual information between participants.",
+   "method_zh": "实时 EEG 解码发送者的决定，用枕叶 TMS 把决定传给接收者，并计算参与者之间的互信息。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41598-019-41895-7",
+    "arxiv": "1809.08632",
+    "doi": "10.1038/s41598-019-41895-7",
+    "pmid": "30992474",
+    "pmcid": "PMC6467884",
+    "venue": "Scientific Reports 9, 6115",
+    "title": "BrainNet: A Multi-Person Brain-to-Brain Interface for Direct Collaboration Between Brains"
+   },
+   "dnt": "jiang2019",
+   "verified": "crossref + pubmed 30992474 + arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [
+    "writing"
+   ],
+   "signals": [
+    "intracortical",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "note": "Binary task-level signalling, not transfer of rich representations.",
+   "note_zh": "传递的是任务层面的二元信号，而不是丰富的表征。",
+   "keywords": [
+    "brain-to-brain interface",
+    "rat",
+    "ICMS",
+    "Nicolelis"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5f29/3584574/68b4e5a81cc3/srep01319-f1.jpg",
+     "kind": "figure",
+     "credit": "Pais-Vieira et al. 2013, Scientific Reports 3, Fig. 1",
+     "licence": "CC BY-NC-ND 3.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3584574/"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "featured": false,
+   "id": "paisvieira-2013-rat-brain-to-brain",
+   "title": "A Brain-to-Brain Interface for Real-Time Sharing of Sensorimotor Information",
+   "year": 2013,
+   "authors": "Miguel Pais-Vieira, Mikhail Lebedev, Carolina Kunicki, Jing Wang, Miguel A. L. Nicolelis",
+   "field": "transfer",
+   "sub": "brains",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "rat"
+   ],
+   "description": "An 'encoder' rat chose between two tactile or visual stimuli while samples of its cortical activity were sent, via intracortical microstimulation, to matching cortical areas of a 'decoder' rat. The decoder rat learned to make similar behavioural choices guided only by the information from the encoder rat's brain.",
+   "description_zh": "一只“编码”大鼠在两种触觉或视觉刺激之间做选择，同时它的皮层活动样本通过皮层内微刺激传到另一只“解码”大鼠的对应皮层区。解码大鼠仅凭来自编码大鼠大脑的信息，就学会了做出相似的行为选择。",
+   "idea_en": "The first direct line from one animal's cortex to another's.",
+   "idea_zh": "第一条从一只动物的皮层直通另一只动物皮层的线路。",
+   "method": "Cortical recording in the encoder rat, intracortical microstimulation in the decoder rat, binary choice tasks.",
+   "method_zh": "记录编码大鼠的皮层活动，对解码大鼠做皮层内微刺激，完成二选一任务。",
+   "paper": {
+    "url": "https://doi.org/10.1038/srep01319",
+    "arxiv": "",
+    "doi": "10.1038/srep01319",
+    "pmid": "23448946",
+    "pmcid": "PMC3584574",
+    "venue": "Scientific Reports 3, 1319",
+    "title": "A Brain-to-Brain Interface for Real-Time Sharing of Sensorimotor Information"
+   },
+   "dnt": "paisvieira2013",
+   "verified": "crossref + pubmed 23448946 2026-12-17"
+  },
+  {
+   "also": [
+    "bci",
+    "writing"
+   ],
+   "signals": [
+    "eeg",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "note": "Non-invasive on the human side, invasive on the rat side. Task-level control, not representation transfer.",
+   "note_zh": "人一侧为非侵入式，大鼠一侧为侵入式。属于任务层面的控制，而非表征迁移。",
+   "keywords": [
+    "brain-to-brain",
+    "human-to-animal",
+    "rat cyborg",
+    "motor imagery"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0a48/6361987/7d8a7316eeae/41598_2018_36885_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Zhang et al. 2019, Scientific Reports 9, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6361987/"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "featured": false,
+   "id": "zhang-2019-human-rat-cyborg",
+   "title": "Human Mind Control of Rat Cyborg's Continuous Locomotion with Wireless Brain-to-Brain Interface",
+   "year": 2019,
+   "date": "2019-02-04",
+   "authors": "Shaomin Zhang, Sheng Yuan, Lipeng Huang, Xiaoxiang Zheng, … Gang Pan",
+   "field": "transfer",
+   "sub": "brains",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "rat"
+   ],
+   "description": "A brain-to-brain interface from a human to a rat implanted with microelectrodes combined EEG-based motor imagery with wireless brain stimulation: decoded imagery became control instructions sent to the 'rat cyborg'. Rats were smoothly and successfully navigated through a complex maze by the human's mind.",
+   "description_zh": "这项研究搭建了一条从人脑到植入微电极大鼠的脑–脑接口：把基于 EEG 的运动想象和无线脑刺激结合起来，解码出的想象被转换成控制指令发送给“大鼠赛博格”。人类凭意念就能引导大鼠顺利穿过复杂迷宫。",
+   "idea_en": "A human thought, decoded and re-encoded as a turn in a rat's path.",
+   "idea_zh": "人的一个念头，被解码后再编码成大鼠路线上的一次转弯。",
+   "method": "EEG motor-imagery decoding in the human, control models, wireless micro-stimulation in the rat.",
+   "method_zh": "在人身上解码 EEG 运动想象，经控制模型转换，再对大鼠做无线微刺激。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41598-018-36885-0",
+    "arxiv": "",
+    "doi": "10.1038/s41598-018-36885-0",
+    "pmid": "30718518",
+    "pmcid": "PMC6361987",
+    "venue": "Scientific Reports 9, 1321",
+    "title": "Human Mind Control of Rat Cyborg's Continuous Locomotion with Wireless Brain-to-Brain Interface"
+   },
+   "dnt": "zhang2019rat",
+   "verified": "crossref + pubmed 30718518 2026-12-17"
+  },
+  {
+   "also": [],
+   "signals": [
+    "neuropixels",
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "note": "Follow-up to the 'universal translator' MtM model (zhang-2024-universal-translator).",
+   "note_zh": "“universal translator”MtM 模型（zhang-2024-universal-translator）的后续工作。",
+   "keywords": [
+    "NEDS",
+    "IBL",
+    "encoding and decoding",
+    "multi-animal"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2504.08201v4/icml_figure1.png",
+     "kind": "figure",
+     "credit": "Zhang et al. 2025, arXiv:2504.08201, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2504.08201"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "zhang-2025-neds",
+   "title": "Neural Encoding and Decoding at Scale",
+   "year": 2025,
+   "date": "2025-04-11",
+   "authors": "Yizi Zhang, Yanchen Wang, Mehdi Azabou, Alexandre Andre, … et al.",
+   "field": "foundation",
+   "sub": "spikes",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "mouse",
+    "brain-model"
+   ],
+   "description": "NEDS is a multimodal, multi-task model that does neural encoding (behaviour → activity) and decoding (activity → behaviour) at once, using a masking scheme that alternates between neural, behavioural, within-modality and cross-modality masks. Pre-trained on the International Brain Laboratory repeated-site data from 83 animals doing the same visual decision task, it reached state-of-the-art encoding and decoding when fine-tuned on new animals, and its embeddings predicted each recording's brain region without being trained to.",
+   "description_zh": "NEDS 是一个多模态、多任务模型，同时完成神经编码（行为 → 神经活动）和解码（神经活动 → 行为），其遮盖策略在神经、行为、模态内和跨模态之间轮换。它在 International Brain Laboratory 重复位点数据（83 只做同一视觉决策任务的小鼠）上预训练，在新动物上微调后，编码与解码都达到最优；其嵌入还在没有专门训练的情况下，能预测每段记录来自哪个脑区。",
+   "idea_en": "One model that translates both ways between neurons and behaviour.",
+   "idea_zh": "一个模型，在神经元与行为之间双向翻译。",
+   "method": "Multi-task masking across neural and behavioural modalities on IBL Neuropixels data; fine-tuning on held-out animals.",
+   "method_zh": "在 IBL Neuropixels 数据上跨神经与行为模态做多任务遮盖；在留出的动物上微调。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2504.08201",
+    "arxiv": "2504.08201",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Neural Encoding and Decoding at Scale"
+   },
+   "verified": "arxiv abs page 2026-12-17"
+  },
+  {
+   "also": [
+    "convergence"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "note": "",
+   "note_zh": "",
+   "keywords": [
+    "hyperalignment",
+    "common model",
+    "functional topography"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a8ce/7266639/397ebfecfd37/elife-56601-fig1.jpg",
+     "kind": "figure",
+     "credit": "Haxby et al. 2020, eLife 9, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7266639/"
+    }
+   ],
+   "collections": [],
+   "featured": false,
+   "id": "haxby-2020-hyperalignment-perspective",
+   "title": "Hyperalignment: Modeling shared information encoded in idiosyncratic cortical topographies",
+   "year": 2020,
+   "authors": "James V. Haxby, J. Swaroop Guntupalli, Samuel A. Nastase, Ma Feilong",
+   "field": "transfer",
+   "sub": "brains",
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "This perspective lays out the framework behind hyperalignment: information shared across brains is encoded in idiosyncratic fine-scale topographies, so instead of aligning anatomy, individual transformation matrices project response and connectivity patterns into a common high-dimensional information space while preserving the geometry of pairwise dissimilarities. What is preserved across brains, the authors argue, is information content rather than the properties of local features.",
+   "description_zh": "这篇观点文章阐述了超对齐背后的框架：不同大脑共享的信息编码在各人特有的精细功能拓扑中，所以不应对齐解剖结构，而是用每个人的变换矩阵，把反应模式和连接模式投影到一个公共的高维信息空间，同时保持模式之间两两差异的几何结构。作者认为，跨脑保持不变的是信息内容，而不是承载内容的局部特征属性。",
+   "idea_en": "What brains share is information, not the map it is drawn on.",
+   "idea_zh": "大脑之间共享的是信息，而不是承载信息的那张地图。",
+   "method": "Review of response and connectivity hyperalignment and the common-model framework.",
+   "method_zh": "回顾基于反应和基于连接的超对齐，以及公共模型框架。",
+   "paper": {
+    "url": "https://doi.org/10.7554/eLife.56601",
+    "arxiv": "",
+    "doi": "10.7554/eLife.56601",
+    "pmid": "32484439",
+    "pmcid": "PMC7266639",
+    "venue": "eLife 9, e56601",
+    "title": "Hyperalignment: Modeling shared information encoded in idiosyncratic cortical topographies"
+   },
+   "verified": "pubmed 32484439 2026-12-17"
+  }
+ ],
+ "leads": [
+  {
+   "title": "Functional connectomics spanning multiple areas of mouse visual cortex (MICrONS)",
+   "url": "https://doi.org/10.1038/s41586-025-08790-w",
+   "why": "The MICrONS dataset behind the mouse digital-twin foundation model (wang-2025-mouse-foundation-model); belongs to connectome/mammal.",
+   "status": "open",
+   "field": "connectome"
+  },
+  {
+   "title": "Evolutionarily conserved neural dynamics across mice, monkeys, and humans (Codol et al., bioRxiv 2026)",
+   "url": "https://doi.org/10.64898/2026.03.06.709637",
+   "why": "Motor-cortex dynamics more conserved across species than across brain regions in one human; belongs to convergence/species (DNT codol2026).",
+   "status": "open",
+   "field": "convergence"
+  },
+  {
+   "title": "Neural population control via deep image synthesis (Bashivan et al., Science 2019)",
+   "url": "https://doi.org/10.1126/science.aav9436",
+   "why": "Model-synthesised images drive targeted macaque V4 sites; model-to-brain writing; belongs to alignment/tuning (DNT bashivan2019).",
+   "status": "open",
+   "field": "alignment"
+  },
+  {
+   "title": "Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI (Meta FAIR, Dec 2026)",
+   "url": "https://github.com/facebookresearch/brain-perception-decoder",
+   "why": "Fine-tunes the Universal Brain Model for fMRI-to-video/audio/text decoding; belongs to decoding/vision (DNT careil2026decoder).",
+   "status": "open",
+   "field": "decoding"
+  },
+  {
+   "title": "Beyond representational alignment with brain-guided language models for robust reasoning (Xiao, Du & Lin, NMI 2026)",
+   "url": "https://doi.org/10.1038/s42256-026-01278-w",
+   "why": "Brain-to-LLM transfer of intervention directions (+13 points across ten LLMs); belongs to alignment/tuning (DNT xiao2026reasoning).",
+   "status": "open",
+   "field": "alignment"
+  },
+  {
+   "title": "Sparse crosscoders for cross-layer features and model diffing (Anthropic, 2024)",
+   "url": "https://transformer-circuits.pub/2024/crosscoders/index.html",
+   "why": "Shared features across models/layers; belongs to interp.",
+   "status": "open",
+   "field": "interp"
+  },
+  {
+   "title": "A Brain-to-Brain Interface with a Flexible Neural Probe for Mouse Turning Control by Human Mind (Ye et al., 2024)",
+   "url": "https://doi.org/10.1002/tee.23987",
+   "why": "Human-to-mouse brain-to-brain control (DNT ye2024turning); only abstract-level evidence, not added.",
+   "status": "open",
+   "field": "transfer"
+  },
+  {
+   "title": "Hyper-Representations / SANE: learning from populations of neural network weights (Schürholt 2024)",
+   "url": "https://arxiv.org/abs/2410.05107",
+   "why": "Lineage of Theta weight-space models (DNT schurholt2024, sane2024).",
+   "status": "open",
+   "field": "transfer"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Universal Neuralese: Cross-Family KV-Cache Communication for Multi-Agent LLM Swarms",
+   "url": "https://arxiv.org/abs/2612.08683",
+   "why_dropped": "verified, but left out to keep the latent sub-field focused (no image; overlaps cheng-2026-latent-audit as a foil); can be added later",
+   "from": "dnt"
+  },
+  {
+   "title": "MindEye2: Shared-Subject Models Enable fMRI-To-Image With 1 Hour of Data",
+   "url": "https://arxiv.org/abs/2403.11207",
+   "why_dropped": "duplicate of scotti-2024-mindeye2 in the decoding batch",
+   "from": "search"
+  },
+  {
+   "title": "Monkey-to-human transfer of brain-computer interface decoders (bioRxiv 2022)",
+   "url": "https://doi.org/10.1101/2022.11.12.515040",
+   "why_dropped": "duplicate of rizzoglio-2023-monkeys-to-humans (peer-reviewed version cited instead)",
+   "from": "dnt"
+  },
+  {
+   "title": "EEGPT: Pretrained Transformer for Universal and Reliable Representation of EEG Signals",
+   "url": "",
+   "why_dropped": "could not verify an identifier quickly; EEG sub-field already covered",
+   "from": "search"
+  }
+ ]
+}

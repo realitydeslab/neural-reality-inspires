@@ -1,0 +1,2706 @@
+{
+ "batch": "groups",
+ "orgs": [
+  {
+   "id": "kamitani-lab",
+   "name": "Kamitani Lab (Kyoto University / ATR)",
+   "type": "lab",
+   "fields": [
+    "decoding",
+    "alignment"
+   ],
+   "people": [
+    "Yukiyasu Kamitani"
+   ],
+   "based": "Kyoto, JP",
+   "based_zh": "京都，日本",
+   "description": "Decodes what people see, imagine and dream from fMRI, and reconstructs images from brain activity using deep-network features.",
+   "description_zh": "用 fMRI 解码人看到、想象和梦到的内容，并借助深度网络特征从脑活动重建图像。",
+   "note": "One of Amber's top five lines to follow (Kamitani, Horikawa, Huth, Jean-Rémi King, Phillip Isola). Kamitani's group set the template for modern visual decoding: start with the sleep-dream decoding paper (Science 2013), then Deep image reconstruction (PLOS Comp Bio 2019).",
+   "note_zh": "Amber 列出的五条最该追的线之一（Kamitani、Horikawa、Huth、Jean-Rémi King、Phillip Isola）。Kamitani 组奠定了现代视觉解码的基本做法：先读 2013 年 Science 的梦境解码，再读 2019 年 PLOS Comp Bio 的 Deep image reconstruction。",
+   "known_for": [
+    "Neural decoding of visual imagery during sleep (Science 2013)",
+    "Deep image reconstruction from human brain activity (PLOS Comp Bio 2019)",
+    "Generic decoding of seen and imagined objects (Nature Communications 2017)"
+   ],
+   "url": "https://kamitani-lab.ist.i.kyoto-u.ac.jp/",
+   "image": {
+    "url": "https://kamitani-lab.ist.i.kyoto-u.ac.jp/images/ogp.png",
+    "kind": "lab",
+    "credit": "Kamitani Lab",
+    "licence": "© Kamitani Lab, from the lab page",
+    "source": "https://kamitani-lab.ist.i.kyoto-u.ac.jp/"
+   },
+   "amber": true
+  },
+  {
+   "id": "tomoyasu-horikawa",
+   "name": "Tomoyasu Horikawa (NTT Communication Science Laboratories)",
+   "type": "researcher",
+   "fields": [
+    "decoding"
+   ],
+   "people": [
+    "Tomoyasu Horikawa"
+   ],
+   "based": "Kanagawa, JP",
+   "based_zh": "神奈川，日本",
+   "description": "Studies how perceived and recalled content is represented in the brain, and turns fMRI activity into descriptive text with language models (Mind Captioning).",
+   "description_zh": "研究看到和回忆的内容在大脑中如何表征，并借助语言模型把 fMRI 活动转写成描述性文字（Mind Captioning）。",
+   "note": "One of Amber's top five lines to follow (Kamitani, Horikawa, Huth, Jean-Rémi King, Phillip Isola). Read Mind captioning (Science Advances 2025) first; it is a single-author paper that decodes structured descriptions rather than labels. Then the 2013 dream-decoding paper he led with Kamitani.",
+   "note_zh": "Amber 列出的五条最该追的线之一（Kamitani、Horikawa、Huth、Jean-Rémi King、Phillip Isola）。先读 2025 年 Science Advances 的 Mind captioning（单作者），它解码的是结构化描述而不是类别标签；再读他与 Kamitani 合作、由他领衔的 2013 年梦境解码。",
+   "known_for": [
+    "Mind captioning: Evolving descriptive text of mental content from human brain activity (Science Advances 2025)",
+    "Neural decoding of visual imagery during sleep (Science 2013, first author)",
+    "Generic decoding of seen and imagined objects (Nature Communications 2017)"
+   ],
+   "url": "https://www.kecl.ntt.co.jp/people/tomoyasu.horikawa.hp/",
+   "image": {
+    "url": "https://www.kecl.ntt.co.jp/people/tomoyasu.horikawa.hp/images/mcap_result.jpg",
+    "kind": "lab",
+    "credit": "Tomoyasu Horikawa",
+    "licence": "© Tomoyasu Horikawa, from the lab page",
+    "source": "https://www.kecl.ntt.co.jp/people/tomoyasu.horikawa.hp/"
+   },
+   "amber": true
+  },
+  {
+   "id": "nishimoto-lab",
+   "name": "Nishimoto Lab (Osaka University / NICT CiNet) with Yu Takagi",
+   "type": "lab",
+   "fields": [
+    "decoding",
+    "alignment"
+   ],
+   "people": [
+    "Shinji Nishimoto",
+    "Yu Takagi"
+   ],
+   "based": "Osaka, JP",
+   "based_zh": "大阪，日本",
+   "description": "Builds encoding and decoding models of natural vision and cognition from fMRI; with Yu Takagi, reconstructed seen images using latent diffusion models.",
+   "description_zh": "用 fMRI 为自然视觉与认知建立编码和解码模型；与 Yu Takagi 合作，用潜在扩散模型重建被试看到的图像。",
+   "note": "Takagi & Nishimoto's diffusion reconstruction (bioRxiv 2022, CVPR 2023) started the wave of Stable-Diffusion-based decoding; Nishimoto's 2011 movie reconstruction with the Gallant lab is the classic predecessor.",
+   "note_zh": "Takagi 与 Nishimoto 的扩散模型重建（bioRxiv 2022，CVPR 2023）掀起了基于 Stable Diffusion 的解码潮；Nishimoto 2011 年在 Gallant 实验室做的电影重建是经典前作。",
+   "known_for": [
+    "High-resolution image reconstruction with latent diffusion models from human brain activity (Takagi & Nishimoto, 2022/2023)",
+    "Reconstructing visual experiences from brain activity evoked by natural movies (Current Biology 2011)"
+   ],
+   "url": "https://nishimotolab.org/",
+   "image": {
+    "url": "https://nishimotolab.org/images/slider7001400/CognitiveBrains.png",
+    "kind": "lab",
+    "credit": "Nishimoto Lab",
+    "licence": "© Nishimoto Lab, from the lab page",
+    "source": "https://nishimotolab.org/"
+   },
+   "amber": true
+  },
+  {
+   "id": "huth-lab",
+   "name": "Huth Lab (UC Berkeley; UT Austin until 2025)",
+   "type": "lab",
+   "fields": [
+    "decoding",
+    "alignment"
+   ],
+   "people": [
+    "Alexander Huth",
+    "Jerry Tang"
+   ],
+   "based": "Berkeley, US",
+   "based_zh": "伯克利，美国",
+   "description": "Models how the brain represents the meaning of natural language from many hours of fMRI per person listening to stories, and decodes continuous language from non-invasive recordings.",
+   "description_zh": "让每位被试听数小时故事、采集大量 fMRI，建模大脑如何表征自然语言的意义，并从非侵入记录中解码连续语言。",
+   "note": "One of Amber's top five lines to follow (Kamitani, Horikawa, Huth, Jean-Rémi King, Phillip Isola). Start with Tang et al. 2023 (Nature Neuroscience), the semantic decoder that recovers the gist of heard and imagined stories, then the 2016 semantic maps paper. Huth moved the lab from UT Austin to UC Berkeley in 2025.",
+   "note_zh": "Amber 列出的五条最该追的线之一（Kamitani、Horikawa、Huth、Jean-Rémi King、Phillip Isola）。先读 Tang 等 2023 年 Nature Neuroscience 的语义解码器（能恢复听到和想象的故事大意），再读 2016 年的语义地图。Huth 于 2025 年把实验室从 UT Austin 搬到了 UC Berkeley。",
+   "known_for": [
+    "Semantic reconstruction of continuous language from non-invasive brain recordings (Nature Neuroscience 2023)",
+    "Natural speech reveals the semantic maps that tile human cerebral cortex (Nature 2016)"
+   ],
+   "url": "https://huthlab.github.io/",
+   "image": {
+    "url": "https://huthlab.github.io/static/alexhuth.png",
+    "kind": "lab",
+    "credit": "HuthLab",
+    "licence": "© HuthLab, from the lab page",
+    "source": "https://huthlab.github.io/people.html"
+   },
+   "amber": true
+  },
+  {
+   "id": "jean-remi-king",
+   "name": "Jean-Rémi King (Meta FAIR Brain & AI / ENS–CNRS)",
+   "type": "researcher",
+   "fields": [
+    "decoding",
+    "foundation",
+    "alignment"
+   ],
+   "people": [
+    "Jean-Rémi King"
+   ],
+   "based": "Paris, FR",
+   "based_zh": "巴黎，法国",
+   "description": "Leads Meta's Brain & AI work on decoding speech, images and typing from MEG/EEG/fMRI and on brain encoding models that compare deep networks with the human brain.",
+   "description_zh": "主持 Meta 的 Brain & AI 研究：从 MEG/EEG/fMRI 解码语音、图像与打字内容，并用脑编码模型比较深度网络与人脑。",
+   "note": "One of Amber's top five lines to follow (Kamitani, Horikawa, Huth, Jean-Rémi King, Phillip Isola). Read Défossez et al. 2023 (Nature Machine Intelligence) for non-invasive speech decoding, then TRIBE (Algonauts 2025 winner) for the foundation-model turn. Most of his output appears first on arXiv.",
+   "note_zh": "Amber 列出的五条最该追的线之一（Kamitani、Horikawa、Huth、Jean-Rémi King、Phillip Isola）。先读 Défossez 等 2023 年 Nature Machine Intelligence 的非侵入语音解码，再读 TRIBE（Algonauts 2025 冠军）看他转向脑基础模型。他的工作大多先发 arXiv。",
+   "known_for": [
+    "Decoding speech perception from non-invasive brain recordings (Nature Machine Intelligence 2023)",
+    "Brain decoding: toward real-time reconstruction of visual perception (arXiv 2023)",
+    "Brain-to-Text Decoding: A Non-invasive Approach via Typing (arXiv 2025)",
+    "TRIBE: TRImodal Brain Encoder (arXiv 2025)"
+   ],
+   "url": "https://kingjr.github.io/",
+   "image": {
+    "url": "https://kingjr.github.io/images/profile.png",
+    "kind": "lab",
+    "credit": "Jean-Rémi King",
+    "licence": "© Jean-Rémi King, from the lab page",
+    "source": "https://kingjr.github.io/"
+   },
+   "amber": true
+  },
+  {
+   "id": "nptl-stanford",
+   "name": "Neural Prosthetics Translational Laboratory (Stanford) · Frank Willett",
+   "type": "lab",
+   "fields": [
+    "bci",
+    "decoding"
+   ],
+   "people": [
+    "Frank Willett",
+    "Jaimie Henderson"
+   ],
+   "based": "Stanford, US",
+   "based_zh": "斯坦福，美国",
+   "description": "Intracortical brain–computer interfaces for people with paralysis, part of the BrainGate trials: handwriting, attempted speech and inner speech decoded from motor-cortex microelectrode arrays.",
+   "description_zh": "为瘫痪者开发皮层内脑机接口（BrainGate 临床试验的一部分）：从运动皮层微电极阵列解码手写、尝试说话以及内心言语。",
+   "note": "Invasive, small numbers of participants. Read in order: handwriting (Nature 2021), speech neuroprosthesis (Nature 2023), inner speech (Cell 2025), which also tests safeguards against decoding thoughts the user did not mean to share.",
+   "note_zh": "侵入式，参与者人数很少。按顺序读：手写（Nature 2021）、语音神经假体（Nature 2023）、内心言语（Cell 2025），后者还测试了防止解码用户不想说出的念头的保护机制。",
+   "known_for": [
+    "High-performance brain-to-text communication via handwriting (Nature 2021)",
+    "A high-performance speech neuroprosthesis (Nature 2023)",
+    "Inner speech in motor cortex and implications for speech neuroprostheses (Cell 2025)"
+   ],
+   "url": "https://nptl.stanford.edu/",
+   "image": {
+    "url": "https://nptl.stanford.edu/sites/g/files/sbiybj23731/files/styles/card_1192x596/public/media/image/deowillettstavisky-brain-2020_0.jpeg?h=79f04f36&itok=k10h5XnR",
+    "kind": "lab",
+    "credit": "Neural Prosthetics Translational Laboratory, Stanford",
+    "licence": "© Stanford NPTL, from the lab page",
+    "source": "https://nptl.stanford.edu/"
+   },
+   "amber": true
+  },
+  {
+   "id": "chang-lab",
+   "name": "Chang Lab (UCSF) · Edward Chang",
+   "type": "lab",
+   "fields": [
+    "bci",
+    "decoding"
+   ],
+   "people": [
+    "Edward Chang"
+   ],
+   "based": "San Francisco, US",
+   "based_zh": "旧金山，美国",
+   "description": "Studies the neural code for speech with high-density ECoG and builds speech neuroprostheses that turn attempted speech into text, synthesized voice and a talking avatar.",
+   "description_zh": "用高密度皮层脑电（ECoG）研究言语的神经编码，并开发语音神经假体，把尝试说话转成文字、合成语音和会说话的数字化身。",
+   "note": "Invasive (ECoG on the cortical surface). Read Moses et al. 2021 (NEJM) for the first decoded words in a person with anarthria, then Metzger et al. 2023 (Nature) for text, voice and avatar.",
+   "note_zh": "侵入式（皮层表面 ECoG）。先读 Moses 等 2021 年 NEJM（首次为构音障碍患者解码出词语），再读 Metzger 等 2023 年 Nature（文字、语音和化身）。",
+   "known_for": [
+    "Neuroprosthesis for decoding speech in a paralyzed person with anarthria (NEJM 2021)",
+    "A high-performance neuroprosthesis for speech decoding and avatar control (Nature 2023)"
+   ],
+   "url": "https://changlab.ucsf.edu/",
+   "image": {
+    "url": "https://images.squarespace-cdn.com/content/v1/6716eb18749af44d628e13df/0dec3dfd-96c1-4a05-ba4b-a0754882543c/welcom-image-asset-white-background.png",
+    "kind": "lab",
+    "credit": "Chang Lab, UCSF",
+    "licence": "© Chang Lab, UCSF, from the lab page",
+    "source": "https://changlab.ucsf.edu/"
+   },
+   "amber": true
+  },
+  {
+   "id": "ucdavis-neuroprosthetics-lab",
+   "name": "UC Davis Neuroprosthetics Lab · Sergey Stavisky & David Brandman",
+   "type": "lab",
+   "fields": [
+    "bci"
+   ],
+   "people": [
+    "Sergey Stavisky",
+    "David Brandman"
+   ],
+   "based": "Sacramento, US",
+   "based_zh": "萨克拉门托，美国",
+   "description": "Speech neuroprostheses from intracortical arrays in a BrainGate2 participant with ALS: fast-calibrating speech-to-text used daily, and instantaneous voice synthesis.",
+   "description_zh": "在一名渐冻症（ALS）BrainGate2 参与者身上用皮层内电极做语音神经假体：快速校准、可日常使用的语音转文字，以及即时语音合成。",
+   "note": "Invasive; results are from single participants. Read Card et al. 2024 (NEJM) for long-term daily use, then Wairagkar et al. 2025 (Nature) for real-time voice.",
+   "note_zh": "侵入式，结果来自单个参与者。先读 Card 等 2024 年 NEJM（长期日常使用），再读 Wairagkar 等 2025 年 Nature（实时合成语音）。",
+   "known_for": [
+    "An accurate and rapidly calibrating speech neuroprosthesis (NEJM 2024)",
+    "An instantaneous voice-synthesis neuroprosthesis (Nature 2025)"
+   ],
+   "url": "https://neuroprosthetics.science/",
+   "image": {
+    "url": "local:data/shots/groups-stavisky.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://neuroprosthetics.science/",
+    "licence": "Screenshot of https://neuroprosthetics.science/",
+    "source": "https://neuroprosthetics.science/"
+   },
+   "amber": true
+  },
+  {
+   "id": "courtine-neurorestore",
+   "name": "Courtine Lab (EPFL) / .NeuroRestore",
+   "type": "lab",
+   "fields": [
+    "bci",
+    "writing"
+   ],
+   "people": [
+    "Grégoire Courtine",
+    "Jocelyne Bloch"
+   ],
+   "based": "Lausanne, CH",
+   "based_zh": "洛桑，瑞士",
+   "description": "Targeted epidural spinal-cord stimulation and a wireless brain–spine interface that let people with spinal cord injury stand and walk again; .NeuroRestore is the EPFL–CHUV–UNIL centre that runs the clinical work.",
+   "description_zh": "靶向硬膜外脊髓刺激，以及无线脑–脊接口，让脊髓损伤者重新站立和行走；.NeuroRestore 是 EPFL、CHUV 与 UNIL 联合的临床转化中心。",
+   "note": "Invasive (cortical implant plus spinal stimulator). Read Lorach et al. 2023 (Nature), the brain–spine interface; it reads intention from cortex and writes it back to the spinal cord.",
+   "note_zh": "侵入式（皮层植入加脊髓刺激器）。读 Lorach 等 2023 年 Nature 的脑–脊接口：从皮层读出意图，再写回脊髓。",
+   "known_for": [
+    "Walking naturally after spinal cord injury using a brain–spine interface (Nature 2023)"
+   ],
+   "url": "https://www.neurorestore.swiss/",
+   "image": {
+    "url": "https://www.epfl.ch/labs/courtine-lab/wp-content/uploads/Homepage_David1.jpg",
+    "kind": "lab",
+    "credit": "Courtine Lab, EPFL",
+    "licence": "© Courtine Lab, EPFL, from the lab page",
+    "source": "https://www.epfl.ch/labs/courtine-lab/"
+   },
+   "amber": true
+  },
+  {
+   "id": "microns",
+   "name": "MICrONS Consortium (Allen Institute, Baylor/Stanford, Princeton)",
+   "type": "consortium",
+   "fields": [
+    "connectome",
+    "codes"
+   ],
+   "people": [
+    "Andreas Tolias",
+    "Nuno da Costa",
+    "Clay Reid",
+    "Sebastian Seung",
+    "Forrest Collman"
+   ],
+   "based": "Seattle / Houston / Princeton, US",
+   "based_zh": "西雅图 / 休斯敦 / 普林斯顿，美国",
+   "description": "IARPA-funded project that recorded the activity of tens of thousands of neurons in a cubic millimetre of mouse visual cortex and then reconstructed the same tissue by electron microscopy, linking function to wiring.",
+   "description_zh": "由 IARPA 资助：先记录小鼠视觉皮层一立方毫米内数万个神经元的活动，再用电镜重建同一块组织，把功能和连接对应起来。",
+   "note": "Amber's list names 'Michal Maimon and MICrONS-related computational teams'; no researcher of that name could be found in the MICrONS papers or elsewhere, so this record stands for the consortium. Start with the April 2025 Nature package, beginning with 'Functional connectomics spanning multiple areas of mouse visual cortex', and browse the data in MICrONS Explorer.",
+   "note_zh": "Amber 的清单写的是「Michal Maimon、MICrONS 相关计算团队」；在 MICrONS 论文和其他来源中都找不到这个名字的研究者，所以这里以联盟本身作为条目。先读 2025 年 4 月 Nature 专辑中的《Functional connectomics spanning multiple areas of mouse visual cortex》，再到 MICrONS Explorer 里浏览数据。",
+   "known_for": [
+    "Functional connectomics spanning multiple areas of mouse visual cortex (Nature 2025)",
+    "Foundation model of neural activity predicts response to new stimulus types (Nature 2025)"
+   ],
+   "url": "https://www.microns-explorer.org/",
+   "image": {
+    "url": "https://images.squarespace-cdn.com/content/v1/5e4efadc50f583614d2fcdd9/3ac48060-5648-43cb-8551-a3ca24a7acca/microns-layers-brightened.jpg",
+    "kind": "og",
+    "credit": "MICrONS Explorer",
+    "licence": "© MICrONS Consortium, from the project page",
+    "source": "https://www.microns-explorer.org/"
+   },
+   "amber": true
+  },
+  {
+   "id": "bonner-lab",
+   "name": "Bonner Lab (Johns Hopkins) · Michael Bonner",
+   "type": "lab",
+   "fields": [
+    "convergence",
+    "alignment"
+   ],
+   "people": [
+    "Michael Bonner"
+   ],
+   "based": "Baltimore, US",
+   "based_zh": "巴尔的摩，美国",
+   "description": "Cognitive neuroscience and deep learning: asks which dimensions of visual representation are shared across many neural networks and whether those universal dimensions are the ones that predict visual cortex.",
+   "description_zh": "认知神经科学与深度学习交叉：研究许多神经网络共有哪些视觉表征维度，以及这些普遍维度是否正是能预测视觉皮层的那些。",
+   "note": "Read Chen & Bonner, 'Universal dimensions of visual representation' (arXiv 2024): it finds that the dimensions shared across networks are the ones that align with the brain, an empirical counterpart to the Platonic Representation Hypothesis.",
+   "note_zh": "读 Chen 与 Bonner 的《Universal dimensions of visual representation》（arXiv 2024）：网络之间共享的维度正是与大脑对齐的维度，可视为柏拉图表征假说的实证对应。",
+   "known_for": [
+    "Universal dimensions of visual representation (arXiv 2024)"
+   ],
+   "url": "https://www.bonnerlab.org/",
+   "image": {
+    "url": "https://www.bonnerlab.org/images/brain-still.webp",
+    "kind": "lab",
+    "credit": "Bonner Lab, JHU",
+    "licence": "© Bonner Lab, JHU, from the lab page",
+    "source": "https://www.bonnerlab.org/"
+   },
+   "amber": true
+  },
+  {
+   "id": "phillip-isola",
+   "name": "Phillip Isola (MIT CSAIL)",
+   "type": "researcher",
+   "fields": [
+    "convergence",
+    "alignment"
+   ],
+   "people": [
+    "Phillip Isola",
+    "Minyoung Huh"
+   ],
+   "based": "Cambridge, US",
+   "based_zh": "剑桥（马萨诸塞），美国",
+   "description": "Works on representation learning and vision; co-author of the Platonic Representation Hypothesis, which argues that models trained on different data and modalities converge towards a shared representation of reality.",
+   "description_zh": "研究表征学习与视觉；柏拉图表征假说的作者之一，该假说认为在不同数据和模态上训练的模型正趋向对现实的同一种表征。",
+   "note": "One of Amber's top five lines to follow (Kamitani, Horikawa, Huth, Jean-Rémi King, Phillip Isola). Read 'The Platonic Representation Hypothesis' (Huh, Cheung, Wang & Isola, ICML 2024; arXiv 2405.07987) first; most of the convergence field on this site responds to it.",
+   "note_zh": "Amber 列出的五条最该追的线之一（Kamitani、Horikawa、Huth、Jean-Rémi King、Phillip Isola）。先读《The Platonic Representation Hypothesis》（Huh、Cheung、Wang 与 Isola，ICML 2024；arXiv 2405.07987）；本站「趋同」领域的大部分工作都在回应它。",
+   "known_for": [
+    "The Platonic Representation Hypothesis (ICML 2024)"
+   ],
+   "url": "https://web.mit.edu/phillipi/",
+   "image": {
+    "url": "http://web.mit.edu/phillipi/www/images/photo_of_me_Oct2026.jpg",
+    "kind": "lab",
+    "credit": "Phillip Isola",
+    "licence": "© Phillip Isola, from the lab page",
+    "source": "https://web.mit.edu/phillipi/"
+   },
+   "amber": true
+  },
+  {
+   "id": "hasson-lab",
+   "name": "Hasson Lab (Princeton) with Ariel Goldstein (Hebrew University)",
+   "type": "lab",
+   "fields": [
+    "alignment",
+    "decoding"
+   ],
+   "people": [
+    "Uri Hasson",
+    "Ariel Goldstein"
+   ],
+   "based": "Princeton, US / Jerusalem, IL",
+   "based_zh": "普林斯顿，美国 / 耶路撒冷，以色列",
+   "description": "Studies language in natural conversation and story listening with intracranial (ECoG) recordings, and compares the brain's processing with the contextual embeddings of large language models.",
+   "description_zh": "用颅内（ECoG）记录研究自然对话和听故事中的语言加工，并把大脑的加工与大语言模型的上下文嵌入作比较。",
+   "note": "Invasive recordings from epilepsy patients. Read Goldstein et al. 2022 (Nature Neuroscience), which shows that the brain, like GPT-2, predicts the next word and registers surprise.",
+   "note_zh": "数据来自癫痫患者的颅内记录。读 Goldstein 等 2022 年 Nature Neuroscience：大脑像 GPT-2 一样预测下一个词并对意外作出反应。",
+   "known_for": [
+    "Shared computational principles for language processing in humans and deep language models (Nature Neuroscience 2022)"
+   ],
+   "url": "https://hassonlab.princeton.edu/",
+   "image": {
+    "url": "https://hassonlab.princeton.edu/og.png",
+    "kind": "lab",
+    "credit": "Hasson Lab, Princeton",
+    "licence": "© Hasson Lab, Princeton, from the lab page",
+    "source": "https://hassonlab.princeton.edu/"
+   },
+   "amber": true
+  },
+  {
+   "id": "fluid-interfaces",
+   "name": "Fluid Interfaces (MIT Media Lab) · Pattie Maes & Adam Haar Horowitz",
+   "type": "lab",
+   "fields": [
+    "writing",
+    "society"
+   ],
+   "people": [
+    "Pattie Maes",
+    "Adam Haar Horowitz"
+   ],
+   "based": "Cambridge, US",
+   "based_zh": "剑桥（马萨诸塞），美国",
+   "description": "Designs wearable and AI systems that augment cognition; Adam Haar Horowitz's Dormio work engineers sleep-onset dreams with a sensing glove and timed audio cues (targeted dream incubation).",
+   "description_zh": "设计增强认知的可穿戴与 AI 系统；Adam Haar Horowitz 的 Dormio 用传感手套和定时语音提示干预入睡期的梦（定向梦境孵化）。",
+   "note": "Closest to Amber's HCI angle on dreams. Read 'Dormio: A targeted dream incubation device' (Consciousness and Cognition 2020). Non-invasive and low-tech; the effect is on dream content, not decoded brain signals.",
+   "note_zh": "与 Amber 从 HCI 角度看梦最接近。读《Dormio: A targeted dream incubation device》（Consciousness and Cognition 2020）。非侵入、技术门槛低；它影响的是梦的内容，并不解码脑信号。",
+   "known_for": [
+    "Dormio: A targeted dream incubation device (Consciousness and Cognition 2020)"
+   ],
+   "url": "https://www.media.mit.edu/groups/fluid-interfaces/overview/",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Dubai_Future_Forum_2024_-_Pattie_Maes.jpg/960px-Dubai_Future_Forum_2024_-_Pattie_Maes.jpg",
+    "kind": "photo",
+    "credit": "Pattie Maes at Dubai Future Forum 2024, Wikimedia Commons",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai_Future_Forum_2024_-_Pattie_Maes.jpg"
+   },
+   "amber": true
+  },
+  {
+   "id": "toneva-brain-group",
+   "name": "Bridging AI and Neuroscience group (MPI-SWS) · Mariya Toneva",
+   "type": "lab",
+   "fields": [
+    "alignment",
+    "convergence"
+   ],
+   "people": [
+    "Mariya Toneva"
+   ],
+   "based": "Saarbrücken, DE",
+   "based_zh": "萨尔布吕肯，德国",
+   "description": "Uses brain recordings of people reading and listening to interpret language models, and fine-tunes models on brain data ('brain-tuning') to make them more brain-like and better at semantics.",
+   "description_zh": "用人在阅读和听语言时的脑记录来解释语言模型，并用脑数据微调模型（brain-tuning），让模型更像大脑、语义理解更好。",
+   "note": "Read Toneva & Wehbe (NeurIPS 2019) for the idea of using the brain to interpret NLP models, then the brain-tuning paper (Moussa, Klakow & Toneva, arXiv 2410.09230).",
+   "note_zh": "先读 Toneva 与 Wehbe（NeurIPS 2019），了解用大脑来解释 NLP 模型的思路；再读 brain-tuning 论文（Moussa、Klakow 与 Toneva，arXiv 2410.09230）。",
+   "known_for": [
+    "Interpreting and improving natural-language processing (in machines) with natural language-processing (in the brain) (NeurIPS 2019)",
+    "Improving Semantic Understanding in Speech Language Models via Brain-tuning (arXiv 2024)"
+   ],
+   "url": "https://mtoneva.com/",
+   "image": {
+    "url": "https://mtoneva.com/MariyaToneva_pic.jpg",
+    "kind": "lab",
+    "credit": "Mariya Toneva",
+    "licence": "© Mariya Toneva, from the lab page",
+    "source": "https://mtoneva.com/"
+   },
+   "amber": true
+  },
+  {
+   "id": "cyborg-psychology",
+   "name": "Cyborg Psychology (MIT Media Lab) · Pat Pataranutaporn",
+   "type": "lab",
+   "fields": [
+    "interp",
+    "society"
+   ],
+   "people": [
+    "Pat Pataranutaporn"
+   ],
+   "based": "Cambridge, US",
+   "based_zh": "剑桥（马萨诸塞），美国",
+   "description": "Studies how people and AI shape each other's minds; in this area, builds interfaces that show users a chatbot's internal activations (personality-trait vectors) so they can anticipate its behaviour.",
+   "description_zh": "研究人与 AI 如何相互塑造心智；在本领域，他们做的是把聊天机器人的内部激活（人格特质向量）展示给用户、帮助用户预判其行为的界面。",
+   "note": "Amber asked how Pat's group is doing here. Candidly: the work is about artificial neural representations, not brains. Neural Transparency (IUI 2026; 80-person study) derives trait vectors from activation differences between contrasting system prompts and shows them before the model replies; a follow-up preprint (arXiv 2605.15455, 246 participants) tracks drift over a conversation; and 'Neural Representations as New Modes of Interactivity' (arXiv 2611.17058, Nov 2026) is their position piece on activations as an interaction material. It is early, small-scale HCI work built on standard steering-vector methods, and the most direct HCI bridge to this site. Groups doing similar work: Harvard Insight + Interaction Lab (TalkTuner), Transluce, the Bau lab / NDIF, Goodfire and Neuronpedia.",
+   "note_zh": "Amber 问 Pat 组在这个方向做得怎样。坦白说：他们研究的是人工神经网络的表征，而不是大脑。Neural Transparency（IUI 2026，80 人实验）用对比系统提示之间的激活差得到人格特质向量，在模型回复前展示给用户；后续预印本（arXiv 2605.15455，246 名参与者）追踪多轮对话中的漂移；《Neural Representations as New Modes of Interactivity》（arXiv 2611.17058，2026 年 11 月）是他们把激活当作交互材料的立场文章。整体还处在早期、小规模的 HCI 阶段，方法基于常见的 steering vector，但它是本站内容与 HCI 最直接的桥梁。做类似工作的组：Harvard Insight + Interaction Lab（TalkTuner）、Transluce、Bau 实验室 / NDIF、Goodfire 和 Neuronpedia。",
+   "known_for": [
+    "Neural Transparency: Mechanistic Interpretability Interfaces for Anticipating Model Behaviors for Personalized AI (IUI 2026)",
+    "Surfacing Neural Activations Over Multi-Turn Conversation Improves User Calibration to LLM Behavioral Drift (arXiv 2026)",
+    "Neural Representations as New Modes of Interactivity (arXiv 2611.17058, 2026)"
+   ],
+   "url": "https://www.media.mit.edu/groups/cyborg-psychology/overview/",
+   "image": {
+    "url": "https://dam-prod.media.mit.edu/thumb/2025/09/16/Screenshot%202025-09-16%20at%206.54.58AM.png.1400x1400.png",
+    "kind": "lab",
+    "credit": "Cyborg Psychology, MIT Media Lab",
+    "licence": "© MIT Media Lab, from the lab page",
+    "source": "https://www.media.mit.edu/groups/cyborg-psychology/overview/"
+   },
+   "amber": true
+  },
+  {
+   "id": "insight-interaction-lab",
+   "name": "Insight + Interaction Lab (Harvard) · Fernanda Viégas & Martin Wattenberg",
+   "type": "lab",
+   "fields": [
+    "interp"
+   ],
+   "people": [
+    "Fernanda Viégas",
+    "Martin Wattenberg",
+    "Catherine Yeh"
+   ],
+   "based": "Cambridge, US",
+   "based_zh": "剑桥（马萨诸塞），美国",
+   "description": "Visualization and HCI for AI internals: probes for world models in sequence models (Othello-GPT) and a dashboard that shows and lets users steer a chatbot's internal model of them (TalkTuner).",
+   "description_zh": "面向 AI 内部机制的可视化与 HCI：在序列模型中探测世界模型（Othello-GPT），以及一个展示并让用户调节聊天机器人「对用户的内部画像」的仪表盘（TalkTuner）。",
+   "note": "The closest precedent to Pat's Neural Transparency. Read 'Designing a Dashboard for Transparency and Control of Conversational AI' (arXiv 2406.07882). The lab site now says it is no longer active and stays up as an archive.",
+   "note_zh": "是 Pat 组 Neural Transparency 最直接的前作。读《Designing a Dashboard for Transparency and Control of Conversational AI》（arXiv 2406.07882）。实验室网站现注明已不再活跃，作为档案保留。",
+   "known_for": [
+    "Designing a Dashboard for Transparency and Control of Conversational AI (arXiv 2024)",
+    "Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task (ICLR 2023)"
+   ],
+   "url": "https://insight.seas.harvard.edu/",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/FernandaViegasJI1.jpg/960px-FernandaViegasJI1.jpg",
+    "kind": "photo",
+    "credit": "Fernanda Viégas, Wikimedia Commons (Flickr)",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:FernandaViegasJI1.jpg"
+   }
+  },
+  {
+   "id": "transluce",
+   "name": "Transluce",
+   "type": "lab",
+   "fields": [
+    "interp"
+   ],
+   "people": [
+    "Jacob Steinhardt",
+    "Sarah Schwettmann"
+   ],
+   "based": "San Francisco, US",
+   "based_zh": "旧金山，美国",
+   "description": "Non-profit research lab building open tools for understanding AI systems, including automatic descriptions of every neuron in an LLM and Monitor, an observability interface for exploring model internals.",
+   "description_zh": "非营利研究机构，开发理解 AI 系统的开放工具，包括为大语言模型每个神经元自动生成描述，以及用于探查模型内部的观测界面 Monitor。",
+   "note": "Another group, besides Pat's, that treats interpretability as an interface problem. Try the Monitor interface, then read 'Scaling Automatic Neuron Description'.",
+   "note_zh": "除 Pat 组之外，另一个把可解释性当作界面问题来做的团队。先试用 Monitor 界面，再读《Scaling Automatic Neuron Description》。",
+   "known_for": [
+    "Monitor: An AI-Driven Observability Interface (2024)",
+    "Scaling Automatic Neuron Description (2024)"
+   ],
+   "url": "https://transluce.org/",
+   "image": {
+    "url": "local:data/shots/groups-transluce.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://transluce.org/",
+    "licence": "Screenshot of https://transluce.org/",
+    "source": "https://transluce.org/"
+   }
+  },
+  {
+   "id": "bau-lab",
+   "name": "Bau Lab (Northeastern University) · David Bau",
+   "type": "lab",
+   "fields": [
+    "interp",
+    "transfer",
+    "weights"
+   ],
+   "people": [
+    "David Bau"
+   ],
+   "based": "Boston, US",
+   "based_zh": "波士顿，美国",
+   "description": "Locates and edits knowledge inside neural networks and runs NDIF, the US National Deep Inference Fabric, which gives researchers remote access to the internals of large open-weight models.",
+   "description_zh": "在神经网络内部定位并编辑知识，并主持美国国家深度推理设施 NDIF，让研究者远程访问大型开放权重模型的内部。",
+   "note": "Read ROME, 'Locating and Editing Factual Associations in GPT' (NeurIPS 2022), then the NNsight/NDIF paper if you want to run experiments on large models without your own GPUs.",
+   "note_zh": "先读 ROME《Locating and Editing Factual Associations in GPT》（NeurIPS 2022）；如果想在没有自己 GPU 的情况下对大模型做实验，再读 NNsight/NDIF 论文。",
+   "known_for": [
+    "Locating and Editing Factual Associations in GPT (NeurIPS 2022)",
+    "NNsight and NDIF: Democratizing Access to Open-Weight Foundation Model Internals (2024)"
+   ],
+   "url": "https://baulab.info/",
+   "image": {
+    "url": "https://baulab.info/video-poster.png",
+    "kind": "lab",
+    "credit": "Bau Lab",
+    "licence": "© Bau Lab, from the lab page",
+    "source": "https://baulab.info/"
+   }
+  },
+  {
+   "id": "ndif",
+   "name": "NDIF (National Deep Inference Fabric) and NNsight",
+   "type": "resource",
+   "fields": [
+    "interp"
+   ],
+   "people": [
+    "David Bau"
+   ],
+   "based": "Boston, US",
+   "based_zh": "波士顿，美国",
+   "description": "NSF-funded infrastructure and the open-source NNsight library for reading and intervening on the activations of large open-weight models remotely.",
+   "description_zh": "由 NSF 资助的基础设施，加上开源库 NNsight，可远程读取并干预大型开放权重模型的激活。",
+   "note": "Useful if you want to try activation-level interfaces (like Pat's) on big models. Read the NNsight and NDIF paper (arXiv 2407.14561).",
+   "note_zh": "如果想在大模型上尝试激活层面的界面（像 Pat 组那样），这是现成的工具。读 NNsight 与 NDIF 论文（arXiv 2407.14561）。",
+   "known_for": [
+    "NNsight and NDIF: Democratizing Access to Open-Weight Foundation Model Internals (2024)"
+   ],
+   "url": "https://ndif.us/",
+   "image": {
+    "url": "https://ndif.us/og-image.png",
+    "kind": "og",
+    "credit": "NDIF",
+    "licence": "© NDIF, from the project page",
+    "source": "https://ndif.us/"
+   }
+  },
+  {
+   "id": "dicarlo-lab",
+   "name": "DiCarlo Lab (MIT) · James DiCarlo",
+   "type": "lab",
+   "fields": [
+    "alignment",
+    "codes"
+   ],
+   "people": [
+    "James DiCarlo"
+   ],
+   "based": "Cambridge, US",
+   "based_zh": "剑桥（马萨诸塞），美国",
+   "description": "Reverse-engineers primate object recognition: records from monkey ventral visual cortex, tests deep networks as models of it, and uses those models to synthesize images that drive chosen neurons.",
+   "description_zh": "逆向工程灵长类的物体识别：记录猴子腹侧视觉皮层，检验深度网络能否作为其模型，并用模型合成能驱动指定神经元的图像。",
+   "note": "Read Yamins et al. 2014 (PNAS), which showed that task-optimized networks predict IT responses, then Bashivan, Kar & DiCarlo 2019 (Science) on controlling neurons with synthesized images. The lab co-founded Brain-Score.",
+   "note_zh": "先读 Yamins 等 2014 年 PNAS（任务优化的网络能预测 IT 皮层反应），再读 Bashivan、Kar 与 DiCarlo 2019 年 Science（用合成图像控制神经元）。该实验室参与创建了 Brain-Score。",
+   "known_for": [
+    "Performance-optimized hierarchical models predict neural responses in higher visual cortex (PNAS 2014)",
+    "Neural population control via deep image synthesis (Science 2019)",
+    "Brain-Score (2018)"
+   ],
+   "url": "https://dicarlolab.mit.edu/",
+   "image": {
+    "url": "https://dicarlolab.mit.edu/files/2020/08/whiteboard_bright-950x347.jpg",
+    "kind": "lab",
+    "credit": "DiCarlo Lab, MIT",
+    "licence": "© DiCarlo Lab, MIT, from the lab page",
+    "source": "https://dicarlolab.mit.edu/"
+   }
+  },
+  {
+   "id": "kanwisher-lab",
+   "name": "Kanwisher Lab (MIT) · Nancy Kanwisher",
+   "type": "lab",
+   "fields": [
+    "codes",
+    "alignment"
+   ],
+   "people": [
+    "Nancy Kanwisher"
+   ],
+   "based": "Cambridge, US",
+   "based_zh": "剑桥（马萨诸塞），美国",
+   "description": "Maps the functional organization of the human brain with fMRI, from the fusiform face area onward, and now uses deep networks to ask why the brain has specialized regions.",
+   "description_zh": "用 fMRI 绘制人脑的功能组织，从梭状回面孔区（FFA）开始；如今借助深度网络追问大脑为何会形成专门化脑区。",
+   "note": "The FFA paper (J Neurosci 1997) is the classic; her recent work trains networks on faces and objects to see whether specialization emerges on its own.",
+   "note_zh": "经典是 1997 年 J Neurosci 的 FFA 论文；近期工作用面孔和物体训练网络，看专门化是否会自发出现。",
+   "known_for": [
+    "The Fusiform Face Area: A Module in Human Extrastriate Cortex Specialized for Face Perception (J Neurosci 1997)"
+   ],
+   "url": "https://web.mit.edu/bcs/nklab/",
+   "image": {
+    "url": "https://web.mit.edu/bcs/nklab/gallery/misc_2024/nklab_2024_crop.jpeg",
+    "kind": "lab",
+    "credit": "Kanwisher Lab, MIT",
+    "licence": "© Kanwisher Lab, MIT, from the lab page",
+    "source": "https://web.mit.edu/bcs/nklab/"
+   }
+  },
+  {
+   "id": "fedorenko-lab",
+   "name": "EvLab (MIT) · Evelina Fedorenko",
+   "type": "lab",
+   "fields": [
+    "alignment",
+    "codes"
+   ],
+   "people": [
+    "Evelina Fedorenko"
+   ],
+   "based": "Cambridge, US",
+   "based_zh": "剑桥（马萨诸塞），美国",
+   "description": "Studies the human language network with fMRI and intracranial data, and tests which language models best predict its responses.",
+   "description_zh": "用 fMRI 和颅内数据研究人类语言网络，并检验哪些语言模型最能预测它的反应。",
+   "note": "Read Schrimpf et al. 2021 (PNAS): next-word-prediction models predict language-network responses best, a founding result for LLM–brain alignment.",
+   "note_zh": "读 Schrimpf 等 2021 年 PNAS：以预测下一个词为目标的模型最能预测语言网络的反应，是 LLM 与大脑对齐研究的奠基结果之一。",
+   "known_for": [
+    "The neural architecture of language: Integrative modeling converges on predictive processing (PNAS 2021)"
+   ],
+   "url": "https://evlab.mit.edu/",
+   "image": {
+    "url": "https://images.squarespace-cdn.com/content/v1/64c800a2f333f04f50bf2020/0b2cb6c2-50dd-47a5-a008-6b5a5834909b/embroidered-brain.png",
+    "kind": "lab",
+    "credit": "EvLab, MIT",
+    "licence": "© EvLab, MIT, from the lab page",
+    "source": "https://www.evlab.mit.edu/"
+   }
+  },
+  {
+   "id": "hebart-lab",
+   "name": "Hebart Lab (Justus Liebig University Giessen / MPI CBS) · Martin Hebart",
+   "type": "lab",
+   "fields": [
+    "alignment",
+    "codes"
+   ],
+   "people": [
+    "Martin Hebart"
+   ],
+   "based": "Giessen / Leipzig, DE",
+   "based_zh": "吉森 / 莱比锡，德国",
+   "description": "Studies object representations in mind and brain at scale, and leads the THINGS initiative: a shared set of object concepts and images with fMRI, MEG and millions of behavioural judgements.",
+   "description_zh": "大规模研究物体在心智和大脑中的表征，主持 THINGS 计划：一套共享的物体概念与图像，配有 fMRI、MEG 和数以百万计的行为判断。",
+   "note": "Read THINGS-data (eLife 2023). The same stimuli are used by many brain–model comparison papers, which makes results comparable.",
+   "note_zh": "读 THINGS-data（eLife 2023）。许多脑与模型比较的论文都用同一套刺激，因此结果可以互相对照。",
+   "known_for": [
+    "THINGS-data, a multimodal collection of large-scale datasets for investigating object representations in human brain and behavior (eLife 2023)"
+   ],
+   "url": "https://hebartlab.com/",
+   "image": {
+    "url": "https://hebartlab.com/uploads/team_images/teamimage2024_3.jpg",
+    "kind": "lab",
+    "credit": "Hebart Lab",
+    "licence": "© Hebart Lab, from the lab page",
+    "source": "https://hebartlab.com/"
+   }
+  },
+  {
+   "id": "tsao-lab",
+   "name": "Tsao Lab (UC Berkeley) · Doris Tsao",
+   "type": "lab",
+   "fields": [
+    "codes"
+   ],
+   "people": [
+    "Doris Tsao"
+   ],
+   "based": "Berkeley, US",
+   "based_zh": "伯克利，美国",
+   "description": "Studies how primate brains represent faces, objects and 3D scenes; showed that face cells encode axes of a low-dimensional face space, so faces can be reconstructed from about 200 neurons.",
+   "description_zh": "研究灵长类大脑如何表征面孔、物体和三维场景；发现面孔细胞编码低维面孔空间的坐标轴，因此可以从约 200 个神经元重建面孔。",
+   "note": "Read Chang & Tsao 2017 (Cell), 'The Code for Facial Identity in the Primate Brain', a clear example of a neural code that looks like a deep network's latent space.",
+   "note_zh": "读 Chang 与 Tsao 2017 年 Cell《The Code for Facial Identity in the Primate Brain》，是神经编码看起来像深度网络潜空间的清晰例子。",
+   "known_for": [
+    "The Code for Facial Identity in the Primate Brain (Cell 2017)"
+   ],
+   "url": "https://tsaolab.berkeley.edu/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Doris_Tsao.jpg",
+    "kind": "photo",
+    "credit": "Doris Tsao, Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Doris_Tsao.jpg"
+   }
+  },
+  {
+   "id": "neuroailab-stanford",
+   "name": "Stanford NeuroAI Lab · Daniel Yamins",
+   "type": "lab",
+   "fields": [
+    "alignment",
+    "convergence"
+   ],
+   "people": [
+    "Daniel Yamins"
+   ],
+   "based": "Stanford, US",
+   "based_zh": "斯坦福，美国",
+   "description": "Builds task-optimized and self-supervised neural networks as models of the sensory cortex and of how children and animals learn.",
+   "description_zh": "构建任务优化和自监督的神经网络，作为感觉皮层以及儿童和动物学习方式的模型。",
+   "note": "The 'goal-driven' modelling approach starts here: Yamins et al. 2014 (PNAS), then Zhuang et al. 2021 (PNAS), which shows self-supervised models match the ventral stream about as well as supervised ones.",
+   "note_zh": "「目标驱动」建模思路由此开始：先读 Yamins 等 2014 年 PNAS，再读 Zhuang 等 2021 年 PNAS——自监督模型与腹侧视觉通路的匹配度与监督模型相当。",
+   "known_for": [
+    "Performance-optimized hierarchical models predict neural responses in higher visual cortex (PNAS 2014)",
+    "Unsupervised neural network models of the ventral visual stream (PNAS 2021)"
+   ],
+   "url": "https://neuroailab.stanford.edu/",
+   "image": {
+    "url": "https://neuroailab.stanford.edu/uploads/2/4/9/2/24920889/neuroscience_orig.png",
+    "kind": "lab",
+    "credit": "Stanford NeuroAI Lab",
+    "licence": "© Stanford NeuroAI Lab, from the lab page",
+    "source": "https://neuroailab.stanford.edu/"
+   }
+  },
+  {
+   "id": "tolias-lab",
+   "name": "Tolias Lab (Stanford) · Andreas Tolias",
+   "type": "lab",
+   "fields": [
+    "foundation",
+    "connectome",
+    "codes"
+   ],
+   "people": [
+    "Andreas Tolias"
+   ],
+   "based": "Stanford, US",
+   "based_zh": "斯坦福，美国",
+   "description": "Large-scale recordings of mouse visual cortex and 'digital twin' foundation models of neural activity; a lead group in MICrONS and the Enigma Project.",
+   "description_zh": "大规模记录小鼠视觉皮层，并构建神经活动的「数字孪生」基础模型；是 MICrONS 和 Enigma 计划的核心团队之一。",
+   "note": "Read Wang et al. 2025 (Nature), a foundation model of mouse visual cortex that generalizes to new stimulus types, then follow the Enigma Project for the scaled-up version. The lab moved from Baylor to Stanford.",
+   "note_zh": "读 Wang 等 2025 年 Nature：一个能泛化到新刺激类型的小鼠视觉皮层基础模型；再关注 Enigma 计划的规模化版本。实验室已从 Baylor 搬到斯坦福。",
+   "known_for": [
+    "Foundation model of neural activity predicts response to new stimulus types (Nature 2025)",
+    "Functional connectomics spanning multiple areas of mouse visual cortex (MICrONS, Nature 2025)"
+   ],
+   "url": "https://toliaslab.org/",
+   "image": {
+    "url": "local:data/shots/groups-tolias.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://toliaslab.org/",
+    "licence": "Screenshot of https://toliaslab.org/",
+    "source": "https://toliaslab.org/"
+   }
+  },
+  {
+   "id": "enigma-project",
+   "name": "The Enigma Project (Stanford)",
+   "type": "consortium",
+   "fields": [
+    "foundation",
+    "interp",
+    "codes"
+   ],
+   "people": [
+    "Andreas Tolias",
+    "Sophia Sanborn",
+    "Tirin Moore"
+   ],
+   "based": "Stanford, US",
+   "based_zh": "斯坦福，美国",
+   "description": "Stanford initiative to record and decode the brain at the highest coverage and resolution feasible and to build brain foundation models, with IMEC as a partner on recording hardware.",
+   "description_zh": "斯坦福的计划：以目前可行的最高覆盖与分辨率记录并解码大脑，构建脑基础模型；IMEC 在记录硬件上合作。",
+   "note": "Worth following because it explicitly borrows mechanistic-interpretability tools to read brain foundation models. Its site lists 'OmniMouse: Scaling properties of multi-modal brain models' (2026) and 'Neurons to Tokens' (NeurIPS 2026 oral).",
+   "note_zh": "值得关注，因为它明确借用机制可解释性的工具去读脑基础模型。网站列出了《OmniMouse: Scaling properties of multi-modal brain models》（2026）和《Neurons to Tokens》（NeurIPS 2026 口头报告）。",
+   "known_for": [
+    "OmniMouse: Scaling properties of multi-modal brain models (2026)",
+    "Neurons to Tokens (NeurIPS 2026)"
+   ],
+   "url": "https://enigmaproject.com/",
+   "image": {
+    "url": "https://images.squarespace-cdn.com/content/v1/668517220f03a31c4c4a2d4a/3ed2c912-9b37-4f8f-b159-3882839f6633/speak.png?format=1000w",
+    "kind": "og",
+    "credit": "The Enigma Project",
+    "licence": "© The Enigma Project, from the project page",
+    "source": "https://enigmaproject.com/"
+   }
+  },
+  {
+   "id": "allen-institute",
+   "name": "Allen Institute (Allen Institute for Brain Science)",
+   "type": "consortium",
+   "fields": [
+    "connectome",
+    "codes"
+   ],
+   "people": [
+    "Hongkui Zeng",
+    "Christof Koch"
+   ],
+   "based": "Seattle, US",
+   "based_zh": "西雅图，美国",
+   "description": "Non-profit institute producing open, standardized brain atlases, cell-type censuses, the Allen Brain Observatory and, with partners, the MICrONS functional connectome.",
+   "description_zh": "非营利研究所，开放发布标准化的脑图谱、细胞类型普查、Allen Brain Observatory，并与合作方完成 MICrONS 功能连接组。",
+   "note": "A source of open data more than of single papers. Read the whole-mouse-brain cell-type atlas (Yao et al., Nature 2023) and use the MICrONS data.",
+   "note_zh": "它更多是开放数据的来源，而不是单篇论文。可读全小鼠脑细胞类型图谱（Yao 等，Nature 2023），并使用 MICrONS 数据。",
+   "known_for": [
+    "A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain (Nature 2023)",
+    "MICrONS functional connectome (Nature 2025)"
+   ],
+   "url": "https://alleninstitute.org/",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Allen_Institute_for_Brain_Science_Building_01.jpg/960px-Allen_Institute_for_Brain_Science_Building_01.jpg",
+    "kind": "photo",
+    "credit": "Joe Mabel, Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Allen_Institute_for_Brain_Science_Building_01.jpg"
+   }
+  },
+  {
+   "id": "janelia",
+   "name": "HHMI Janelia Research Campus (FlyEM)",
+   "type": "consortium",
+   "fields": [
+    "connectome"
+   ],
+   "people": [
+    "Gerald Rubin",
+    "Louis Scheffer"
+   ],
+   "based": "Ashburn, US",
+   "based_zh": "阿什本，美国",
+   "description": "HHMI research campus whose FlyEM team produced the Drosophila hemibrain and male nerve-cord connectomes; its connectomes underpin connectome-constrained models of the fly visual system.",
+   "description_zh": "HHMI 研究园区，其 FlyEM 团队完成了果蝇半脑和雄性腹神经索连接组；这些连接组支撑了受连接组约束的果蝇视觉系统模型。",
+   "note": "Read the hemibrain paper (eLife 2020), then Lappalainen et al. 2024 (Nature), which predicts neural activity from the connectome alone.",
+   "note_zh": "先读半脑连接组论文（eLife 2020），再读 Lappalainen 等 2024 年 Nature——仅凭连接组就能预测神经活动。",
+   "known_for": [
+    "A connectome and analysis of the adult Drosophila central brain (eLife 2020)",
+    "Connectome-constrained networks predict neural activity across the fly visual system (Nature 2024)"
+   ],
+   "url": "https://www.janelia.org/project-team/flyem",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/JaneliaFarm.jpg/960px-JaneliaFarm.jpg",
+    "kind": "photo",
+    "credit": "Matt Staley, Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:JaneliaFarm.jpg"
+   }
+  },
+  {
+   "id": "flywire",
+   "name": "FlyWire Consortium (Princeton) · Mala Murthy & Sebastian Seung",
+   "type": "consortium",
+   "fields": [
+    "connectome"
+   ],
+   "people": [
+    "Mala Murthy",
+    "Sebastian Seung",
+    "Sven Dorkenwald"
+   ],
+   "based": "Princeton, US",
+   "based_zh": "普林斯顿，美国",
+   "description": "Community proofreading of the first complete wiring diagram of an adult fly brain (about 140,000 neurons), with open tools to browse it; the basis for whole-brain fly simulations.",
+   "description_zh": "社区协作校对出第一张完整的成年果蝇全脑连接图（约 14 万个神经元），并提供开放的浏览工具；是果蝇全脑仿真的基础。",
+   "note": "Read Dorkenwald et al. 2024 (Nature), then Shiu et al. 2024 (Nature), which simulates the whole connectome as a leaky integrate-and-fire network; Eon Systems' fly emulation builds on that model.",
+   "note_zh": "先读 Dorkenwald 等 2024 年 Nature，再读 Shiu 等 2024 年 Nature（把整个连接组当作漏积分放电网络来仿真）；Eon Systems 的果蝇仿真就建立在这个模型上。",
+   "known_for": [
+    "Neuronal wiring diagram of an adult brain (Nature 2024)",
+    "A Drosophila computational brain model reveals sensorimotor processing (Nature 2024)"
+   ],
+   "url": "https://flywire.ai/",
+   "image": {
+    "url": "https://flywire.ai/assets/bgd5.png",
+    "kind": "og",
+    "credit": "FlyWire",
+    "licence": "© FlyWire, from the project page",
+    "source": "https://flywire.ai/"
+   }
+  },
+  {
+   "id": "international-brain-laboratory",
+   "name": "International Brain Laboratory (IBL)",
+   "type": "consortium",
+   "fields": [
+    "codes",
+    "foundation"
+   ],
+   "people": [
+    "Alexandre Pouget",
+    "Anne Churchland",
+    "Matteo Carandini"
+   ],
+   "based": "International",
+   "based_zh": "国际合作",
+   "description": "Collaboration of neuroscience labs across several countries that run the same decision-making task in mice and record across the whole brain with Neuropixels under shared standards.",
+   "description_zh": "多国神经科学实验室的合作：在小鼠上运行同一个决策任务，按统一标准用 Neuropixels 记录全脑活动。",
+   "note": "Read 'A brain-wide map of neural activity during complex behaviour' (Nature 2025). The standardized data is a common training set for spike-level foundation models.",
+   "note_zh": "读《A brain-wide map of neural activity during complex behaviour》（Nature 2025）。这批标准化数据是放电层面基础模型常用的训练集。",
+   "known_for": [
+    "A brain-wide map of neural activity during complex behaviour (Nature 2025)"
+   ],
+   "url": "https://www.internationalbrainlab.com/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/IBL_Logo.png",
+    "kind": "photo",
+    "credit": "International Brain Laboratory, Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IBL_Logo.png"
+   }
+  },
+  {
+   "id": "e11-bio",
+   "name": "E11 Bio",
+   "type": "lab",
+   "fields": [
+    "connectome"
+   ],
+   "people": [
+    "Andrew Payne",
+    "Edward Boyden"
+   ],
+   "based": "Alameda, US",
+   "based_zh": "阿拉米达，美国",
+   "description": "Non-profit focused research organization working to make whole-brain connectomics cheap enough for a mouse brain, using protein barcodes, expansion microscopy and machine learning (PRISM).",
+   "description_zh": "非营利的聚焦型研究机构，借助蛋白质条形码、膨胀显微和机器学习（PRISM），目标是把全脑连接组学的成本降到足以做整只小鼠脑。",
+   "note": "Read the PRISM technology page and its 2025 preprint; it traces neurons with light microscopes instead of electron microscopes. Its 2024 roadmap is a sober estimate of what a mouse connectome would cost.",
+   "note_zh": "读 PRISM 技术页和 2025 年预印本：用光学显微镜而不是电镜来追踪神经元。2024 年的路线图对小鼠全脑连接组的成本给出了冷静的估算。",
+   "known_for": [
+    "PRISM: protein barcodes plus expansion microscopy for light-microscopy connectomics (2025 preprint)"
+   ],
+   "url": "https://e11.bio/",
+   "image": {
+    "url": "http://static1.squarespace.com/static/6155c5f99a5b713379cc93a1/t/674e72bb1048b90cf77393b0/1733194432551/neurons_black_smaller+file.png?format=1500w",
+    "kind": "og",
+    "credit": "E11 Bio",
+    "licence": "© E11 Bio, from the project page",
+    "source": "https://www.e11.bio/"
+   }
+  },
+  {
+   "id": "eon-systems",
+   "name": "Eon Systems",
+   "type": "industry",
+   "fields": [
+    "connectome"
+   ],
+   "people": [
+    "Alex Wissner-Gross",
+    "Philip Shiu"
+   ],
+   "based": "San Francisco, US",
+   "based_zh": "旧金山，美国",
+   "description": "Public-benefit company aiming at whole-brain emulation; in March 2026 it showed a FlyWire-based fly brain model driving a physics-simulated fly body with several behaviours.",
+   "description_zh": "以全脑仿真为目标的公益公司；2026 年 3 月展示了基于 FlyWire 的果蝇脑模型驱动物理仿真果蝇身体、表现出多种行为。",
+   "note": "Company-reported and not peer-reviewed; the brain model itself is Shiu et al. 2024 (Nature), and the body coupling had not been released when announced. Follow it as the most visible whole-brain-emulation start-up, with caution.",
+   "note_zh": "来自公司自述，未经同行评审；其中的脑模型本身就是 Shiu 等 2024 年 Nature，身体耦合部分在发布时尚未公开。可作为最受关注的全脑仿真创业公司来关注，但需谨慎。",
+   "known_for": [
+    "Fly brain emulation in a simulated body (company demo, 2026)",
+    "A Drosophila computational brain model reveals sensorimotor processing (Shiu et al., Nature 2024)"
+   ],
+   "url": "https://eon.systems/",
+   "image": {
+    "url": "https://eon.systems/images/og-banner.png",
+    "kind": "og",
+    "credit": "Eon Systems",
+    "licence": "© Eon Systems, from the project page",
+    "source": "https://eon.systems/"
+   }
+  },
+  {
+   "id": "anthropic-interpretability",
+   "name": "Anthropic Interpretability team",
+   "type": "industry",
+   "fields": [
+    "interp",
+    "weights",
+    "society"
+   ],
+   "people": [
+    "Chris Olah",
+    "Josh Batson",
+    "Jack Lindsey"
+   ],
+   "based": "San Francisco, US",
+   "based_zh": "旧金山，美国",
+   "description": "Mechanistic interpretability of Claude models: dictionary learning of millions of features with sparse autoencoders, and attribution graphs that trace the circuits behind a model's answers.",
+   "description_zh": "研究 Claude 模型的机制可解释性：用稀疏自编码器做字典学习、提取数百万个特征，并用归因图追踪模型回答背后的电路。",
+   "note": "Read in order: Towards Monosemanticity (2023), Scaling Monosemanticity (2024), On the Biology of a Large Language Model (2025). The last one reads like a neuroscience paper about a model, which is why it belongs on this site.",
+   "note_zh": "按顺序读：Towards Monosemanticity（2023）、Scaling Monosemanticity（2024）、On the Biology of a Large Language Model（2025）。最后一篇读起来像一篇研究模型的神经科学论文，这正是它出现在本站的原因。",
+   "known_for": [
+    "Towards Monosemanticity (2023)",
+    "Scaling Monosemanticity (2024)",
+    "On the Biology of a Large Language Model (2025)"
+   ],
+   "url": "https://www.anthropic.com/research",
+   "image": {
+    "url": "https://transformer-circuits.pub/interp.png",
+    "kind": "og",
+    "credit": "Transformer Circuits Thread (Anthropic)",
+    "licence": "© Anthropic, from the project page",
+    "source": "https://transformer-circuits.pub/"
+   }
+  },
+  {
+   "id": "transformer-circuits",
+   "name": "Transformer Circuits Thread · Chris Olah",
+   "type": "venue",
+   "fields": [
+    "interp",
+    "weights"
+   ],
+   "people": [
+    "Chris Olah"
+   ],
+   "based": "Online",
+   "based_zh": "线上",
+   "description": "Anthropic's long-form online publication for interpretability research, continuing the Circuits thread Chris Olah started on Distill; most key mechanistic-interpretability results appear here first, outside journals.",
+   "description_zh": "Anthropic 的长篇在线可解释性出版物，延续 Chris Olah 在 Distill 上开创的 Circuits 系列；许多关键的机制可解释性成果首先发在这里，而不是期刊。",
+   "note": "Answers part of Amber's 'where is this published' question: in interpretability the main venue is not a journal. Start with 'Zoom In: An Introduction to Circuits' (Distill 2020), the manifesto for treating networks like brains to be dissected.",
+   "note_zh": "回答了 Amber「一般发在哪里」的一部分：在可解释性领域，主阵地不是期刊。从《Zoom In: An Introduction to Circuits》（Distill 2020）读起，它主张像解剖大脑一样研究网络。",
+   "known_for": [
+    "Zoom In: An Introduction to Circuits (Distill 2020)",
+    "Towards Monosemanticity (2023)",
+    "On the Biology of a Large Language Model (2025)"
+   ],
+   "url": "https://transformer-circuits.pub/",
+   "image": {
+    "url": "https://colah.github.io/images/post-covers/circuits.png",
+    "kind": "lab",
+    "credit": "Chris Olah, colah's blog",
+    "licence": "© Chris Olah, from the lab page",
+    "source": "https://colah.github.io/"
+   }
+  },
+  {
+   "id": "goodfire",
+   "name": "Goodfire",
+   "type": "industry",
+   "fields": [
+    "interp",
+    "foundation",
+    "weights"
+   ],
+   "people": [
+    "Eric Ho",
+    "Tom McGrath"
+   ],
+   "based": "San Francisco, US",
+   "based_zh": "旧金山，美国",
+   "description": "Interpretability company building tools to understand and steer neural networks, including feature-level interfaces and interpretability of scientific models such as Arc Institute's Evo 2.",
+   "description_zh": "可解释性公司，开发理解和操控神经网络的工具，包括特征级交互界面，以及对科学模型（如 Arc Institute 的 Evo 2）的解释。",
+   "note": "Relevant to Amber's HCI angle because it turns features into product interfaces, and to science because it applies interpretability to biological foundation models. Read 'Interpreting Evo 2'.",
+   "note_zh": "与 Amber 的 HCI 视角相关，因为它把特征做成产品界面；与科学相关，因为它把可解释性用到生物基础模型上。读《Interpreting Evo 2》。",
+   "known_for": [
+    "Interpreting Evo 2: Arc Institute's genomic foundation model (2025)"
+   ],
+   "url": "https://www.goodfire.com/",
+   "image": {
+    "url": "local:data/shots/groups-goodfire.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://www.goodfire.com/",
+    "licence": "Screenshot of https://www.goodfire.com/",
+    "source": "https://www.goodfire.com/"
+   }
+  },
+  {
+   "id": "neel-nanda",
+   "name": "Neel Nanda (Google DeepMind)",
+   "type": "researcher",
+   "fields": [
+    "interp"
+   ],
+   "people": [
+    "Neel Nanda"
+   ],
+   "based": "London, UK",
+   "based_zh": "伦敦，英国",
+   "description": "Leads mechanistic interpretability at Google DeepMind; known for reverse-engineering grokking, the TransformerLens library, Gemma Scope sparse autoencoders, and extensive teaching material for newcomers.",
+   "description_zh": "领导 Google DeepMind 的机制可解释性团队；以逆向解析 grokking、TransformerLens 库、Gemma Scope 稀疏自编码器以及大量入门教学材料著称。",
+   "note": "The best on-ramp into the field: his blog's getting-started guides, then 'Progress measures for grokking via mechanistic interpretability' (ICLR 2023). Gemma Scope's open SAEs can be browsed on Neuronpedia.",
+   "note_zh": "入门的最佳路径：先看他博客上的入门指南，再读《Progress measures for grokking via mechanistic interpretability》（ICLR 2023）。Gemma Scope 的开放 SAE 可在 Neuronpedia 上浏览。",
+   "known_for": [
+    "Progress measures for grokking via mechanistic interpretability (ICLR 2023)",
+    "Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2 (2024)",
+    "TransformerLens"
+   ],
+   "url": "https://www.neelnanda.io/",
+   "image": {
+    "url": "local:data/shots/groups-nanda.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://www.neelnanda.io/",
+    "licence": "Screenshot of https://www.neelnanda.io/",
+    "source": "https://www.neelnanda.io/"
+   }
+  },
+  {
+   "id": "neuralink",
+   "name": "Neuralink",
+   "type": "industry",
+   "fields": [
+    "bci",
+    "writing"
+   ],
+   "based": "Fremont, US",
+   "based_zh": "弗里蒙特，美国",
+   "description": "Develops a fully implanted wireless brain–computer interface (the N1 implant, placed by a surgical robot) for cursor and device control, and Blindsight, a visual-cortex stimulator.",
+   "description_zh": "开发全植入式无线脑机接口（N1 植入体，由手术机器人植入），用于控制光标和设备；另有刺激视觉皮层的 Blindsight。",
+   "note": "Invasive. Most results are company-reported (blog posts, livestreams) rather than peer-reviewed papers; compare their claims against the BrainGate literature.",
+   "note_zh": "侵入式。大部分结果来自公司自述（博客、直播），而非同行评审论文；可对照 BrainGate 的文献来看其说法。",
+   "known_for": [
+    "N1 implant and PRIME clinical study",
+    "Blindsight visual prosthesis"
+   ],
+   "url": "https://neuralink.com/",
+   "image": {
+    "url": "https://neuralink.com/assets/static/homepage.CQ861ZM0.jpg",
+    "kind": "og",
+    "credit": "Neuralink",
+    "licence": "© Neuralink, from the project page",
+    "source": "https://neuralink.com/"
+   }
+  },
+  {
+   "id": "synchron",
+   "name": "Synchron",
+   "type": "industry",
+   "fields": [
+    "bci"
+   ],
+   "people": [
+    "Thomas Oxley"
+   ],
+   "based": "New York, US",
+   "based_zh": "纽约，美国",
+   "description": "Endovascular BCI: the Stentrode is delivered through a blood vessel to lie next to motor cortex, avoiding open-brain surgery, and lets people with paralysis control digital devices.",
+   "description_zh": "血管内脑机接口：Stentrode 经血管送到运动皮层旁，无需开颅，让瘫痪者控制数字设备。",
+   "note": "Minimally invasive (no craniotomy) but lower bandwidth than intracortical arrays. Read the first-in-human report (Oxley et al., J NeuroInterventional Surgery 2021).",
+   "note_zh": "微创（无需开颅），但带宽低于皮层内电极阵列。读首例人体报告（Oxley 等，J NeuroInterventional Surgery 2021）。",
+   "known_for": [
+    "Motor neuroprosthesis implanted with neurointerventional surgery: first in-human experience (J NeuroInterventional Surgery 2021)"
+   ],
+   "url": "https://synchron.com/",
+   "image": {
+    "url": "https://cdn.sanity.io/images/e828r2sn/production/f0d2685a7d7d3718f90179eac75db7a7e6990910-2400x1600.jpg?rect=0,170,2400,1260&w=1200&h=630&fm=jpg&q=80&fit=crop",
+    "kind": "og",
+    "credit": "Synchron",
+    "licence": "© Synchron, from the project page",
+    "source": "https://synchron.com/"
+   }
+  },
+  {
+   "id": "precision-neuroscience",
+   "name": "Precision Neuroscience",
+   "type": "industry",
+   "fields": [
+    "bci"
+   ],
+   "people": [
+    "Michael Mager",
+    "Benjamin Rapoport"
+   ],
+   "based": "New York, US",
+   "based_zh": "纽约，美国",
+   "description": "Thin-film cortical surface electrode arrays (Layer 7, 1,024 electrodes) slid through a narrow slit in the skull; the array received FDA 510(k) clearance in 2025 for implantation of up to 30 days.",
+   "description_zh": "薄膜皮层表面电极阵列（Layer 7，1024 个电极），经颅骨上的细缝滑入；该阵列于 2025 年获得 FDA 510(k) 许可，可植入最长 30 天。",
+   "note": "Minimally invasive surface recording. Clearance covers the electrode array (e.g. for intraoperative mapping), not a full wireless BCI, which the company reports is still in development.",
+   "note_zh": "微创的皮层表面记录。获批的是电极阵列本身（如术中脑功能定位），而非完整的无线脑机接口；公司表示后者仍在开发中。",
+   "known_for": [
+    "Layer 7 Cortical Interface (FDA 510(k) clearance, 2025)"
+   ],
+   "url": "https://precisionneuro.io/",
+   "image": {
+    "url": "https://cdn.sanity.io/images/883wn8od/production/7489a560494d35057338fb6aa44fe5f9f85e600d-1440x810.jpg?fm=webp&w=3840&q=75",
+    "kind": "og",
+    "credit": "Precision Neuroscience",
+    "licence": "© Precision Neuroscience, from the project page",
+    "source": "https://www.precisionneuro.io/"
+   }
+  },
+  {
+   "id": "paradromics",
+   "name": "Paradromics",
+   "type": "industry",
+   "fields": [
+    "bci"
+   ],
+   "people": [
+    "Matt Angle"
+   ],
+   "based": "Austin, US",
+   "based_zh": "奥斯汀，美国",
+   "description": "Builds Connexus, a high-channel-count intracortical BCI aimed at restoring speech and communication.",
+   "description_zh": "开发 Connexus：高通道数的皮层内脑机接口，目标是恢复言语与交流。",
+   "note": "Invasive. Follow it as the main high-bandwidth competitor to Neuralink; public results so far are mostly company-reported.",
+   "note_zh": "侵入式。可作为 Neuralink 在高带宽方向上的主要竞争者来关注；目前公开结果多为公司自述。",
+   "known_for": [
+    "Connexus brain–computer interface"
+   ],
+   "url": "https://www.paradromics.com/",
+   "image": {
+    "url": "https://paradromics.com/wp-content/uploads/2026/07/Paradromics-Brain-Computer-Interface-Platform-Company.png",
+    "kind": "og",
+    "credit": "Paradromics",
+    "licence": "© Paradromics, from the project page",
+    "source": "https://paradromics.com/"
+   }
+  },
+  {
+   "id": "blackrock-neurotech",
+   "name": "Blackrock Neurotech",
+   "type": "industry",
+   "fields": [
+    "bci"
+   ],
+   "based": "Salt Lake City, US",
+   "based_zh": "盐湖城，美国",
+   "description": "Maker of the Utah array and NeuroPort recording system, the hardware behind most academic intracortical BCI studies including BrainGate.",
+   "description_zh": "Utah 电极阵列和 NeuroPort 记录系统的制造商；包括 BrainGate 在内，大多数学术界皮层内脑机接口研究都用它的硬件。",
+   "note": "Invasive. Its importance is infrastructural: when you read Willett, Stavisky or Hochberg, the electrodes are usually Utah arrays.",
+   "note_zh": "侵入式。它的重要性在于基础设施：读 Willett、Stavisky 或 Hochberg 的论文时，电极通常都是 Utah 阵列。",
+   "known_for": [
+    "Utah array",
+    "NeuroPort system"
+   ],
+   "url": "https://blackrockneurotech.com/",
+   "image": {
+    "url": "https://blackrockneurotech.com/wp-content/themes/edesign/webroot/images/og-image.png",
+    "kind": "og",
+    "credit": "Blackrock Neurotech",
+    "licence": "© Blackrock Neurotech, from the project page",
+    "source": "https://blackrockneurotech.com/"
+   }
+  },
+  {
+   "id": "braingate",
+   "name": "BrainGate consortium",
+   "type": "consortium",
+   "fields": [
+    "bci"
+   ],
+   "people": [
+    "Leigh Hochberg",
+    "Jaimie Henderson"
+   ],
+   "based": "Providence / Boston / Stanford, US",
+   "based_zh": "普罗维登斯 / 波士顿 / 斯坦福，美国",
+   "description": "Multi-site clinical trial (Brown, Massachusetts General Hospital, Stanford, UC Davis and others) testing intracortical BCIs in people with paralysis since the 2000s.",
+   "description_zh": "多中心临床试验（Brown、麻省总医院、斯坦福、UC Davis 等），自 2000 年代起在瘫痪者身上测试皮层内脑机接口。",
+   "note": "Invasive. The academic backbone of the field: Hochberg et al. 2012 (Nature, robotic arm reach and grasp), and later the Stanford and UC Davis speech results all come from BrainGate participants.",
+   "note_zh": "侵入式。这个领域的学术骨干：Hochberg 等 2012 年 Nature（机械臂伸手抓握），以及后来斯坦福和 UC Davis 的语音成果，都来自 BrainGate 参与者。",
+   "known_for": [
+    "Reach and grasp by people with tetraplegia using a neurally controlled robotic arm (Nature 2012)",
+    "High-performance brain-to-text communication via handwriting (Nature 2021)"
+   ],
+   "url": "https://www.braingate.org/",
+   "image": {
+    "url": "https://www.braingate.org/wp-content/uploads/2015/12/HochbergLab.jpg",
+    "kind": "lab",
+    "credit": "BrainGate",
+    "licence": "© BrainGate, from the lab page",
+    "source": "https://www.braingate.org/"
+   }
+  },
+  {
+   "id": "kernel",
+   "name": "Kernel",
+   "type": "industry",
+   "fields": [
+    "bci",
+    "decoding"
+   ],
+   "people": [
+    "Bryan Johnson"
+   ],
+   "based": "Los Angeles, US",
+   "based_zh": "洛杉矶，美国",
+   "description": "Wearable brain measurement: Kernel Flow is a helmet-style time-domain fNIRS system with high channel counts, plus EEG.",
+   "description_zh": "可穿戴脑测量：Kernel Flow 是一种头盔式时域 fNIRS 系统，通道数高，并可结合 EEG。",
+   "note": "Non-invasive and the most HCI-friendly hardware here, but fNIRS is slow and shallow. Read the Kernel Flow system paper (J Biomedical Optics 2022).",
+   "note_zh": "非侵入，是这里对 HCI 最友好的硬件，但 fNIRS 速度慢、只能测浅层。读 Kernel Flow 系统论文（J Biomedical Optics 2022）。",
+   "known_for": [
+    "Kernel Flow: a high channel count scalable time-domain functional near-infrared spectroscopy system (J Biomedical Optics 2022)"
+   ],
+   "url": "https://www.kernel.com/",
+   "image": {
+    "url": "local:data/shots/groups-kernel.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://www.kernel.com/",
+    "licence": "Screenshot of https://www.kernel.com/",
+    "source": "https://www.kernel.com/"
+   }
+  },
+  {
+   "id": "cortical-labs",
+   "name": "Cortical Labs",
+   "type": "industry",
+   "fields": [
+    "organoid"
+   ],
+   "people": [
+    "Brett Kagan",
+    "Hon Weng Chong"
+   ],
+   "based": "Melbourne, AU",
+   "based_zh": "墨尔本，澳大利亚",
+   "description": "Grows human neurons on multielectrode arrays and sells CL1, a biological computer; their DishBrain neurons learned to play Pong in a closed loop.",
+   "description_zh": "在多电极阵列上培养人类神经元，并推出生物计算机 CL1；他们的 DishBrain 神经元在闭环中学会了玩 Pong。",
+   "note": "Read Kagan et al. 2022 (Neuron). The word 'sentience' in its title drew strong criticism; read it alongside the ethics entries.",
+   "note_zh": "读 Kagan 等 2022 年 Neuron。标题里的「sentience」一词招致强烈批评，建议与伦理类条目对照阅读。",
+   "known_for": [
+    "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world (Neuron 2022)",
+    "CL1 biological computer (2025)"
+   ],
+   "url": "https://corticallabs.com/",
+   "image": {
+    "url": "https://corticallabs.com/images/c-share.jpg",
+    "kind": "og",
+    "credit": "Cortical Labs",
+    "licence": "© Cortical Labs, from the project page",
+    "source": "https://corticallabs.com/"
+   }
+  },
+  {
+   "id": "finalspark",
+   "name": "FinalSpark",
+   "type": "industry",
+   "fields": [
+    "organoid"
+   ],
+   "people": [
+    "Fred Jordan",
+    "Martin Kutter"
+   ],
+   "based": "Vevey, CH",
+   "based_zh": "沃韦，瑞士",
+   "description": "Runs the Neuroplatform, a remotely accessible lab where researchers can stimulate and record human brain organoids over the internet.",
+   "description_zh": "运营 Neuroplatform：一个可远程访问的实验平台，研究者可通过互联网刺激并记录人类脑类器官。",
+   "note": "Read 'Open and remotely accessible Neuroplatform for research in wetware computing' (Frontiers in AI 2024). Interesting as infrastructure; computing claims are still modest.",
+   "note_zh": "读《Open and remotely accessible Neuroplatform for research in wetware computing》（Frontiers in AI 2024）。作为基础设施很有意思，计算方面的成果仍然有限。",
+   "known_for": [
+    "Open and remotely accessible Neuroplatform for research in wetware computing (Frontiers in AI 2024)"
+   ],
+   "url": "https://finalspark.com/",
+   "image": {
+    "url": "https://finalspark.com/wp-content/themes/divi-creative-agency/images/page-bg-neuroplatform-parallax-1.png",
+    "kind": "og",
+    "credit": "FinalSpark",
+    "licence": "© FinalSpark, from the project page",
+    "source": "https://finalspark.com/"
+   }
+  },
+  {
+   "id": "jhu-organoid-intelligence",
+   "name": "Organoid Intelligence group (Johns Hopkins) · Thomas Hartung & Lena Smirnova",
+   "type": "lab",
+   "fields": [
+    "organoid",
+    "society"
+   ],
+   "people": [
+    "Thomas Hartung",
+    "Lena Smirnova",
+    "Brian Caffo"
+   ],
+   "based": "Baltimore, US",
+   "based_zh": "巴尔的摩，美国",
+   "description": "Coined 'organoid intelligence' (OI) and set out a research programme for biocomputing with brain organoids, with ethicists and the public involved from the start (the Baltimore Declaration).",
+   "description_zh": "提出「类器官智能」（OI）概念，为用脑类器官做生物计算制定了研究纲领，并从一开始就让伦理学者和公众参与（《巴尔的摩宣言》）。",
+   "note": "Read the Frontiers in Science lead article (2023). Hartung himself estimates that a mouse-level OI system is likely decades away.",
+   "note_zh": "读 Frontiers in Science 的主文章（2023）。Hartung 本人估计，达到小鼠水平的 OI 系统可能还需要几十年。",
+   "known_for": [
+    "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish (Frontiers in Science 2023)",
+    "The Baltimore declaration toward the exploration of organoid intelligence (2023)"
+   ],
+   "url": "https://www.frontiersin.org/journals/science/article-hubs/organoid-intelligence-a-new-biocomputing-frontier",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Thomas_Hartung_at_AAAS2026.jpg/960px-Thomas_Hartung_at_AAAS2026.jpg",
+    "kind": "photo",
+    "credit": "Thomas Hartung at AAAS 2026, Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Hartung_at_AAAS2026.jpg"
+   }
+  },
+  {
+   "id": "guo-lab-indiana",
+   "name": "Intelligent Biomedical Systems Lab (Indiana University) · Feng Guo",
+   "type": "lab",
+   "fields": [
+    "organoid"
+   ],
+   "people": [
+    "Feng Guo"
+   ],
+   "based": "Bloomington, US",
+   "based_zh": "布卢明顿，美国",
+   "description": "Bioengineering lab that built Brainoware, a brain organoid on a multielectrode array used as an adaptive reservoir computer for speech recognition and time-series prediction.",
+   "description_zh": "生物工程实验室，打造了 Brainoware：把多电极阵列上的脑类器官当作自适应储备池计算机，用于语音识别和时间序列预测。",
+   "note": "Read Cai et al. 2023 (Nature Electronics), on Amber's list. The tasks are small and the organoid acts as a reservoir; it is not trained like a network.",
+   "note_zh": "读 Cai 等 2023 年 Nature Electronics（在 Amber 的清单上）。任务规模很小，类器官充当的是储备池，并不像网络那样被训练。",
+   "known_for": [
+    "Brain organoid reservoir computing for artificial intelligence (Nature Electronics 2023)"
+   ],
+   "url": "https://luddy.iu.edu/people/guo-feng.html",
+   "image": {
+    "url": "https://luddy.iu.edu/images/people/fengguo.jpg",
+    "kind": "lab",
+    "credit": "Indiana University Luddy School",
+    "licence": "© Indiana University, from the lab page",
+    "source": "https://luddy.iu.edu/people/guo-feng.html"
+   }
+  },
+  {
+   "id": "pasca-lab",
+   "name": "Pașca Lab (Stanford) · Sergiu Pașca",
+   "type": "lab",
+   "fields": [
+    "organoid"
+   ],
+   "people": [
+    "Sergiu Pașca"
+   ],
+   "based": "Stanford, US",
+   "based_zh": "斯坦福，美国",
+   "description": "Builds human brain organoids and assembloids to study development and disease, and transplanted human cortical organoids into rat brains, where they integrated into circuits.",
+   "description_zh": "构建人脑类器官与组装体（assembloid）研究发育和疾病，并把人类皮层类器官移植进大鼠脑中，使其融入神经回路。",
+   "note": "Read Revah et al. 2022 (Nature) on transplanted organoids, the reference point for grafts and for the ethics debate around them.",
+   "note_zh": "读 Revah 等 2022 年 Nature（类器官移植），这是移植方向及相关伦理讨论的参照点。",
+   "known_for": [
+    "Maturation and circuit integration of transplanted human cortical organoids (Nature 2022)"
+   ],
+   "url": "https://med.stanford.edu/pascalab.html",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Sergiu_P._Pa%C8%99ca_in_2025_at_Stanford.jpg/960px-Sergiu_P._Pa%C8%99ca_in_2025_at_Stanford.jpg",
+    "kind": "photo",
+    "credit": "Cmichel67, Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sergiu_P._Pa%C8%99ca_in_2025_at_Stanford.jpg"
+   }
+  },
+  {
+   "id": "kawato-atr",
+   "name": "ATR Brain Information Communication Research Laboratory · Mitsuo Kawato",
+   "type": "lab",
+   "fields": [
+    "writing",
+    "decoding"
+   ],
+   "people": [
+    "Mitsuo Kawato",
+    "Kazuhisa Shibata"
+   ],
+   "based": "Kyoto, JP",
+   "based_zh": "京都，日本",
+   "description": "Computational neuroscience lab that developed decoded neurofeedback (DecNef): fMRI decoders feed back reward so that people learn to produce a target brain pattern without knowing what it is.",
+   "description_zh": "计算神经科学实验室，提出解码神经反馈（DecNef）：用 fMRI 解码器给出奖励反馈，让人在不知道目标内容的情况下学会产生特定脑活动模式。",
+   "note": "The clearest non-invasive example of 'writing' into representations. Read Shibata et al. 2011 (Science): perceptual learning without the stimulus ever being shown.",
+   "note_zh": "这是向表征「写入」最清楚的非侵入例子。读 Shibata 等 2011 年 Science：在从未呈现刺激的情况下产生知觉学习。",
+   "known_for": [
+    "Perceptual learning incepted by decoded fMRI neurofeedback without stimulus presentation (Science 2011)"
+   ],
+   "url": "https://bicr.atr.jp/",
+   "image": {
+    "url": "local:data/shots/groups-atr.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://bicr.atr.jp/",
+    "licence": "Screenshot of https://bicr.atr.jp/",
+    "source": "https://bicr.atr.jp/"
+   }
+  },
+  {
+   "id": "rafael-yuste",
+   "name": "Rafael Yuste (Columbia NeuroTechnology Center)",
+   "type": "researcher",
+   "fields": [
+    "society",
+    "codes"
+   ],
+   "people": [
+    "Rafael Yuste"
+   ],
+   "based": "New York, US",
+   "based_zh": "纽约，美国",
+   "description": "Neurobiologist who studies cortical circuits with optical methods, helped launch the US BRAIN Initiative, and campaigns for 'neurorights' to protect mental privacy and identity.",
+   "description_zh": "用光学方法研究皮层回路的神经生物学家，参与推动美国 BRAIN 计划，并倡导保护心理隐私与身份的「神经权利」。",
+   "note": "Read 'Four ethical priorities for neurotechnologies and AI' (Nature 2017), then follow the Neurorights Foundation he chairs.",
+   "note_zh": "读《Four ethical priorities for neurotechnologies and AI》（Nature 2017），再关注他担任主席的 Neurorights Foundation。",
+   "known_for": [
+    "Four ethical priorities for neurotechnologies and AI (Nature 2017)"
+   ],
+   "url": "https://ntc.columbia.edu/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Rafael_Yuste_%28cropped%29.jpg",
+    "kind": "photo",
+    "credit": "Rafael Yuste, Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rafael_Yuste_(cropped).jpg"
+   }
+  },
+  {
+   "id": "neurorights-foundation",
+   "name": "Neurorights Foundation",
+   "type": "consortium",
+   "fields": [
+    "society"
+   ],
+   "people": [
+    "Rafael Yuste",
+    "Jared Genser"
+   ],
+   "based": "New York, US",
+   "based_zh": "纽约，美国",
+   "description": "Advocacy group pushing for human-rights protections against misuse of neurotechnology and neural data, and auditing consumer neurotech privacy policies.",
+   "description_zh": "倡导组织，推动针对神经技术与神经数据滥用的人权保护，并审查消费级神经技术的隐私政策。",
+   "note": "Follow it for the policy side: it was involved in Chile's constitutional neurorights amendment and in US state neural-data laws.",
+   "note_zh": "关注它可以了解政策层面：它参与了智利宪法中的神经权利修正，以及美国各州的神经数据立法。",
+   "known_for": [
+    "Advocacy for neurorights legislation"
+   ],
+   "url": "https://neurorightsfoundation.org/",
+   "image": {
+    "url": "https://static.wixstatic.com/media/fee746_a48fa7cedb9f4eee9fb716447bef01d6%7Emv2.png/v1/fit/w_2500,h_1330,al_c/fee746_a48fa7cedb9f4eee9fb716447bef01d6%7Emv2.png",
+    "kind": "og",
+    "credit": "Neurorights Foundation",
+    "licence": "© Neurorights Foundation, from the project page",
+    "source": "https://www.neurorightsfoundation.org/"
+   }
+  },
+  {
+   "id": "nita-farahany",
+   "name": "Nita Farahany (Duke University)",
+   "type": "researcher",
+   "fields": [
+    "society"
+   ],
+   "people": [
+    "Nita Farahany"
+   ],
+   "based": "Durham, US",
+   "based_zh": "达勒姆，美国",
+   "description": "Law professor and ethicist who argues for a right to 'cognitive liberty' as consumer neurotech and workplace brain monitoring spread.",
+   "description_zh": "法学教授与伦理学者，在消费级神经技术和职场脑监测日益普及的背景下，主张确立「认知自由」权。",
+   "note": "Read her book 'The Battle for Your Brain' (2023), the most accessible account of the legal stakes for designers building with neural data.",
+   "note_zh": "读她的书《The Battle for Your Brain》（2023），这是面向用神经数据做设计的人、讲清法律利害的最易读的一本。",
+   "known_for": [
+    "The Battle for Your Brain (2023)"
+   ],
+   "url": "https://law.duke.edu/fac/farahany",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Nita_A_Farahany_at_the_World_Economic_Forum_in_2016.png",
+    "kind": "photo",
+    "credit": "World Economic Forum (YouTube), via Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nita_A_Farahany_at_the_World_Economic_Forum_in_2016.png"
+   }
+  },
+  {
+   "id": "unesco-neurotech-ethics",
+   "name": "UNESCO Ethics of Neurotechnology",
+   "type": "consortium",
+   "fields": [
+    "society"
+   ],
+   "based": "Paris, FR",
+   "based_zh": "巴黎，法国",
+   "description": "UNESCO's programme on neurotechnology ethics; its Member States adopted the Recommendation on the Ethics of Neurotechnology in November 2025, the first global standard in the field.",
+   "description_zh": "UNESCO 的神经技术伦理项目；其成员国于 2025 年 11 月通过《神经技术伦理建议书》，这是该领域首个全球性规范文书。",
+   "note": "Non-binding, but it is now the shared reference for national laws on neural data. Read the Recommendation text.",
+   "note_zh": "不具法律约束力，但已成为各国神经数据立法的共同参照。读建议书原文。",
+   "known_for": [
+    "Recommendation on the Ethics of Neurotechnology (2025)"
+   ],
+   "url": "https://www.unesco.org/en/ethics-neurotech",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_UNESCO.svg/960px-Flag_of_UNESCO.svg.png",
+    "kind": "photo",
+    "credit": "Wikimedia Commons",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_UNESCO.svg"
+   }
+  },
+  {
+   "id": "meta-brain-ai",
+   "name": "Meta FAIR Brain & AI",
+   "type": "industry",
+   "fields": [
+    "decoding",
+    "foundation"
+   ],
+   "people": [
+    "Jean-Rémi King",
+    "Stéphane d'Ascoli",
+    "Hubert Banville"
+   ],
+   "based": "Paris, FR",
+   "based_zh": "巴黎，法国",
+   "description": "Meta's fundamental-research team on brain and AI: non-invasive decoding of speech, images and typing, and TRIBE, a brain encoding foundation model; TRIBE v2 (2026) was trained on fMRI from more than 700 volunteers.",
+   "description_zh": "Meta 基础研究团队中研究大脑与 AI 的小组：非侵入地解码语音、图像和打字内容，以及脑编码基础模型 TRIBE；TRIBE v2（2026）用 700 多名志愿者的 fMRI 训练。",
+   "note": "Industry-scale data and compute on brain modelling, released mostly as arXiv papers and open code under non-commercial licences. Read TRIBE (Algonauts 2025 winner) and the TRIBE v2 announcement.",
+   "note_zh": "以工业级的数据和算力做脑建模，成果大多以 arXiv 论文和非商业许可的开源代码发布。读 TRIBE（Algonauts 2025 冠军）和 TRIBE v2 的发布文章。",
+   "known_for": [
+    "TRIBE: TRImodal Brain Encoder for whole-brain fMRI response prediction (arXiv 2025)",
+    "TRIBE v2 (2026)",
+    "Brain-to-Text Decoding: A Non-invasive Approach via Typing (arXiv 2025)"
+   ],
+   "url": "https://ai.meta.com/blog/tribe-v2-brain-predictive-foundation-model/",
+   "image": {
+    "url": "local:data/shots/groups-metatribe.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://ai.meta.com/blog/tribe-v2-brain-predictive-foundation-model/",
+    "licence": "Screenshot of https://ai.meta.com/blog/tribe-v2-brain-predictive-foundation-model/",
+    "source": "https://ai.meta.com/blog/tribe-v2-brain-predictive-foundation-model/"
+   }
+  },
+  {
+   "id": "kriegeskorte-lab",
+   "name": "Visual Inference Lab (Columbia) · Nikolaus Kriegeskorte",
+   "type": "lab",
+   "fields": [
+    "alignment",
+    "convergence"
+   ],
+   "people": [
+    "Nikolaus Kriegeskorte"
+   ],
+   "based": "New York, US",
+   "based_zh": "纽约，美国",
+   "description": "Builds neural network models of vision and tests them against human and primate brain activity; invented representational similarity analysis (RSA), the standard tool for comparing brains and models.",
+   "description_zh": "构建视觉的神经网络模型，并用人和灵长类的脑活动来检验；提出了表征相似性分析（RSA），这是比较大脑与模型的标准工具。",
+   "note": "Read the RSA paper (2008) before any brain–model comparison, then Khaligh-Razavi & Kriegeskorte 2014 (PLOS Comp Bio), an early demonstration that deep supervised networks explain IT cortex. The lab site blocks scripts, so the link goes to his Columbia profile.",
+   "note_zh": "做任何脑与模型比较之前，先读 2008 年的 RSA 论文；再读 Khaligh-Razavi 与 Kriegeskorte 2014 年 PLOS Comp Bio，较早展示了深度监督网络可以解释 IT 皮层。实验室网站屏蔽脚本访问，因此链接指向他在哥伦比亚大学的主页。",
+   "known_for": [
+    "Representational similarity analysis – connecting the branches of systems neuroscience (2008)",
+    "Deep supervised, but not unsupervised, models may explain IT cortical representation (PLOS Comp Bio 2014)"
+   ],
+   "url": "https://www.vagelos.columbia.edu/profile/nikolaus-kriegeskorte-phd"
+  },
+  {
+   "id": "gallant-lab",
+   "name": "Gallant Lab (UC Berkeley) · Jack Gallant",
+   "type": "lab",
+   "fields": [
+    "decoding",
+    "alignment"
+   ],
+   "people": [
+    "Jack Gallant"
+   ],
+   "based": "Berkeley, US",
+   "based_zh": "伯克利，美国",
+   "description": "Pioneered voxelwise encoding models of natural vision and language from fMRI, and the first reconstructions of movies from brain activity.",
+   "description_zh": "开创了基于 fMRI 的自然视觉与语言体素级编码模型，并首次从脑活动重建电影画面。",
+   "note": "Many groups on this page trained here (Nishimoto, Huth). Read Nishimoto et al. 2011 (Current Biology) and Huth et al. 2016 (Nature).",
+   "note_zh": "本页许多团队都出自这里（Nishimoto、Huth）。读 Nishimoto 等 2011 年 Current Biology 和 Huth 等 2016 年 Nature。",
+   "known_for": [
+    "Reconstructing visual experiences from brain activity evoked by natural movies (Current Biology 2011)",
+    "Natural speech reveals the semantic maps that tile human cerebral cortex (Nature 2016)"
+   ],
+   "url": "https://gallantlab.org/",
+   "image": {
+    "url": "https://gallantlab.org/img/social-card.png",
+    "kind": "lab",
+    "credit": "Gallant Lab",
+    "licence": "© Gallant Lab, from the lab page",
+    "source": "https://gallantlab.org/"
+   }
+  },
+  {
+   "id": "medarc",
+   "name": "MedARC · Paul Scotti",
+   "type": "lab",
+   "fields": [
+    "decoding",
+    "foundation"
+   ],
+   "people": [
+    "Paul Scotti",
+    "Tanishq Mathew Abraham"
+   ],
+   "based": "Online / open collaboration",
+   "based_zh": "线上开放协作",
+   "description": "Open, community-run research group behind MindEye and MindEye2, which reconstruct seen images from fMRI with contrastive learning and diffusion priors; MindEye2 needs about 1 hour of data from a new subject.",
+   "description_zh": "开放的社区研究组，做出了 MindEye 和 MindEye2：用对比学习和扩散先验从 fMRI 重建看到的图像；MindEye2 对新被试只需约 1 小时数据。",
+   "note": "Read MindEye2 (arXiv 2403.11207; ICML 2024). The work is done in public on Discord, a model for how outsiders can join brain decoding.",
+   "note_zh": "读 MindEye2（arXiv 2403.11207；ICML 2024）。研究在 Discord 上公开进行，是外部人员参与脑解码的一个范例。",
+   "known_for": [
+    "Reconstructing the Mind's Eye: fMRI-to-Image with Contrastive Learning and Diffusion Priors (NeurIPS 2023)",
+    "MindEye2: Shared-Subject Models Enable fMRI-To-Image With 1 Hour of Data (ICML 2024)"
+   ],
+   "url": "https://www.medarc.ai/",
+   "image": {
+    "url": "https://images.squarespace-cdn.com/content/v1/63e0cf63cebdd84d59868b50/b8c33256-6b91-4737-ac6c-be30f1dd397a/Artboard+20.png",
+    "kind": "lab",
+    "credit": "MedARC",
+    "licence": "© MedARC, from the lab page",
+    "source": "https://www.medarc.ai/"
+   }
+  },
+  {
+   "id": "dyer-lab",
+   "name": "NerDS Lab (University of Pennsylvania) · Eva Dyer",
+   "type": "lab",
+   "fields": [
+    "foundation"
+   ],
+   "people": [
+    "Eva Dyer",
+    "Mehdi Azabou"
+   ],
+   "based": "Philadelphia, US",
+   "based_zh": "费城，美国",
+   "description": "Machine learning for neural data; built POYO, a transformer that tokenizes individual spikes so one model can be trained across many animals, sessions and recording setups.",
+   "description_zh": "面向神经数据的机器学习；打造了 POYO：把单个放电事件当作 token 的 Transformer，使同一个模型能跨动物、跨记录批次和跨设备训练。",
+   "note": "Read 'A Unified, Scalable Framework for Neural Population Decoding' (NeurIPS 2023), a founding paper for spike-level foundation models.",
+   "note_zh": "读《A Unified, Scalable Framework for Neural Population Decoding》（NeurIPS 2023），这是放电层面基础模型的奠基论文之一。",
+   "known_for": [
+    "A Unified, Scalable Framework for Neural Population Decoding (POYO, NeurIPS 2023)"
+   ],
+   "url": "https://nerdslab.github.io/",
+   "image": {
+    "url": "local:data/shots/groups-dyer.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://nerdslab.github.io/",
+    "licence": "Screenshot of https://nerdslab.github.io/",
+    "source": "https://nerdslab.github.io/"
+   }
+  },
+  {
+   "id": "van-dijk-lab",
+   "name": "van Dijk Lab (Yale) · David van Dijk",
+   "type": "lab",
+   "fields": [
+    "foundation"
+   ],
+   "people": [
+    "David van Dijk"
+   ],
+   "based": "New Haven, US",
+   "based_zh": "纽黑文，美国",
+   "description": "AI for biology and medicine; built BrainLM, a foundation model pretrained on large amounts of fMRI recordings with masked prediction.",
+   "description_zh": "面向生物与医学的 AI；打造了 BrainLM：用掩码预测在大量 fMRI 记录上预训练的基础模型。",
+   "note": "Read 'BrainLM: A foundation model for brain activity recordings' (bioRxiv 2023), the reference point for fMRI foundation models.",
+   "note_zh": "读《BrainLM: A foundation model for brain activity recordings》（bioRxiv 2023），是 fMRI 基础模型的参照点。",
+   "known_for": [
+    "BrainLM: A foundation model for brain activity recordings (2023)"
+   ],
+   "url": "https://www.vandijklab.org/",
+   "image": {
+    "url": "https://www.vandijklab.org/og.png",
+    "kind": "lab",
+    "credit": "van Dijk Lab, Yale",
+    "licence": "© van Dijk Lab, Yale, from the lab page",
+    "source": "https://www.vandijklab.org/"
+   }
+  },
+  {
+   "id": "gladia",
+   "name": "GLADIA (Sapienza University of Rome) · Emanuele Rodolà",
+   "type": "lab",
+   "fields": [
+    "transfer",
+    "convergence"
+   ],
+   "people": [
+    "Emanuele Rodolà",
+    "Luca Moschella"
+   ],
+   "based": "Rome, IT",
+   "based_zh": "罗马，意大利",
+   "description": "Studies latent-space communication between models: relative representations, latent-space translation, model stitching and merging.",
+   "description_zh": "研究模型之间的潜空间通信：相对表征、潜空间翻译、模型拼接与合并。",
+   "note": "The main academic home of 'transfer between representations'. Read 'Relative representations enable zero-shot latent space communication' (ICLR 2023). Co-organizes UniReps.",
+   "note_zh": "「表征之间迁移」最主要的学术阵地。读《Relative representations enable zero-shot latent space communication》（ICLR 2023）。也是 UniReps 的组织方之一。",
+   "known_for": [
+    "Relative representations enable zero-shot latent space communication (ICLR 2023)"
+   ],
+   "url": "https://gladia.di.uniroma1.it/",
+   "image": {
+    "url": "local:data/shots/groups-gladia.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://gladia.di.uniroma1.it/",
+    "licence": "Screenshot of https://gladia.di.uniroma1.it/",
+    "source": "https://gladia.di.uniroma1.it/"
+   }
+  },
+  {
+   "id": "lichtman-lab",
+   "name": "Lichtman Lab (Harvard) · Jeff Lichtman",
+   "type": "lab",
+   "fields": [
+    "connectome"
+   ],
+   "people": [
+    "Jeff Lichtman"
+   ],
+   "based": "Cambridge, US",
+   "based_zh": "剑桥（马萨诸塞），美国",
+   "description": "Electron-microscopy connectomics; with Google reconstructed a cubic millimetre of human temporal cortex at synaptic resolution (H01, about 1.4 petabytes).",
+   "description_zh": "电镜连接组学；与 Google 合作，在突触分辨率下重建了一立方毫米的人类颞叶皮层（H01，约 1.4 PB）。",
+   "note": "Read Shapson-Coe et al. 2024 (Science), 'A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution'. The lab site blocks scripts, so the link goes to his Harvard MCB profile.",
+   "note_zh": "读 Shapson-Coe 等 2024 年 Science《A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution》。实验室网站屏蔽脚本访问，因此链接指向他在哈佛 MCB 的主页。",
+   "known_for": [
+    "A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution (Science 2024)"
+   ],
+   "url": "https://www.mcb.harvard.edu/directory/jeff-lichtman/",
+   "image": {
+    "url": "https://dmg5c1valy4me.cloudfront.net/wp-content/uploads/2016/07/29214231/lichtman_jeff.034light_mco-300x300.jpg",
+    "kind": "lab",
+    "credit": "Harvard MCB",
+    "licence": "© Harvard MCB, from the lab page",
+    "source": "https://www.mcb.harvard.edu/directory/jeff-lichtman/"
+   }
+  },
+  {
+   "id": "google-connectomics",
+   "name": "Google Research Connectomics · Viren Jain",
+   "type": "industry",
+   "fields": [
+    "connectome"
+   ],
+   "people": [
+    "Viren Jain",
+    "Michał Januszewski"
+   ],
+   "based": "Mountain View, US",
+   "based_zh": "山景城，美国",
+   "description": "Google team that develops machine-learning segmentation (flood-filling networks) for electron-microscopy connectomics and co-produced the fly hemibrain, the H01 human cortex fragment and FlyWire.",
+   "description_zh": "Google 团队，为电镜连接组学开发机器学习分割方法（flood-filling networks），参与完成果蝇半脑、H01 人类皮层片段和 FlyWire。",
+   "note": "The AI side of connectomics. Start from the 'Neural mapping' site and the H01 paper (Science 2024).",
+   "note_zh": "连接组学中 AI 的一侧。从「Neural mapping」网站和 H01 论文（Science 2024）读起。",
+   "known_for": [
+    "A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution (Science 2024)",
+    "A connectome and analysis of the adult Drosophila central brain (eLife 2020)"
+   ],
+   "url": "https://sites.research.google/gr/neural-mapping/",
+   "image": {
+    "url": "https://storage.googleapis.com/gweb-research2023-media/images/NeuralMapping-milestones.width-1250.jpg",
+    "kind": "og",
+    "credit": "Google Research",
+    "licence": "© Google Research, from the project page",
+    "source": "https://sites.research.google/gr/neural-mapping/"
+   }
+  },
+  {
+   "id": "kavli-ntnu",
+   "name": "Kavli Institute for Systems Neuroscience (NTNU) · May-Britt & Edvard Moser",
+   "type": "consortium",
+   "fields": [
+    "codes"
+   ],
+   "people": [
+    "May-Britt Moser",
+    "Edvard Moser"
+   ],
+   "based": "Trondheim, NO",
+   "based_zh": "特隆赫姆，挪威",
+   "description": "Discovered grid cells in the entorhinal cortex and studies the brain's spatial and temporal maps with large-scale recordings.",
+   "description_zh": "在内嗅皮层发现了网格细胞，并用大规模记录研究大脑的空间与时间地图。",
+   "note": "Grid cells are the textbook case of a neural code that also emerges in trained networks. Read Hafting et al. 2005 (Nature).",
+   "note_zh": "网格细胞是神经编码同样在训练网络中自发出现的教科书案例。读 Hafting 等 2005 年 Nature。",
+   "known_for": [
+    "Microstructure of a spatial map in the entorhinal cortex (Nature 2005)"
+   ],
+   "url": "https://www.ntnu.edu/kavli",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Edvard_Moser_2015.jpg",
+    "kind": "photo",
+    "credit": "Bengt Oberger, Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Edvard_Moser_2015.jpg"
+   }
+  },
+  {
+   "id": "natural-scenes-dataset",
+   "name": "Natural Scenes Dataset (NSD)",
+   "type": "resource",
+   "fields": [
+    "decoding",
+    "alignment"
+   ],
+   "people": [
+    "Kendrick Kay",
+    "Thomas Naselaris",
+    "Emily Allen"
+   ],
+   "based": "Minneapolis, US",
+   "based_zh": "明尼阿波利斯，美国",
+   "description": "7T fMRI of 8 people each viewing thousands of natural images over a year; the dataset behind most recent image-reconstruction and brain–model alignment papers.",
+   "description_zh": "8 名被试在一年中各自观看数千张自然图像的 7T fMRI 数据，是近年大多数图像重建和脑–模型对齐论文所用的数据集。",
+   "note": "Read Allen et al. 2022 (Nature Neuroscience). If a decoding paper reports results on 'subjects 1, 2, 5 and 7', it is NSD.",
+   "note_zh": "读 Allen 等 2022 年 Nature Neuroscience。如果一篇解码论文报告「被试 1、2、5、7」的结果，用的就是 NSD。",
+   "known_for": [
+    "A massive 7T fMRI dataset to bridge cognitive neuroscience and artificial intelligence (Nature Neuroscience 2022)"
+   ],
+   "url": "https://naturalscenesdataset.org/",
+   "image": {
+    "url": "https://naturalscenesdataset.org/nsdcoffeemugSMALL.jpg",
+    "kind": "og",
+    "credit": "Natural Scenes Dataset",
+    "licence": "© Natural Scenes Dataset, from the project page",
+    "source": "https://naturalscenesdataset.org/"
+   }
+  },
+  {
+   "id": "things-initiative",
+   "name": "THINGS initiative",
+   "type": "resource",
+   "fields": [
+    "alignment",
+    "codes"
+   ],
+   "people": [
+    "Martin Hebart"
+   ],
+   "based": "International",
+   "based_zh": "国际合作",
+   "description": "A shared set of 1,854 object concepts and their images, with fMRI, MEG, EEG, monkey recordings and behavioural similarity judgements collected on the same stimuli.",
+   "description_zh": "一套共享的 1854 个物体概念及其图像，并在同一批刺激上采集了 fMRI、MEG、EEG、猴子电生理和行为相似性判断。",
+   "note": "Use it when you want one stimulus set across species, methods and models. Read THINGS-data (eLife 2023).",
+   "note_zh": "想在不同物种、方法和模型之间使用同一套刺激时就用它。读 THINGS-data（eLife 2023）。",
+   "known_for": [
+    "THINGS-data (eLife 2023)"
+   ],
+   "url": "https://things-initiative.org/",
+   "image": {
+    "url": "https://things-initiative.org/static/homepage/assets/hero/things-map-transparent.webp",
+    "kind": "og",
+    "credit": "THINGS initiative",
+    "licence": "© THINGS initiative, from the project page",
+    "source": "https://things-initiative.org/"
+   }
+  },
+  {
+   "id": "brain-score",
+   "name": "Brain-Score",
+   "type": "resource",
+   "fields": [
+    "alignment",
+    "convergence"
+   ],
+   "people": [
+    "Martin Schrimpf",
+    "James DiCarlo"
+   ],
+   "based": "Cambridge, US / Lausanne, CH",
+   "based_zh": "剑桥（马萨诸塞），美国 / 洛桑，瑞士",
+   "description": "Open benchmark platform that scores AI models on how well they predict neural and behavioural data from vision and language experiments.",
+   "description_zh": "开放基准平台，按 AI 模型预测视觉与语言实验中神经和行为数据的能力为其打分。",
+   "note": "The leaderboard is the quickest way to see which models are currently most 'brain-like'; read the 2018 bioRxiv paper for what the scores mean and their limits.",
+   "note_zh": "看排行榜是了解当前哪些模型最「像大脑」的最快方式；读 2018 年 bioRxiv 论文了解分数的含义及局限。",
+   "known_for": [
+    "Brain-Score: Which Artificial Neural Network for Object Recognition is most Brain-Like? (bioRxiv 2018)"
+   ],
+   "url": "https://www.brain-score.org/",
+   "image": {
+    "url": "https://www.brain-score.org/static/benchmarks/img/head_art_1.png",
+    "kind": "og",
+    "credit": "Brain-Score",
+    "licence": "© Brain-Score, from the project page",
+    "source": "https://www.brain-score.org/"
+   }
+  },
+  {
+   "id": "algonauts",
+   "name": "The Algonauts Project",
+   "type": "resource",
+   "fields": [
+    "alignment",
+    "foundation"
+   ],
+   "people": [
+    "Radoslaw Cichy",
+    "Gemma Roig",
+    "Aude Oliva"
+   ],
+   "based": "International",
+   "based_zh": "国际合作",
+   "description": "Open challenges in which teams build models that predict brain responses to images, videos and movies; recent editions use NSD and naturalistic movie fMRI.",
+   "description_zh": "开放挑战赛：参赛队伍构建能预测大脑对图像、视频和电影反应的模型；近几届使用 NSD 和自然电影 fMRI。",
+   "note": "Read the 2023 challenge paper (arXiv 2301.03198). Meta's TRIBE won the 2025 edition.",
+   "note_zh": "读 2023 年挑战赛论文（arXiv 2301.03198）。Meta 的 TRIBE 赢得了 2025 届。",
+   "known_for": [
+    "The Algonauts Project 2023 Challenge: How the Human Brain Makes Sense of Natural Scenes (2023)"
+   ],
+   "url": "https://algonautsproject.com/",
+   "image": {
+    "url": "local:data/shots/groups-algonauts.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://algonautsproject.com/",
+    "licence": "Screenshot of https://algonautsproject.com/",
+    "source": "https://algonautsproject.com/"
+   }
+  },
+  {
+   "id": "neuropixels",
+   "name": "Neuropixels",
+   "type": "resource",
+   "fields": [
+    "codes",
+    "foundation"
+   ],
+   "people": [
+    "Tim Harris",
+    "Nicholas Steinmetz"
+   ],
+   "based": "International",
+   "based_zh": "国际合作",
+   "description": "Open-standard silicon probes that record hundreds to thousands of neurons at once across brain regions; the hardware behind the IBL brain-wide map and most large spike datasets.",
+   "description_zh": "开放标准的硅探针，可同时记录跨脑区的数百到数千个神经元；IBL 全脑图谱和大多数大型放电数据集都依赖它。",
+   "note": "Read Jun et al. 2017 (Nature) and Steinmetz et al. 2021 (Science, Neuropixels 2.0). Spike foundation models exist largely because of this probe.",
+   "note_zh": "读 Jun 等 2017 年 Nature 和 Steinmetz 等 2021 年 Science（Neuropixels 2.0）。放电层面的基础模型很大程度上因为这种探针才成为可能。",
+   "known_for": [
+    "Fully integrated silicon probes for high-density recording of neural activity (Nature 2017)",
+    "Neuropixels 2.0 (Science 2021)"
+   ],
+   "url": "https://www.neuropixels.org/",
+   "image": {
+    "url": "local:data/shots/groups-neuropixels.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://www.neuropixels.org/",
+    "licence": "Screenshot of https://www.neuropixels.org/",
+    "source": "https://www.neuropixels.org/"
+   }
+  },
+  {
+   "id": "dandi-archive",
+   "name": "DANDI Archive",
+   "type": "resource",
+   "fields": [
+    "codes",
+    "foundation"
+   ],
+   "people": [
+    "Satrajit Ghosh",
+    "Yaroslav Halchenko"
+   ],
+   "based": "US",
+   "based_zh": "美国",
+   "description": "BRAIN Initiative archive for publishing and sharing neurophysiology data (electrophysiology, optophysiology, behaviour) in the Neurodata Without Borders format.",
+   "description_zh": "BRAIN 计划的神经生理数据发布与共享平台（电生理、光学生理、行为），采用 Neurodata Without Borders 格式。",
+   "note": "Where most open spike and calcium-imaging datasets used to train neural foundation models live.",
+   "note_zh": "用来训练神经基础模型的开放放电和钙成像数据集，大多存放在这里。",
+   "known_for": [
+    "Neurodata Without Borders (NWB) data archive"
+   ],
+   "url": "https://dandiarchive.org/",
+   "image": {
+    "url": "local:data/shots/groups-dandi.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://dandiarchive.org/",
+    "licence": "Screenshot of https://dandiarchive.org/",
+    "source": "https://dandiarchive.org/"
+   }
+  },
+  {
+   "id": "openneuro",
+   "name": "OpenNeuro",
+   "type": "resource",
+   "fields": [
+    "decoding",
+    "foundation"
+   ],
+   "people": [
+    "Russell Poldrack",
+    "Christopher Markiewicz"
+   ],
+   "based": "Stanford, US",
+   "based_zh": "斯坦福，美国",
+   "description": "Free, open platform for sharing BIDS-formatted MRI, MEG, EEG, iEEG and PET datasets.",
+   "description_zh": "免费开放的平台，共享 BIDS 格式的 MRI、MEG、EEG、iEEG 和 PET 数据集。",
+   "note": "The main source of public human neuroimaging data for EEG/fMRI foundation models. Read Markiewicz et al. 2021 (eLife).",
+   "note_zh": "EEG/fMRI 基础模型所用公开人类神经影像数据的主要来源。读 Markiewicz 等 2021 年 eLife。",
+   "known_for": [
+    "The OpenNeuro resource for sharing of neuroscience data (eLife 2021)"
+   ],
+   "url": "https://openneuro.org/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/OpenNeuro_Logo.png",
+    "kind": "photo",
+    "credit": "OpenNeuro, Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:OpenNeuro_Logo.png"
+   }
+  },
+  {
+   "id": "neuronpedia",
+   "name": "Neuronpedia",
+   "type": "resource",
+   "fields": [
+    "interp"
+   ],
+   "people": [
+    "Johnny Lin"
+   ],
+   "based": "Online",
+   "based_zh": "线上",
+   "description": "Open platform for exploring features and circuits in open-weight models: browse sparse-autoencoder features, steer models and share circuit graphs.",
+   "description_zh": "开放平台，用于探索开放权重模型中的特征与电路：浏览稀疏自编码器特征、操控模型、分享电路图。",
+   "note": "The easiest hands-on entry to mechanistic interpretability for designers: open a feature, see its top activations, steer with it. Hosts Gemma Scope.",
+   "note_zh": "对设计师来说最容易上手的机制可解释性入口：打开一个特征，看它最强的激活样本，再用它来操控模型。托管了 Gemma Scope。",
+   "known_for": [
+    "Interactive hosting of Gemma Scope and other sparse autoencoders"
+   ],
+   "url": "https://www.neuronpedia.org/",
+   "image": {
+    "url": "local:data/shots/groups-neuronpedia.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://www.neuronpedia.org/",
+    "licence": "Screenshot of https://www.neuronpedia.org/",
+    "source": "https://www.neuronpedia.org/"
+   }
+  },
+  {
+   "id": "neurips",
+   "name": "NeurIPS (Conference on Neural Information Processing Systems)",
+   "type": "venue",
+   "fields": [
+    "alignment",
+    "foundation",
+    "interp"
+   ],
+   "based": "Annual, December",
+   "based_zh": "每年 12 月",
+   "description": "The largest machine-learning conference, historically founded at the meeting point of neuroscience and AI; brain-encoding, neural-data foundation model and interpretability papers appear in its main track and datasets track.",
+   "description_zh": "规模最大的机器学习会议，最初就诞生于神经科学与 AI 的交汇处；脑编码、神经数据基础模型和可解释性论文会出现在主会和数据集赛道。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Peer-reviewed via OpenReview; for AI-side work it counts as a top publication. Many brain–AI workshops (UniReps and others) run alongside it.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。通过 OpenReview 同行评审；对 AI 方向的工作而言属于顶级发表。许多脑–AI 研讨会（如 UniReps）与它同期举办。",
+   "known_for": [
+    "POYO (NeurIPS 2023)",
+    "MindEye (NeurIPS 2023)",
+    "Neurons to Tokens (NeurIPS 2026)"
+   ],
+   "url": "https://neurips.cc/",
+   "image": {
+    "url": "local:data/shots/groups-neurips.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://neurips.cc/",
+    "licence": "Screenshot of https://neurips.cc/",
+    "source": "https://neurips.cc/"
+   }
+  },
+  {
+   "id": "iclr",
+   "name": "ICLR (International Conference on Learning Representations)",
+   "type": "venue",
+   "fields": [
+    "convergence",
+    "transfer",
+    "interp"
+   ],
+   "based": "Annual, spring",
+   "based_zh": "每年春季",
+   "description": "Machine-learning conference focused on representation learning, with open reviews; a common home for representation-similarity, latent-space transfer and interpretability papers, and for the Re-Align workshop.",
+   "description_zh": "以表征学习为核心、评审公开的机器学习会议；表征相似性、潜空间迁移和可解释性论文常发在这里，Re-Align 研讨会也在此举办。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Reviews are public on OpenReview, which helps when judging a paper's reception.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。评审意见在 OpenReview 上公开，便于判断一篇论文的反响。",
+   "known_for": [
+    "Relative representations (ICLR 2023)",
+    "Progress measures for grokking (ICLR 2023)"
+   ],
+   "url": "https://iclr.cc/",
+   "image": {
+    "url": "https://media.iclr.cc/Conferences/ICLR2027/venue-hero.jpg",
+    "kind": "og",
+    "credit": "ICLR",
+    "licence": "© ICLR, from the project page",
+    "source": "https://iclr.cc/"
+   }
+  },
+  {
+   "id": "icml",
+   "name": "ICML (International Conference on Machine Learning)",
+   "type": "venue",
+   "fields": [
+    "convergence",
+    "decoding",
+    "alignment"
+   ],
+   "based": "Annual, summer",
+   "based_zh": "每年夏季",
+   "description": "One of the three main machine-learning conferences; publishes position papers such as the Platonic Representation Hypothesis and fMRI-to-image work such as MindEye2.",
+   "description_zh": "三大机器学习会议之一；发表过《柏拉图表征假说》这类立场论文，以及 MindEye2 等 fMRI 到图像的工作。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Peer-reviewed; treat it like NeurIPS for AI-side contributions.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。同行评审；对 AI 方向的贡献而言与 NeurIPS 同级。",
+   "known_for": [
+    "The Platonic Representation Hypothesis (ICML 2024)",
+    "MindEye2 (ICML 2024)"
+   ],
+   "url": "https://icml.cc/",
+   "image": {
+    "url": "local:data/shots/groups-icml.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://icml.cc/",
+    "licence": "Screenshot of https://icml.cc/",
+    "source": "https://icml.cc/"
+   }
+  },
+  {
+   "id": "ccn",
+   "name": "CCN (Cognitive Computational Neuroscience)",
+   "type": "venue",
+   "fields": [
+    "alignment",
+    "convergence",
+    "codes"
+   ],
+   "based": "Annual",
+   "based_zh": "每年",
+   "description": "Conference built for exactly the brain–AI–cognition intersection, with short peer-reviewed papers, tutorials and the Generative Adversarial Collaborations format.",
+   "description_zh": "专为大脑、AI 与认知交叉而设的会议，有经同行评审的短论文、教程以及「生成式对抗合作」（GAC）形式。",
+   "note": "Answers Amber's question 'where is this work usually published?'. The best single meeting for NeuroAI people; papers are short, so the full version usually appears later in a journal or at NeurIPS.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。对 NeuroAI 研究者来说最合适的单一会议；论文篇幅短，完整版通常之后发在期刊或 NeurIPS。",
+   "known_for": [],
+   "url": "https://www.ccneuro.org/",
+   "image": {
+    "url": "https://www.ccneuro.org/2027/wordpress/wp-content/uploads/2026/12/hero-edinburgh-1280.jpg",
+    "kind": "og",
+    "credit": "CCN",
+    "licence": "© CCN, from the project page",
+    "source": "https://www.ccneuro.org/"
+   }
+  },
+  {
+   "id": "cosyne",
+   "name": "Cosyne (Computational and Systems Neuroscience)",
+   "type": "venue",
+   "fields": [
+    "codes",
+    "foundation"
+   ],
+   "based": "Annual, March",
+   "based_zh": "每年 3 月",
+   "description": "Main meeting for computational and systems neuroscience, with abstract-based posters and talks; neural-population models and spike foundation models are often first shown here.",
+   "description_zh": "计算与系统神经科学的主要会议，以摘要形式投稿做海报和报告；神经群体模型和放电基础模型常在这里首次亮相。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Abstracts, not full papers: use it to see what is coming a year before publication.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。这里是摘要而不是全文：可以借此提前一年看到即将发表的工作。",
+   "known_for": [],
+   "url": "https://www.cosyne.org/",
+   "image": {
+    "url": "local:data/shots/groups-cosyne.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://www.cosyne.org/",
+    "licence": "Screenshot of https://www.cosyne.org/",
+    "source": "https://www.cosyne.org/"
+   }
+  },
+  {
+   "id": "sfn",
+   "name": "SfN Annual Meeting (Society for Neuroscience)",
+   "type": "venue",
+   "fields": [
+    "codes",
+    "bci",
+    "organoid"
+   ],
+   "based": "Annual, autumn",
+   "based_zh": "每年秋季",
+   "description": "The largest neuroscience meeting, with tens of thousands of posters across all of neuroscience, including BCI, connectomics and organoid work.",
+   "description_zh": "规模最大的神经科学会议，涵盖神经科学全领域的海量海报，包括脑机接口、连接组学和类器官研究。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Abstracts only; good for spotting groups, not for citing results.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。只有摘要；适合发现团队，不适合引用结果。",
+   "known_for": [],
+   "url": "https://www.sfn.org/meetings",
+   "image": {
+    "url": "local:data/shots/groups-sfn.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://www.sfn.org/meetings",
+    "licence": "Screenshot of https://www.sfn.org/meetings",
+    "source": "https://www.sfn.org/meetings"
+   }
+  },
+  {
+   "id": "nature",
+   "name": "Nature",
+   "type": "venue",
+   "fields": [
+    "bci",
+    "connectome",
+    "decoding"
+   ],
+   "based": "London, UK (weekly)",
+   "based_zh": "伦敦，英国（周刊）",
+   "description": "Multidisciplinary weekly journal where the headline results of this field appear: speech neuroprostheses, the FlyWire and MICrONS connectomes, the brain–spine interface.",
+   "description_zh": "综合性周刊，本领域最受关注的成果常发在这里：语音神经假体、FlyWire 与 MICrONS 连接组、脑–脊接口。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Most papers are not open access, so figures cannot be reused on this site; look for the arXiv/bioRxiv version or the lab's own page.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。大部分论文不是开放获取，本站无法复用其图片；请找 arXiv/bioRxiv 版本或实验室自己的页面。",
+   "known_for": [
+    "A high-performance speech neuroprosthesis (2023)",
+    "Neuronal wiring diagram of an adult brain (2024)",
+    "Functional connectomics spanning multiple areas of mouse visual cortex (2025)"
+   ],
+   "url": "https://www.nature.com/nature/",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nature_volume_536_number_7617_cover_displaying_an_artist%E2%80%99s_impression_of_Proxima_Centauri_b.jpg/960px-Nature_volume_536_number_7617_cover_displaying_an_artist%E2%80%99s_impression_of_Proxima_Centauri_b.jpg",
+    "kind": "photo",
+    "credit": "Nature cover (ESO/M. Kornmesser), Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nature_volume_536_number_7617_cover_displaying_an_artist%E2%80%99s_impression_of_Proxima_Centauri_b.jpg"
+   }
+  },
+  {
+   "id": "nature-neuroscience",
+   "name": "Nature Neuroscience",
+   "type": "venue",
+   "fields": [
+    "decoding",
+    "alignment",
+    "codes"
+   ],
+   "based": "Monthly",
+   "based_zh": "月刊",
+   "description": "Leading neuroscience journal; publishes the major non-invasive decoding and brain–model results.",
+   "description_zh": "神经科学领域的顶级期刊；发表重要的非侵入解码和脑–模型研究。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Tang et al. 2023 (semantic decoder), Goldstein et al. 2022 (LLMs and the brain) and the NSD paper all appeared here.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。Tang 等 2023（语义解码器）、Goldstein 等 2022（LLM 与大脑）以及 NSD 论文都发在这里。",
+   "known_for": [
+    "Semantic reconstruction of continuous language from non-invasive brain recordings (2023)",
+    "Shared computational principles for language processing in humans and deep language models (2022)"
+   ],
+   "url": "https://www.nature.com/neuro/",
+   "image": {
+    "url": "https://media.springernature.com/w735h400/nature-cms/uploads/cms/pages/5247/top_item_image/NN_cover_hero_DEC26-712128f4ba0d6a1fcc05f72650ab7d00.jpg",
+    "kind": "og",
+    "credit": "Nature Neuroscience",
+    "licence": "© Springer Nature, from the journal page",
+    "source": "https://www.nature.com/neuro/"
+   }
+  },
+  {
+   "id": "nature-human-behaviour",
+   "name": "Nature Human Behaviour",
+   "type": "venue",
+   "fields": [
+    "decoding",
+    "alignment",
+    "society"
+   ],
+   "based": "Monthly",
+   "based_zh": "月刊",
+   "description": "Journal for human cognition and behaviour across disciplines; carries brain–language-model comparisons and studies of human versus machine representations.",
+   "description_zh": "跨学科的人类认知与行为期刊；刊发大脑与语言模型的比较，以及人与机器表征的对照研究。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Check here for work that compares human and model representations at the behavioural level.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。关注在行为层面比较人与模型表征的工作时，来这里找。",
+   "known_for": [],
+   "url": "https://www.nature.com/nathumbehav/",
+   "image": {
+    "url": "https://media.springernature.com/w735h400/nature-cms/uploads/cms/pages/4149/top_item_image/NHB_Hero_NOV26-15b137d7c7dc84dc80fb8b0e9e20db0e.jpg",
+    "kind": "og",
+    "credit": "Nature Human Behaviour",
+    "licence": "© Springer Nature, from the journal page",
+    "source": "https://www.nature.com/nathumbehav/"
+   }
+  },
+  {
+   "id": "nature-machine-intelligence",
+   "name": "Nature Machine Intelligence",
+   "type": "venue",
+   "fields": [
+    "decoding",
+    "foundation",
+    "interp"
+   ],
+   "based": "Monthly",
+   "based_zh": "月刊",
+   "description": "Nature-family journal for AI; publishes brain decoding with deep learning and NeuroAI perspectives.",
+   "description_zh": "Nature 旗下的 AI 期刊；刊发基于深度学习的脑解码和 NeuroAI 观点文章。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Défossez et al. 2023 (non-invasive speech decoding) is a typical example.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。Défossez 等 2023（非侵入语音解码）是典型例子。",
+   "known_for": [
+    "Decoding speech perception from non-invasive brain recordings (2023)"
+   ],
+   "url": "https://www.nature.com/natmachintell/",
+   "image": {
+    "url": "https://media.springernature.com/w735h400/nature-cms/uploads/cms/pages/10789/top_item_image/NMI-Hero-Nov2026-e2d41019419bf494e566ce0b13907aa6.jpg",
+    "kind": "og",
+    "credit": "Nature Machine Intelligence",
+    "licence": "© Springer Nature, from the journal page",
+    "source": "https://www.nature.com/natmachintell/"
+   }
+  },
+  {
+   "id": "neuron",
+   "name": "Neuron (Cell Press)",
+   "type": "venue",
+   "fields": [
+    "codes",
+    "organoid",
+    "alignment"
+   ],
+   "based": "Biweekly",
+   "based_zh": "半月刊",
+   "description": "Cell Press neuroscience journal; publishes NeuroAI perspectives, circuit studies and work such as DishBrain.",
+   "description_zh": "Cell Press 的神经科学期刊；刊发 NeuroAI 观点文章、回路研究以及 DishBrain 这类工作。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Not open access by default and its site blocks scripts, so this record has no image.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。默认非开放获取，网站屏蔽脚本访问，因此本条目没有配图。",
+   "known_for": [
+    "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world (2022)"
+   ],
+   "url": "https://www.cell.com/neuron/home"
+  },
+  {
+   "id": "science-advances",
+   "name": "Science Advances",
+   "type": "venue",
+   "fields": [
+    "decoding",
+    "alignment"
+   ],
+   "based": "Weekly, online",
+   "based_zh": "周刊（在线）",
+   "description": "Open-access journal of the AAAS (Science family); publishes decoding work such as Horikawa's Mind captioning.",
+   "description_zh": "AAAS（Science 系列）旗下的开放获取期刊；刊发 Horikawa 的 Mind captioning 等解码工作。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Open access, so readers can reach the full text; its site blocks scripts, so this record has no image.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。开放获取，读者可直接阅读全文；网站屏蔽脚本访问，因此本条目没有配图。",
+   "known_for": [
+    "Mind captioning: Evolving descriptive text of mental content from human brain activity (2025)"
+   ],
+   "url": "https://www.science.org/journal/sciadv"
+  },
+  {
+   "id": "elife",
+   "name": "eLife",
+   "type": "venue",
+   "fields": [
+    "codes",
+    "alignment",
+    "connectome"
+   ],
+   "based": "Continuous publication",
+   "based_zh": "持续出版",
+   "description": "Open-access life-science journal with public peer review; publishes datasets and methods such as THINGS-data, OpenNeuro and the fly hemibrain.",
+   "description_zh": "开放获取、公开评审的生命科学期刊；发表 THINGS-data、OpenNeuro 和果蝇半脑等数据集与方法论文。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Figures are CC BY, so they can be reused with credit.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。图片采用 CC BY 许可，注明出处即可复用。",
+   "known_for": [
+    "THINGS-data (2023)",
+    "A connectome and analysis of the adult Drosophila central brain (2020)"
+   ],
+   "url": "https://elifesciences.org/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Elife-logo-2020.png",
+    "kind": "photo",
+    "credit": "eLife, Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Elife-logo-2020.png"
+   }
+  },
+  {
+   "id": "plos-computational-biology",
+   "name": "PLOS Computational Biology",
+   "type": "venue",
+   "fields": [
+    "decoding",
+    "alignment"
+   ],
+   "based": "Monthly, online",
+   "based_zh": "月刊（在线）",
+   "description": "Open-access journal for computational biology and neuroscience; home of Deep image reconstruction and early deep-net-versus-IT comparisons.",
+   "description_zh": "开放获取的计算生物学与神经科学期刊；Deep image reconstruction 和早期深度网络与 IT 皮层的比较都发在这里。",
+   "note": "Answers Amber's question 'where is this work usually published?'. CC BY, so figures can be reused.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。CC BY 许可，图片可复用。",
+   "known_for": [
+    "Deep image reconstruction from human brain activity (2019)",
+    "Deep supervised, but not unsupervised, models may explain IT cortical representation (2014)"
+   ],
+   "url": "https://journals.plos.org/ploscompbiol/",
+   "image": {
+    "url": "https://journals.plos.org/ploscompbiol/article/figure/image?size=medium&id=10.1371/image.pcbi.v22.i10.g001",
+    "kind": "og",
+    "credit": "PLOS Computational Biology issue image",
+    "licence": "© PLOS, from the journal page",
+    "source": "https://journals.plos.org/ploscompbiol/"
+   }
+  },
+  {
+   "id": "journal-of-neural-engineering",
+   "name": "Journal of Neural Engineering",
+   "type": "venue",
+   "fields": [
+    "bci",
+    "writing"
+   ],
+   "based": "Bimonthly",
+   "based_zh": "双月刊",
+   "description": "IOP journal for neural engineering: BCI methods, electrodes, stimulation and decoding algorithms.",
+   "description_zh": "IOP 出版的神经工程期刊：脑机接口方法、电极、刺激与解码算法。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Where BCI engineering details (rather than headline results) are published.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。脑机接口的工程细节（而非头条成果）多发在这里。",
+   "known_for": [],
+   "url": "https://iopscience.iop.org/journal/1741-2552",
+   "image": {
+    "url": "https://cms.iopscience.org/1a4440b3-ec1f-11e5-b0b6-759f86a2008e/journal_cover?guest=true",
+    "kind": "og",
+    "credit": "Journal of Neural Engineering",
+    "licence": "© IOP Publishing, from the journal page",
+    "source": "https://iopscience.iop.org/journal/1741-2552"
+   }
+  },
+  {
+   "id": "bci-society",
+   "name": "BCI Society and the International BCI Meeting",
+   "type": "venue",
+   "fields": [
+    "bci"
+   ],
+   "based": "International",
+   "based_zh": "国际",
+   "description": "Professional society for brain–computer interface research; runs the International BCI Meeting where academic and industry BCI groups meet.",
+   "description_zh": "脑机接口研究的专业学会；举办 International BCI Meeting，学术和产业界的 BCI 团队在此交流。",
+   "note": "Answers Amber's question 'where is this work usually published?'. The community meeting for BCI researchers, clinicians and companies.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。脑机接口研究者、临床医生和企业共同参加的社区会议。",
+   "known_for": [],
+   "url": "https://bcisociety.org/",
+   "image": {
+    "url": "https://bcisociety.org/wp-content/uploads/2023/11/BCI-Black-and-White.png",
+    "kind": "og",
+    "credit": "BCI Society",
+    "licence": "© BCI Society, from the project page",
+    "source": "https://bcisociety.org/"
+   }
+  },
+  {
+   "id": "unireps",
+   "name": "UniReps workshop (Unifying Representations in Neural Models)",
+   "type": "venue",
+   "fields": [
+    "convergence",
+    "transfer"
+   ],
+   "based": "Annual workshop",
+   "based_zh": "年度研讨会",
+   "description": "Workshop and community on when and why different neural models, artificial and biological, learn similar representations, and how to reuse them (stitching, merging, alignment).",
+   "description_zh": "研讨会与社区，关注不同神经模型（人工与生物）何时、为何学到相似表征，以及如何复用（拼接、合并、对齐）。",
+   "note": "Answers Amber's question 'where is this work usually published?'. The natural venue for the 'convergence' and 'transfer' fields of this site.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。本站「趋同」与「迁移」领域最对口的发表场合。",
+   "known_for": [],
+   "url": "https://unireps.org/",
+   "image": {
+    "url": "local:data/shots/groups-unireps.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://unireps.org/2026/",
+    "licence": "Screenshot of https://unireps.org/2026/",
+    "source": "https://unireps.org/2026/"
+   }
+  },
+  {
+   "id": "re-align",
+   "name": "Re-Align workshop (Representational Alignment)",
+   "type": "venue",
+   "fields": [
+    "convergence",
+    "alignment"
+   ],
+   "based": "Annual workshop at ICLR",
+   "based_zh": "ICLR 年度研讨会",
+   "description": "Workshop on representational alignment between brains, models and behaviour, with a shared challenge track; grew out of the 'Getting aligned on representational alignment' position paper.",
+   "description_zh": "关于大脑、模型与行为之间表征对齐的研讨会，设有共同挑战赛道；源自立场论文《Getting aligned on representational alignment》。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Read the position paper (Sucholutsky et al., arXiv 2310.13018) for the shared vocabulary.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。读立场论文（Sucholutsky 等，arXiv 2310.13018）以统一术语。",
+   "known_for": [
+    "Getting aligned on representational alignment (2023)"
+   ],
+   "url": "https://representational-alignment.github.io/",
+   "image": {
+    "url": "local:data/shots/groups-realign.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of https://representational-alignment.github.io/2026/",
+    "licence": "Screenshot of https://representational-alignment.github.io/2026/",
+    "source": "https://representational-alignment.github.io/2026/"
+   }
+  },
+  {
+   "id": "biorxiv",
+   "name": "bioRxiv",
+   "type": "venue",
+   "fields": [
+    "connectome",
+    "foundation",
+    "organoid"
+   ],
+   "based": "Preprint server",
+   "based_zh": "预印本服务器",
+   "description": "Preprint server for biology run by Cold Spring Harbor Laboratory; most neuroscience results, including BrainLM and Takagi & Nishimoto, appear here first.",
+   "description_zh": "由冷泉港实验室运营的生物学预印本服务器；大多数神经科学成果（包括 BrainLM 和 Takagi & Nishimoto）都首先发在这里。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Not peer-reviewed; check whether a journal version followed.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。未经同行评审；请查看之后是否有期刊版本。",
+   "known_for": [],
+   "url": "https://www.biorxiv.org/",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/BioRxiv_logo.png",
+    "kind": "photo",
+    "credit": "Cold Spring Harbor Laboratory, Wikimedia Commons",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:BioRxiv_logo.png"
+   }
+  },
+  {
+   "id": "arxiv",
+   "name": "arXiv (cs.LG, q-bio.NC)",
+   "type": "venue",
+   "fields": [
+    "interp",
+    "convergence",
+    "decoding"
+   ],
+   "based": "Preprint server",
+   "based_zh": "预印本服务器",
+   "description": "Preprint server where AI-side work appears first; q-bio.NC (neurons and cognition) and cs.LG carry most NeuroAI, brain-decoding and representation papers.",
+   "description_zh": "AI 方向的工作首先出现的预印本服务器；q-bio.NC（神经元与认知）和 cs.LG 承载了大部分 NeuroAI、脑解码和表征论文。",
+   "note": "Answers Amber's question 'where is this work usually published?'. Not peer-reviewed. Many arXiv papers carry a CC BY licence, which lets this site show their figures.",
+   "note_zh": "回应 Amber 的问题「这个领域一般发在哪里」。未经同行评审。许多 arXiv 论文采用 CC BY 许可，本站因此可以展示其图片。",
+   "known_for": [],
+   "url": "https://arxiv.org/",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/ArXiv_home_page_screenshot.png/960px-ArXiv_home_page_screenshot.png",
+    "kind": "photo",
+    "credit": "ThatOneEli, Wikimedia Commons",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:ArXiv_home_page_screenshot.png"
+   }
+  }
+ ]
+}

@@ -1,0 +1,3194 @@
+{
+ "batch": "decoding",
+ "works": [
+  {
+   "id": "careil-2026-brain-perception-decoder",
+   "title": "Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI",
+   "year": 2026,
+   "date": "2026-12-10",
+   "authors": "Marlène Careil, Joséphine Raugel, Hubert Banville, Simon Dahan, … Jean-Rémi King",
+   "groups": [
+    "meta-fair-brain"
+   ],
+   "sub": "vision",
+   "also": [
+    "foundation"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model",
+    "multimodal-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Meta FAIR's Brain Perception Decoder reconstructs continuous video, sound and language from up to 30 s of fMRI recorded while participants watched full-length movies. The authors report that outputs are imperfect at the level of pixels, waveforms or words but often recover the gist of a scene, and that the model outperforms existing decoders on almost all metrics. The public demo shows precomputed examples from four participants.",
+   "description_zh": "Meta FAIR 的 Brain Perception Decoder 可以从被试观看整部电影时记录的、最长 30 秒的 fMRI 中，同时重建连续的视频、声音和语言。作者承认在像素、波形和词语层面并不精确，但常常能还原场景的大意，并在几乎所有指标上超过现有解码器。公开演示展示的是四名被试的预先计算结果。",
+   "idea_en": "One decoder turns half a minute of brain scan into a rough remake of the movie scene: picture, sound and dialogue together.",
+   "idea_zh": "一个解码器把半分钟的脑扫描变成电影片段的粗略“翻拍”：画面、声音和对白一起出来。",
+   "method": "Fine-tunes Meta's Universal Brain Model on naturalistic movie fMRI and drives video, audio and text generators from the decoded features.",
+   "method_zh": "在自然观影 fMRI 上微调 Meta 的 Universal Brain Model，再用解码出的特征驱动视频、音频和文本生成模型。",
+   "note": "Manuscript posted by Meta on 10 December 2026, not peer-reviewed; code to be released on acceptance. The demo is precomputed, not live decoding. The generators supply much of the visible detail.",
+   "note_zh": "Meta 于 2026 年 12 月 10 日发布的手稿，尚未同行评审，代码将在接收后公开。演示为预先计算结果，并非实时解码；画面中的许多细节来自生成模型。",
+   "keywords": [
+    "Brain Perception Decoder",
+    "Universal Brain Model",
+    "movie fMRI",
+    "multimodal reconstruction"
+   ],
+   "paper": {
+    "url": "https://github.com/facebookresearch/brain-perception-decoder/blob/main/paper/brain_perception_decoder.pdf",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Meta FAIR manuscript (preprint)",
+    "title": "Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI"
+   },
+   "source_url": "https://aidemos.atmeta.com/brain-perception-decoder/",
+   "demo_url": "https://aidemos.atmeta.com/brain-perception-decoder/",
+   "code_url": "https://github.com/facebookresearch/brain-perception-decoder",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/facebookresearch/brain-perception-decoder/main/assets/hero.webp",
+     "kind": "og",
+     "credit": "Careil et al. 2026, Brain Perception Decoder repository, Fig. 1",
+     "licence": "© Meta, from the project page",
+     "source": "https://github.com/facebookresearch/brain-perception-decoder"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "dnt": "careil2026decoder",
+   "verified": "GitHub README + demo page 2026-12-17",
+   "field": "decoding"
+  },
+  {
+   "id": "nishimoto-2011-movie-reconstruction",
+   "title": "Reconstructing visual experiences from brain activity evoked by natural movies",
+   "year": 2011,
+   "date": "2011-09-22",
+   "authors": "Shinji Nishimoto, An T. Vu, Thomas Naselaris, Yuval Benjamini, Bin Yu, Jack L. Gallant",
+   "groups": [
+    "gallant-lab"
+   ],
+   "sub": "vision",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "A motion-energy encoding model separated fast visual information from slow haemodynamics, so that fMRI responses in occipitotemporal cortex to natural movies could be modelled voxel by voxel. Combining these encoding models with a sampled prior of natural movies gave a Bayesian decoder whose blurry reconstructions followed the viewed film clips.",
+   "description_zh": "研究用运动能量编码模型把快速的视觉信息与缓慢的血流动力学分开，从而逐个体素地建模枕颞皮层对自然电影的 fMRI 反应。再把这些编码模型与一个由大量自然视频构成的先验结合，得到贝叶斯解码器，其模糊的重建结果能跟随被试所看的影片片段。",
+   "idea_en": "The first 'brain movies': fuzzy but recognisable replays of film clips from fMRI.",
+   "idea_zh": "第一批“大脑电影”：从 fMRI 中得到模糊但可辨认的影片回放。",
+   "method": "Voxel-wise motion-energy encoding models plus a Bayesian decoder that averages the best-matching clips from a large natural-movie prior.",
+   "method_zh": "逐体素的运动能量编码模型，加上从大规模自然视频先验中挑选并平均最匹配片段的贝叶斯解码器。",
+   "note": "Reconstructions are averages of library clips, not generated pixels: the prior shapes what can appear.",
+   "note_zh": "重建结果是视频库片段的平均，而不是生成的像素，先验决定了能出现什么。",
+   "keywords": [
+    "movie reconstruction",
+    "motion-energy model",
+    "Bayesian decoding",
+    "Gallant lab"
+   ],
+   "paper": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21945275/",
+    "arxiv": "",
+    "doi": "10.1016/j.cub.2011.08.031",
+    "pmid": "21945275",
+    "pmcid": "PMC3326357",
+    "venue": "Current Biology",
+    "title": "Reconstructing visual experiences from brain activity evoked by natural movies"
+   },
+   "source_url": "https://gallantlab.org/publications/2011-reconstructing-visual-experiences-movies/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nsjDnYxJ0bo",
+    "credit": "Jack Gallant"
+   },
+   "images": [
+    {
+     "url": "https://news.berkeley.edu/wp-content/uploads/2011/09/GallantBrainMovie750.jpg",
+     "kind": "press",
+     "credit": "UC Berkeley News, 22 September 2011",
+     "licence": "© UC Berkeley, press image",
+     "source": "https://news.berkeley.edu/2011/09/22/brain-movies/"
+    }
+   ],
+   "verified": "pubmed 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "shen-2019-deep-image-reconstruction",
+   "title": "Deep image reconstruction from human brain activity",
+   "year": 2019,
+   "date": "2019-01-14",
+   "authors": "Guohua Shen, Tomoyasu Horikawa, Kei Majima, Yukiyasu Kamitani",
+   "groups": [
+    "kamitani-lab"
+   ],
+   "sub": "vision",
+   "also": [],
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Image pixels were optimised so that their features in a pretrained deep neural network matched features decoded from fMRI at several layers, with a deep generator network as a natural-image prior. Trained only on natural images, the method also reconstructed artificial shapes, and applied to mental imagery it gave rudimentary reconstructions of what people imagined.",
+   "description_zh": "方法不断调整图像像素，使其在预训练深度网络多个层上的特征与从 fMRI 解码出的特征一致，并用一个深度生成网络作为自然图像先验。模型只用自然图像训练，却也能重建人工几何图形；用于心理想象时，还能给出被试所想内容的粗略重建。",
+   "idea_en": "Paint an image until a deep network 'sees' it the way the brain did.",
+   "idea_zh": "不断修改一张图，直到深度网络对它的“看法”和大脑一致。",
+   "method": "Decode multi-layer VGG features from visual cortex fMRI, then optimise an image (with a generator prior) to match them.",
+   "method_zh": "从视觉皮层 fMRI 解码 VGG 多层特征，再在生成器先验约束下优化图像去匹配这些特征。",
+   "keywords": [
+    "deep image reconstruction",
+    "DNN features",
+    "Kamitani lab",
+    "mental imagery"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1371/journal.pcbi.1006633",
+    "arxiv": "",
+    "doi": "10.1371/journal.pcbi.1006633",
+    "pmid": "30640910",
+    "pmcid": "PMC6347330",
+    "venue": "PLOS Computational Biology",
+    "title": "Deep image reconstruction from human brain activity"
+   },
+   "code_url": "https://github.com/KamitaniLab/DeepImageReconstruction",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6c36/6347330/da61b89b356f/pcbi.1006633.g001.jpg",
+     "kind": "figure",
+     "credit": "Shen et al. 2019, PLOS Computational Biology, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6347330/"
+    }
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "takagi-2023-stable-diffusion-brain",
+   "title": "High-Resolution Image Reconstruction With Latent Diffusion Models From Human Brain Activity",
+   "year": 2023,
+   "date": "2022-11-18",
+   "authors": "Yu Takagi, Shinji Nishimoto",
+   "groups": [
+    "nishimoto-lab"
+   ],
+   "sub": "vision",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Takagi and Nishimoto mapped fMRI from the Natural Scenes Dataset onto the latent image vector and the text-conditioning input of Stable Diffusion, and reconstructed high-resolution images without training or fine-tuning a deep generative model. They also related the diffusion model's components (latent, conditioning, U-Net stages) to distinct brain areas.",
+   "description_zh": "Takagi 与 Nishimoto 把 Natural Scenes Dataset 中的 fMRI 线性映射到 Stable Diffusion 的图像潜变量和文本条件输入上，无需训练或微调复杂的生成模型，就能重建高分辨率图像。他们还把扩散模型的各个部件（潜变量、条件输入、U-Net 各阶段）与不同脑区联系起来。",
+   "idea_en": "Plug brain activity straight into Stable Diffusion's latent and text slots.",
+   "idea_zh": "把脑活动直接接到 Stable Diffusion 的潜变量和文本条件接口上。",
+   "method": "Linear maps from early and higher visual cortex fMRI to the LDM latent z and text embedding c; images generated by the pretrained model.",
+   "method_zh": "从早期和高级视觉皮层 fMRI 线性映射到 LDM 的潜变量 z 与文本嵌入 c，再由预训练模型生成图像。",
+   "note": "Shirakawa et al. 2025 argue that text-guided reconstructions on NSD partly reflect category classification and diffusion 'hallucination'.",
+   "note_zh": "Shirakawa 等（2025）认为，在 NSD 上基于文本引导的重建，部分来自类别分类和扩散模型的“幻觉”。",
+   "keywords": [
+    "Stable Diffusion",
+    "latent diffusion",
+    "Natural Scenes Dataset",
+    "CVPR"
+   ],
+   "paper": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Takagi_High-Resolution_Image_Reconstruction_With_Latent_Diffusion_Models_From_Human_Brain_CVPR_2023_paper.html",
+    "arxiv": "",
+    "doi": "10.1101/2022.11.18.517004",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "CVPR 2023",
+    "title": "High-Resolution Image Reconstruction With Latent Diffusion Models From Human Brain Activity"
+   },
+   "source_url": "https://sites.google.com/view/stablediffusion-with-brain",
+   "code_url": "https://github.com/yu-takagi/StableDiffusionReconstruction",
+   "images": [
+    {
+     "url": "https://sites.google.com/sitesv-images-rt/APXyLQepPDgUyezIioUXbg0-Xc355aA6IbycWJrT4InZpPfEskUYy02wdig3CbSeLBRTI9bAFO6QJPh2f18MYoU2fU1d1iPLTJACbCgvtS7jCe1z1Bf5KYMoelEbunVfqqom2A4FTM0WQr0Jxfu2ZdLmCi_UiieUmndGeVbVq4HfS2lK_42TB5FTAqYfSRd4JcsoXl8eoVT4wz0-5VkAX5GYGjPpre9T-wlPN4SFzOOs9No=w1280",
+     "kind": "og",
+     "credit": "Takagi & Nishimoto, project page",
+     "licence": "© Yu Takagi and Shinji Nishimoto, from the project page",
+     "source": "https://sites.google.com/view/stablediffusion-with-brain"
+    }
+   ],
+   "verified": "CVF open access page 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "scotti-2023-mindeye",
+   "title": "Reconstructing the Mind's Eye: fMRI-to-Image with Contrastive Learning and Diffusion Priors",
+   "year": 2023,
+   "date": "2023-05-29",
+   "authors": "Paul S. Scotti, Atmadeep Banerjee, Jimmie Goode, Stepan Shabalin, … Tanishq Mathew Abraham",
+   "groups": [
+    "medarc"
+   ],
+   "sub": "vision",
+   "systems": [
+    "human",
+    "multimodal-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "MindEye maps fMRI into CLIP image space with two submodules, one trained contrastively for retrieval and one with a diffusion prior for reconstruction. It can pick out the exact seen image among highly similar candidates, even from a database as large as LAION-5B, and an img2img step keeps more low-level detail.",
+   "description_zh": "MindEye 用两个子模块把 fMRI 映射到 CLIP 图像空间：一个用对比学习做检索，一个用扩散先验做重建。它能在高度相似的候选图中找出被试真正看过的那一张，即使在 LAION-5B 这样的大库中也可以；再加一步 img2img 可以保留更多低层细节。",
+   "idea_en": "Brain activity becomes a CLIP embedding, good enough to find the exact picture in billions.",
+   "idea_zh": "把脑活动变成 CLIP 向量，准到能在数十亿张图里找到原图。",
+   "method": "MLP backbone with contrastive and diffusion-prior heads trained on the Natural Scenes Dataset; Versatile Diffusion for generation.",
+   "method_zh": "在 Natural Scenes Dataset 上训练带对比学习头和扩散先验头的 MLP 主干，再用 Versatile Diffusion 生成图像。",
+   "keywords": [
+    "MindEye",
+    "CLIP",
+    "diffusion prior",
+    "NeurIPS 2023",
+    "MedARC"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2305.18274",
+    "arxiv": "2305.18274",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2023",
+    "title": "Reconstructing the Mind's Eye: fMRI-to-Image with Contrastive Learning and Diffusion Priors"
+   },
+   "source_url": "https://medarc-ai.github.io/mindeye/",
+   "code_url": "https://github.com/MedARC-AI/fMRI-reconstruction-NSD",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2305.18274v2/recon_grid.png",
+     "kind": "figure",
+     "credit": "Scotti et al. 2023, arXiv:2305.18274, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2305.18274v2"
+    }
+   ],
+   "verified": "arxiv abs page (comment: NeurIPS 2023) 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "scotti-2024-mindeye2",
+   "title": "MindEye2: Shared-Subject Models Enable fMRI-To-Image With 1 Hour of Data",
+   "year": 2024,
+   "date": "2024-03-17",
+   "authors": "Paul S. Scotti, Mihir Tripathy, Cesar Kadir Torrico Villanueva, Reese Kneeland, … Tanishq Mathew Abraham",
+   "groups": [
+    "medarc"
+   ],
+   "sub": "vision",
+   "also": [
+    "foundation"
+   ],
+   "systems": [
+    "human",
+    "multimodal-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "MindEye2 is pretrained across 7 subjects and fine-tuned on a new subject with only 1 hour of fMRI. A functional alignment step maps every brain linearly into a shared-subject space, then a shared non-linear map reaches CLIP space, and a fine-tuned Stable Diffusion XL turns CLIP latents into pixels.",
+   "description_zh": "MindEye2 先在 7 名被试上预训练，再用新被试仅 1 小时的 fMRI 微调。每个人的脑数据先被线性对齐到一个共享被试空间，再经共享的非线性映射进入 CLIP 空间，最后由微调过的 Stable Diffusion XL 把 CLIP 潜变量变成图像。",
+   "idea_en": "One scanner visit is enough when other people's brains do the pretraining.",
+   "idea_zh": "有别人的大脑做预训练，一次扫描就够了。",
+   "method": "Subject-specific linear adapters into a shared latent, shared MLP to CLIP, SDXL unCLIP fine-tuned to accept CLIP latents.",
+   "method_zh": "被试特定的线性适配器映射到共享潜空间，再由共享 MLP 映射到 CLIP，并微调 SDXL unCLIP 接受 CLIP 潜变量。",
+   "keywords": [
+    "MindEye2",
+    "shared-subject alignment",
+    "SDXL",
+    "ICML 2024"
+   ],
+   "paper": {
+    "url": "https://proceedings.mlr.press/v235/scotti24a.html",
+    "arxiv": "2403.11207",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2024 (PMLR 235)",
+    "title": "MindEye2: Shared-Subject Models Enable fMRI-To-Image With 1 Hour of Data"
+   },
+   "source_url": "https://medarc-ai.github.io/mindeye2/",
+   "code_url": "https://github.com/MedARC-AI/MindEyeV2",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2403.11207v3/Pipeline.png",
+     "kind": "figure",
+     "credit": "Scotti et al. 2024, arXiv:2403.11207, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2403.11207v3"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "scotti2024",
+   "verified": "arxiv abs page (ICML 2024) 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "field": "decoding"
+  },
+  {
+   "id": "benchetrit-2024-meg-image-decoding",
+   "title": "Brain decoding: toward real-time reconstruction of visual perception",
+   "year": 2024,
+   "date": "2023-10-18",
+   "authors": "Yohann Benchetrit, Hubert Banville, Jean-Rémi King",
+   "groups": [
+    "meta-fair-brain"
+   ],
+   "sub": "vision",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "meg"
+   ],
+   "access": "non-invasive",
+   "description": "Because fMRI samples at about 0.5 Hz, the authors turned to MEG (about 5,000 Hz) and trained a decoder with contrastive and regression objectives that links pretrained image embeddings, an MEG module and a pretrained image generator. It improved image retrieval 7-fold over classic linear decoders; late brain responses were best decoded with DINOv2 features, and MEG recovered mainly high-level rather than low-level features.",
+   "description_zh": "由于 fMRI 的采样率只有约 0.5 Hz，作者转向采样率约 5,000 Hz 的 MEG，训练了一个结合对比与回归目标的解码器，把预训练图像嵌入、MEG 模块和预训练图像生成器连在一起。与经典线性解码器相比，图像检索提升了 7 倍；晚期脑反应最适合用 DINOv2 特征解码，MEG 主要恢复的是高层而非低层特征。",
+   "idea_en": "Trade fMRI's sharp but slow picture for MEG's fast stream, and watch perception unfold millisecond by millisecond.",
+   "idea_zh": "用 MEG 的快速信号换掉 fMRI 清晰但缓慢的画面，逐毫秒地观察知觉展开。",
+   "method": "Contrastive + regression MEG module aligned to pretrained image embeddings (CLIP, DINOv2 and others), with a pretrained image generator.",
+   "method_zh": "训练对比加回归的 MEG 模块，对齐预训练图像嵌入（CLIP、DINOv2 等），再用预训练图像生成器生成图像。",
+   "note": "No openly licensed image available; the arXiv version is under arXiv's non-exclusive licence.",
+   "note_zh": "没有可用的开放许可图片，arXiv 版本为 arXiv 非独占许可。",
+   "keywords": [
+    "MEG",
+    "real-time decoding",
+    "DINOv2",
+    "ICLR 2024",
+    "Meta"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2310.19812",
+    "arxiv": "2310.19812",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2024",
+    "title": "Brain decoding: toward real-time reconstruction of visual perception"
+   },
+   "source_url": "https://ai.meta.com/blog/brain-ai-image-decoding-meg-magnetoencephalography/",
+   "verified": "arxiv abs page (comment: ICLR 2024) 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "images": [],
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "chen-2023-mind-video",
+   "title": "Cinematic Mindscapes: High-quality Video Reconstruction from Brain Activity",
+   "year": 2023,
+   "date": "2023-05-19",
+   "authors": "Zijiao Chen, Jiaxin Qing, Juan Helen Zhou",
+   "groups": [],
+   "sub": "vision",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Mind-Video learns spatiotemporal information from continuous fMRI through masked brain modelling and multimodal contrastive learning, then co-trains an augmented Stable Diffusion model with temporal inflation to generate videos at arbitrary frame rates. It reported 85% average accuracy on semantic classification and an SSIM of 0.19, 45% above the previous state of the art.",
+   "description_zh": "Mind-Video 通过掩码脑建模和多模态对比学习，从连续 fMRI 中学习时空信息，再与加入时间膨胀的 Stable Diffusion 联合训练，生成任意帧率的视频。论文报告语义分类平均准确率 85%，SSIM 为 0.19，比此前最好结果高 45%。",
+   "idea_en": "From still images to moving pictures: fMRI decoded into short videos.",
+   "idea_zh": "从静态图片走向动态画面：把 fMRI 解码成短视频。",
+   "method": "Masked brain modelling pretraining, spatiotemporal attention, contrastive alignment to CLIP, and a temporally inflated Stable Diffusion.",
+   "method_zh": "掩码脑建模预训练、时空注意力、与 CLIP 的对比对齐，以及做了时间膨胀的 Stable Diffusion。",
+   "keywords": [
+    "Mind-Video",
+    "video reconstruction",
+    "masked brain modelling",
+    "NeurIPS 2023"
+   ],
+   "paper": {
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/4e5e0daf4b05d8bfc6377f33fd53a8f4-Abstract-Conference.html",
+    "arxiv": "2305.11675",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2023",
+    "title": "Cinematic Mindscapes: High-quality Video Reconstruction from Brain Activity"
+   },
+   "source_url": "https://www.mind-video.com/",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2305.11675v1/first_fig.png",
+     "kind": "figure",
+     "credit": "Chen et al. 2023, arXiv:2305.11675, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2305.11675v1"
+    }
+   ],
+   "verified": "NeurIPS proceedings page + arxiv 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "chen-2023-mind-vis",
+   "title": "Seeing Beyond the Brain: Conditional Diffusion Model with Sparse Masked Modeling for Vision Decoding",
+   "year": 2023,
+   "date": "2022-11-13",
+   "authors": "Zijiao Chen, Jiaxin Qing, Tiange Xiang, Wan Lin Yue, Juan Helen Zhou",
+   "groups": [],
+   "sub": "vision",
+   "also": [
+    "foundation"
+   ],
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "MinD-Vis first learns a self-supervised representation of fMRI by sparse masked modelling, then conditions a latent diffusion model on it to reconstruct seen images from few paired examples. It reported gains over the previous state of the art of 66% in 100-way semantic classification and 41% in generation quality (FID).",
+   "description_zh": "MinD-Vis 先用稀疏掩码建模对 fMRI 做自监督表征学习，再用它作为条件驱动潜在扩散模型，只需少量配对样本就能重建所见图像。论文报告在 100 类语义分类上比此前最佳提高 66%，在生成质量（FID）上提高 41%。",
+   "idea_en": "Pretrain on brain data the way language models pretrain on text, then let diffusion draw.",
+   "idea_zh": "像语言模型预训练文本那样先预训练脑数据，再让扩散模型来画。",
+   "method": "Masked autoencoder on large unlabelled fMRI, double-conditioned latent diffusion fine-tuned on paired data.",
+   "method_zh": "在大量无标注 fMRI 上训练掩码自编码器，再用配对数据微调双重条件的潜在扩散模型。",
+   "keywords": [
+    "MinD-Vis",
+    "masked brain modelling",
+    "latent diffusion",
+    "CVPR 2023"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2211.06956",
+    "arxiv": "2211.06956",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "CVPR 2023",
+    "title": "Seeing Beyond the Brain: Conditional Diffusion Model with Sparse Masked Modeling for Vision Decoding"
+   },
+   "source_url": "https://mind-vis.github.io/",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2211.06956v3/first_fig.png",
+     "kind": "figure",
+     "credit": "Chen et al. 2023, arXiv:2211.06956, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://arxiv.org/html/2211.06956v3"
+    }
+   ],
+   "verified": "arxiv abs page (comment: accepted by CVPR 2023) 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "ozcelik-2023-brain-diffuser",
+   "title": "Natural scene reconstruction from fMRI signals using generative latent diffusion",
+   "year": 2023,
+   "date": "2023-09-20",
+   "authors": "Furkan Ozcelik, Rufin VanRullen",
+   "groups": [],
+   "sub": "vision",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Brain-Diffuser reconstructs complex scenes in two stages: a very deep VAE recovers layout and low-level properties from fMRI, then Versatile Diffusion, conditioned on predicted text and visual features, produces the final image. It outperformed previous models on the Natural Scenes Dataset, and synthetic fMRI from single regions of interest produced 'ROI-optimal' scenes.",
+   "description_zh": "Brain-Diffuser 分两步重建复杂场景：先用极深 VAE 从 fMRI 恢复布局和低层属性，再以预测出的文本和视觉特征为条件，用 Versatile Diffusion 生成最终图像。它在 Natural Scenes Dataset 上超过此前模型；用单个脑区的合成 fMRI 输入，还能生成该区“最偏好”的场景。",
+   "idea_en": "First the layout, then the meaning: two generators split the job of seeing.",
+   "idea_zh": "先画布局，再填意义：两个生成器分工完成“看见”。",
+   "method": "Ridge regression from fMRI to VDVAE latents and to CLIP text/vision features; Versatile Diffusion image-to-image generation.",
+   "method_zh": "用岭回归把 fMRI 映射到 VDVAE 潜变量以及 CLIP 文本和视觉特征，再用 Versatile Diffusion 做图生图。",
+   "keywords": [
+    "Brain-Diffuser",
+    "Versatile Diffusion",
+    "VDVAE",
+    "Natural Scenes Dataset"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41598-023-42891-8",
+    "arxiv": "",
+    "doi": "10.1038/s41598-023-42891-8",
+    "pmid": "37731047",
+    "pmcid": "PMC10511448",
+    "venue": "Scientific Reports",
+    "title": "Natural scene reconstruction from fMRI signals using generative latent diffusion"
+   },
+   "code_url": "https://github.com/ozcelikfu/brain-diffuser",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2a98/10511448/f651d2c3e86c/41598_2023_42891_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Ozcelik & VanRullen 2023, Scientific Reports, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10511448/"
+    }
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "li-2024-eeg-visual-decoding",
+   "title": "Visual Decoding and Reconstruction via EEG Embeddings with Guided Diffusion",
+   "year": 2024,
+   "date": "2024-03-12",
+   "authors": "Dongyang Li, Chen Wei, Shiying Li, Jiachen Zou, Haoyang Qin, Quanying Liu",
+   "groups": [],
+   "sub": "vision",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "eeg",
+    "meg"
+   ],
+   "access": "non-invasive",
+   "description": "An EEG encoder called the Adaptive Thinking Mapper projects EEG into CLIP embedding space; a two-stage pipeline then refines the embedding with a diffusion prior, adds a blurry image and a caption decoded from EEG, and feeds them to a pretrained diffusion model for zero-shot image reconstruction. The framework was also applied to MEG and analysed by time window and brain region.",
+   "description_zh": "名为 Adaptive Thinking Mapper 的 EEG 编码器把脑电投射到 CLIP 嵌入空间；随后两阶段流程用扩散先验细化嵌入，再加上从 EEG 解码出的模糊图像与文字描述，一起输入预训练扩散模型，实现零样本图像重建。该框架也用于 MEG，并按时间窗和脑区做了分析。",
+   "idea_en": "Image reconstruction from a cheap EEG cap rather than a scanner.",
+   "idea_zh": "不靠扫描仪，用便宜的脑电帽重建图像。",
+   "method": "Contrastive EEG-to-CLIP encoder, diffusion prior, low-level blurry-image decoding and caption guidance into a pretrained diffusion model.",
+   "method_zh": "训练 EEG 到 CLIP 的对比编码器，结合扩散先验、低层模糊图解码与文字引导，输入预训练扩散模型。",
+   "note": "Venue from the authors' repository (accepted to NeurIPS 2024). EEG reconstructions mainly recover category-level content.",
+   "note_zh": "会议信息来自作者代码库（已被 NeurIPS 2024 接收）。EEG 重建主要恢复类别层面的内容。",
+   "keywords": [
+    "EEG",
+    "ATM",
+    "zero-shot reconstruction",
+    "NeurIPS 2024"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2403.07721",
+    "arxiv": "2403.07721",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2024",
+    "title": "Visual Decoding and Reconstruction via EEG Embeddings with Guided Diffusion"
+   },
+   "code_url": "https://github.com/ncclab-sustech/EEG_Image_decode",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/ncclab-sustech/EEG_Image_decode/main/imgs/fig-genexample.png",
+     "kind": "og",
+     "credit": "Li et al. 2024, EEG_Image_decode repository",
+     "licence": "© the authors, from the project repository",
+     "source": "https://github.com/ncclab-sustech/EEG_Image_decode"
+    }
+   ],
+   "verified": "arxiv abs page + GitHub README 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "shirakawa-2025-spurious-reconstruction",
+   "title": "Spurious reconstruction from brain activity",
+   "year": 2025,
+   "date": "2024-05-16",
+   "authors": "Ken Shirakawa, Yoshihiro Nagano, Misato Tanaka, Shuntaro C. Aoki, … Yukiyasu Kamitani",
+   "groups": [
+    "kamitani-lab"
+   ],
+   "sub": "vision",
+   "also": [
+    "society"
+   ],
+   "kind": "paper",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "A case study of text-guided reconstruction methods trained on the Natural Scenes Dataset found poor reconstructions on a different dataset. Clustered, overlapping training and test images lead to 'output dimension collapse', and the authors conclude that the apparent realism comes from classification into trained categories plus diffusion-model hallucination rather than genuine visual reconstruction.",
+   "description_zh": "这项案例研究考察了在 Natural Scenes Dataset 上训练、以文本引导的重建方法，发现它们在另一套数据上重建效果很差。训练集和测试集图像语义聚集、相互重叠，会导致“输出维度坍缩”。作者认为，这些重建之所以显得逼真，是因为先被归入训练过的类别，再由扩散模型“幻觉”补全，而不是真正的视觉重建。",
+   "idea_en": "A beautiful reconstruction may be a good guess plus a confident generator.",
+   "idea_zh": "漂亮的重建，可能只是猜对了类别再加上一个自信的生成器。",
+   "method": "Re-test published NSD pipelines on an independent dataset, UMAP analysis of feature diversity, and simulations of output dimension collapse.",
+   "method_zh": "在独立数据集上重新测试已发表的 NSD 方法，用 UMAP 分析特征多样性，并模拟输出维度坍缩。",
+   "note": "The key critique to read alongside Takagi 2023, MindEye and Brain-Diffuser.",
+   "note_zh": "阅读 Takagi 2023、MindEye 和 Brain-Diffuser 时最应对照的批评。",
+   "keywords": [
+    "critique",
+    "hallucination",
+    "output dimension collapse",
+    "dataset shift"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.neunet.2025.107515",
+    "arxiv": "2405.10078",
+    "doi": "10.1016/j.neunet.2025.107515",
+    "pmid": "40499302",
+    "pmcid": "",
+    "venue": "Neural Networks",
+    "title": "Spurious reconstruction from brain activity"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2405.10078v5/Fig_01.png",
+     "kind": "figure",
+     "credit": "Shirakawa et al. 2025, arXiv:2405.10078, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2405.10078v5"
+    }
+   ],
+   "verified": "pubmed + arxiv 2026-12-17",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "horikawa-2013-dream-decoding",
+   "title": "Neural decoding of visual imagery during sleep",
+   "year": 2013,
+   "date": "2013-04-04",
+   "authors": "Tomoyasu Horikawa, Masako Tamaki, Yoichi Miyawaki, Yukiyasu Kamitani",
+   "sub": "imagery",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri",
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "description": "Participants were woken repeatedly at sleep onset and reported what they had seen; machine-learning decoders trained on fMRI responses to waking images, with verbal reports linked to lexical and image databases, then classified, detected and identified the contents of these hypnagogic images. The result showed that visual experience during sleep is represented by activity patterns shared with perception.",
+   "description_zh": "被试在入睡阶段被反复唤醒并报告刚才“看到”的东西；研究者借助词汇与图像数据库把口头报告与 fMRI 模式联系起来，用清醒时看图的脑活动训练解码器，进而对睡眠中心像的内容进行分类、检测和识别。结果表明，睡眠中的视觉体验与清醒知觉共享相同的脑活动模式。",
+   "idea_en": "The first objective readout of what someone was seeing in a dream.",
+   "idea_zh": "第一次客观读出一个人梦里看到了什么。",
+   "method": "Simultaneous fMRI and EEG at sleep onset, verbal reports mapped to WordNet categories, decoders trained on stimulus-induced activity in visual cortex.",
+   "method_zh": "在入睡期同步记录 fMRI 和 EEG，把口头报告映射到 WordNet 类别，用视觉皮层对图片的反应训练解码器。",
+   "note": "Decodes object categories of sleep-onset imagery (not full REM dreams), in three participants.",
+   "note_zh": "解码的是入睡期心像中的物体类别（而非完整的快速眼动期梦境），共三名被试。",
+   "keywords": [
+    "dream decoding",
+    "sleep onset",
+    "Kamitani lab",
+    "ATR"
+   ],
+   "paper": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23558170/",
+    "arxiv": "",
+    "doi": "10.1126/science.1234330",
+    "pmid": "23558170",
+    "pmcid": "",
+    "venue": "Science",
+    "title": "Neural decoding of visual imagery during sleep"
+   },
+   "source_url": "https://bicr.atr.jp/dni/en/research-projects/neural-decoding-of-visual-imagery-during-sleep/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=inaH_i_TjV4",
+    "credit": "KamitaniLab"
+   },
+   "images": [
+    {
+     "url": "https://bicr.atr.jp/dni/dni-content/uploads/2014/08/fig1.png",
+     "kind": "og",
+     "credit": "ATR Department of Neuroinformatics, project page",
+     "licence": "© ATR, from the lab page",
+     "source": "https://bicr.atr.jp/dni/en/research-projects/neural-decoding-of-visual-imagery-during-sleep/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "field": "decoding"
+  },
+  {
+   "id": "horikawa-2017-dreamed-objects-dnn",
+   "title": "Hierarchical Neural Representation of Dreamed Objects Revealed by Brain Decoding with Deep Neural Network Features",
+   "year": 2017,
+   "date": "2017-01-31",
+   "authors": "Tomoyasu Horikawa, Yukiyasu Kamitani",
+   "sub": "imagery",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Decoders trained on waking fMRI to predict features from several layers of an object-recognition network were applied to the 2013 dream fMRI data. Decoded features correlated with those of the dreamed object categories at mid- to high-level layers, and the dreamed category could be identified above chance by matching decoded features to category averages.",
+   "description_zh": "研究用清醒时的 fMRI 训练解码器，预测物体识别网络多个层的特征，再把它用于 2013 年的梦境 fMRI 数据。解码出的特征在中高层与所梦物体类别的特征正相关；把解码特征与各类别平均特征匹配，可以以高于随机的水平识别出梦到的类别。",
+   "idea_en": "Dreams reuse the brain's mid-to-high-level visual feature hierarchy.",
+   "idea_zh": "梦境调用了大脑中高层的视觉特征层级。",
+   "method": "Feature decoders (DNN layers) trained on stimulus-induced fMRI, applied to sleep-onset fMRI and matched to category-average features from ImageNet.",
+   "method_zh": "用刺激诱发的 fMRI 训练 DNN 各层特征解码器，应用于入睡期 fMRI，并与 ImageNet 类别平均特征匹配。",
+   "keywords": [
+    "dreams",
+    "DNN features",
+    "feature decoding",
+    "Kamitani lab"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/fncom.2017.00004",
+    "arxiv": "",
+    "doi": "10.3389/fncom.2017.00004",
+    "pmid": "28197089",
+    "pmcid": "PMC5281549",
+    "venue": "Frontiers in Computational Neuroscience",
+    "title": "Hierarchical Neural Representation of Dreamed Objects Revealed by Brain Decoding with Deep Neural Network Features"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/eaf7/5281549/6771abd5aa11/fncom-11-00004-g0001.jpg",
+     "kind": "figure",
+     "credit": "Horikawa & Kamitani 2017, Front. Comput. Neurosci., Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5281549/"
+    }
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "horikawa-2017-generic-object-decoding",
+   "title": "Generic decoding of seen and imagined objects using hierarchical visual features",
+   "year": 2017,
+   "date": "2017-05-22",
+   "authors": "Tomoyasu Horikawa, Yukiyasu Kamitani",
+   "sub": "imagery",
+   "also": [
+    "alignment"
+   ],
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Instead of classifying among trained categories, fMRI was decoded into visual features, including those of a deep convolutional network, and the predicted features were matched against features computed for many object images. This identified seen and imagined object categories beyond the training set; lower and higher visual areas best predicted lower and higher network layers, and imagery recruited representations from higher to lower levels.",
+   "description_zh": "研究不再只在训练过的类别中做分类，而是把 fMRI 解码为视觉特征（包括深度卷积网络的特征），再与大量物体图像的特征比对，从而识别训练集之外的所见和所想物体类别。低级和高级视觉区分别最能预测网络的低层和高层；想象时，表征是从高层逐步调动到低层的。",
+   "idea_en": "Decode features, not labels, and you can name objects the decoder never saw.",
+   "idea_zh": "解码特征而不是标签，就能说出解码器从未见过的物体。",
+   "method": "Linear regression from visual cortex fMRI to CNN layer features; category identification by correlation with feature averages over ImageNet images.",
+   "method_zh": "用线性回归把视觉皮层 fMRI 映射到 CNN 各层特征，再通过与 ImageNet 图像平均特征的相关性识别类别。",
+   "keywords": [
+    "generic object decoding",
+    "CNN",
+    "imagery",
+    "brain-machine homology"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/ncomms15037",
+    "arxiv": "",
+    "doi": "10.1038/ncomms15037",
+    "pmid": "28530228",
+    "pmcid": "PMC5458127",
+    "venue": "Nature Communications",
+    "title": "Generic decoding of seen and imagined objects using hierarchical visual features"
+   },
+   "code_url": "https://github.com/KamitaniLab/GenericObjectDecoding",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a2ad/5458127/1a7bae67e6f9/ncomms15037-f1.jpg",
+     "kind": "figure",
+     "credit": "Horikawa & Kamitani 2017, Nature Communications, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5458127/"
+    }
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "cheng-2023-illusion-reconstruction",
+   "title": "Reconstructing visual illusory experiences from human brain activity",
+   "year": 2023,
+   "date": "2023-11-15",
+   "authors": "Fan L. Cheng, Tomoyasu Horikawa, Kei Majima, Misato Tanaka, … Yukiyasu Kamitani",
+   "sub": "imagery",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "A reconstruction model trained only on natural images was tested on two illusions, illusory lines and neon colour spreading. The reconstructions showed lines and colours that match what people experience rather than what is physically on the screen, and these varied with the visual area used as the source.",
+   "description_zh": "一个只用自然图像训练的重建模型，被用来测试两种错觉：错觉轮廓线和霓虹色扩散。重建图像中出现的线条和颜色与人们的主观体验一致，而不是屏幕上的物理内容，并且随所用视觉皮层区域而变化。",
+   "idea_en": "Reconstruct what people experience, not what is on the screen.",
+   "idea_zh": "重建人感受到的，而不是屏幕上显示的。",
+   "method": "DNN-feature decoding from visual cortex fMRI plus image optimisation with a generator, trained on natural images and tested on illusory stimuli.",
+   "method_zh": "从视觉皮层 fMRI 解码 DNN 特征，再用生成器优化图像；用自然图像训练，用错觉刺激测试。",
+   "keywords": [
+    "visual illusions",
+    "neon colour spreading",
+    "subjective experience",
+    "Kamitani lab"
+   ],
+   "paper": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10651116/",
+    "arxiv": "",
+    "doi": "10.1126/sciadv.adj3906",
+    "pmid": "37967184",
+    "pmcid": "PMC10651116",
+    "venue": "Science Advances",
+    "title": "Reconstructing visual illusory experiences from human brain activity"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9229/10651116/98f255e40986/sciadv.adj3906-f1.jpg",
+     "kind": "figure",
+     "credit": "Cheng et al. 2023, Science Advances, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10651116/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed + PMC licence 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "field": "decoding"
+  },
+  {
+   "id": "kneeland-2025-nsd-imagery",
+   "title": "NSD-Imagery: A benchmark dataset for extending fMRI vision decoding methods to mental imagery",
+   "year": 2025,
+   "date": "2025-06-07",
+   "authors": "Reese Kneeland, Paul S. Scotti, Ghislain St-Yves, Jesse Breedlove, … Thomas Naselaris",
+   "sub": "imagery",
+   "kind": "dataset",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "NSD-Imagery adds 7T fMRI recorded while the Natural Scenes Dataset participants held mental images in mind, so that decoders trained on seen images can be tested on imagined ones. Benchmarking MindEye1, MindEye2, Brain-Diffuser, iCNN and Takagi et al. showed that performance on mental images is largely decoupled from performance on vision; simple linear and multimodal decoders generalised better than complex ones.",
+   "description_zh": "NSD-Imagery 为 Natural Scenes Dataset 的同一批被试补充了心理想象时的 7T fMRI，使在“看到的图”上训练的解码器可以在“想象的图”上接受检验。对 MindEye1、MindEye2、Brain-Diffuser、iCNN 和 Takagi 等方法的评测表明，心像重建表现与视觉重建表现基本脱钩；简单的线性和多模态解码器比复杂模型泛化得更好。",
+   "idea_en": "The best decoder of what you see is not the best decoder of what you imagine.",
+   "idea_zh": "最会解码“所见”的模型，不一定最会解码“所想”。",
+   "method": "Additional 7T imagery sessions in NSD participants; cross-decoding benchmark of open NSD-trained models.",
+   "method_zh": "对 NSD 被试追加 7T 心像扫描，并对公开的 NSD 训练模型做跨条件解码评测。",
+   "keywords": [
+    "NSD-Imagery",
+    "mental imagery",
+    "benchmark",
+    "CVPR 2025"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2506.06898",
+    "arxiv": "2506.06898",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "CVPR 2025",
+    "title": "NSD-Imagery: A benchmark dataset for extending fMRI vision decoding methods to mental imagery"
+   },
+   "data_url": "https://naturalscenesdataset.org/",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2506.06898v1/figures/Dataset_Figure-small.png",
+     "kind": "figure",
+     "credit": "Kneeland et al. 2025, arXiv:2506.06898, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://arxiv.org/html/2506.06898v1"
+    }
+   ],
+   "verified": "arxiv abs page (Published at CVPR 2025) 2026-12-17",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "shirakawa-2025-imagery-reanalysis",
+   "title": "Advancing credibility and transparency in brain-to-image reconstruction research: Reanalysis of Koide-Majima, Nishimoto, and Majima (Neural Networks, 2024)",
+   "year": 2025,
+   "date": "2025-11-11",
+   "authors": "Ken Shirakawa, Yoshihiro Nagano, Misato Tanaka, Fan L. Cheng, Yukiyasu Kamitani",
+   "sub": "imagery",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "An independent reanalysis of a 2024 study that claimed a major advance in reconstructing mental imagery. The authors report selective reporting of best examples, inflation by circular metrics, no advantage over existing techniques in fair baselines, and a 'Bayesian' sampling component that gives results identical to standard optimisation.",
+   "description_zh": "这是对一项 2024 年声称在心像重建上取得重大进展的研究所做的独立再分析。作者指出：原文只挑选最好的样例报告，循环指标抬高了表现，在公平基线比较下没有优于现有方法，而所谓“贝叶斯”采样部分的结果与标准优化完全相同。",
+   "idea_en": "Imagery reconstructions need the same scrutiny as any extraordinary claim.",
+   "idea_zh": "心像重建和任何非凡的主张一样，需要严格检验。",
+   "method": "Re-running the published method with fair baselines, non-circular perceptual metrics and ablation of the sampling component.",
+   "method_zh": "用公平基线、非循环的感知指标重新运行原方法，并对采样部分做消融。",
+   "note": "Commentary preprint; the original study is Koide-Majima, Nishimoto & Majima, Neural Networks 2024 (doi 10.1016/j.neunet.2023.11.024).",
+   "note_zh": "评论性预印本；被再分析的原文为 Koide-Majima、Nishimoto 与 Majima 发表于 Neural Networks 2024 的论文（doi 10.1016/j.neunet.2023.11.024）。",
+   "keywords": [
+    "reanalysis",
+    "mental imagery",
+    "credibility",
+    "circular metrics"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2511.07960",
+    "arxiv": "2511.07960",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Advancing credibility and transparency in brain-to-image reconstruction research: Reanalysis of Koide-Majima, Nishimoto, and Majima (Neural Networks, 2024)"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2511.07960v1/fig_01.png",
+     "kind": "figure",
+     "credit": "Shirakawa et al. 2025, arXiv:2511.07960, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2511.07960v1"
+    }
+   ],
+   "verified": "arxiv abs page 2026-12-17",
+   "kind": "paper",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "tang-2023-semantic-decoder",
+   "title": "Semantic reconstruction of continuous language from non-invasive brain recordings",
+   "year": 2023,
+   "date": "2023-05-01",
+   "authors": "Jerry Tang, Amanda LeBel, Shailee Jain, Alexander G. Huth",
+   "sub": "language",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "A decoder reads cortical semantic representations from fMRI and generates intelligible word sequences that recover the meaning of perceived speech, imagined speech and even silent videos. Language could be decoded separately from several cortical regions, and the authors found that the participant's cooperation was needed both to train and to apply the decoder.",
+   "description_zh": "解码器从 fMRI 中读取皮层的语义表征，生成可理解的词序列，能还原被试听到的话、想象中说的话，甚至无声视频的意义。多个皮层区域都能各自解码出连续语言；作者还发现，无论训练还是使用解码器，都需要被试的配合。",
+   "idea_en": "Not a transcript but the gist: a language model guesses words until they fit the brain.",
+   "idea_zh": "不是逐字转写而是大意：语言模型不断猜词，直到与大脑反应吻合。",
+   "method": "fMRI encoding models trained on many hours of narrative stories score candidate word sequences proposed by a GPT language model in a beam search.",
+   "method_zh": "用每人多小时故事收听数据训练的 fMRI 编码模型，对 GPT 语言模型在束搜索中提出的候选续写打分。",
+   "note": "Recovers gist, not exact words; tested resistance shows mental privacy depends on cooperation for now.",
+   "note_zh": "还原的是大意而非原词；抵抗测试表明，目前的精神隐私依赖于被试是否配合。",
+   "keywords": [
+    "semantic decoding",
+    "GPT",
+    "mental privacy",
+    "Huth lab"
+   ],
+   "paper": {
+    "url": "https://www.nature.com/articles/s41593-023-01304-9",
+    "arxiv": "",
+    "doi": "10.1038/s41593-023-01304-9",
+    "pmid": "37127759",
+    "pmcid": "PMC11304553",
+    "venue": "Nature Neuroscience",
+    "title": "Semantic reconstruction of continuous language from non-invasive brain recordings"
+   },
+   "source_url": "https://news.utexas.edu/2023/05/01/brain-activity-decoder-can-reveal-stories-in-peoples-minds/",
+   "images": [
+    {
+     "url": "https://news.utexas.edu/wp-content/uploads/2023/05/brain-thoughts5x3.png",
+     "kind": "press",
+     "credit": "UT News, 1 May 2023",
+     "licence": "© The University of Texas at Austin, press image",
+     "source": "https://news.utexas.edu/2023/05/01/brain-activity-decoder-can-reveal-stories-in-peoples-minds/"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt"
+   ],
+   "dnt": "tang2023",
+   "verified": "crossref + nature.com abstract 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "field": "decoding"
+  },
+  {
+   "id": "tang-2025-cross-participant-decoding",
+   "title": "Semantic language decoding across participants and stimulus modalities",
+   "year": 2025,
+   "date": "2025-02-06",
+   "authors": "Jerry Tang, Alexander G. Huth",
+   "sub": "language",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Semantic decoders were trained on reference participants and transferred to a goal participant by functional alignment, without any linguistic training data from that person. Predictions were semantically related to the stimulus words even when alignment used movies with no language, and decoders did not depend on any single brain region, a step toward people with aphasia.",
+   "description_zh": "研究先在参照被试上训练语义解码器，再通过功能对齐迁移到目标被试，完全不需要目标被试的语言训练数据。即使只用没有语言内容的电影做对齐，解码结果仍与刺激词语义相关；解码器也不依赖任何单一脑区，这是走向失语症患者应用的一步。",
+   "idea_en": "Align brains with a silent movie, then borrow someone else's language decoder.",
+   "idea_zh": "用一部无声电影对齐大脑，再借用别人的语言解码器。",
+   "method": "Functional alignment between participants using story or movie fMRI, then transfer of fMRI semantic decoders.",
+   "method_zh": "用故事或电影 fMRI 在被试间做功能对齐，再迁移 fMRI 语义解码器。",
+   "keywords": [
+    "cross-participant decoding",
+    "functional alignment",
+    "aphasia"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cub.2025.01.024",
+    "arxiv": "",
+    "doi": "10.1016/j.cub.2025.01.024",
+    "pmid": "39919742",
+    "pmcid": "PMC11903136",
+    "venue": "Current Biology",
+    "title": "Semantic language decoding across participants and stimulus modalities"
+   },
+   "source_url": "https://news.utexas.edu/2025/02/06/improved-brain-decoder-holds-promise-for-communication-in-people-with-aphasia/",
+   "images": [
+    {
+     "url": "https://news.utexas.edu/wp-content/uploads/2025/02/blobid0_1738863460590.jpg",
+     "kind": "press",
+     "credit": "UT News, 6 February 2025",
+     "licence": "© The University of Texas at Austin, press image",
+     "source": "https://news.utexas.edu/2025/02/06/improved-brain-decoder-holds-promise-for-communication-in-people-with-aphasia/"
+    }
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "horikawa-2025-mind-captioning",
+   "title": "Mind captioning: Evolving descriptive text of mental content from human brain activity",
+   "year": 2025,
+   "date": "2025-11-05",
+   "authors": "Tomoyasu Horikawa",
+   "sub": "language",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Linear decoders translate fMRI evoked by videos into semantic features of captions computed by a deep language model; candidate sentences are then evolved by word replacement and interpolation until their features match the decoded ones. The result is well-structured descriptions of viewed content, produced even without the canonical language network, and the method also verbalised recalled videos.",
+   "description_zh": "线性解码器把观看视频时的 fMRI 转换为深度语言模型计算出的字幕语义特征；然后通过替换词语和插值，不断“进化”候选句子，直到其特征与解码特征一致。由此得到结构完整、能准确描述所见内容的句子，而且不依赖经典语言网络；该方法还能把回忆的视频内容说出来。",
+   "idea_en": "Evolve a sentence until it matches what the visual brain holds: words for nonverbal thought.",
+   "idea_zh": "让一句话不断进化，直到与视觉脑中的内容吻合：为非语言的思维配上文字。",
+   "method": "Linear decoding into a deep language model's caption features, plus iterative text optimisation with word replacement and interpolation.",
+   "method_zh": "用线性模型把 fMRI 解码为深度语言模型的字幕特征，再通过词替换与插值迭代优化文本。",
+   "note": "Single author (NTT Communication Science Laboratories); suggested as a route for people with aphasia.",
+   "note_zh": "单一作者（NTT Communication Science Laboratories）；作者认为可为失语症患者提供另一条沟通途径。",
+   "keywords": [
+    "mind captioning",
+    "brain-to-text",
+    "recall",
+    "NTT"
+   ],
+   "paper": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41191769/",
+    "arxiv": "",
+    "doi": "10.1126/sciadv.adw1464",
+    "pmid": "41191769",
+    "pmcid": "PMC12588295",
+    "venue": "Science Advances",
+    "title": "Mind captioning: Evolving descriptive text of mental content from human brain activity"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b15d/12588295/6c19c613d98d/sciadv.adw1464-f1.jpg",
+     "kind": "figure",
+     "credit": "Horikawa 2025, Science Advances, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12588295/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed + PMC licence 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "field": "decoding"
+  },
+  {
+   "id": "defossez-2023-speech-perception-meg",
+   "title": "Decoding speech perception from non-invasive brain recordings",
+   "year": 2023,
+   "date": "2022-08-25",
+   "authors": "Alexandre Défossez, Charlotte Caucheteux, Jérémy Rapin, Ori Kabeli, Jean-Rémi King",
+   "sub": "language",
+   "systems": [
+    "human",
+    "audio-model"
+   ],
+   "signals": [
+    "meg",
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "description": "A contrastively trained model decodes self-supervised speech representations from MEG and EEG pooled from four public datasets with 175 volunteers listening to stories and sentences. From 3 s of MEG it identifies the matching speech segment among more than 1,000 possibilities with up to 41% accuracy on average, and over 80% in the best participants.",
+   "description_zh": "一个用对比学习训练的模型，从四个公开数据集（共 175 名听故事和句子的志愿者）的 MEG 和 EEG 中解码自监督语音表征。只用 3 秒 MEG，它就能在 1,000 多个候选中找出对应的语音片段，平均准确率最高 41%，最佳被试超过 80%。",
+   "idea_en": "Match brain waves to speech embeddings, not to words: a retrieval route to non-invasive speech decoding.",
+   "idea_zh": "把脑波与语音嵌入而不是与词对齐：一条非侵入语音解码的检索路线。",
+   "method": "Shared convolutional brain encoder with subject layers, CLIP-style contrastive loss against pretrained self-supervised speech features.",
+   "method_zh": "带被试层的共享卷积脑编码器，以 CLIP 式对比损失对齐预训练的自监督语音特征。",
+   "note": "Decodes perceived (heard) speech, not intended speech.",
+   "note_zh": "解码的是听到的语音，而不是想说的话。",
+   "keywords": [
+    "MEG",
+    "EEG",
+    "contrastive learning",
+    "Meta"
+   ],
+   "paper": {
+    "url": "https://www.nature.com/articles/s42256-023-00714-5",
+    "arxiv": "2208.12266",
+    "doi": "10.1038/s42256-023-00714-5",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature Machine Intelligence",
+    "title": "Decoding speech perception from non-invasive brain recordings"
+   },
+   "images": [
+    {
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42256-023-00714-5/MediaObjects/42256_2023_714_Fig1_HTML.png",
+     "kind": "figure",
+     "credit": "Défossez et al. 2023, Nature Machine Intelligence, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.nature.com/articles/s42256-023-00714-5"
+    }
+   ],
+   "verified": "crossref + arxiv 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "levy-2026-brain2qwerty",
+   "title": "Noninvasive decoding of typed sentences from human brain activity",
+   "year": 2026,
+   "authors": "Jarod Lévy, Mingfang Zhang, Svetlana Pinet, Jérémy Rapin, … Jean-Rémi King",
+   "sub": "language",
+   "also": [
+    "bci"
+   ],
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "meg",
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "description": "Brain2Qwerty decodes sentences from EEG or MEG while 35 healthy volunteers type briefly memorised sentences on a QWERTY keyboard. With MEG it reaches an average character error rate of 29%, against 65% for EEG, and 18% for the best participants, perfectly decoding some sentences outside the training set.",
+   "description_zh": "Brain2Qwerty 在 35 名健康志愿者用 QWERTY 键盘输入刚记住的句子时，从 EEG 或 MEG 中解码这些句子。使用 MEG 时平均字符错误率为 29%，EEG 为 65%，最佳被试为 18%，部分训练集之外的句子可以被完全正确地解码。",
+   "idea_en": "Typing as a window: MEG reads sentences as people type them, no surgery needed.",
+   "idea_zh": "以打字为窗口：无需手术，MEG 就能在人打字时读出句子。",
+   "method": "A deep network on MEG/EEG followed by a pretrained language model that corrects the decoded character sequence.",
+   "method_zh": "在 MEG/EEG 上用深度网络解码，再由预训练语言模型校正解码出的字符序列。",
+   "note": "Decoding depends partly on motor activity of typing; MEG needs a shielded room. Preprint first posted as arXiv:2502.17480 (2025).",
+   "note_zh": "解码部分依赖打字的运动活动；MEG 需要屏蔽室。预印本最早为 arXiv:2502.17480（2025）。",
+   "keywords": [
+    "Brain2Qwerty",
+    "MEG",
+    "typing",
+    "Meta"
+   ],
+   "paper": {
+    "url": "https://www.nature.com/articles/s41593-026-02303-2",
+    "arxiv": "2502.17480",
+    "doi": "10.1038/s41593-026-02303-2",
+    "pmid": "42374156",
+    "pmcid": "PMC13633113",
+    "venue": "Nature Neuroscience",
+    "title": "Noninvasive decoding of typed sentences from human brain activity"
+   },
+   "source_url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+   "images": [
+    {
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41593-026-02303-2/MediaObjects/41593_2026_2303_Fig1_HTML.png",
+     "kind": "figure",
+     "credit": "Lévy et al. 2026, Nature Neuroscience, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://www.nature.com/articles/s41593-026-02303-2"
+    }
+   ],
+   "verified": "crossref + nature.com abstract 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "dascoli-2024-723-participants",
+   "title": "Decoding individual words from non-invasive brain recordings across 723 participants",
+   "year": 2024,
+   "date": "2024-12-11",
+   "authors": "Stéphane d'Ascoli, Corentin Bel, Jérémy Rapin, Hubert Banville, … Jean-Rémi King",
+   "sub": "language",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "eeg",
+    "meg"
+   ],
+   "access": "non-invasive",
+   "description": "A deep learning pipeline decodes individual words from EEG and MEG in 723 participants exposed to five million written or spoken words in English, French or Dutch, including words absent from training. MEG and reading were easier to decode than EEG and listening, and more data per participant helped more than repeating stimuli across many participants.",
+   "description_zh": "一个深度学习流程从 723 名被试的 EEG 和 MEG 中解码单个词，这些被试共读或听了五百万个英语、法语或荷兰语单词，模型还能解码训练中没出现过的词。MEG 比 EEG 好解码、阅读比聆听好解码，而且每人采集更多数据比在很多人身上重复刺激更有效。",
+   "idea_en": "Scale up the people and the words, and non-invasive word decoding starts to generalise.",
+   "idea_zh": "把被试和词量做大，非侵入的单词解码开始能够泛化。",
+   "method": "Pooled training across datasets, devices and languages with contrastive word-embedding targets.",
+   "method_zh": "跨数据集、设备和语言联合训练，以词嵌入为对比学习目标。",
+   "note": "Preprint. No openly licensed image available.",
+   "note_zh": "预印本。没有可用的开放许可图片。",
+   "keywords": [
+    "word decoding",
+    "EEG",
+    "MEG",
+    "scaling",
+    "Meta"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2412.17829",
+    "arxiv": "2412.17829",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Decoding individual words from non-invasive brain recordings across 723 participants"
+   },
+   "verified": "arxiv abs page 2026-12-17",
+   "kind": "paper",
+   "images": [],
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "pereira-2018-universal-decoder",
+   "title": "Toward a universal decoder of linguistic meaning from brain activation",
+   "year": 2018,
+   "date": "2018-03-06",
+   "authors": "Francisco Pereira, Bin Lou, Brianna Pritchett, Samuel Ritter, … Evelina Fedorenko",
+   "sub": "language",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Words and sentences were represented as vectors in a semantic space built from large text corpora, and training stimuli were sampled to cover that space. Trained only on fMRI for individual concepts, the decoder recovered semantic vectors for sentences on concrete and abstract topics in two separate datasets, detailed enough to distinguish semantically similar sentences.",
+   "description_zh": "研究把词和句子表示为由大规模语料构建的语义空间中的向量，并有意抽样训练刺激以覆盖这一空间。解码器只用单个概念的 fMRI 训练，就能在两个独立数据集中，为具体和抽象话题的句子恢复语义向量，精细到能区分语义相近的句子。",
+   "idea_en": "Choose training words that span meaning-space, and the decoder generalises to whole sentences.",
+   "idea_zh": "选好覆盖整个语义空间的训练词，解码器就能推广到完整句子。",
+   "method": "Regression from fMRI to corpus-derived semantic vectors, with training stimuli sampled to span the semantic space.",
+   "method_zh": "用回归把 fMRI 映射到由语料得出的语义向量，训练刺激经抽样以覆盖整个语义空间。",
+   "keywords": [
+    "semantic vectors",
+    "universal decoder",
+    "sentence meaning"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-018-03068-4",
+    "arxiv": "",
+    "doi": "10.1038/s41467-018-03068-4",
+    "pmid": "29511192",
+    "pmcid": "PMC5840373",
+    "venue": "Nature Communications",
+    "title": "Toward a universal decoder of linguistic meaning from brain activation"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/49f5/5840373/d333a2bd7ee8/41467_2018_3068_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Pereira et al. 2018, Nature Communications, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5840373/"
+    }
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "marquardt-2026-silent-reading-eeg",
+   "title": "Decoding silent reading from non-invasive EEG",
+   "year": 2026,
+   "date": "2026-08-20",
+   "authors": "Ingo Marquardt, Anthilia Alchanat, Priyanka Jain",
+   "sub": "language",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "description": "Treating silent reading as a scalable proxy for inner speech, the authors recorded about 240,000 word presentations from one densely sampled participant over 393 runs (about 49 h) of 19-channel dry-electrode EEG. A contrastive decoder aligned to language-model embeddings retrieved words reliably above chance, including rare words, and performance scaled log-linearly with data with no sign of saturation.",
+   "description_zh": "作者把默读当作内部言语的可规模化替代任务，对一名被试密集采样：393 次记录（约 49 小时）的 19 通道干电极 EEG，共约 24 万次单词呈现。一个与大语言模型嵌入对齐的对比解码器能以稳定高于随机的水平检索出单词，包括少见词；表现随数据量呈对数线性增长，尚未饱和。",
+   "idea_en": "Inner speech decoding may be a data problem: 49 hours of one person reading.",
+   "idea_zh": "内部言语解码也许首先是数据问题：一个人读了 49 小时。",
+   "method": "Rapid serial visual presentation with randomised typography; convolutional EEG encoder plus causal transformer trained with a CLIP-style loss against LLM hidden states.",
+   "method_zh": "随机字体的快速序列视觉呈现；卷积 EEG 编码器加因果 Transformer，以 CLIP 式损失对齐大语言模型隐藏状态。",
+   "note": "Preprint, single participant, consumer-grade dry EEG; word retrieval rather than sentence generation.",
+   "note_zh": "预印本，单一被试，消费级干电极 EEG；做的是单词检索而非句子生成。",
+   "keywords": [
+    "silent reading",
+    "inner speech",
+    "dry EEG",
+    "scaling"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2608.20186",
+    "arxiv": "2608.20186",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Decoding silent reading from non-invasive EEG"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2608.20186v1/figures/figure_01_paradigm_and_pipeline.png",
+     "kind": "figure",
+     "credit": "Marquardt et al. 2026, arXiv:2608.20186, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2608.20186v1"
+    }
+   ],
+   "verified": "arxiv abs page 2026-12-17",
+   "kind": "paper",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "bellier-2023-pink-floyd-music",
+   "title": "Music can be reconstructed from human auditory cortex activity using nonlinear decoding models",
+   "year": 2023,
+   "date": "2023-08-15",
+   "authors": "Ludovic Bellier, Anaïs Llorens, Déborah Marciano, Aysegul Gunduz, … Robert T. Knight",
+   "sub": "sound",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "description": "Intracranial EEG from 29 epilepsy patients listening to a Pink Floyd song was used to reconstruct a recognisable version of the song with nonlinear decoding models. Encoding and decoding analyses showed right-hemisphere dominance for music, a primary role for the superior temporal gyrus, and a new STG subregion tuned to musical rhythm.",
+   "description_zh": "研究利用 29 名癫痫患者听一首 Pink Floyd 歌曲时的颅内脑电，用非线性解码模型重建出一段可辨认的歌曲。编码与解码分析显示，音乐感知以右半球为主，颞上回起核心作用，并发现了一个对音乐节奏敏感的颞上回新亚区。",
+   "idea_en": "'Another Brick in the Wall', played back from electrodes on the cortex.",
+   "idea_zh": "从皮层电极里“放”出《Another Brick in the Wall》。",
+   "method": "Stimulus reconstruction (spectrogram regression with linear and nonlinear models) from intracranial high-frequency activity, plus encoding models.",
+   "method_zh": "基于颅内高频活动做刺激重建（用线性与非线性模型回归声谱图），并结合编码模型分析。",
+   "note": "Invasive: electrodes were implanted for epilepsy monitoring, not for this study.",
+   "note_zh": "侵入式：电极是为癫痫监测而植入的，并非专为本研究。",
+   "keywords": [
+    "music reconstruction",
+    "Pink Floyd",
+    "iEEG",
+    "superior temporal gyrus"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1371/journal.pbio.3002176",
+    "arxiv": "",
+    "doi": "10.1371/journal.pbio.3002176",
+    "pmid": "37582062",
+    "pmcid": "PMC10427021",
+    "venue": "PLOS Biology",
+    "title": "Music can be reconstructed from human auditory cortex activity using nonlinear decoding models"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ab8e/10427021/2b1295de2fd4/pbio.3002176.g001.jpg",
+     "kind": "figure",
+     "credit": "Bellier et al. 2023, PLOS Biology, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10427021/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed + PMC licence 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "field": "decoding"
+  },
+  {
+   "id": "denk-2026-brain2music",
+   "title": "Text-to-music generation models capture musical semantic representations in the human brain",
+   "year": 2026,
+   "date": "2023-07-20",
+   "authors": "Timo I. Denk, Yu Takagi, Takuya Matsuyama, Andrea Agostinelli, … Shinji Nishimoto",
+   "sub": "sound",
+   "systems": [
+    "human",
+    "audio-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Music heard in the scanner was reconstructed from fMRI either by retrieval or by conditioning Google's MusicLM generator on brain-derived embeddings; the generated music resembled the stimuli in genre, instrumentation and mood. Encoding analyses showed that semantic information from music and from purely textual descriptions of music is represented in largely overlapping regions around auditory cortex.",
+   "description_zh": "研究从 fMRI 中重建被试在扫描仪里听到的音乐：要么检索，要么把脑信号得到的嵌入作为条件输入 Google 的 MusicLM 生成音乐，生成结果在曲风、乐器和情绪上与原曲相似。编码分析显示，来自音乐本身和来自音乐文字描述的语义信息，在听觉皮层周围的表征区域大面积重叠。",
+   "idea_en": "Brain2Music: an fMRI scan becomes a prompt for a music generator.",
+   "idea_zh": "Brain2Music：一次 fMRI 扫描变成了音乐生成模型的提示词。",
+   "method": "Regression from fMRI to music embeddings, then retrieval or MusicLM generation; voxel-wise encoding models built on MusicLM components.",
+   "method_zh": "把 fMRI 回归到音乐嵌入，再做检索或用 MusicLM 生成；并以 MusicLM 各组件做逐体素编码模型。",
+   "note": "First posted as 'Brain2Music: Reconstructing Music from Human Brain Activity' (arXiv:2307.11078, 2023).",
+   "note_zh": "最早以《Brain2Music: Reconstructing Music from Human Brain Activity》发布于 arXiv（2307.11078，2023）。",
+   "keywords": [
+    "Brain2Music",
+    "MusicLM",
+    "music decoding",
+    "Google"
+   ],
+   "paper": {
+    "url": "https://www.nature.com/articles/s41467-025-66731-7",
+    "arxiv": "2307.11078",
+    "doi": "10.1038/s41467-025-66731-7",
+    "pmid": "41318557",
+    "pmcid": "PMC12770365",
+    "venue": "Nature Communications",
+    "title": "Text-to-music generation models capture musical semantic representations in the human brain"
+   },
+   "source_url": "https://google-research.github.io/seanet/brain2music/",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0f9/12770365/e676422795b9/41467_2025_66731_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Denk et al. 2026, Nature Communications, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12770365/"
+    }
+   ],
+   "verified": "crossref + nature.com abstract + arxiv journal_ref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "park-2025-sound-reconstruction",
+   "title": "Natural sounds can be reconstructed from human neuroimaging data using deep neural network representation",
+   "year": 2025,
+   "date": "2025-07-23",
+   "authors": "Jong-Yun Park, Mitsuaki Tsukamoto, Misato Tanaka, Yukiyasu Kamitani",
+   "sub": "sound",
+   "systems": [
+    "human",
+    "audio-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Auditory DNN features decoded from auditory cortex fMRI drove an audio-generative model to reconstruct natural sounds; DNN features beat spectrotemporal and modulation features. Reconstructions kept short-term spectral properties and the timbre of speech, animal calls and instruments but not longer temporal sequences, and in a cocktail-party task they resembled the attended sound more than the unattended one in some participants.",
+   "description_zh": "研究从听觉皮层 fMRI 中解码听觉 DNN 特征，再由音频生成模型重建自然声音；DNN 特征优于声谱时间特征和调制特征。重建声音保留了短时频谱特性，以及语音、动物叫声和乐器的音色，但无法还原较长的时间序列；在“鸡尾酒会”注意任务中，部分被试的重建更像被注意的那个声音。",
+   "idea_en": "Hear what someone heard: timbre survives the slow scanner, melody does not.",
+   "idea_zh": "听见别人听到的：音色能穿过缓慢的扫描仪，旋律却不行。",
+   "method": "Decoding of hierarchical auditory DNN features from fMRI, then an audio-generative model to synthesise sound.",
+   "method_zh": "从 fMRI 解码层级化的听觉 DNN 特征，再用音频生成模型合成声音。",
+   "note": "Preprint version: arXiv:2306.11629 (2023).",
+   "note_zh": "预印本版本：arXiv:2306.11629（2023）。",
+   "keywords": [
+    "sound reconstruction",
+    "auditory DNN features",
+    "cocktail party",
+    "Kamitani lab"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1371/journal.pbio.3003293",
+    "arxiv": "2306.11629",
+    "doi": "10.1371/journal.pbio.3003293",
+    "pmid": "40700446",
+    "pmcid": "PMC12313072",
+    "venue": "PLOS Biology",
+    "title": "Natural sounds can be reconstructed from human neuroimaging data using deep neural network representation"
+   },
+   "source_url": "https://kamitani-lab.ist.i.kyoto-u.ac.jp/publications/2025-park-natural-sounds/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=kNSseidxFJU",
+    "credit": "KamitaniLab"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8a79/12313072/3a73e624fdea/pbio.3003293.g001.jpg",
+     "kind": "figure",
+     "credit": "Park et al. 2025, PLOS Biology, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12313072/"
+    }
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "osullivan-2015-eeg-auditory-attention",
+   "title": "Attentional Selection in a Cocktail Party Environment Can Be Decoded from Single-Trial EEG",
+   "year": 2015,
+   "date": "2014-01-15",
+   "authors": "James A. O'Sullivan, Alan J. Power, Nima Mesgarani, Siddharth Rajaram, … Edmund C. Lalor",
+   "sub": "sound",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "description": "Using stimulus reconstruction of the speech envelope, single-trial (about 60 s) unaveraged EEG revealed which of two simultaneous speakers a listener was attending to. The EEG attention measure correlated with performance on a high-level attention task, and decoding at individual latencies pointed to processing around 200 ms as critical.",
+   "description_zh": "研究利用语音包络的刺激重建方法，仅凭单次（约 60 秒）、未经平均的 EEG，就能判断听者在两个同时说话的人中注意的是谁。该 EEG 注意指标与高层注意任务的表现相关；按潜伏期逐一解码显示，约 200 毫秒处的加工最为关键。",
+   "idea_en": "An ordinary EEG cap can tell which voice you are listening to at a party.",
+   "idea_zh": "普通的脑电帽就能判断你在聚会上正在听谁说话。",
+   "method": "Linear backward model reconstructing each speaker's envelope from EEG and comparing correlations.",
+   "method_zh": "用线性反向模型从 EEG 重建每位说话者的语音包络，再比较相关性。",
+   "note": "Founded the EEG auditory attention decoding (AAD) line behind 'neuro-steered' hearing aids. Video: a talk by senior author Edmund Lalor.",
+   "note_zh": "开创了 EEG 听觉注意解码（AAD）这一方向，是“神经引导助听器”的基础。视频为通讯作者 Edmund Lalor 的报告。",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=s7P00D0-FyE",
+    "credit": "cutting EEG (Edmund Lalor, CuttingEEG 2021)"
+   },
+   "keywords": [
+    "auditory attention decoding",
+    "cocktail party",
+    "speech envelope",
+    "hearing aids"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1093/cercor/bht355",
+    "arxiv": "",
+    "doi": "10.1093/cercor/bht355",
+    "pmid": "24429136",
+    "pmcid": "PMC4481604",
+    "venue": "Cerebral Cortex",
+    "title": "Attentional Selection in a Cocktail Party Environment Can Be Decoded from Single-Trial EEG"
+   },
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "images": [],
+   "field": "decoding"
+  },
+  {
+   "id": "mesgarani-2012-attended-speaker",
+   "title": "Selective cortical representation of attended speaker in multi-talker speech perception",
+   "year": 2012,
+   "date": "2012-04-18",
+   "authors": "Nima Mesgarani, Edward F. Chang",
+   "sub": "sound",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "description": "Cortical surface recordings during a two-speaker listening task showed that spectrograms reconstructed from non-primary auditory cortex resemble the attended speaker as if heard alone. A simple classifier trained on single speakers decoded both attended words and speaker identity, and task performance tracked a rapid rise in attention-modulated selectivity.",
+   "description_zh": "在被试同时听两个人说话时记录皮层表面电活动，发现从非初级听觉皮层重建出的声谱图，看起来就像被试只在听被注意的那个人。仅用单人语音训练的简单分类器，就能解码出被注意的词和说话人身份；任务表现与注意调制选择性的快速上升密切相关。",
+   "idea_en": "In the auditory cortex, the voice you ignore almost disappears.",
+   "idea_zh": "在听觉皮层里，你忽略的那个声音几乎消失了。",
+   "method": "High-gamma ECoG from epilepsy patients, spectrogram stimulus reconstruction and classifiers.",
+   "method_zh": "癫痫患者的高伽马 ECoG，结合声谱图刺激重建与分类器。",
+   "keywords": [
+    "cocktail party",
+    "attention",
+    "ECoG",
+    "stimulus reconstruction"
+   ],
+   "paper": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22522927/",
+    "arxiv": "",
+    "doi": "10.1038/nature11020",
+    "pmid": "22522927",
+    "pmcid": "PMC3870007",
+    "venue": "Nature",
+    "title": "Selective cortical representation of attended speaker in multi-talker speech perception"
+   },
+   "source_url": "https://www.ucsf.edu/news/2012/04/98585/how-selective-hearing-works-brain",
+   "images": [
+    {
+     "url": "https://www.ucsf.edu/sites/default/files/legacy_files/most-read-image/hearing-most-read-04232012.jpg",
+     "kind": "press",
+     "credit": "UCSF News, April 2012",
+     "licence": "© UCSF, press image",
+     "source": "https://www.ucsf.edu/news/2012/04/98585/how-selective-hearing-works-brain"
+    }
+   ],
+   "verified": "pubmed 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "akbari-2019-intelligible-speech",
+   "title": "Towards reconstructing intelligible speech from the human auditory cortex",
+   "year": 2019,
+   "date": "2019-01-29",
+   "authors": "Hassan Akbari, Bahar Khalighinejad, Jose L. Herrero, Ashesh D. Mehta, Nima Mesgarani",
+   "sub": "sound",
+   "systems": [
+    "human",
+    "audio-model"
+   ],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "description": "Deep neural networks that estimate the parameters of a speech synthesiser (vocoder) from all neural frequency bands of auditory cortex recordings reconstructed closed-set intelligible speech. On a digit recognition task this improved intelligibility by 65% over a linear spectrogram-reconstruction baseline.",
+   "description_zh": "研究用深度神经网络，从听觉皮层记录的全部神经频段直接估计语音合成器（声码器）的参数，重建出封闭集合内可懂的语音。在数字识别任务上，可懂度比线性声谱重建基线提高了 65%。",
+   "idea_en": "Let a vocoder speak for the auditory cortex.",
+   "idea_zh": "让声码器替听觉皮层“开口说话”。",
+   "method": "DNN regression from intracranial recordings to WORLD vocoder parameters versus auditory spectrograms; listener tests.",
+   "method_zh": "比较 DNN 从颅内记录回归到 WORLD 声码器参数和听觉声谱图两种目标，并做听者测试。",
+   "keywords": [
+    "speech reconstruction",
+    "vocoder",
+    "ECoG",
+    "Mesgarani lab"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41598-018-37359-z",
+    "arxiv": "",
+    "doi": "10.1038/s41598-018-37359-z",
+    "pmid": "30696881",
+    "pmcid": "PMC6351601",
+    "venue": "Scientific Reports",
+    "title": "Towards reconstructing intelligible speech from the human auditory cortex"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/646b/6351601/3b0394e66b2f/41598_2018_37359_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Akbari et al. 2019, Scientific Reports, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6351601/"
+    }
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "saarimaki-2016-basic-emotions",
+   "title": "Discrete Neural Signatures of Basic Emotions",
+   "year": 2016,
+   "date": "2015-04-29",
+   "authors": "Heini Saarimäki, Athanasios Gotsopoulos, Iiro P. Jääskeläinen, Jouko Lampinen, … Lauri Nummenmaa",
+   "sub": "affect",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Multivariate pattern analysis of fMRI classified six basic emotions (disgust, fear, happiness, sadness, anger, surprise) induced by short movies or by mental imagery across 3 experiments. Classification generalised across induction methods and across individuals, and emotions that felt more similar had more similar neural patterns.",
+   "description_zh": "研究在 3 个实验中用短片或心理想象诱发六种基本情绪（厌恶、恐惧、快乐、悲伤、愤怒、惊讶），用 fMRI 多体素模式分析进行分类。分类结果能在不同诱发方式之间、也能在不同个体之间泛化；主观感受越相似的情绪，其神经模式也越相似。",
+   "idea_en": "Each basic emotion leaves a distinct, readable whole-brain fingerprint.",
+   "idea_zh": "每种基本情绪都在全脑留下可读的独特指纹。",
+   "method": "Whole-brain MVPA classifiers trained within and across movie and imagery induction, and across participants.",
+   "method_zh": "在影片与想象两种诱发条件内部及之间、以及跨被试训练全脑 MVPA 分类器。",
+   "note": "No openly licensed image available.",
+   "note_zh": "没有可用的开放许可图片。",
+   "keywords": [
+    "basic emotions",
+    "MVPA",
+    "affective decoding"
+   ],
+   "paper": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25924952/",
+    "arxiv": "",
+    "doi": "10.1093/cercor/bhv086",
+    "pmid": "25924952",
+    "pmcid": "",
+    "venue": "Cerebral Cortex",
+    "title": "Discrete Neural Signatures of Basic Emotions"
+   },
+   "verified": "pubmed 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "images": [],
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "kragel-2019-emotion-schemas-visual",
+   "title": "Emotion schemas are embedded in the human visual system",
+   "year": 2019,
+   "date": "2019-07-24",
+   "authors": "Philip A. Kragel, Marianne C. Reddan, Kevin S. LaBar, Tor D. Wager",
+   "sub": "affect",
+   "also": [
+    "alignment"
+   ],
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "A convolutional network (EmoNet) decodes images into 11 emotion categories and was validated on more than 25,000 images and movies. In two fMRI studies, visual cortex activity encoded the network's emotion-related output and could decode multiple categories of emotional experience, suggesting emotion-specific features are represented in the visual system.",
+   "description_zh": "研究训练了一个卷积网络（EmoNet），把图像解码为 11 种情绪类别，并用 25,000 多张图片和影片片段验证。两项 fMRI 研究表明，视觉皮层活动编码了该网络的情绪相关输出，并可解码多种情绪体验，说明视觉系统中就存在与特定情绪相关的特征表征。",
+   "idea_en": "Emotion is partly already in what the eyes see, and in how visual cortex codes it.",
+   "idea_zh": "情绪有一部分早已藏在眼睛所见之中，也藏在视觉皮层的编码里。",
+   "method": "A CNN (EmoNet) trained on emotion-labelled images; encoding and decoding of its outputs from visual cortex fMRI.",
+   "method_zh": "用带情绪标签的图像训练卷积网络 EmoNet，再用视觉皮层 fMRI 对其输出做编码与解码。",
+   "keywords": [
+    "EmoNet",
+    "emotion decoding",
+    "visual cortex",
+    "CNN"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1126/sciadv.aaw4358",
+    "arxiv": "",
+    "doi": "10.1126/sciadv.aaw4358",
+    "pmid": "31355334",
+    "pmcid": "PMC6656543",
+    "venue": "Science Advances",
+    "title": "Emotion schemas are embedded in the human visual system"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e8bd/6656543/bd2a0d489ea2/aaw4358-F1.jpg",
+     "kind": "figure",
+     "credit": "Kragel et al. 2019, Science Advances, Fig. 1",
+     "licence": "CC BY-NC 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6656543/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed + crossref + PMC licence 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "field": "decoding"
+  },
+  {
+   "id": "sani-2018-mood-decoding",
+   "title": "Mood variations decoded from multi-site intracranial human brain activity",
+   "year": 2018,
+   "date": "2018-09-10",
+   "authors": "Omid G. Sani, Yuxiao Yang, Morgan B. Lee, Heather E. Dawes, Edward F. Chang, Maryam M. Shanechi",
+   "sub": "affect",
+   "also": [
+    "writing"
+   ],
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "description": "Dynamic encoding models and decoders built for each of seven epilepsy patients with multi-site intracranial electrodes predicted their self-reported mood variations over multiple days. Decoders mostly drew on limbic regions whose spectro-spatial features tracked mood.",
+   "description_zh": "研究为七名植入多部位颅内电极的癫痫患者分别建立动态编码模型和解码器，能够预测他们在多天内自我报告的情绪变化。解码器主要依赖边缘系统区域，这些区域的频谱—空间特征随情绪变化。",
+   "idea_en": "Mood, a slow and sparse signal, can be tracked from the brain over days.",
+   "idea_zh": "情绪这种缓慢、稀疏的信号，也能从大脑中连续追踪数天。",
+   "method": "Dynamic encoding models of intracranial spectral features fitted to sparse mood self-reports; per-patient decoders.",
+   "method_zh": "把颅内频谱特征与稀疏的情绪自评结合，建立动态编码模型，并为每位患者训练解码器。",
+   "note": "Invasive, seven patients; aimed at closed-loop stimulation for mood disorders (DARPA SUBNETS).",
+   "note_zh": "侵入式，共七名患者；目标是情绪障碍的闭环刺激治疗（DARPA SUBNETS 项目）。",
+   "keywords": [
+    "mood decoding",
+    "intracranial",
+    "closed loop",
+    "Shanechi lab"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/nbt.4200",
+    "arxiv": "",
+    "doi": "10.1038/nbt.4200",
+    "pmid": "30199076",
+    "pmcid": "",
+    "venue": "Nature Biotechnology",
+    "title": "Mood variations decoded from multi-site intracranial human brain activity"
+   },
+   "source_url": "https://viterbischool.usc.edu/news/2018/09/researchers-decode-mood-from-human-brain-signals/",
+   "images": [
+    {
+     "url": "https://viterbischool.usc.edu/wp-content/uploads/2018/09/Fig3_BrainPool-01-USCNews3.jpg",
+     "kind": "press",
+     "credit": "USC Viterbi News, September 2018",
+     "licence": "© USC Viterbi School of Engineering, press image",
+     "source": "https://viterbischool.usc.edu/news/2018/09/researchers-decode-mood-from-human-brain-signals/"
+    }
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "wager-2013-neurologic-pain-signature",
+   "title": "An fMRI-based neurologic signature of physical pain",
+   "year": 2013,
+   "date": "2013-04-11",
+   "authors": "Tor D. Wager, Lauren Y. Atlas, Martin A. Lindquist, Mathieu Roy, Choong-Wan Woo, Ethan Kross",
+   "sub": "affect",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Across four studies with 114 participants, machine learning identified a pattern of fMRI activity (the Neurologic Pain Signature) that predicts heat-pain intensity in individuals. It discriminated painful heat from warmth with 93% sensitivity and specificity in a new sample, separated physical from social pain (85% sensitivity, 73% specificity), and was strongly reduced by the opioid remifentanil.",
+   "description_zh": "在 4 项研究、共 114 名被试中，研究者用机器学习找到一种 fMRI 活动模式（神经性疼痛特征，NPS），可在个体层面预测热痛强度。在新样本中，它区分疼痛热刺激与温热的敏感度和特异度均为 93%；区分身体疼痛与社会性疼痛的敏感度为 85%、特异度为 73%；使用阿片类药物瑞芬太尼后，信号明显减弱。",
+   "idea_en": "A brain-based pain meter that works across people, at least for lab heat pain.",
+   "idea_zh": "一个跨个体通用的大脑“疼痛计”，至少对实验室热痛有效。",
+   "method": "Multivariate pattern trained on heat-pain fMRI and tested for sensitivity, specificity and drug response in new samples.",
+   "method_zh": "在热痛 fMRI 上训练多变量模式，并在新样本中检验敏感度、特异度和药物反应。",
+   "note": "Healthy volunteers and experimental heat; the authors note it is not yet shown to predict clinical pain. Video: a lecture by Tor Wager on pain detection.",
+   "note_zh": "对象为健康志愿者和实验性热刺激；作者指出尚未证明可预测临床疼痛。视频为 Tor Wager 关于疼痛检测的讲座。",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0dOzC2a7t3Y",
+    "credit": "NeuroLaw 101 (Tor Wager lecture)"
+   },
+   "keywords": [
+    "NPS",
+    "pain signature",
+    "biomarker",
+    "Wager lab"
+   ],
+   "paper": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23574118/",
+    "arxiv": "",
+    "doi": "10.1056/NEJMoa1204471",
+    "pmid": "23574118",
+    "pmcid": "PMC3691100",
+    "venue": "The New England Journal of Medicine",
+    "title": "An fMRI-based neurologic signature of physical pain"
+   },
+   "source_url": "https://www.colorado.edu/today/2013/04/10/first-objective-measure-pain-discovered-brain-scan-patterns-cu-boulder-study",
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "images": [],
+   "field": "decoding"
+  },
+  {
+   "id": "woo-2017-siips-pain",
+   "title": "Quantifying cerebral contributions to pain beyond nociception",
+   "year": 2017,
+   "date": "2017-02-14",
+   "authors": "Choong-Wan Woo, Liane Schmidt, Anjali Krishnan, Marieke Jepma, … Tor D. Wager",
+   "sub": "affect",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "The Stimulus Intensity Independent Pain Signature-1 (SIIPS1), trained on four datasets (N=137) and tested on two more (N=46), predicts pain beyond nociceptive input. It explains trial-by-trial pain ratings not captured by the earlier Neurologic Pain Signature and mediates the effects of expectation and perceived control on pain.",
+   "description_zh": "“与刺激强度无关的疼痛特征-1”（SIIPS1）在 4 个数据集（N=137）上训练，并在另外 2 个数据集（N=46）上测试，可预测超出伤害性输入之外的疼痛。它能解释此前神经性疼痛特征（NPS）无法解释的逐次疼痛评分，并介导预期与控制感对疼痛的影响。",
+   "idea_en": "Separate the pain that comes from the body from the pain the brain adds.",
+   "idea_zh": "把来自身体的疼痛与大脑额外“加上”的疼痛分开。",
+   "method": "Multivariate fMRI signature predicting pain ratings after removing stimulus intensity and NPS responses.",
+   "method_zh": "去除刺激强度和 NPS 反应后，用多变量 fMRI 特征预测疼痛评分。",
+   "keywords": [
+    "SIIPS1",
+    "pain",
+    "expectation",
+    "Wager lab"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/ncomms14211",
+    "arxiv": "",
+    "doi": "10.1038/ncomms14211",
+    "pmid": "28195170",
+    "pmcid": "PMC5316889",
+    "venue": "Nature Communications",
+    "title": "Quantifying cerebral contributions to pain beyond nociception"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ab97/5316889/51f3f9f540be/ncomms14211-f1.jpg",
+     "kind": "figure",
+     "credit": "Woo et al. 2017, Nature Communications, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5316889/"
+    }
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "shirvalkar-2023-chronic-pain-decoding",
+   "title": "First-in-human prediction of chronic pain state using intracranial neural biomarkers",
+   "year": 2023,
+   "date": "2023-05-22",
+   "authors": "Prasad Shirvalkar, Jordan Prosky, Gregory Chin, Parima Ahmadipour, … Edward F. Chang",
+   "sub": "affect",
+   "also": [
+    "writing"
+   ],
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "description": "Four people with refractory neuropathic pain received chronic intracranial electrodes in anterior cingulate and orbitofrontal cortex and reported pain several times a day over months at home. Machine learning predicted each person's chronic pain severity from neural activity, relying on sustained power changes in orbitofrontal cortex that differed from acute evoked pain.",
+   "description_zh": "四名难治性神经病理性疼痛患者在前扣带皮层和眶额皮层植入长期颅内电极，并在家中数月内每天多次报告疼痛。机器学习可以从神经活动预测每个人的慢性疼痛程度，主要依赖眶额皮层的持续功率变化，这与急性诱发疼痛的模式不同。",
+   "idea_en": "Chronic pain has its own brain signature, distinct from a lab pinprick.",
+   "idea_zh": "慢性疼痛有自己的大脑特征，与实验室里的急性刺痛不同。",
+   "method": "Ambulatory recordings from implanted Medtronic sensing devices paired with pain reports; per-patient classifiers.",
+   "method_zh": "植入式 Medtronic 感知设备进行日常记录并配对疼痛自评，为每位患者训练分类器。",
+   "note": "Invasive, four participants; a step toward closed-loop stimulation for pain.",
+   "note_zh": "侵入式，共四名受试者；是迈向疼痛闭环刺激治疗的一步。",
+   "keywords": [
+    "chronic pain",
+    "orbitofrontal cortex",
+    "biomarker",
+    "UCSF"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41593-023-01338-z",
+    "arxiv": "",
+    "doi": "10.1038/s41593-023-01338-z",
+    "pmid": "37217725",
+    "pmcid": "PMC10330878",
+    "venue": "Nature Neuroscience",
+    "title": "First-in-human prediction of chronic pain state using intracranial neural biomarkers"
+   },
+   "source_url": "https://www.ucsf.edu/news/2023/05/425386/has-science-cracked-code-chronic-pain",
+   "images": [
+    {
+     "url": "https://www.ucsf.edu/sites/default/files/2023-05/neural-signals-16-by-9.jpg",
+     "kind": "press",
+     "credit": "UCSF News, May 2023",
+     "licence": "© UCSF, press image",
+     "source": "https://www.ucsf.edu/news/2023/05/425386/has-science-cracked-code-chronic-pain"
+    }
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "kehl-2024-odour-single-neurons",
+   "title": "Single-neuron representations of odours in the human brain",
+   "year": 2024,
+   "date": "2024-10-09",
+   "authors": "Marcel S. Kehl, Sina Mackay, Kathrin Ohla, Matthias Schneider, … Florian Mormann",
+   "sub": "affect",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "description": "Single neurons recorded in piriform cortex and the medial temporal lobe of awake patients performing an odour rating and identification task encoded odour identity accurately. Amygdala neurons encoded subjective valence, hippocampal neurons predicted identification performance, and piriform neurons also responded to odour-related images, showing cross-modal and conceptual coding.",
+   "description_zh": "研究在清醒患者执行气味评分和辨认任务时，记录梨状皮层和内侧颞叶的单个神经元，发现其放电能准确编码气味身份。杏仁核神经元编码主观的愉悦度，海马神经元能预测辨认表现，梨状皮层神经元还会对与气味相关的图片作出反应，显示出跨模态和概念层面的编码。",
+   "idea_en": "Smell, read neuron by neuron: identity in piriform cortex, pleasantness in the amygdala.",
+   "idea_zh": "逐个神经元读出嗅觉：梨状皮层管“是什么”，杏仁核管“好不好闻”。",
+   "method": "Single-neuron recordings in epilepsy patients during odour and image presentation; decoding of odour identity from firing.",
+   "method_zh": "在癫痫患者呈现气味与图片时记录单神经元活动，并从放电中解码气味身份。",
+   "note": "Invasive (clinical depth electrodes). A classic non-invasive counterpart is Howard et al. 2009 (Nature Neuroscience, fMRI of posterior piriform cortex).",
+   "note_zh": "侵入式（临床深部电极）。经典的非侵入式对应研究是 Howard 等 2009 年发表于 Nature Neuroscience 的后梨状皮层 fMRI 工作。",
+   "keywords": [
+    "olfaction",
+    "single neurons",
+    "piriform cortex",
+    "cross-modal"
+   ],
+   "paper": {
+    "url": "https://www.nature.com/articles/s41586-024-08016-5",
+    "arxiv": "",
+    "doi": "10.1038/s41586-024-08016-5",
+    "pmid": "39385026",
+    "pmcid": "PMC11485236",
+    "venue": "Nature",
+    "title": "Single-neuron representations of odours in the human brain"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0ced/11485236/11ef17488460/41586_2024_8016_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Kehl et al. 2024, Nature, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11485236/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "verified": "crossref + nature.com abstract 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "field": "decoding"
+  },
+  {
+   "id": "gelbard-sagiv-2008-recall-neurons",
+   "title": "Internally generated reactivation of single neurons in human hippocampus during free recall",
+   "year": 2008,
+   "date": "2008-09-04",
+   "authors": "Hagar Gelbard-Sagiv, Roy Mukamel, Michal Harel, Rafael Malach, Itzhak Fried",
+   "sub": "memory",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "description": "Single neurons in the human hippocampus and entorhinal cortex fired selectively, sometimes for as long as 12 s, while patients watched short cinematic episodes. When patients later freely recalled the episodes, the same neurons reactivated just before the verbal report of the specific memory.",
+   "description_zh": "患者观看短片段时，人类海马和内嗅皮层中的单个神经元会选择性放电，有时持续长达 12 秒。之后患者自由回忆这些片段时，在说出某段具体记忆之前，同一批神经元会再次被激活。",
+   "idea_en": "A memory surfacing is visible as the same neurons firing again, seconds before you speak.",
+   "idea_zh": "记忆浮现时，同一批神经元会在你开口前几秒再次放电。",
+   "method": "Depth-electrode single-unit recordings in epilepsy patients during viewing and free recall of video clips.",
+   "method_zh": "在癫痫患者观看并自由回忆视频片段时，用深部电极记录单个神经元。",
+   "note": "Invasive (clinical depth electrodes). Video: a 2011 talk by senior author Itzhak Fried.",
+   "note_zh": "侵入式（临床深部电极）。视频为通讯作者 Itzhak Fried 2011 年的报告。",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QKbDGsOQsYE",
+    "credit": "Allen Institute (Itzhak Fried, 2011 symposium)"
+   },
+   "keywords": [
+    "free recall",
+    "reactivation",
+    "single neurons",
+    "hippocampus"
+   ],
+   "paper": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18772395/",
+    "arxiv": "",
+    "doi": "10.1126/science.1164685",
+    "pmid": "18772395",
+    "pmcid": "PMC2650423",
+    "venue": "Science",
+    "title": "Internally generated reactivation of single neurons in human hippocampus during free recall"
+   },
+   "verified": "pubmed 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "images": [],
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "kurth-nelson-2016-fast-sequences",
+   "title": "Fast Sequences of Non-spatial State Representations in Humans",
+   "year": 2016,
+   "date": "2016-06-16",
+   "authors": "Zeb Kurth-Nelson, Marcos Economides, Raymond J. Dolan, Peter Dayan",
+   "sub": "memory",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "meg"
+   ],
+   "access": "non-invasive",
+   "description": "Classifiers trained on MEG responses to six visual objects were applied to object-free periods of a non-spatial reasoning task. The brain spontaneously visited representations of about four objects in fast sequences lasting around 120 ms, following backward trajectories along the task's permissible paths.",
+   "description_zh": "研究用 MEG 对六个视觉物体的反应训练分类器，再应用到一个非空间推理任务中没有物体呈现的时段。结果发现，大脑会自发地以约 120 毫秒的快速序列依次“访问”大约四个物体的表征，并沿任务允许的路径反向行进。",
+   "idea_en": "The first non-invasive glimpse of replay-like sequences in humans.",
+   "idea_zh": "第一次以非侵入方式在人类身上看到类似重放的序列。",
+   "method": "MEG pattern classifiers applied to object-free periods, testing for sequential order in decoded states.",
+   "method_zh": "把 MEG 模式分类器应用于无物体时段，检验解码状态的先后顺序。",
+   "keywords": [
+    "replay",
+    "MEG",
+    "planning",
+    "sequences"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.neuron.2016.05.028",
+    "arxiv": "",
+    "doi": "10.1016/j.neuron.2016.05.028",
+    "pmid": "27321922",
+    "pmcid": "PMC4942698",
+    "venue": "Neuron",
+    "title": "Fast Sequences of Non-spatial State Representations in Humans"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c9df/4942698/46ea6aab3c8b/gr1.jpg",
+     "kind": "figure",
+     "credit": "Kurth-Nelson et al. 2016, Neuron, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4942698/"
+    }
+   ],
+   "verified": "pubmed 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "schreiner-2021-sleep-reactivation",
+   "title": "Endogenous memory reactivation during sleep in humans is clocked by slow oscillation-spindle complexes",
+   "year": 2021,
+   "date": "2021-05-25",
+   "authors": "Thomas Schreiner, Marit Petzka, Tobias Staudigl, Bernhard P. Staresina",
+   "sub": "memory",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "description": "Participants learned associations before a nap, and multivariate decoding of scalp EEG captured spontaneous reactivation of the learned material during NREM sleep. Reactivation occurred during slow oscillation-spindle complexes, its strength tracked the precision of their coupling, and it predicted how well memories were consolidated across participants.",
+   "description_zh": "被试在午睡前学习联想记忆，研究用头皮 EEG 的多变量解码捕捉到非快速眼动睡眠中对所学内容的自发再激活。再激活发生在慢振荡—纺锤波复合体期间，其强度随二者耦合的精确程度变化，并能预测各被试的记忆巩固程度。",
+   "idea_en": "During a nap, EEG can see yesterday's lesson being replayed in time with sleep spindles.",
+   "idea_zh": "午睡时，EEG 能看到刚学的内容随着睡眠纺锤波一起被重放。",
+   "method": "Classifiers trained on wake EEG for stimulus categories, applied to NREM sleep locked to slow oscillation-spindle events.",
+   "method_zh": "用清醒 EEG 训练刺激类别分类器，应用到与慢振荡—纺锤波事件锁时的非快速眼动睡眠数据。",
+   "keywords": [
+    "sleep",
+    "memory reactivation",
+    "spindles",
+    "EEG decoding"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-021-23520-2",
+    "arxiv": "",
+    "doi": "10.1038/s41467-021-23520-2",
+    "pmid": "34035303",
+    "pmcid": "PMC8149676",
+    "venue": "Nature Communications",
+    "title": "Endogenous memory reactivation during sleep in humans is clocked by slow oscillation-spindle complexes"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/40c7/8149676/3a897ddcc744/41467_2021_23520_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Schreiner et al. 2021, Nature Communications, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8149676/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "field": "decoding"
+  },
+  {
+   "id": "hassabis-2009-hippocampal-position",
+   "title": "Decoding neuronal ensembles in the human hippocampus",
+   "year": 2009,
+   "date": "2009-03-12",
+   "authors": "Demis Hassabis, Carlton Chu, Geraint Rees, Nikolaus Weiskopf, Peter D. Molyneux, Eleanor A. Maguire",
+   "sub": "memory",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "High-resolution fMRI and multivariate classification predicted where a participant stood in a virtual-reality environment solely from hippocampal activity patterns, even with visual input and task held constant. Hippocampus and parahippocampal gyrus responses dissociated, and the authors argue that place-memory ensembles must be large and anisotropically organised.",
+   "description_zh": "研究用高分辨率 fMRI 和多变量分类，仅凭海马的活动模式，就能预测被试在虚拟现实环境中的所在位置，即使视觉输入和任务保持不变。海马与海马旁回的反应出现分离；作者据此认为，表征位置记忆的神经元集群一定很大，而且组织是各向异性的。",
+   "idea_en": "Your position in a virtual room can be read from the hippocampus with a scanner.",
+   "idea_zh": "用扫描仪就能从海马读出你在虚拟房间里的位置。",
+   "method": "High-resolution fMRI of the medial temporal lobe during VR navigation; multivariate classification of location.",
+   "method_zh": "在虚拟现实导航中对内侧颞叶做高分辨率 fMRI，用多变量分类解码位置。",
+   "keywords": [
+    "spatial decoding",
+    "hippocampus",
+    "virtual reality",
+    "MVPA"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cub.2009.02.033",
+    "arxiv": "",
+    "doi": "10.1016/j.cub.2009.02.033",
+    "pmid": "19285400",
+    "pmcid": "PMC2670980",
+    "venue": "Current Biology",
+    "title": "Decoding neuronal ensembles in the human hippocampus"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/673d/2670980/299c59bbb974/gr1.jpg",
+     "kind": "figure",
+     "credit": "Hassabis et al. 2009, Current Biology, Fig. 1",
+     "licence": "CC BY 3.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2670980/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed + PMC licence 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "field": "decoding"
+  },
+  {
+   "id": "owen-2006-detecting-awareness",
+   "title": "Detecting awareness in the vegetative state",
+   "year": 2006,
+   "date": "2006-09-08",
+   "authors": "Adrian M. Owen, Martin R. Coleman, Melanie Boly, Matthew H. Davis, Steven Laureys, John D. Pickard",
+   "sub": "states",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "A patient who met the criteria for a vegetative state was asked in the scanner to imagine playing tennis or moving around her home. She activated the predicted motor and navigation areas in a way indistinguishable from healthy volunteers, showing preserved conscious awareness that behaviour could not reveal.",
+   "description_zh": "一名符合植物状态诊断标准的患者在扫描仪中被要求想象打网球或在家中走动。她激活的运动区和导航相关脑区与健康志愿者无法区分，说明她保有行为上无法显示出来的意识。",
+   "idea_en": "Imagine tennis for yes: mental imagery as a way to show you are there.",
+   "idea_zh": "想象打网球就代表“是”：用心理想象证明“我还在”。",
+   "method": "fMRI with two command-following imagery tasks (tennis, spatial navigation) compared with healthy controls.",
+   "method_zh": "用两种按指令想象的任务（打网球、空间导航）做 fMRI，并与健康对照比较。",
+   "note": "One patient, a one-page report; Monti et al. 2010 (NEJM) extended it to 54 patients and yes/no communication.",
+   "note_zh": "仅一名患者、一页报告；Monti 等（2010，NEJM）扩展到 54 名患者并实现了是/否交流。",
+   "keywords": [
+    "covert awareness",
+    "vegetative state",
+    "command following",
+    "consciousness detection"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1126/science.1130197",
+    "arxiv": "",
+    "doi": "10.1126/science.1130197",
+    "pmid": "16959998",
+    "pmcid": "",
+    "venue": "Science",
+    "title": "Detecting awareness in the vegetative state"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lvUvY_JrUgA",
+    "credit": "TEDx Talks (Adrian Owen at TEDxUWO)"
+   },
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "images": [],
+   "field": "decoding"
+  },
+  {
+   "id": "bodien-2024-cognitive-motor-dissociation",
+   "title": "Cognitive Motor Dissociation in Disorders of Consciousness",
+   "year": 2024,
+   "date": "2024-08-15",
+   "authors": "Yelena G. Bodien, Judith Allanson, Paolo Cardone, Alexis Bonhomme, … Nicholas D. Schiff",
+   "sub": "states",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri",
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "description": "In a six-centre cohort of 353 adults with disorders of consciousness, task-based fMRI or EEG detected command following in 60 of 241 participants (25%) who showed no behavioural response to commands. Cognitive motor dissociation was associated with younger age, longer time since injury and brain trauma.",
+   "description_zh": "在一个涵盖六家中心、共 353 名意识障碍成人的队列中，基于任务的 fMRI 或 EEG 在 241 名对指令没有可见行为反应的患者中，检测到 60 人（25%）能够执行认知任务。这种“认知—运动分离”与较年轻、受伤时间较长以及脑外伤病因相关。",
+   "idea_en": "About one in four unresponsive patients may be following commands inside.",
+   "idea_zh": "大约四分之一看似无反应的患者，其实在“内部”执行着指令。",
+   "method": "Prospective multicentre cohort with task-based fMRI and EEG command-following paradigms and CRS-R behavioural assessment.",
+   "method_zh": "前瞻性多中心队列，结合基于任务的 fMRI 与 EEG 指令跟随范式以及 CRS-R 行为评估。",
+   "keywords": [
+    "cognitive motor dissociation",
+    "disorders of consciousness",
+    "EEG",
+    "fMRI"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1056/NEJMoa2400645",
+    "arxiv": "",
+    "doi": "10.1056/NEJMoa2400645",
+    "pmid": "39141852",
+    "pmcid": "PMC7617195",
+    "venue": "The New England Journal of Medicine",
+    "title": "Cognitive Motor Dissociation in Disorders of Consciousness"
+   },
+   "source_url": "https://www.cuimc.columbia.edu/node/28331",
+   "images": [
+    {
+     "url": "https://www.cuimc.columbia.edu/sites/default/files/styles/cola_media_1280_16_9/public/media/images/2023-08/claassen_mri-collage_warmmoody-filter.jpg?itok=oMPEGe13",
+     "kind": "press",
+     "credit": "Columbia University Irving Medical Center news, August 2024",
+     "licence": "© Columbia University Irving Medical Center, press image",
+     "source": "https://www.cuimc.columbia.edu/node/28331"
+    }
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "mortaheb-2022-mind-blanking",
+   "title": "Mind blanking is a distinct mental state linked to a recurrent brain profile of globally positive connectivity during ongoing mentation",
+   "year": 2022,
+   "date": "2022-10-04",
+   "authors": "Sepehr Mortaheb, Laurens Van Calster, Federico Raimondo, Manousos A. Klados, … Athena Demertzi",
+   "sub": "states",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "With fMRI experience sampling, mind blanking (waking moments with no reportable content) was reported less often and faster than other mental states and came with higher global signal amplitude. Reports of mind blanking could be classified with high accuracy from the time-varying functional connectome, matching a pattern of globally positive phase coherence.",
+   "description_zh": "借助 fMRI 经验取样，研究发现“思维空白”（清醒时没有可报告内容的时刻）比其他心理状态报告得更少、更快，并伴随更高的全局信号幅度。利用随时间变化的功能连接组，可以高精度地分类出思维空白报告，其模式与一种全局正相位一致性的连接模式最相似。",
+   "idea_en": "An empty mind has its own brain signature: everything in sync, nothing distinguishable.",
+   "idea_zh": "“脑袋一片空白”也有自己的脑特征：处处同步，反而什么都区分不出来。",
+   "method": "Random thought probes during fMRI; dynamic phase-coherence connectivity states and classifiers.",
+   "method_zh": "fMRI 扫描中随机探测想法；分析动态相位一致性连接状态并训练分类器。",
+   "keywords": [
+    "mind blanking",
+    "experience sampling",
+    "dynamic connectivity",
+    "global signal"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1073/pnas.2200511119",
+    "arxiv": "",
+    "doi": "10.1073/pnas.2200511119",
+    "pmid": "36194631",
+    "pmcid": "PMC9564098",
+    "venue": "PNAS",
+    "title": "Mind blanking is a distinct mental state linked to a recurrent brain profile of globally positive connectivity during ongoing mentation"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/be8b/9564098/fb9f8c714dcc/pnas.2200511119fig01.jpg",
+     "kind": "figure",
+     "credit": "Mortaheb et al. 2022, PNAS, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9564098/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed + PMC licence 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "field": "decoding"
+  },
+  {
+   "id": "andrillon-2021-lapses-slow-waves",
+   "title": "Predicting lapses of attention with sleep-like slow waves",
+   "year": 2021,
+   "date": "2021-06-29",
+   "authors": "Thomas Andrillon, Angus Burns, Teigane Mackay, Jennifer Windt, Naotsugu Tsuchiya",
+   "sub": "states",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "description": "Healthy participants doing a task were interrupted at random to report being task-focused, mind-wandering or mind-blanking. High-density EEG showed local, sleep-like slow waves accompanying behavioural lapses and preceding reports of both mind wandering and mind blanking; their location distinguished sluggish from impulsive errors and wandering from blanking.",
+   "description_zh": "健康被试在执行任务时被随机打断，报告自己是专注、走神还是思维空白。高密度 EEG 显示，局部的类睡眠慢波伴随着行为失误，并出现在走神和思维空白报告之前；慢波的位置还能区分迟钝型与冲动型失误，以及走神与思维空白。",
+   "idea_en": "Attention lapses look like bits of the awake brain briefly falling asleep.",
+   "idea_zh": "注意力失误看起来像清醒大脑的某些局部短暂“睡着了”。",
+   "method": "High-density EEG with experience sampling; detection of local slow waves and their topography.",
+   "method_zh": "高密度 EEG 结合经验取样，检测局部慢波及其头皮分布。",
+   "keywords": [
+    "attention lapses",
+    "local sleep",
+    "mind wandering",
+    "mind blanking"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-021-23890-7",
+    "arxiv": "",
+    "doi": "10.1038/s41467-021-23890-7",
+    "pmid": "34188023",
+    "pmcid": "PMC8241869",
+    "venue": "Nature Communications",
+    "title": "Predicting lapses of attention with sleep-like slow waves"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1d83/8241869/441c8651d438/41467_2021_23890_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Andrillon et al. 2021, Nature Communications, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8241869/"
+    }
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "samaha-2016-alpha-attention-focus",
+   "title": "Decoding and Reconstructing the Focus of Spatial Attention from the Topography of Alpha-band Oscillations",
+   "year": 2016,
+   "date": "2016-03-22",
+   "authors": "Jason Samaha, Thomas C. Sprague, Bradley R. Postle",
+   "sub": "states",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "description": "Participants covertly attended to one of six locations around fixation while EEG was recorded. A linear classifier decoded the attended location from the topography of alpha power (8–13 Hz) but not other bands, and an inverted encoding model reconstructed the attended location from about 450 ms after the cue.",
+   "description_zh": "被试在 EEG 记录下，隐蔽地注意注视点周围六个位置之一。线性分类器可以从 alpha 波段（8–13 Hz）功率的头皮分布中解码出被注意的位置，其他频段则不行；倒置编码模型在提示后约 450 毫秒起即可重建注意焦点。",
+   "idea_en": "Where you are covertly looking is written in the map of alpha waves.",
+   "idea_zh": "你暗中注意的方向，写在 alpha 波的头皮分布图里。",
+   "method": "EEG alpha topography with linear classifiers and inverted encoding models over time.",
+   "method_zh": "对 EEG 的 alpha 头皮分布使用线性分类器和随时间变化的倒置编码模型。",
+   "note": "No openly licensed image available.",
+   "note_zh": "没有可用的开放许可图片。",
+   "keywords": [
+    "spatial attention",
+    "alpha oscillations",
+    "inverted encoding model",
+    "EEG"
+   ],
+   "paper": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27003790/",
+    "arxiv": "",
+    "doi": "10.1162/jocn_a_00955",
+    "pmid": "27003790",
+    "pmcid": "PMC5074376",
+    "venue": "Journal of Cognitive Neuroscience",
+    "title": "Decoding and Reconstructing the Focus of Spatial Attention from the Topography of Alpha-band Oscillations"
+   },
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "images": [],
+   "field": "decoding"
+  },
+  {
+   "id": "hogervorst-2014-mental-workload",
+   "title": "Combining and comparing EEG, peripheral physiology and eye-related measures for the assessment of mental workload",
+   "year": 2014,
+   "date": "2014-10-14",
+   "authors": "Maarten A. Hogervorst, Anne-Marie Brouwer, Jan B. F. van Erp",
+   "sub": "states",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "eeg",
+    "behaviour"
+   ],
+   "access": "non-invasive",
+   "description": "EEG, skin conductance, respiration, ECG, pupil size and blinks were recorded from 14 participants doing an n-back task, and individually tuned classifiers estimated workload in a simulated online setting. EEG performed best; distinguishing high from low workload on 2-minute segments reached a little over 90% with EEG plus eye measures, and 86% with a single EEG electrode at Pz.",
+   "description_zh": "研究记录了 14 名被试执行 n-back 任务时的 EEG、皮肤电导、呼吸、心电、瞳孔大小和眨眼，用个体化分类器在模拟在线条件下估计心理负荷。EEG 表现最好；以 2 分钟片段区分高低负荷时，EEG 加眼动指标的准确率略高于 90%，仅用 Pz 一个电极也能达到 86%。",
+   "idea_en": "A single scalp electrode can tell a hard task from an easy one, given two minutes.",
+   "idea_zh": "给两分钟，一个头皮电极就能分辨任务是难还是易。",
+   "method": "Feature extraction from multiple sensors, per-participant classifiers, train on early and test on later data.",
+   "method_zh": "从多种传感器提取特征，为每名被试训练分类器，用前段数据训练、后段数据测试。",
+   "note": "From the TNO group behind the earlier n-back workload paper (Brouwer et al. 2012, J Neural Eng).",
+   "note_zh": "出自 TNO 团队，该团队此前发表过 n-back 负荷估计论文（Brouwer 等，2012，J Neural Eng）。",
+   "keywords": [
+    "mental workload",
+    "n-back",
+    "passive BCI",
+    "physiology"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/fnins.2014.00322",
+    "arxiv": "",
+    "doi": "10.3389/fnins.2014.00322",
+    "pmid": "25352774",
+    "pmcid": "PMC4196537",
+    "venue": "Frontiers in Neuroscience",
+    "title": "Combining and comparing EEG, peripheral physiology and eye-related measures for the assessment of mental workload"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e629/4196537/ebe8815d7ae3/fnins-08-00322-g0001.jpg",
+     "kind": "figure",
+     "credit": "Hogervorst et al. 2014, Frontiers in Neuroscience, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4196537/"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed + PMC licence 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "field": "decoding"
+  },
+  {
+   "id": "haynes-2007-hidden-intentions",
+   "title": "Reading hidden intentions in the human brain",
+   "year": 2007,
+   "date": "2007-02-08",
+   "authors": "John-Dylan Haynes, Katsuyuki Sakai, Geraint Rees, Sam Gilbert, Chris Frith, Richard E. Passingham",
+   "sub": "social",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Participants freely chose one of two tasks and covertly held the intention through a variable delay before acting. During the delay, which task they intended could be decoded from medial and lateral prefrontal cortex, most robustly from medial prefrontal cortex; during execution the information shifted to a more posterior prefrontal region.",
+   "description_zh": "被试自由选择两个任务之一，并在一段长度不定的延迟中暗自保持这一意图，之后才执行。在延迟期间，可以从内侧和外侧前额叶皮层解码出他们打算做哪个任务，其中内侧前额叶最稳定；执行时，相关信息转移到更靠后的前额叶区域。",
+   "idea_en": "An intention you have not yet acted on can already be read from prefrontal cortex.",
+   "idea_zh": "还没付诸行动的意图，已经可以从前额叶读出来。",
+   "method": "fMRI multivariate pattern classification during a delayed free-choice task.",
+   "method_zh": "在延迟自由选择任务中做 fMRI 多变量模式分类。",
+   "keywords": [
+    "intention decoding",
+    "prefrontal cortex",
+    "free choice",
+    "MVPA"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cub.2006.11.072",
+    "arxiv": "",
+    "doi": "10.1016/j.cub.2006.11.072",
+    "pmid": "17291759",
+    "pmcid": "",
+    "venue": "Current Biology",
+    "title": "Reading hidden intentions in the human brain"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mMDuakmEEV4",
+    "credit": "TEDx Talks (John-Dylan Haynes at TEDxBerlin)"
+   },
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "images": [],
+   "field": "decoding"
+  },
+  {
+   "id": "soon-2008-free-decisions",
+   "title": "Unconscious determinants of free decisions in the human brain",
+   "year": 2008,
+   "date": "2008-04-13",
+   "authors": "Chun Siong Soon, Marcel Brass, Hans-Jochen Heinze, John-Dylan Haynes",
+   "sub": "social",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "The outcome of a free motor decision could be decoded from activity in prefrontal and parietal cortex up to 10 s before participants reported being aware of making it, suggesting high-level control networks begin preparing a decision long before it enters awareness.",
+   "description_zh": "在自由的运动决策任务中，研究者可以从前额叶和顶叶活动中提前多达 10 秒解码出选择结果，早于被试报告意识到自己做出决定的时间，表明高级控制网络远在决定进入意识之前就已开始准备。",
+   "idea_en": "A choice can be predicted, above chance, seconds before you feel you made it.",
+   "idea_zh": "在你觉得自己做出选择之前几秒，这个选择就能被高于随机地预测出来。",
+   "method": "fMRI multivariate pattern classification time-locked to the reported moment of decision.",
+   "method_zh": "以被试报告的决定时刻为基准锁时，做 fMRI 多变量模式分类。",
+   "note": "What the result means for free will remains debated.",
+   "note_zh": "这一结果对自由意志意味着什么，至今仍有争议。",
+   "keywords": [
+    "free will",
+    "decision decoding",
+    "prefrontal cortex",
+    "Libet"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/nn.2112",
+    "arxiv": "",
+    "doi": "10.1038/nn.2112",
+    "pmid": "18408715",
+    "pmcid": "",
+    "venue": "Nature Neuroscience",
+    "title": "Unconscious determinants of free decisions in the human brain"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mMDuakmEEV4",
+    "credit": "TEDx Talks (John-Dylan Haynes at TEDxBerlin)"
+   },
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "images": [],
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "hauser-2026-limb-ownership-meg",
+   "title": "Spatiotemporal brain dynamics of limb ownership perception",
+   "year": 2026,
+   "date": "2026-11-23",
+   "authors": "Maximilian F. A. Hauser, Sara Coppi, Daniel Lundqvist, H. Henrik Ehrsson",
+   "sub": "social",
+   "systems": [
+    "human",
+    "robot"
+   ],
+   "signals": [
+    "meg"
+   ],
+   "access": "non-invasive",
+   "description": "MEG, robot-controlled visuotactile stimulation and multivariate analysis across the rubber hand illusion, a real-hand condition and controls identified activity patterns specific to feeling ownership of the left arm. Three phases emerged: anticipatory patterns before touch, multisensory integration in premotor, parietal and cerebellar regions at 116–156 ms, and later bilateral insular and left-hemisphere patterns at 184–232 ms.",
+   "description_zh": "研究结合 MEG、机器人控制的视触觉刺激以及多变量分析，比较橡胶手错觉、真手条件和多种对照条件，找出了与“左臂属于我”这一感受特异相关的活动模式。结果呈现三个阶段：触摸前的预期性模式；116–156 毫秒时运动前区、顶叶和小脑的多感觉整合模式；以及 184–232 毫秒时双侧岛叶和左半球的晚期模式。",
+   "idea_en": "The feeling 'this hand is mine' is built in about a quarter of a second, in stages.",
+   "idea_zh": "“这只手是我的”这种感觉，是在约四分之一秒内分阶段搭建起来的。",
+   "method": "MEG source-space representational dissimilarity analysis with robot-delivered stroking in rubber-hand and control conditions.",
+   "method_zh": "在橡胶手与对照条件下由机器人施加抚触，对 MEG 源空间做表征差异性分析。",
+   "keywords": [
+    "body ownership",
+    "rubber hand illusion",
+    "MEG",
+    "body schema",
+    "Ehrsson lab"
+   ],
+   "paper": {
+    "url": "https://www.nature.com/articles/s41467-026-79003-9",
+    "arxiv": "",
+    "doi": "10.1038/s41467-026-79003-9",
+    "pmid": "43073276",
+    "pmcid": "PMC13793607",
+    "venue": "Nature Communications",
+    "title": "Spatiotemporal brain dynamics of limb ownership perception"
+   },
+   "images": [
+    {
+     "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-79003-9/MediaObjects/41467_2026_79003_Fig1_HTML.png",
+     "kind": "figure",
+     "credit": "Hauser et al. 2026, Nature Communications, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.nature.com/articles/s41467-026-79003-9"
+    }
+   ],
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "field": "decoding"
+  },
+  {
+   "id": "stephens-2010-speaker-listener-coupling",
+   "title": "Speaker–listener neural coupling underlies successful communication",
+   "year": 2010,
+   "date": "2010-07-26",
+   "authors": "Greg J. Stephens, Lauren J. Silbert, Uri Hasson",
+   "sub": "social",
+   "also": [
+    "alignment"
+   ],
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "fMRI recorded from a speaker telling a story and from listeners hearing it showed the speaker's activity spatially and temporally coupled with the listeners'; the coupling vanished when communication failed. Listeners mostly lagged the speaker, but some areas anticipated, and greater anticipatory coupling went with better comprehension.",
+   "description_zh": "研究分别记录讲故事者和听故事者的 fMRI，发现讲者的大脑活动在空间和时间上与听者耦合；沟通失败时，这种耦合就消失。听者大多滞后于讲者，但也有一些脑区表现出预期性反应，而预期性耦合越强，理解越好。",
+   "idea_en": "Understanding someone shows up as two brains moving in step.",
+   "idea_zh": "“听懂了”在大脑里表现为两个人的脑活动同步起伏。",
+   "method": "Sequential fMRI of speaker and listeners; speaker-to-listener coupling model with temporal lags.",
+   "method_zh": "先后对讲者和听者做 fMRI，建立带时间滞后的讲者—听者耦合模型。",
+   "note": "A precursor of hyperscanning: speaker and listeners were scanned separately and aligned in time.",
+   "note_zh": "超扫描研究的前身：讲者和听者是分别扫描后再在时间上对齐的。",
+   "keywords": [
+    "neural coupling",
+    "communication",
+    "hyperscanning",
+    "Hasson lab"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1073/pnas.1008662107",
+    "arxiv": "",
+    "doi": "10.1073/pnas.1008662107",
+    "pmid": "20660768",
+    "pmcid": "PMC2922522",
+    "venue": "PNAS",
+    "title": "Speaker-listener neural coupling underlies successful communication"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=FDhlOovaGrI",
+    "credit": "TED (Uri Hasson, TED2016)"
+   },
+   "collections": [
+    "amber"
+   ],
+   "verified": "pubmed 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "images": [],
+   "field": "decoding"
+  },
+  {
+   "id": "dikker-2017-classroom-synchrony",
+   "title": "Brain-to-Brain Synchrony Tracks Real-World Dynamic Group Interactions in the Classroom",
+   "year": 2017,
+   "date": "2017-04-27",
+   "authors": "Suzanne Dikker, Lu Wan, Ido Davidesco, Lisa Kaggen, … David Poeppel",
+   "sub": "social",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "description": "Portable EEG recorded a class of 12 high-school students simultaneously over a semester (11 classes) during regular lessons. The degree to which brain activity was synchronised across students predicted both their class engagement and social dynamics, suggesting brain-to-brain synchrony as a marker of group interaction, likely driven by shared attention.",
+   "description_zh": "研究用便携式 EEG，在一个学期（11 节课）的常规课堂中同时记录一个班 12 名高中生的脑活动。学生之间脑活动的同步程度，既能预测他们的课堂投入，也能预测社交互动关系，提示脑际同步可作为群体互动的标志，很可能由共享注意驱动。",
+   "idea_en": "Hyperscanning leaves the lab: a whole classroom's brains, in sync when engaged.",
+   "idea_zh": "超扫描走出实验室：全班的大脑在投入时同步起来。",
+   "method": "Simultaneous portable EEG in a real classroom; a group-based measure of brain-to-brain synchrony.",
+   "method_zh": "在真实课堂中同步记录便携 EEG，用基于群体的指标度量脑际同步。",
+   "note": "No openly licensed image available in a usable form.",
+   "note_zh": "没有可直接使用的开放许可图片。",
+   "keywords": [
+    "hyperscanning",
+    "brain-to-brain synchrony",
+    "classroom",
+    "portable EEG"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cub.2017.04.002",
+    "arxiv": "",
+    "doi": "10.1016/j.cub.2017.04.002",
+    "pmid": "28457867",
+    "pmcid": "",
+    "venue": "Current Biology",
+    "title": "Brain-to-Brain Synchrony Tracks Real-World Dynamic Group Interactions in the Classroom"
+   },
+   "verified": "pubmed + crossref 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "images": [],
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "gong-2024-neuroclips",
+   "title": "NeuroClips: Towards High-fidelity and Smooth fMRI-to-Video Reconstruction",
+   "year": 2024,
+   "date": "2024-10-25",
+   "authors": "Zixuan Gong, Guangyin Bao, Qi Zhang, Zhongwei Wan, … Shoujin Wang",
+   "sub": "vision",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "NeuroClips decodes video from fMRI with two branches: a semantics reconstructor that recovers keyframes and a perception reconstructor that captures low-level motion for smoothness; both are injected into a pretrained text-to-video diffusion model. On a public fMRI-video dataset it reconstructs smooth videos of up to 6 s at 8 fps, with reported gains of 128% in SSIM and 81% in spatiotemporal metrics over the previous state of the art.",
+   "description_zh": "NeuroClips 用两条支路从 fMRI 解码视频：语义重建器恢复关键帧，感知重建器捕捉低层运动以保证流畅，两者一起注入预训练的文生视频扩散模型。在公开的 fMRI 视频数据集上，它能重建最长 6 秒、每秒 8 帧的流畅视频，论文报告 SSIM 提高 128%，时空指标提高 81%。",
+   "idea_en": "Keyframes for meaning, motion flow for smoothness: fMRI-to-video gets watchable.",
+   "idea_zh": "关键帧管意义，运动流管流畅：fMRI 到视频的重建开始“能看”了。",
+   "method": "Keyframe and low-level perception-flow decoders from fMRI, conditioning a pretrained text-to-video diffusion model.",
+   "method_zh": "从 fMRI 解码关键帧与低层感知流，再作为条件输入预训练文生视频扩散模型。",
+   "keywords": [
+    "NeuroClips",
+    "fMRI-to-video",
+    "text-to-video diffusion",
+    "NeurIPS 2024"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2410.19452",
+    "arxiv": "2410.19452",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2024 (oral)",
+    "title": "NeuroClips: Towards High-fidelity and Smooth fMRI-to-Video Reconstruction"
+   },
+   "code_url": "https://github.com/gongzix/NeuroClips",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/gongzix/NeuroClips/main/assets/samples/22.gif",
+     "kind": "og",
+     "credit": "Gong et al. 2024, NeuroClips repository (reconstructed sample)",
+     "licence": "© the authors, from the project repository",
+     "source": "https://github.com/gongzix/NeuroClips"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/gongzix/NeuroClips/main/assets/model.png",
+     "kind": "og",
+     "credit": "Gong et al. 2024, NeuroClips repository (model overview)",
+     "licence": "© the authors, from the project repository",
+     "source": "https://github.com/gongzix/NeuroClips"
+    }
+   ],
+   "verified": "arxiv abs page (comment: NeurIPS 2024 Oral) 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  },
+  {
+   "id": "chadwick-2010-episodic-memory-traces",
+   "title": "Decoding individual episodic memory traces in the human hippocampus",
+   "year": 2010,
+   "date": "2010-03-11",
+   "authors": "Martin J. Chadwick, Demis Hassabis, Nikolaus Weiskopf, Eleanor A. Maguire",
+   "sub": "memory",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Participants repeatedly recalled short, rich everyday episodes in the scanner, and multivariate analysis of hippocampal fMRI patterns alone could tell which individual episode a person was recalling. The traces were stable over many reactivations, and the hippocampus carried significantly more episodic information than adjacent medial temporal structures.",
+   "description_zh": "被试在扫描仪中反复回忆几段内容丰富的日常情景，仅凭海马的 fMRI 活动模式做多变量分析，就能判断此刻回忆的是哪一段。这些记忆痕迹在多次再激活中保持稳定，而且海马所含的情景信息显著多于邻近的内侧颞叶结构。",
+   "idea_en": "Which memory you are replaying can be read from the hippocampus alone.",
+   "idea_zh": "你正在回放哪一段记忆，只看海马就能读出来。",
+   "method": "High-resolution hippocampal fMRI during cued recall of filmed episodes; multivariate pattern classification across voxels.",
+   "method_zh": "在提示回忆拍摄好的情景片段时做高分辨率海马 fMRI，对体素模式做多变量分类。",
+   "note": "Follow-up to hassabis-2009-hippocampal-position from the same Maguire lab study line.",
+   "note_zh": "与 hassabis-2009-hippocampal-position 出自同一 Maguire 实验室研究脉络的后续工作。",
+   "keywords": [
+    "episodic memory",
+    "hippocampus",
+    "MVPA",
+    "memory decoding"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cub.2010.01.053",
+    "arxiv": "",
+    "doi": "10.1016/j.cub.2010.01.053",
+    "pmid": "20226665",
+    "pmcid": "PMC2849012",
+    "venue": "Current Biology",
+    "title": "Decoding individual episodic memory traces in the human hippocampus"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b16f/2849012/d017723874a4/gr1.jpg",
+     "kind": "figure",
+     "credit": "Chadwick et al. 2010, Current Biology, Fig. 1",
+     "licence": "CC BY 3.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2849012/"
+    }
+   ],
+   "verified": "pubmed + PMC licence 2026-12-17",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "collections": [],
+   "field": "decoding"
+  }
+ ],
+ "leads": [
+  {
+   "title": "Inner speech in motor cortex and implications for speech neuroprostheses (Kunz et al., Cell 2025)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40816265/",
+   "why": "On Amber's list. Implanted intracortical arrays decoding inner speech; belongs with speech neuroprostheses. Mark collections amber there.",
+   "status": "open",
+   "field": "bci"
+  },
+  {
+   "title": "High-performance brain-to-text communication via handwriting (Willett et al., Nature 2021)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33981047/",
+   "why": "Old-v1 decoding candidate; invasive handwriting BCI.",
+   "status": "open",
+   "field": "bci"
+  },
+  {
+   "title": "A high-performance speech neuroprosthesis (Willett et al., Nature 2023)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37612500/",
+   "why": "Old-v1 candidate; invasive speech BCI.",
+   "status": "open",
+   "field": "bci"
+  },
+  {
+   "title": "A high-performance neuroprosthesis for speech decoding and avatar control (Metzger et al., Nature 2023)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37612505/",
+   "why": "Old-v1 candidate; invasive ECoG speech + avatar.",
+   "status": "open",
+   "field": "bci"
+  },
+  {
+   "title": "An Accurate and Rapidly Calibrating Speech Neuroprosthesis (Card et al., NEJM 2024)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39141853/",
+   "why": "Old-v1 candidate; invasive speech BCI.",
+   "status": "open",
+   "field": "bci"
+  },
+  {
+   "title": "Decoding motor imagery from the posterior parietal cortex of a tetraplegic human (Aflalo et al., Science 2015)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25999506/",
+   "why": "Old-v1 candidate for Amber's Intention row; invasive, so placed with BCIs. Cross-list to decoding/social if desired.",
+   "status": "open",
+   "field": "bci"
+  },
+  {
+   "title": "Walking naturally after spinal cord injury using a brain–spine interface (Lorach et al., Nature 2023)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37225984/",
+   "why": "Old-v1 candidate; brain-spine interface.",
+   "status": "open",
+   "field": "bci"
+  },
+  {
+   "title": "Neuralink Telepathy (device-control trial)",
+   "url": "https://neuralink.com/trials/device-control/",
+   "why": "On Amber's list; implanted BCI trial.",
+   "status": "open",
+   "field": "bci"
+  },
+  {
+   "title": "Perceptual learning incepted by decoded fMRI neurofeedback without stimulus presentation (Shibata et al., Science 2011)",
+   "url": "https://doi.org/10.1126/science.1212003",
+   "why": "Decoded neurofeedback (Amber's 2011 Science lead); belongs to writing/neurofeedback.",
+   "status": "open",
+   "field": "writing"
+  },
+  {
+   "title": "Human Replay Spontaneously Reorganizes Experience (Liu et al., Cell 2019)",
+   "url": "https://doi.org/10.1016/j.cell.2019.06.012",
+   "why": "Already in brains.json as liu-2019-human-replay (codes/memory). Suggest adding also: ['decoding'] there; it is a strong answer to Amber's Memory Decoding row (MEG decoding of replay sequences).",
+   "status": "open",
+   "field": "codes"
+  },
+  {
+   "title": "A massive 7T fMRI dataset to bridge cognitive neuroscience and artificial intelligence (Natural Scenes Dataset, Allen et al. 2022)",
+   "url": "https://naturalscenesdataset.org/",
+   "why": "Already in convergence-alignment.json as allen-2022-natural-scenes-dataset; it is the benchmark behind most decoding entries here (Takagi, MindEye, Brain-Diffuser, NSD-Imagery). Suggest adding also: ['decoding'] there.",
+   "status": "open",
+   "field": "alignment"
+  },
+  {
+   "title": "Universal Brain Model (Meta FAIR, 2026)",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "why": "Foundation model under the Brain Perception Decoder; belongs to foundation.",
+   "status": "open",
+   "field": "foundation"
+  },
+  {
+   "title": "Scaling laws for decoding images from brain activity (Banville et al., arXiv 2501.15322)",
+   "url": "https://arxiv.org/abs/2501.15322",
+   "why": "8 datasets, 84 volunteers, 498 h of EEG/MEG/3T/7T fMRI; log-linear scaling with data per subject. Verified, but no open-licence image (arXiv non-exclusive licence).",
+   "status": "open",
+   "field": "decoding"
+  },
+  {
+   "title": "Accurate decoding of natural sentences from non-invasive brain recordings (Brain2Qwerty v2, Meta 2026)",
+   "url": "https://ai.meta.com/research/publications/accurate-decoding-of-natural-sentences-from-non-invasive-brain-recordings/",
+   "why": "Meta research page lists a 2026 MEG sentence decoder; ai.meta.com blocks scripted checks and no arXiv id was found, so not verified here.",
+   "status": "open",
+   "field": "decoding"
+  },
+  {
+   "title": "Naturalistic Music Decoding from EEG Data via Latent Diffusion Models (Postolache et al., ICASSP 2025)",
+   "url": "https://arxiv.org/abs/2405.09062",
+   "why": "Non-invasive EEG music reconstruction on NMED-T; verified, no allowed image.",
+   "status": "open",
+   "field": "decoding"
+  },
+  {
+   "title": "Episodic memory retrieval success is associated with rapid replay of episode content (Wimmer et al., Nat Neurosci 2020)",
+   "url": "https://doi.org/10.1038/s41593-020-0649-z",
+   "why": "MEG replay during episodic retrieval, >60x compression; verified, no allowed image.",
+   "status": "open",
+   "field": "decoding"
+  },
+  {
+   "title": "Category-specific cortical activity precedes retrieval during memory search (Polyn et al., Science 2005)",
+   "url": "https://doi.org/10.1126/science.1117645",
+   "why": "Classic fMRI memory-reactivation decoding; verified, no allowed image.",
+   "status": "open",
+   "field": "decoding"
+  },
+  {
+   "title": "Detection of Brain Activation in Unresponsive Patients with Acute Brain Injury (Claassen et al., NEJM 2019)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31242361/",
+   "why": "Old-v1 candidate; EEG detects command following in 16 of 104 (15%) ICU patients; verified, left out for lack of an allowed image (Bodien 2024 covers the line).",
+   "status": "open",
+   "field": "decoding"
+  },
+  {
+   "title": "Willful Modulation of Brain Activity in Disorders of Consciousness (Monti et al., NEJM 2010)",
+   "url": "https://doi.org/10.1056/NEJMoa0905370",
+   "why": "54 patients, 5 could modulate activity, 1 answered yes/no; verified, mentioned in the note of owen-2006-detecting-awareness.",
+   "status": "open",
+   "field": "decoding"
+  },
+  {
+   "title": "Towards decoding inner speech from EEG and MEG (Csaky et al., bioRxiv 2025)",
+   "url": "https://www.biorxiv.org/content/10.1101/2025.10.13.682161",
+   "why": "Non-invasive inner speech decoding with mostly negative results; not yet verified via Crossref.",
+   "status": "open",
+   "field": "decoding"
+  },
+  {
+   "title": "Closed-loop training of attention with real-time brain imaging (deBettencourt et al., Nat Neurosci 2015)",
+   "url": "https://doi.org/10.1038/nn.3940",
+   "why": "Real-time fMRI decoding of attentional state used for feedback; verified, no allowed image; also fits writing/neurofeedback.",
+   "status": "open",
+   "field": "decoding"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "A massive 7T fMRI dataset to bridge cognitive neuroscience and artificial intelligence",
+   "url": "https://doi.org/10.1038/s41593-021-00962-x",
+   "why_dropped": "duplicate of allen-2022-natural-scenes-dataset (convergence-alignment batch)",
+   "from": "search"
+  },
+  {
+   "title": "Human Replay Spontaneously Reorganizes Experience",
+   "url": "https://doi.org/10.1016/j.cell.2019.06.012",
+   "why_dropped": "duplicate of liu-2019-human-replay (brains batch); Amber's Memory row answered here by schreiner-2021-sleep-reactivation",
+   "from": "search"
+  },
+  {
+   "title": "Brain Perception Decoder demo screenshot",
+   "url": "https://aidemos.atmeta.com/brain-perception-decoder/",
+   "why_dropped": "screenshot shows a consent modal over film frames and the demo forbids redistributing its media; used the repository's own Figure 1 instead",
+   "from": "amber"
+  },
+  {
+   "title": "Estimating workload using EEG spectral power and ERPs in the n-back task (Brouwer et al. 2012)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22832068/",
+   "why_dropped": "verified, but replaced by hogervorst-2014-mental-workload (same TNO group, open-licence figure)",
+   "from": "old-v1"
+  },
+  {
+   "title": "Odor quality coding and categorization in human posterior piriform cortex (Howard et al. 2009)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19483688/",
+   "why_dropped": "verified; left out for lack of an allowed image, cited in the note of kehl-2024-odour-single-neurons",
+   "from": "old-v1"
+  },
+  {
+   "title": "Tool-use induces morphological updating of the body schema (Cardinali et al. 2009)",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0960982209011099",
+   "why_dropped": "off-topic: behavioural kinematics, no neural decoding; Body Schema row answered by hauser-2026-limb-ownership-meg",
+   "from": "old-v1"
+  },
+  {
+   "title": "Direction decoding of imagined hand movements using subject-specific features from parietal EEG (Sagila & Vinod 2022)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35901779/",
+   "why_dropped": "verified but minor; Intention row answered by haynes-2007-hidden-intentions",
+   "from": "old-v1"
+  },
+  {
+   "title": "Mental image reconstruction from human brain activity (Koide-Majima, Nishimoto & Majima, Neural Networks 2024)",
+   "url": "https://doi.org/10.1016/j.neunet.2023.11.024",
+   "why_dropped": "verified, but its claims are contested by an independent reanalysis (shirakawa-2025-imagery-reanalysis); kept only as context in that entry",
+   "from": "search"
+  },
+  {
+   "title": "Meta strives to transcribe what our brain sees into video (Le Monde, DNT meta2026dates)",
+   "url": "https://www.lemonde.fr/en/science/article/2026/12/15/meta-strives-to-transcribe-what-our-brain-sees-into-video-with-universal-ai-neuroscience-model_6804481_10.html",
+   "why_dropped": "press coverage, not a work; the decoder itself is careil-2026-brain-perception-decoder",
+   "from": "dnt"
+  }
+ ]
+}

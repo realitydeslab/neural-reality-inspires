@@ -1,0 +1,3503 @@
+{
+ "batch": "convergence-alignment",
+ "works": [
+  {
+   "id": "waehner-2026-platonic-brain",
+   "title": "The Platonic Brain: Representational Convergence in EEG Foundation Models",
+   "year": 2026,
+   "date": "2026-11-03",
+   "authors": "Nicolas Waehner, Enzo Tagliazucchi, Jacobo Sitt, Demian Wassermann, Giovanni Franco Gabriel Marraffini, Trinidad Borrell",
+   "field": "convergence",
+   "sub": "brains",
+   "also": [
+    "foundation"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model",
+    "llm",
+    "vision-model"
+   ],
+   "signals": [
+    "eeg",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "The first test of the Platonic Representation Hypothesis on models trained on brain signals. Fourteen EEG foundation models from five families (FEMBA, LUNA, NeuroLM, ST-EEGFormer, REVE) embedded EEG from six people watching the same 180 minutes of The Big Bang Theory (CineBrain dataset), and were compared with each other and with vision (DINOv2, V-JEPA 2, VideoMAE) and language models (BLOOMZ, OpenLLaMA, run on scene captions). Models that decode a set of general EEG markers better aligned more with other EEG families, both locally (mutual k-NN, p = 0.003) and globally (CKA, p = 0.007), while parameter count did not order the models; across modalities, better EEG models aligned more with language in global geometry but not consistently with vision, and local alignment showed no consistent trend.",
+   "description_zh": "第一次在“用脑信号训练的模型”上检验柏拉图表征假说。作者取 5 个家族共 14 个 EEG 基础模型（FEMBA、LUNA、NeuroLM、ST-EEGFormer、REVE），让它们编码 6 名被试观看同一段 180 分钟《生活大爆炸》时的 EEG（CineBrain 数据集），再彼此比较，并与视觉模型（DINOv2、V-JEPA 2、VideoMAE）和作用于场景字幕的语言模型（BLOOMZ、OpenLLaMA）比较。能更好解码一组通用 EEG 指标的模型，与其他 EEG 家族的对齐也更强，局部（互为 k 近邻，p = 0.003）和全局（CKA，p = 0.007）都是如此，而参数量并不能给模型排出顺序；跨模态时，更好的 EEG 模型在全局几何上与语言模型更对齐，与视觉模型则不稳定，局部对齐没有一致趋势。",
+   "idea_en": "Brain models that read the brain better start to agree with each other, and, faintly, with language.",
+   "idea_zh": "越会“读脑”的脑模型，彼此越相似，也隐约向语言靠拢。",
+   "method": "Frozen embeddings of 14 EEG models, 4 vision and 2 language model families on aligned 10 s windows; mutual k-NN (k = 5) and linear CKA, calibrated against a cyclic-shift null that keeps each signal's temporal smoothness; capability measured as cross-validated decoding (R2) of NICE EEG markers (band power, spectral entropy, Hjorth parameters and others), compared within family.",
+   "method_zh": "冻结 14 个 EEG 模型、4 个视觉模型家族和 2 个语言模型家族的表示，在对齐的 10 秒窗口上计算互为 k 近邻（k = 5）和线性 CKA，并用保留各自时间平滑性的循环平移零模型校准；“能力”用嵌入对 NICE 类 EEG 指标（频段功率、谱熵、Hjorth 参数等）的交叉验证解码 R2 来衡量，并在家族内部比较。",
+   "note": "A four-page workshop paper (Foundation Models for the Brain and Body), not yet peer-reviewed in a journal. Read it as convergence with capability, not with scale: parameter count did not predict alignment, and the authors say whether EEG models converge with scale remains open. The sample is small (14 models, six participants, one dataset), and EEG-to-video and EEG-to-language neighbourhood overlap cleared the time-shift null only modestly, so part of the cross-modal alignment may be shared temporal smoothness. The language result is global (CKA) only; the idea that language is a common reference frame for EEG is offered as a possibility, not tested. It builds directly on Huh et al. 2024 and on the Aristotelian null calibration of Gröger et al. 2026, both in this section.",
+   "note_zh": "这是一篇四页的研讨会论文（Foundation Models for the Brain and Body），尚未经期刊同行评审。应理解为“随能力趋同”而非“随规模趋同”：参数量并不能预测对齐程度，作者也明确说 EEG 模型是否随规模趋同仍是开放问题。样本很小（14 个模型、6 名被试、1 个数据集），EEG 与视频、EEG 与语言的近邻重合只是略高于时间平移零模型，因此部分跨模态对齐可能来自共同的时间平滑性。与语言的关联只出现在全局指标（CKA）上；“语言是解读 EEG 表示的共同参照系”只是作者提出的可能性，并未直接检验。本文直接建立在本栏目的 Huh 等 2024 与 Gröger 等 2026 的“亚里士多德式”零模型校准之上。",
+   "keywords": [
+    "Platonic Representation Hypothesis",
+    "EEG foundation models",
+    "mutual k-NN",
+    "CKA",
+    "null calibration",
+    "CineBrain",
+    "NICE markers"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.05097",
+    "arxiv": "2611.05097",
+    "doi": "10.48550/arXiv.2611.05097",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint (workshop paper, Foundation Models for the Brain and Body)",
+    "title": "The Platonic Brain: Representational Convergence in EEG Foundation Models"
+   },
+   "source_url": "https://arxiv.org/html/2611.05097",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2611.05097v1/figures/cyclic_eeg_x_eeg.png",
+     "kind": "figure",
+     "credit": "Waehner et al. 2026, arXiv:2611.05097, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2611.05097v1"
+    },
+    {
+     "url": "https://arxiv.org/html/2611.05097v1/figures/cyclic_eeg_x_vjepa2_bloom__nativegrid.png",
+     "kind": "figure",
+     "credit": "Waehner et al. 2026, arXiv:2611.05097, Fig. 3",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2611.05097v1"
+    },
+    {
+     "url": "https://arxiv.org/html/2611.05097v1/figures/femba_dinov2_null.png",
+     "kind": "figure",
+     "credit": "Waehner et al. 2026, arXiv:2611.05097, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2611.05097v1"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ],
+   "dnt": "waehner2026",
+   "featured": true,
+   "verified": "arxiv abs + full HTML read 2026-12-17"
+  },
+  {
+   "id": "huh-2024-platonic-representation",
+   "title": "Position: The Platonic Representation Hypothesis",
+   "year": 2024,
+   "date": "2024-05-13",
+   "authors": "Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola",
+   "field": "convergence",
+   "sub": "platonic",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model",
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "A position paper arguing that representations in AI models are converging. The authors survey convergence across architectures, objectives and domains, then show that as vision models and language models get larger they measure distances between datapoints in more and more alike ways. They hypothesise that this points toward a shared statistical model of reality, a 'platonic representation', and discuss selective pressures toward it, limits and counterexamples.",
+   "description_zh": "一篇立场论文，主张 AI 模型的表示正在趋同。作者先综述了不同架构、目标和领域之间的趋同证据，再展示：视觉模型和语言模型越大，它们衡量数据点之间距离的方式就越相似。他们假设这种趋同指向一个共享的现实统计模型，即“柏拉图表征”，并讨论了推动趋同的选择压力、局限与反例。",
+   "idea_en": "Different models, trained on different data, may be drifting toward one shared picture of reality.",
+   "idea_zh": "用不同数据训练的不同模型，也许正在漂向同一幅现实图景。",
+   "method": "Literature survey plus mutual nearest-neighbour alignment between vision and language model embeddings of paired image-caption data, plotted against model performance.",
+   "method_zh": "文献综述，加上在成对图文数据上计算视觉模型与语言模型表示的互为近邻对齐度，并与模型性能作比较。",
+   "note": "The anchor of this whole section. Its metric and scale trend have since been tested hard: see Gröger et al. 2026 (calibration), Koepke et al. 2026 (coarse structure only) and Bosch et al. 2026 (Umwelt hypothesis). Phillip Isola's group (MIT CSAIL) is the one to follow.",
+   "note_zh": "本栏目的锚点。其度量方法和规模趋势随后受到严格检验：见 Gröger 等 2026（零模型校准）、Koepke 等 2026（只有粗粒度结构）与 Bosch 等 2026（Umwelt 假说）。值得持续关注 Phillip Isola（MIT CSAIL）的团队。",
+   "keywords": [
+    "Platonic Representation Hypothesis",
+    "representational convergence",
+    "mutual nearest neighbours",
+    "ICML 2024"
+   ],
+   "paper": {
+    "url": "https://proceedings.mlr.press/v235/huh24a.html",
+    "arxiv": "2405.07987",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2024 (PMLR 235)",
+    "title": "Position: The Platonic Representation Hypothesis"
+   },
+   "source_url": "https://phillipi.github.io/prh/",
+   "code_url": "https://github.com/minyoungg/platonic-rep",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0W-cRw-EBAc",
+    "credit": "Symposia at CSAIL (Phillip Isola, CSAIL Forum)"
+   },
+   "images": [
+    {
+     "url": "https://phillipi.github.io/prh/images/platonic_rep_less_space_v2.jpg",
+     "kind": "og",
+     "credit": "Huh, Cheung, Wang, Isola",
+     "licence": "© Huh, Cheung, Wang, Isola, from the project page",
+     "source": "https://phillipi.github.io/prh/"
+    },
+    {
+     "url": "https://arxiv.org/html/2405.07987v5/vision_align_scatter_plot_separate_data_left_cbar_labelled_____mnn_1000.png",
+     "kind": "figure",
+     "credit": "Huh et al. 2024, arXiv:2405.07987, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2405.07987v5"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ],
+   "dnt": "huh2024",
+   "verified": "PMLR page + arxiv API 2026-12-17"
+  },
+  {
+   "id": "koepke-2026-back-into-platos-cave",
+   "title": "Back into Plato's Cave: Examining Cross-modal Representational Convergence at Scale",
+   "year": 2026,
+   "date": "2026-04-20",
+   "authors": "A. Sophia Koepke, Daniil Zverev, Shiry Ginosar, Alexei A. Efros",
+   "field": "convergence",
+   "sub": "platonic",
+   "also": [],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model",
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "Re-examines the evidence for cross-modal convergence and finds it much weaker than claimed. The mutual k-nearest-neighbour metric used on 1,024 image-text pairs in the original study captures only coarse structure: as data scale up, k must grow proportionally to keep alignment from collapsing. The reported rise of alignment with language-model strength saturates for recent models, and alignment falls when the one-to-one image-caption pairing is replaced by non-bijective data.",
+   "description_zh": "重新检验跨模态趋同的证据，发现它远比宣称的弱。原研究在 1,024 个图文对上使用的互为 k 近邻指标只能捕捉粗粒度结构：数据规模扩大时，k 必须同比增大，否则对齐度会崩塌。对齐度随语言模型能力上升的趋势在新近模型上已经饱和；一旦把一一对应的图文配对换成非一一对应的数据，对齐度也随之下降。",
+   "idea_en": "Image and text models share coarse semantic structure, not one fine-grained reality.",
+   "idea_zh": "图像与文本模型共享的是粗粒度语义结构，而不是同一个精细的现实。",
+   "method": "Scaling the PRH alignment test from about 1K to millions of image-text pairs, varying k, pairing structure, caption richness and language-model strength.",
+   "method_zh": "把柏拉图假说的对齐测试从约一千对图文扩展到数百万对，并改变 k、配对结构、字幕丰富度和语言模型能力。",
+   "note": "Strongest model-side critique of the Platonic hypothesis so far; pair it with Huh et al. 2024 and Gröger et al. 2026.",
+   "note_zh": "目前对柏拉图假说最有力的模型侧批评之一，应与 Huh 等 2024、Gröger 等 2026 对照阅读。",
+   "keywords": [
+    "Platonic Representation Hypothesis",
+    "mutual k-NN",
+    "cross-modal alignment",
+    "critique"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2604.18572",
+    "arxiv": "2604.18572",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Back into Plato's Cave: Examining Cross-modal Representational Convergence at Scale"
+   },
+   "source_url": "https://akoepke.github.io/cave_umwelten/",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2604.18572v3/figures/alignment_vs_k_v6.png",
+     "kind": "figure",
+     "credit": "Koepke et al. 2026, arXiv:2604.18572, Fig. 3",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2604.18572v3"
+    }
+   ],
+   "verified": "arxiv abs + OpenAlex abstract 2026-12-17"
+  },
+  {
+   "id": "balestriero-2026-proving-platonic-jepa",
+   "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
+   "year": 2026,
+   "date": "2026-10-29",
+   "authors": "Randall Balestriero, Yann LeCun",
+   "field": "convergence",
+   "sub": "platonic",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model",
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "Turns the Platonic hypothesis into a theorem for one model class: joint-embedding predictive architectures (JEPAs) trained separately on any number of modalities learn the same representation up to one rotation when their positive pairs are two observations of one scene ('good views'). Next-token prediction is cast as a JEPA with bad views, which the authors argue explains why language models align with vision only through scale; in experiments, good views needed 42 times fewer training samples to reach the same alignment, and a 109M-parameter text JEPA aligned with DINOv2 and CLIP image encoders better than every language model they evaluated, up to 72B parameters.",
+   "description_zh": "把柏拉图假说在一类模型上变成了定理：分别在任意多个模态上训练的联合嵌入预测架构（JEPA），只要正样本对是同一场景的两次观测（“好视角”），学到的表示就只差一个旋转。作者把下一个词预测看作“坏视角”的 JEPA，并据此解释为什么语言模型只能靠规模才与视觉对齐；实验中，“好视角”达到相同对齐度所需的训练样本少 42 倍，一个 1.09 亿参数的文本 JEPA 与 DINOv2、CLIP 图像编码器的对齐度超过了他们评估的所有语言模型（最大 720 亿参数）。",
+   "idea_en": "Convergence comes from the right training pairs, not from scale alone.",
+   "idea_zh": "趋同来自对的训练配对，而不只是规模。",
+   "method": "A proof for JEPAs, plus experiments from 145k captions to the texts of 940M web images, fitting a scaling law of alignment.",
+   "method_zh": "对 JEPA 给出证明，并在从 14.5 万条字幕到 9.4 亿张网络图片文本的数据上做实验，拟合对齐的规模律。",
+   "note": "Recent preprint from Meta/NYU authors, not yet peer-reviewed; the theorem covers JEPAs, not all networks, and says nothing yet about brains.",
+   "note_zh": "Meta / NYU 作者的新预印本，尚未同行评审；定理只适用于 JEPA，并不涵盖所有网络，也尚未涉及大脑。",
+   "keywords": [
+    "Platonic Representation Hypothesis",
+    "JEPA",
+    "theory",
+    "scaling law of alignment"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2610.39302",
+    "arxiv": "2610.39302",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs"
+   },
+   "source_url": "https://arxiv.org/abs/2610.39302",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2610.39302v1/teaser.png",
+     "kind": "figure",
+     "credit": "Balestriero & LeCun 2026, arXiv:2610.39302, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2610.39302v1"
+    }
+   ],
+   "verified": "arxiv abs + OpenAlex abstract 2026-12-17"
+  },
+  {
+   "id": "universetbd-2025-platonic-universe",
+   "title": "The Platonic Universe: Do Foundation Models See the Same Sky?",
+   "year": 2025,
+   "date": "2025-09-23",
+   "authors": "UniverseTBD: Trinidad Borrell, Steven Dillmann, Kshitij Duraphe, Furkan Eris et al.",
+   "field": "convergence",
+   "sub": "platonic",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model",
+    "multimodal-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "Uses astronomy as an external physical reference for the Platonic hypothesis. Eleven foundation-model families, from about 10M to 10B parameters, were evaluated frozen on crossmatched JWST, HSC and Legacy Survey images and DESI spectra; physics performance (redshift, stellar mass, specific star-formation rate) scaled with capacity, and local (mutual k-NN) but not global (CKA) alignment tracked it, even between spectra and images that share almost no low-level statistics.",
+   "description_zh": "把天文学当作检验柏拉图假说的外部物理参照。作者冻结 11 个基础模型家族（约 1000 万到 100 亿参数），在交叉匹配的 JWST、HSC、Legacy Survey 图像和 DESI 光谱上评估：对红移、恒星质量、比恒星形成率的物理预测能力随容量增长，而追踪这种能力的是局部对齐（互为 k 近邻），不是全局对齐（CKA），即使在几乎不共享低层统计的光谱与图像之间也是如此。",
+   "idea_en": "The sky as a ground truth for whether models converge on reality.",
+   "idea_zh": "用星空作为“模型是否趋向现实”的标准答案。",
+   "method": "Linear probes for galaxy physics plus within-family, cross-modal and cross-architecture mutual k-NN and CKA.",
+   "method_zh": "用线性探针预测星系物理量，并在家族内、跨模态、跨架构计算互为 k 近邻与 CKA。",
+   "note": "Supports the Aristotelian (local) refinement over the strict Platonic view. Shares authors (Borrell, Marraffini) with the EEG 'Platonic Brain' paper, which cites it as its precursor in another modality.",
+   "note_zh": "结果支持“亚里士多德式”（局部）修正，而非严格的柏拉图版本。与 EEG“柏拉图大脑”论文有共同作者（Borrell、Marraffini），后者把它引为另一模态上的先行工作。",
+   "keywords": [
+    "Platonic Representation Hypothesis",
+    "Aristotelian Representation Hypothesis",
+    "astronomy",
+    "foundation models"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2509.19453",
+    "arxiv": "2509.19453",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint (NeurIPS 2025 workshop; ICML 2026 workshop listing)",
+    "title": "The Platonic Universe: Do Foundation Models See the Same Sky?"
+   },
+   "source_url": "https://arxiv.org/abs/2509.19453",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2509.19453v2/avg_cos_sim_matrix.png",
+     "kind": "figure",
+     "credit": "UniverseTBD 2025, arXiv:2509.19453, Fig. 1",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://arxiv.org/html/2509.19453v2"
+    }
+   ],
+   "verified": "arxiv abs + OpenAlex abstract 2026-12-17"
+  },
+  {
+   "id": "bosch-2026-umwelt-representation-hypothesis",
+   "title": "The Umwelt Representation Hypothesis: rethinking Universality",
+   "year": 2026,
+   "date": "2026-08-01",
+   "authors": "Victoria Manglano Bosch, Rowan P. Sommers, Adrien Doerig, Tim C. Kietzmann",
+   "field": "convergence",
+   "sub": "platonic",
+   "also": [],
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "vision-model",
+    "other-animal"
+   ],
+   "signals": [],
+   "access": "",
+   "description": "Argues that the claim that all capable systems converge on one universal representation of reality is premature. The Umwelt Representation Hypothesis proposes that alignment between brains and networks comes from overlap in the ecological constraints under which systems develop, not from convergence to a single global optimum, and reviews evidence that differences between species, individuals and networks are systematic and adaptive.",
+   "description_zh": "认为“所有足够强的系统都会收敛到同一个现实表征”的说法为时过早。作者提出 Umwelt（环境界）表征假说：大脑与网络之间的对齐，来自它们发育时所受生态约束的重叠，而不是收敛到单一的全局最优；并综述了物种之间、个体之间和网络之间的差异是系统性、适应性的证据。",
+   "idea_en": "Systems align where their worlds overlap, not because there is one world-model to find.",
+   "idea_zh": "系统在各自世界重叠的地方对齐，而不是因为存在唯一的世界模型等待被找到。",
+   "method": "Perspective and review in Trends in Cognitive Sciences.",
+   "method_zh": "发表于 Trends in Cognitive Sciences 的观点与综述。",
+   "note": "The main theoretical counter-proposal to Platonic universality. Open access (CC BY 4.0); the figure is its Fig. 1. Kietzmann lab, Osnabruck.",
+   "note_zh": "对柏拉图式普遍性最主要的理论反提案。开放获取（CC BY 4.0）；配图为文中图 1。来自 Osnabrück 的 Kietzmann 实验室。",
+   "keywords": [
+    "Umwelt Representation Hypothesis",
+    "universality",
+    "ecological constraints",
+    "critique"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.tics.2026.07.004",
+    "arxiv": "",
+    "doi": "10.1016/j.tics.2026.07.004",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Trends in Cognitive Sciences",
+    "title": "The Umwelt Representation Hypothesis: rethinking Universality"
+   },
+   "source_url": "https://doi.org/10.1016/j.tics.2026.07.004",
+   "collections": [],
+   "verified": "OpenAlex/Crossref record + abstract 2026-12-17",
+   "images": [
+    {
+     "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1364661326001622-gr1.jpg",
+     "kind": "figure",
+     "credit": "Manglano Bosch et al. 2026, Trends in Cognitive Sciences, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://doi.org/10.1016/j.tics.2026.07.004"
+    }
+   ]
+  },
+  {
+   "id": "marcos-manchon-2026-platonic-human-brain",
+   "title": "Platonic Representations in the Human Brain: Unsupervised Recovery of Universal Geometry",
+   "year": 2026,
+   "date": "2026-05-19",
+   "authors": "Pablo Marcos-Manchón, Rishi Jha, Lluís Fuentemilla",
+   "field": "convergence",
+   "sub": "brains",
+   "also": [
+    "transfer"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Asks whether the 'strong' Platonic idea, translating between embedding spaces without paired data, works across human brains. A self-supervised encoder learns a separate embedding for each subject in the Natural Scenes Dataset from fMRI alone, using repeated presentations of the same images; these independently learned spaces can then be mapped onto each other with unsupervised orthogonal rotations, without paired cross-subject samples or any intermediate model representation. Synchronising the pairwise rotations into one shared latent space further improves cross-subject retrieval.",
+   "description_zh": "检验“强柏拉图”思想（无需配对数据就能在嵌入空间之间翻译）能否在不同人脑之间成立。作者用自监督编码器，仅凭 fMRI 和同一图像的重复呈现，为 Natural Scenes Dataset 中每位被试各自学习一个嵌入空间；这些独立学到的空间可以用无监督的正交旋转相互对齐，既不需要跨被试的配对样本，也不经过任何中间模型表示。把两两之间的旋转同步到一个共享潜空间后，跨被试检索进一步提升。",
+   "idea_en": "Two people's visual brains can be lined up by rotation alone, with no shared examples.",
+   "idea_zh": "两个人的视觉大脑，只靠一次旋转就能对齐，不需要共同样本。",
+   "method": "Per-subject self-supervised fMRI encoders (NSD), unsupervised orthogonal alignment between subjects, synchronisation into a shared space, evaluated by cross-subject retrieval.",
+   "method_zh": "在 NSD 上为每位被试训练自监督 fMRI 编码器，被试之间做无监督正交对齐并同步到共享空间，用跨被试检索评估。",
+   "note": "Evidence about brain-to-brain geometry within one species and one dataset, not about models becoming brain-like. Shares an author (Rishi Jha) with vec2vec ('Harnessing the Universal Geometry of Embeddings'), listed under Representation Transfer.",
+   "note_zh": "这是关于同一物种、同一数据集内“脑与脑”几何结构的证据，并不说明模型正在变得像大脑。与 vec2vec（“Harnessing the Universal Geometry of Embeddings”，收录在“表征迁移”栏目）有共同作者（Rishi Jha）。",
+   "keywords": [
+    "Strong Platonic Representation Hypothesis",
+    "Natural Scenes Dataset",
+    "cross-subject alignment",
+    "orthogonal rotation"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2605.20496",
+    "arxiv": "2605.20496",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Platonic Representations in the Human Brain: Unsupervised Recovery of Universal Geometry"
+   },
+   "source_url": "https://arxiv.org/abs/2605.20496",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2605.20496v2/overview.png",
+     "kind": "figure",
+     "credit": "Marcos-Manchón et al. 2026, arXiv:2605.20496, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2605.20496v2"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ],
+   "dnt": "marcos2026",
+   "verified": "arxiv abs + OpenAlex abstract 2026-12-17"
+  },
+  {
+   "id": "shen-2026-brain-ai-convergent-evolution",
+   "title": "Alignment between Brains and AI: Evidence for Convergent Evolution across Modalities, Scales and Training Trajectories",
+   "year": 2026,
+   "date": "2025-06-18",
+   "authors": "Guobin Shen, Dongcheng Zhao, Yiting Dong, Qian Zhang, Yi Zeng",
+   "field": "convergence",
+   "sub": "brains",
+   "also": [
+    "alignment"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Compares human brain activity with internal representations of over 600 language and vision models (1.33M to 72B parameters), from 60 million alignment measurements. Higher-performing models showed stronger brain alignment without any neural constraint, more for language models (r = 0.89) than vision models (r = 0.53), and in training trajectories alignment tended to appear before performance gains.",
+   "description_zh": "把人脑活动与 600 多个语言和视觉模型（133 万到 720 亿参数）的内部表示进行比较，共 6000 万次对齐测量。性能越好的模型，即使没有任何神经约束，与大脑的对齐也越强；语言模型（r = 0.89）比视觉模型（r = 0.53）更明显。在训练轨迹上，对齐往往先于性能提升出现。",
+   "idea_en": "Getting better at tasks seems to drag models toward the brain, and brain-likeness comes first.",
+   "idea_zh": "任务做得越好，模型似乎就越被拉向大脑，而且“像脑”出现在“变强”之前。",
+   "method": "Large-scale encoding and similarity analysis of model layers against fMRI, across model families, sizes and training checkpoints.",
+   "method_zh": "在模型家族、规模和训练检查点上，对模型各层与 fMRI 做大规模编码与相似性分析。",
+   "note": "The neural assay is passive image viewing; language models are compared on visually grounded semantics. Compare with the plateaus reported by AlKhamissi et al. 2025 and the confounds in Hadidi et al. 2026. Earlier preprint title: 'Convergent Evolution across Modalities, Scales and Training Trajectories: Evidence for Human Brain-AI Alignment'.",
+   "note_zh": "神经数据来自被动看图任务；语言模型比较的是与视觉相关的语义。可与 AlKhamissi 等 2025 报告的平台期、Hadidi 等 2026 指出的混杂因素对照。早期预印本标题为“Convergent Evolution across Modalities, Scales and Training Trajectories: Evidence for Human Brain-AI Alignment”。",
+   "keywords": [
+    "brain alignment",
+    "convergent evolution",
+    "scaling",
+    "training dynamics",
+    "600 models"
+   ],
+   "paper": {
+    "url": "https://proceedings.mlr.press/v306/shen26ae.html",
+    "arxiv": "2507.01966",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2026 (PMLR 306)",
+    "title": "Alignment between Brains and AI: Evidence for Convergent Evolution across Modalities, Scales and Training Trajectories"
+   },
+   "source_url": "https://icml.cc/virtual/2026/poster/63351",
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "shen2026",
+   "verified": "PMLR page + arxiv abs + Research Square abstract 2026-12-17"
+  },
+  {
+   "id": "lopez-cardona-2026-brain-lm-platonic-review",
+   "title": "Brain–Language Model Alignment: Insights into the Platonic Hypothesis and Intermediate-Layer Advantage",
+   "year": 2026,
+   "authors": "Angela Lopez-Cardona, Sebastian Idesis, Mireia Masias Bruns, Sergi Abadal, Ioannis Arapakis",
+   "field": "convergence",
+   "sub": "brains",
+   "also": [
+    "alignment"
+   ],
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Reviews 25 fMRI studies of brain-language model alignment published between 2023 and 2025 against two hypotheses: the Platonic Representation Hypothesis and the Intermediate-Layer Advantage, the observation that mid-depth layers often hold richer, more generalisable features. The authors find converging evidence for both.",
+   "description_zh": "综述 2023 至 2025 年间发表的 25 项大脑与语言模型对齐的 fMRI 研究，并用两个假说来检验它们：柏拉图表征假说，以及“中间层优势”（中等深度的层往往包含更丰富、更可泛化的特征）。作者认为两者都得到了相互印证的支持。",
+   "idea_en": "Across many fMRI studies, the middle of the model is where it looks most like the brain.",
+   "idea_zh": "在许多 fMRI 研究里，模型最像大脑的地方在中间层。",
+   "method": "Structured review of 25 fMRI studies.",
+   "method_zh": "对 25 项 fMRI 研究的结构化综述。",
+   "note": "Workshop review (UniReps, NeurIPS 2025; PMLR 322). The NRI survey notes heterogeneous methods across the reviewed studies; read with Hadidi et al. 2026 on confounds.",
+   "note_zh": "研讨会综述（NeurIPS 2025 UniReps，PMLR 322）。NRI 调研指出被综述研究之间方法差异很大；应结合 Hadidi 等 2026 关于混杂因素的工作阅读。",
+   "keywords": [
+    "Platonic Representation Hypothesis",
+    "intermediate layers",
+    "fMRI",
+    "review",
+    "UniReps"
+   ],
+   "paper": {
+    "url": "https://proceedings.mlr.press/v322/lopez-cardona26a.html",
+    "arxiv": "2510.17833",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "UniReps workshop proceedings (PMLR 322)",
+    "title": "Brain–Language Model Alignment: Insights into the Platonic Hypothesis and Intermediate-Layer Advantage"
+   },
+   "source_url": "https://proceedings.mlr.press/v322/lopez-cardona26a.html",
+   "verified": "PMLR page + arxiv abs 2026-12-17",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2510.17833v1/prh-2.png",
+     "kind": "figure",
+     "credit": "López-Cardona et al. 2025, arXiv:2510.17833, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2510.17833v1"
+    }
+   ],
+   "collections": []
+  },
+  {
+   "id": "chen-2025-universal-dimensions",
+   "title": "Universal dimensions of visual representation",
+   "year": 2025,
+   "date": "2025-07-02",
+   "authors": "Zirui Chen, Michael F. Bonner",
+   "field": "convergence",
+   "sub": "universal",
+   "also": [
+    "alignment"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Measures how universal each of hundreds of thousands of representational dimensions is across visual networks with different architectures, tasks and training data, and finds that these diverse networks share a set of latent dimensions for natural images. Compared with human fMRI, the most brain-aligned dimensions are exactly the universal ones, and each network can be reduced to fewer than 10 of its most universal dimensions with little loss in representational similarity to the brain.",
+   "description_zh": "在架构、任务和训练数据各不相同的视觉网络之间，衡量数十万个表征维度各自的“普遍性”，发现这些差异很大的网络用一组共享的潜在维度来表示自然图像。与人类 fMRI 相比，最与大脑对齐的维度恰恰是这些普遍维度；每个网络只保留不到 10 个最普遍的维度，与大脑的表征相似度几乎不受影响。",
+   "idea_en": "What makes a network brain-like is the small core it shares with every other network.",
+   "idea_zh": "让网络“像大脑”的，是它与所有其他网络共享的那一小块核心。",
+   "method": "Universality score per dimension from cross-network predictability, compared with predictability of human visual cortex fMRI.",
+   "method_zh": "用跨网络可预测性为每个维度计算普遍性分数，再与其对人类视觉皮层 fMRI 的可预测性比较。",
+   "note": "On Amber's list. Bonner lab (Johns Hopkins). Evidence is in human visual cortex and vision networks only.",
+   "note_zh": "出自 Amber 的清单。来自 Bonner 实验室（约翰斯·霍普金斯大学）。证据只涉及人类视觉皮层和视觉网络。",
+   "keywords": [
+    "universal dimensions",
+    "visual cortex",
+    "fMRI",
+    "representational convergence"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1126/sciadv.adw7697",
+    "arxiv": "",
+    "doi": "10.1126/sciadv.adw7697",
+    "pmid": "40601729",
+    "pmcid": "PMC12219468",
+    "venue": "Science Advances 11, eadw7697",
+    "title": "Universal dimensions of visual representation"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12219468/",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1e22/12219468/23da02e7a7f2/sciadv.adw7697-f1.jpg",
+     "kind": "figure",
+     "credit": "Chen & Bonner 2025, Science Advances, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12219468/"
+    }
+   ],
+   "collections": [
+    "amber",
+    "dnt",
+    "start"
+   ],
+   "dnt": "chen2025universal",
+   "verified": "PubMed 40601729 + OpenAlex 2026-12-17"
+  },
+  {
+   "id": "khosla-2026-privileged-axes",
+   "title": "Privileged representational axes in biological and artificial neural networks",
+   "year": 2026,
+   "date": "2026-10-23",
+   "authors": "Meenakshi Khosla, Sudhanshu Srivastava, Alex H. Williams, Josh H. McDermott, Nancy Kanwisher",
+   "field": "convergence",
+   "sub": "universal",
+   "also": [
+    "alignment"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "macaque",
+    "vision-model",
+    "audio-model"
+   ],
+   "signals": [
+    "fmri",
+    "intracortical",
+    "activations"
+   ],
+   "access": "",
+   "description": "Most measures of population codes ignore the native tuning axes of neurons. Developing methods to test axis alignment across brains and deep convolutional networks, the authors find that in both vision and audition, brains and networks consistently favour certain axes, and that the axes of networks trained on natural inputs line up with those of perceptual cortex, so axis-sensitive metrics separate competing models better. Coding schemes with privileged axes can also aid task performance, reduce downstream wiring cost and improve generalisation.",
+   "description_zh": "大多数群体编码的度量都忽略了神经元原生的调谐坐标轴。作者开发了检验大脑与深度卷积网络之间坐标轴对齐的方法，发现无论视觉还是听觉，大脑和网络都稳定地偏好某些坐标轴；用自然输入训练的网络，其坐标轴与感知皮层的坐标轴对齐，因此对坐标轴敏感的度量更能区分相互竞争的模型。偏好特定坐标轴的编码方式还能帮助完成任务、降低下游连线成本并提升泛化。",
+   "idea_en": "Not just the shape of a representation, but which way its axes point, is shared by brains and networks.",
+   "idea_zh": "大脑与网络共享的不只是表征的形状，还有坐标轴的朝向。",
+   "method": "Axis-sensitive versus rotation-invariant comparisons of human fMRI, macaque IT recordings and auditory cortex with vision and audio CNNs, with shuffled and untrained controls.",
+   "method_zh": "对人类 fMRI、猕猴 IT 记录和听觉皮层，与视觉、听觉 CNN 做坐标轴敏感与旋转不变的比较，并设置打乱和未训练对照。",
+   "note": "The paper Digital Neural Transfer identified as most likely the one Amber remembered; its Discussion links to the Platonic hypothesis, but it does not find one axis shared with LLMs. Nature Human Behaviour is not open access, so no figure here. Kanwisher (MIT) and Khosla (UCSD) groups; see also Marvi et al. 2025.",
+   "note_zh": "Digital Neural Transfer 项目认为这最可能是 Amber 记得的那篇；文中讨论部分联系到柏拉图假说，但并没有发现与大语言模型共享的坐标轴。Nature Human Behaviour 非开放获取，故此处无图。来自 Kanwisher（MIT）与 Khosla（UCSD）团队；另见 Marvi 等 2025。",
+   "keywords": [
+    "privileged axes",
+    "neural tuning",
+    "model-brain similarity",
+    "vision",
+    "audition"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41562-026-02515-3",
+    "arxiv": "",
+    "doi": "10.1038/s41562-026-02515-3",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature Human Behaviour",
+    "title": "Privileged representational axes in biological and artificial neural networks"
+   },
+   "source_url": "https://www.nature.com/articles/s41562-026-02515-3",
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "khosla2026axes",
+   "verified": "OpenAlex + nature.com abstract 2026-12-17"
+  },
+  {
+   "id": "mahner-2026-universal-object-representations",
+   "title": "Characterizing Universal Object Representations Across Vision Models",
+   "year": 2026,
+   "date": "2026-05-13",
+   "authors": "Florian P. Mahner, Johannes Roth, Ka Chun Lam, Michael F. Bonner, Francisco Pereira, Martin N. Hebart",
+   "field": "convergence",
+   "sub": "universal",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model",
+    "macaque",
+    "human"
+   ],
+   "signals": [
+    "activations",
+    "intracortical",
+    "behaviour"
+   ],
+   "access": "",
+   "description": "Decomposes the object similarity structure of 162 vision models into a small set of non-negative dimensions and counts how often each dimension reappears across models. Universal dimensions are more interpretable and more conceptual than model-specific ones; architecture, objective, training data, size and performance do not explain which dimensions become universal, but models with more universal dimensions better predict macaque IT activity and human similarity judgements.",
+   "description_zh": "把 162 个视觉模型的物体相似性结构分解为少量非负维度，并统计每个维度在不同模型中重复出现的频率。与模型特有的维度相比，普遍维度更易解释、更偏概念；架构、目标函数、训练数据、规模和性能都无法解释哪些维度会变得普遍，但拥有更多普遍维度的模型，能更好地预测猕猴 IT 皮层活动和人类相似性判断。",
+   "idea_en": "The dimensions every vision model rediscovers are the meaningful ones, and the brain cares about them too.",
+   "idea_zh": "每个视觉模型都会重新发现的维度，正是有意义的那些，大脑也在乎它们。",
+   "method": "Symmetric NMF of penultimate-layer similarity on THINGS images; cross-model matching; tests against macaque IT and human similarity judgements.",
+   "method_zh": "对 THINGS 图像上倒数第二层相似性做对称非负矩阵分解，跨模型匹配维度，再与猕猴 IT 和人类相似性判断对照。",
+   "note": "Bonner and Hebart labs. The human comparison is behavioural, not neural.",
+   "note_zh": "来自 Bonner 与 Hebart 实验室。与人的比较是行为数据，不是神经数据。",
+   "keywords": [
+    "universal dimensions",
+    "THINGS",
+    "162 vision models",
+    "macaque IT",
+    "NeurIPS 2026"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2605.13675",
+    "arxiv": "2605.13675",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2026",
+    "title": "Characterizing Universal Object Representations Across Vision Models"
+   },
+   "source_url": "https://neurips.cc/virtual/2026/poster/156019",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2605.13675v2/fig1.png",
+     "kind": "figure",
+     "credit": "Mahner et al. 2026, arXiv:2605.13675, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2605.13675v2"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "mahner2026object",
+   "verified": "arxiv abs + OpenAlex + NeurIPS 2026 poster listing 2026-12-17"
+  },
+  {
+   "id": "hosseini-2024-universality-representation",
+   "title": "Universality of representation in biological and artificial neural networks",
+   "year": 2024,
+   "date": "2024-12-26",
+   "authors": "Eghbal Hosseini, Colton Casto, Noga Zaslavsky, Colin Conwell, Mark Richardson, Evelina Fedorenko",
+   "field": "convergence",
+   "sub": "universal",
+   "also": [
+    "alignment"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "llm",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "ecog",
+    "activations"
+   ],
+   "access": "",
+   "description": "Argues that model-to-brain alignment is a consequence of high-performing networks and brains converging on the same representations. The authors build stimulus sets that systematically raise or lower agreement among models, and show in both language and vision that high- and low-agreement stimuli predictably raise and lower model-to-brain alignment.",
+   "description_zh": "认为模型与大脑之所以对齐，是因为高性能网络与大脑收敛到了相同的表征。作者构造了能系统性提高或降低模型间一致性的刺激集，并在语言和视觉两方面证明：高一致性和低一致性的刺激会可预测地提高或降低模型与大脑的对齐。",
+   "idea_en": "Where models agree with each other, they also agree with the brain.",
+   "idea_zh": "模型彼此一致的地方，也正是它们与大脑一致的地方。",
+   "method": "Selecting sentences and images by inter-model representational agreement and testing their effect on model-brain alignment.",
+   "method_zh": "按模型间表征一致性挑选句子和图像，检验它们对模型与大脑对齐的影响。",
+   "note": "Fedorenko lab (MIT). A bioRxiv preprint (PMC author version); check for a later journal version.",
+   "note_zh": "来自 Fedorenko 实验室（MIT）。目前为 bioRxiv 预印本（PMC 收录作者版本），可留意后续期刊版本。",
+   "keywords": [
+    "universality",
+    "inter-model agreement",
+    "language network",
+    "ventral stream"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1101/2024.12.26.629294",
+    "arxiv": "",
+    "doi": "10.1101/2024.12.26.629294",
+    "pmid": "39764030",
+    "pmcid": "PMC11703180",
+    "venue": "bioRxiv",
+    "title": "Universality of representation in biological and artificial neural networks"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11703180/",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1811/11703180/3dfc357b5e8c/nihpp-2024.12.26.629294v1-f0001.jpg",
+     "kind": "figure",
+     "credit": "Hosseini et al. 2024, bioRxiv, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11703180/"
+    }
+   ],
+   "verified": "PubMed 39764030 + Crossref 2026-12-17"
+  },
+  {
+   "id": "elmoznino-2024-high-latent-dimensionality",
+   "title": "High-performing neural network models of visual cortex benefit from high latent dimensionality",
+   "year": 2024,
+   "date": "2024-01-10",
+   "authors": "Eric Elmoznino, Michael F. Bonner",
+   "field": "convergence",
+   "sub": "universal",
+   "also": [
+    "alignment"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "macaque",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "intracortical",
+    "activations"
+   ],
+   "access": "",
+   "description": "Against the view that good models compress images onto low-dimensional subspaces, networks with higher-dimensional image representations generalised better when predicting cortical responses to held-out stimuli, in both monkey electrophysiology and human fMRI. High dimensionality also went with better learning of new categories.",
+   "description_zh": "与“好模型会把图像压缩到低维子空间”的观点相反，图像表示维度越高的网络，在预测猴子电生理和人类 fMRI 对新刺激的皮层反应时泛化得越好。高维度也与更好地学习新类别相关。",
+   "idea_en": "Brain-like vision models keep many dimensions open rather than compressing.",
+   "idea_zh": "像脑的视觉模型保留了很多维度，而不是一味压缩。",
+   "method": "Effective dimensionality of many DNN representations versus encoding performance on monkey and human visual data.",
+   "method_zh": "比较大量深度网络表示的有效维度与其在猴子、人类视觉数据上的编码表现。",
+   "note": "Bonner lab; a geometric precursor to the universal-dimensions work.",
+   "note_zh": "来自 Bonner 实验室，是“普遍维度”工作在几何层面的前奏。",
+   "keywords": [
+    "latent dimensionality",
+    "encoding models",
+    "visual cortex"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1371/journal.pcbi.1011792",
+    "arxiv": "",
+    "doi": "10.1371/journal.pcbi.1011792",
+    "pmid": "38198504",
+    "pmcid": "PMC10805290",
+    "venue": "PLOS Computational Biology",
+    "title": "High-performing neural network models of visual cortex benefit from high latent dimensionality"
+   },
+   "source_url": "https://doi.org/10.1371/journal.pcbi.1011792",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9a28/10805290/b559a3ca14d7/pcbi.1011792.g001.jpg",
+     "kind": "figure",
+     "credit": "Elmoznino & Bonner 2024, PLOS Comput Biol, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10805290/"
+    }
+   ],
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "marvi-2025-sparse-components-visual-pathways",
+   "title": "Sparse components distinguish visual pathways & their alignment to neural networks",
+   "year": 2025,
+   "date": "2025-10-09",
+   "authors": "Ammar I. Marvi, Nancy G. Kanwisher, Meenakshi Khosla",
+   "field": "convergence",
+   "sub": "universal",
+   "also": [
+    "alignment"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "A sparse decomposition of fMRI responses finds components selective for faces, places, bodies, text and food in the ventral stream, for social interactions, implied motion and hand actions in the lateral stream, and less interpretable components in the dorsal stream. The authors introduce Sparse Component Alignment (SCA), an axis-sensitive brain-model measure, and find that standard vision networks align more with the ventral stream than with dorsal or lateral representations.",
+   "description_zh": "对 fMRI 反应做稀疏分解，在腹侧通路中找到对人脸、场景、身体、文字和食物选择性的成分，在外侧通路中找到对社会互动、隐含运动和手部动作的成分，背侧通路的成分则较难解释。作者提出“稀疏成分对齐”（SCA），一种对坐标轴敏感的脑与模型对齐度量，并发现标准视觉网络与腹侧通路的对齐强于背侧和外侧通路。",
+   "idea_en": "Compare brains and models on their natural axes, and the visual streams come apart.",
+   "idea_zh": "按各自的天然坐标轴来比较，三条视觉通路就区分开了。",
+   "method": "Sparse component decomposition of high-level visual cortex fMRI; SCA versus population-geometry metrics for DNNs.",
+   "method_zh": "对高级视觉皮层 fMRI 做稀疏成分分解，并比较 SCA 与群体几何度量对深度网络的评估。",
+   "note": "Companion to Khosla et al. 2026 on privileged axes.",
+   "note_zh": "与 Khosla 等 2026 的“特权坐标轴”工作互为补充。",
+   "keywords": [
+    "sparse component alignment",
+    "ventral stream",
+    "lateral stream",
+    "privileged axes"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2510.08858",
+    "arxiv": "2510.08858",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Sparse components distinguish visual pathways & their alignment to neural networks"
+   },
+   "source_url": "https://arxiv.org/abs/2510.08858",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2510.08858v1/rebuttal/schematic.png",
+     "kind": "figure",
+     "credit": "Marvi, Kanwisher & Khosla 2025, arXiv:2510.08858, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2510.08858v1"
+    }
+   ],
+   "verified": "arxiv abs + OpenAlex abstract 2026-12-17"
+  },
+  {
+   "id": "codol-2026-conserved-dynamics-species",
+   "title": "Evolutionarily conserved neural dynamics across mice, monkeys, and humans",
+   "year": 2026,
+   "date": "2026-03-06",
+   "authors": "Olivier Codol, Margaux Asclipe, Anton R. Sobinov, Zihao Chen et al. (… Juan A. Gallego, Guillaume Lajoie, Matthew G. Perich)",
+   "field": "convergence",
+   "sub": "species",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "mouse",
+    "macaque",
+    "human"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "description": "Intracortical recordings from mouse, monkey and human motor cortex during reaching and manipulation show that movement-related neural dynamics are highly conserved across species, while differences in behavioural output are captured in the geometry of neural trajectories. Dynamics across species were more conserved than across brain regions in the same human, or between preparation and execution in the same monkeys.",
+   "description_zh": "在伸手和操作物体时记录小鼠、猴子和人类运动皮层的皮层内活动，发现与运动相关的神经动力学在物种之间高度保守，而行为输出上的差异体现在神经轨迹的几何形状里。跨物种的动力学一致性，甚至高于同一个人不同脑区之间、或同一只猴子运动准备与执行之间的一致性。",
+   "idea_en": "Mouse, monkey and human motor cortex share the same dynamics; only the trajectory shapes differ.",
+   "idea_zh": "小鼠、猴子与人的运动皮层共享同一套动力学，只是轨迹形状不同。",
+   "method": "Comparison of fitted dynamical systems and trajectory geometry across species, regions and task epochs; RNN manipulations.",
+   "method_zh": "跨物种、脑区和任务阶段比较拟合的动力学系统与轨迹几何，并操纵 RNN 模型。",
+   "note": "bioRxiv preprint with no reuse licence, so no figure. The human data are from intracortical BCI participants. Extends Safaie et al. 2023 (listed under Representation Transfer) across species. A foil for strong convergence: shared dynamics, different geometry.",
+   "note_zh": "bioRxiv 预印本，未注明可复用许可，故无图。人类数据来自植入皮层内 BCI 的参与者。把 Safaie 等 2023（收录在“表征迁移”栏目）推广到跨物种。对“强趋同”的一个反衬：动力学共享，几何不同。",
+   "keywords": [
+    "conserved dynamics",
+    "motor cortex",
+    "cross-species",
+    "trajectory geometry"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.03.06.709637",
+    "arxiv": "",
+    "doi": "10.64898/2026.03.06.709637",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv",
+    "title": "Evolutionarily conserved neural dynamics across mice, monkeys, and humans"
+   },
+   "source_url": "https://doi.org/10.64898/2026.03.06.709637",
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "codol2026",
+   "verified": "Crossref/OpenAlex + abstract 2026-12-17"
+  },
+  {
+   "id": "van-bree-2026-human-macaque-object-spaces",
+   "title": "Shared and Distinct High-Dimensional Object Spaces in Human and Macaque Inferotemporal Cortex",
+   "year": 2026,
+   "date": "2026-05-21",
+   "authors": "Sander van Bree, Martin N. Hebart",
+   "field": "convergence",
+   "sub": "species",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "macaque",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "intracortical"
+   ],
+   "access": "",
+   "description": "Applies multivariate cross-species alignment to large-scale macaque multi-unit recordings and human fMRI for the same 8,640 naturalistic object images. The shared space is rich and high-dimensional, going beyond animacy and shape to many visual and conceptual dimensions, and even includes a shared signature for orthography-related content; contrasting the species reveals systematic differences in living versus artificial categories, conspecific content and visual versus conceptual structure.",
+   "description_zh": "对同一组 8,640 张自然物体图像，把猕猴多单元记录与人类 fMRI 做多变量跨物种对齐。共享空间丰富且高维，远不止生命性和形状，还涵盖许多视觉与概念维度，甚至包含一个与文字相关内容的共享信号；对比两个物种，则显示在生物与人造类别、同类内容、视觉与概念结构上的系统性差异。",
+   "idea_en": "Human and monkey IT share a rich object space, with species-specific accents.",
+   "idea_zh": "人与猴的 IT 皮层共享丰富的物体空间，但各有物种口音。",
+   "method": "Multiset CCA between macaque multi-unit and human fMRI responses to THINGS images; deep network comparison.",
+   "method_zh": "对 THINGS 图像，在猕猴多单元与人类 fMRI 反应之间做多集 CCA，并与深度网络比较。",
+   "note": "Hebart lab. Preprint; macaque data are invasive, human data non-invasive.",
+   "note_zh": "来自 Hebart 实验室。预印本；猕猴数据为侵入式，人类数据为非侵入式。",
+   "keywords": [
+    "cross-species alignment",
+    "inferotemporal cortex",
+    "THINGS",
+    "multiset CCA"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.05.20.724014",
+    "arxiv": "",
+    "doi": "10.64898/2026.05.20.724014",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv",
+    "title": "Shared and Distinct High-Dimensional Object Spaces in Human and Macaque Inferotemporal Cortex"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.20.724014v1.full",
+   "images": [
+    {
+     "url": "https://www.biorxiv.org/content/biorxiv/early/2026/05/21/2026.05.20.724014/F1.large.jpg",
+     "kind": "figure",
+     "credit": "van Bree & Hebart 2026, bioRxiv, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.05.20.724014v1.full"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "vanbree2026object",
+   "verified": "Crossref (CC BY) + OpenAlex abstract 2026-12-17"
+  },
+  {
+   "id": "groger-2026-aristotelian-view",
+   "title": "Revisiting the Platonic Representation Hypothesis: An Aristotelian View",
+   "year": 2026,
+   "date": "2026-02-16",
+   "authors": "Fabian Gröger, Shuo Wen, Maria Brbić",
+   "field": "convergence",
+   "sub": "methods",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model",
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "Shows that common representational similarity metrics are confounded by network scale: making a model deeper or wider can inflate similarity on its own. A permutation-based null calibration turns any metric into a calibrated score with statistical guarantees; after calibration the convergence seen with global spectral measures largely disappears, while local neighbourhood similarity (but not local distances) still agrees across modalities, leading to the Aristotelian Representation Hypothesis: networks converge on shared local neighbourhood relationships.",
+   "description_zh": "指出常用的表征相似性度量受网络规模混杂：模型更深或更宽，本身就会抬高相似度。作者提出基于置换的零模型校准，把任何度量变成带统计保证的校准分数；校准后，全局谱度量所显示的趋同大多消失，而局部近邻关系（不是局部距离）在跨模态之间仍保持一致。由此提出“亚里士多德表征假说”：网络趋同的是共享的局部近邻关系。",
+   "idea_en": "Calibrate for size, and convergence shrinks to agreeing on who is next to whom.",
+   "idea_zh": "把规模的影响校准掉，趋同就只剩下“谁挨着谁”的共识。",
+   "method": "Permutation null calibration of CKA, mutual k-NN and related metrics across model families.",
+   "method_zh": "对 CKA、互为 k 近邻等度量做置换零模型校准，并在多个模型家族上重新检验。",
+   "note": "The calibration the EEG 'Platonic Brain' paper adapts with a cyclic-shift null. Brbic lab (EPFL).",
+   "note_zh": "EEG“柏拉图大脑”论文正是改用循环平移零模型来沿用这一校准。来自 EPFL 的 Brbić 实验室。",
+   "keywords": [
+    "Aristotelian Representation Hypothesis",
+    "null calibration",
+    "CKA",
+    "mutual k-NN"
+   ],
+   "paper": {
+    "url": "https://proceedings.mlr.press/v306/groger26a.html",
+    "arxiv": "2602.14486",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2026 (PMLR 306)",
+    "title": "Revisiting the Platonic Representation Hypothesis: An Aristotelian View"
+   },
+   "source_url": "https://github.com/mlbio-epfl/Aristotelian",
+   "code_url": "https://github.com/mlbio-epfl/Aristotelian",
+   "images": [
+    {
+     "url": "https://opengraph.githubassets.com/22a9ecdf806a428b419fe78214a88d834be4c04f40aab31d4bc633d4218bec70/mlbio-epfl/Aristotelian",
+     "kind": "og",
+     "credit": "mlbio-epfl (GitHub repository)",
+     "licence": "© mlbio-epfl (GitHub repository), from the project page",
+     "source": "https://github.com/mlbio-epfl/Aristotelian"
+    }
+   ],
+   "collections": [
+    "dnt",
+    "start"
+   ],
+   "dnt": "groger2026",
+   "verified": "PMLR page + OpenAlex abstract 2026-12-17"
+  },
+  {
+   "id": "kornblith-2019-cka",
+   "title": "Similarity of Neural Network Representations Revisited",
+   "year": 2019,
+   "date": "2019-05-01",
+   "authors": "Simon Kornblith, Mohammad Norouzi, Honglak Lee, Geoffrey Hinton",
+   "field": "convergence",
+   "sub": "methods",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "Shows that CCA and any statistic invariant to invertible linear transformations cannot measure meaningful similarity between representations whose dimension exceeds the number of data points. Introduces centered kernel alignment (CKA), which compares representational similarity matrices and reliably identifies corresponding layers in networks trained from different initialisations.",
+   "description_zh": "证明 CCA 以及任何对可逆线性变换不变的统计量，在表示维度超过数据点数量时都无法衡量有意义的相似性。提出中心化核对齐（CKA），它比较的是表征相似性矩阵，能可靠地找出不同初始化训练出的网络之间相互对应的层。",
+   "idea_en": "The ruler most convergence papers use.",
+   "idea_zh": "大多数趋同研究使用的那把尺子。",
+   "method": "Theory and experiments comparing CCA variants with linear and kernel CKA.",
+   "method_zh": "理论分析与实验，比较 CCA 各变体与线性、核 CKA。",
+   "note": "CKA is the 'global' metric in Huh, Gröger and Waehner; its invariances decide what counts as similar. The video is a talk by the first author.",
+   "note_zh": "CKA 是 Huh、Gröger、Waehner 等工作中的“全局”度量；它的不变性决定了什么算“相似”。视频为第一作者的报告。",
+   "keywords": [
+    "CKA",
+    "CCA",
+    "representational similarity"
+   ],
+   "paper": {
+    "url": "https://proceedings.mlr.press/v97/kornblith19a.html",
+    "arxiv": "1905.00414",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2019 (PMLR 97)",
+    "title": "Similarity of Neural Network Representations Revisited"
+   },
+   "source_url": "https://proceedings.mlr.press/v97/kornblith19a.html",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=TBjdvjdS2KM",
+    "credit": "Simon Kornblith talk (AISC)"
+   },
+   "verified": "arxiv abs + OpenAlex (ICML) 2026-12-17"
+  },
+  {
+   "id": "kriegeskorte-2008-rsa",
+   "title": "Representational similarity analysis – connecting the branches of systems neuroscience",
+   "year": 2008,
+   "authors": "Nikolaus Kriegeskorte, Marieke Mur, Peter Bandettini",
+   "field": "convergence",
+   "sub": "methods",
+   "also": [
+    "alignment"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Proposes representational similarity analysis (RSA): instead of matching model units to brain channels, compute representational dissimilarity matrices (RDMs) for each system and compare those. RDMs relate brain activity, behaviour and computational models, and also bridge measurement modalities, subjects and species; the paper demonstrates it on fMRI from early visual cortex and the fusiform face area.",
+   "description_zh": "提出表征相似性分析（RSA）：不去逐个匹配模型单元和脑信号通道，而是为每个系统计算表征差异矩阵（RDM），再比较这些矩阵。RDM 可以把脑活动、行为和计算模型联系起来，也能跨越测量方式、被试和物种；论文用早期视觉皮层和梭状回面孔区的 fMRI 做了演示。",
+   "idea_en": "Compare systems by how they relate things, not unit by unit.",
+   "idea_zh": "比较系统时，看它们如何看待事物之间的关系，而不是逐个单元对照。",
+   "method": "RDMs from fMRI patterns compared with model RDMs, with randomisation and bootstrap tests.",
+   "method_zh": "从 fMRI 模式计算 RDM，与模型 RDM 比较，并用随机化与自助法检验。",
+   "note": "The founding method for comparing brains, species and models. The video is a talk by the first author.",
+   "note_zh": "比较大脑、物种与模型的奠基性方法。视频为第一作者的报告。",
+   "keywords": [
+    "RSA",
+    "representational dissimilarity matrix",
+    "fMRI"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/neuro.06.004.2008",
+    "arxiv": "",
+    "doi": "10.3389/neuro.06.004.2008",
+    "pmid": "19104670",
+    "pmcid": "PMC2605405",
+    "venue": "Frontiers in Systems Neuroscience",
+    "title": "Representational similarity analysis – connecting the branches of systems neuroscience"
+   },
+   "source_url": "https://doi.org/10.3389/neuro.06.004.2008",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=_-D4S0x5AFc",
+    "credit": "Dartmouth (Nikolaus Kriegeskorte talk)"
+   },
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "williams-2021-generalized-shape-metrics",
+   "title": "Generalized Shape Metrics on Neural Representations",
+   "year": 2021,
+   "date": "2021-10-27",
+   "authors": "Alex H. Williams, Erin Kunz, Simon Kornblith, Scott W. Linderman",
+   "field": "convergence",
+   "sub": "methods",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "mouse",
+    "vision-model"
+   ],
+   "signals": [
+    "imaging",
+    "activations"
+   ],
+   "access": "",
+   "description": "Defines a family of metric spaces for representational dissimilarity, modifies CCA- and CKA-based measures so they satisfy the triangle inequality, and adds a metric that respects convolutional inductive biases. Demonstrated on the Allen Institute Brain Observatory and NAS-Bench-101, the metrics let network representations be embedded and analysed with standard machine learning tools.",
+   "description_zh": "为表征差异定义了一族度量空间，修改基于 CCA 和 CKA 的度量使其满足三角不等式，并提出一种尊重卷积归纳偏置的新度量。在 Allen 研究所 Brain Observatory 和 NAS-Bench-101 上的演示表明，这些度量能让网络表示被嵌入并用常规机器学习工具分析。",
+   "idea_en": "Turn 'how similar are these networks' into a proper distance.",
+   "idea_zh": "把“这些网络有多像”变成真正的距离。",
+   "method": "Metric-space theory for shape distances; experiments on mouse visual recordings and a neural architecture benchmark.",
+   "method_zh": "形状距离的度量空间理论，并在小鼠视觉记录和神经架构基准上实验。",
+   "note": "Peer-reviewed at NeurIPS 2021. Alex Williams is also an author of the privileged-axes paper.",
+   "note_zh": "发表于 NeurIPS 2021。Alex Williams 也是“特权坐标轴”论文的作者之一。",
+   "keywords": [
+    "shape metrics",
+    "Procrustes",
+    "representational distance"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2110.14739",
+    "arxiv": "2110.14739",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2021",
+    "title": "Generalized Shape Metrics on Neural Representations"
+   },
+   "source_url": "https://arxiv.org/abs/2110.14739",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2110.14739v2/figs/fig1.png",
+     "kind": "figure",
+     "credit": "Williams et al. 2021, arXiv:2110.14739, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2110.14739v2"
+    }
+   ],
+   "verified": "arxiv abs + OpenAlex 2026-12-17"
+  },
+  {
+   "id": "sucholutsky-2023-getting-aligned",
+   "title": "Getting aligned on representational alignment",
+   "year": 2023,
+   "date": "2023-10-18",
+   "authors": "Ilia Sucholutsky, Lukas Muttenthaler, Adrian Weller, Andi Peng et al. (33 authors, … Mariya Toneva, Thomas L. Griffiths)",
+   "field": "convergence",
+   "sub": "methods",
+   "also": [
+    "alignment"
+   ],
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "vision-model",
+    "llm"
+   ],
+   "signals": [],
+   "access": "",
+   "description": "A cross-disciplinary perspective asking how to measure similarity between representations formed by biological and artificial systems, whether similar representations yield similar behaviour, and how one system's representations can be changed to match another's. It surveys work in cognitive science, neuroscience and machine learning and proposes a unifying framework and common language for representational alignment.",
+   "description_zh": "一篇跨学科观点文章，追问：如何衡量生物系统和人工系统所形成表征之间的相似性？相似的表征是否带来相似的行为？如何修改一个系统的表征使之匹配另一个系统？文章综述了认知科学、神经科学和机器学习的相关工作，并提出统一的框架和共同语言。",
+   "idea_en": "Three fields studying the same question in three vocabularies.",
+   "idea_zh": "三个领域，用三套术语研究同一个问题。",
+   "method": "Perspective and framework paper.",
+   "method_zh": "观点与框架论文。",
+   "note": "Published in TMLR (per OpenAlex). No open figure available.",
+   "note_zh": "据 OpenAlex 已发表于 TMLR。暂无可用的开放图片。",
+   "keywords": [
+    "representational alignment",
+    "framework",
+    "cognitive science",
+    "machine learning"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2310.13018",
+    "arxiv": "2310.13018",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Transactions on Machine Learning Research",
+    "title": "Getting aligned on representational alignment"
+   },
+   "source_url": "https://arxiv.org/abs/2310.13018",
+   "verified": "arxiv abs + OpenAlex (TMLR) 2026-12-17",
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "sucholutsky2024"
+  },
+  {
+   "id": "thobani-2025-inter-animal-transforms",
+   "title": "Model-brain comparison using inter-animal transforms",
+   "year": 2025,
+   "date": "2025-10-02",
+   "authors": "Imran Thobani, Javier Sagastuy-Breña, Aran Nayebi, Jacob S. Prince, Rosa Cao, Daniel L. K. Yamins",
+   "field": "convergence",
+   "sub": "methods",
+   "also": [
+    "alignment"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "mouse",
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "",
+   "description": "Proposes that a good model-brain comparison should use the Inter-Animal Transform Class: the strictest set of functions needed to map neural responses between subjects in the same brain area. Identified empirically in simulated networks, mice and humans, the class gives accurate predictions while separating different areas, and IATC-guided transforms favour topographic deep networks as models of the visual system.",
+   "description_zh": "主张好的模型与大脑比较，应使用“动物间变换类”：在同一脑区里把一个个体的神经反应映射到另一个个体所需的最严格函数集合。作者在模拟网络、小鼠和人类数据上实证地找出这一变换类，它既能准确预测，又能区分不同脑区；用它来比较时，拓扑深度网络作为视觉系统模型更受支持。",
+   "idea_en": "Map a model to a brain only as loosely as you would map one animal to another.",
+   "idea_zh": "把模型映射到大脑时，只允许与把一只动物映射到另一只同样宽松的变换。",
+   "method": "Empirical estimation of inter-subject transform classes; bidirectional model-brain mapping.",
+   "method_zh": "实证估计被试之间的变换类；在模型与大脑之间做双向映射。",
+   "note": "Published at CCN 2025 (per OpenAlex). Yamins lab (Stanford). No open figure available.",
+   "note_zh": "据 OpenAlex 发表于 CCN 2025。来自 Yamins 实验室（斯坦福）。暂无可用的开放图片。",
+   "keywords": [
+    "inter-animal transform",
+    "mapping class",
+    "model-brain comparison"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2510.02523",
+    "arxiv": "2510.02523",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Cognitive Computational Neuroscience (CCN) 2025",
+    "title": "Model-brain comparison using inter-animal transforms"
+   },
+   "source_url": "https://arxiv.org/abs/2510.02523",
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "thobani2025",
+   "verified": "arxiv abs + OpenAlex 2026-12-17"
+  },
+  {
+   "id": "yamins-2014-performance-optimized-it",
+   "title": "Performance-optimized hierarchical models predict neural responses in higher visual cortex",
+   "year": 2014,
+   "date": "2014-05-08",
+   "authors": "Daniel L. K. Yamins, Ha Hong, Charles F. Cadieu, Ethan A. Solomon, Darren Seibert, James J. DiCarlo",
+   "field": "alignment",
+   "sub": "vision",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "macaque",
+    "vision-model"
+   ],
+   "signals": [
+    "intracortical",
+    "activations"
+   ],
+   "access": "invasive",
+   "description": "Within a class of biologically plausible hierarchical networks, a model's object-categorisation performance correlated strongly with how well it predicted individual IT neurons. A high-performing network that was never fitted to neural data had a top layer highly predictive of macaque IT spiking responses to complex naturalistic images, at single-site and population level, and intermediate layers that predicted V4.",
+   "description_zh": "在一类生物学上合理的层级网络中，模型的物体分类性能与它预测单个 IT 神经元反应的能力高度相关。一个从未用神经数据拟合过的高性能网络，其顶层能很好地预测猕猴 IT 对复杂自然图像的放电反应（单个位点和群体层面都是如此），中间层则能预测 V4。",
+   "idea_en": "Train a network to see well, and it ends up predicting the monkey's visual neurons.",
+   "idea_zh": "把网络训练得会“看”，它就能预测猴子的视觉神经元。",
+   "method": "High-throughput search over hierarchical CNN-like models; linear mapping from model layers to multi-electrode recordings in macaque V4 and IT.",
+   "method_zh": "在层级类 CNN 模型中做高通量搜索，用线性映射把模型各层对应到猕猴 V4 与 IT 的多电极记录。",
+   "note": "The founding paper of goal-driven modelling; DiCarlo lab (MIT). PNAS figures are not openly licensed, so a CBMM talk is shown instead.",
+   "note_zh": "目标驱动建模的奠基论文；来自 DiCarlo 实验室（MIT）。PNAS 的图片未开放许可，因此这里展示一段 CBMM 报告视频。",
+   "keywords": [
+    "goal-driven modelling",
+    "ventral stream",
+    "IT cortex",
+    "V4",
+    "encoding models"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1073/pnas.1403112111",
+    "arxiv": "",
+    "doi": "10.1073/pnas.1403112111",
+    "pmid": "24812127",
+    "pmcid": "PMC4060707",
+    "venue": "PNAS 111(23), 8619-8624",
+    "title": "Performance-optimized hierarchical models predict neural responses in higher visual cortex"
+   },
+   "source_url": "https://doi.org/10.1073/pnas.1403112111",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Cb4RPICb_AM",
+    "credit": "MITCBMM"
+   },
+   "collections": [
+    "start"
+   ],
+   "verified": "OpenAlex + PubMed 2026-12-17"
+  },
+  {
+   "id": "khaligh-razavi-2014-deep-supervised-it",
+   "title": "Deep Supervised, but Not Unsupervised, Models May Explain IT Cortical Representation",
+   "year": 2014,
+   "date": "2014-11-06",
+   "authors": "Seyed-Mahdi Khaligh-Razavi, Nikolaus Kriegeskorte",
+   "field": "alignment",
+   "sub": "vision",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "macaque",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "intracortical",
+    "activations"
+   ],
+   "access": "",
+   "description": "Compared 37 model representations, from HMAX and SIFT to a deep convolutional network, with the representational geometry of human IT (fMRI) and monkey IT (cell recordings) for the same images. Better-performing models were more IT-like; the deep supervised network, trained on over a million labelled images, explained IT best but not fully, and unsupervised models did not capture IT's categorical clustering.",
+   "description_zh": "用同一组图像，把从 HMAX、SIFT 到深度卷积网络的 37 种模型表示，与人类 IT（fMRI）和猴子 IT（单细胞记录）的表征几何进行比较。性能越好的模型越像 IT；用一百多万张带标签图片监督训练的深度网络对 IT 的解释最好，但并不完全；无监督模型则无法解释 IT 的类别聚类。",
+   "idea_en": "Supervised deep nets were the first models whose geometry looked like inferotemporal cortex.",
+   "idea_zh": "监督训练的深度网络，是第一批表征几何像颞下皮层的模型。",
+   "method": "Representational similarity analysis comparing model RDMs with human and monkey IT RDMs.",
+   "method_zh": "用表征相似性分析比较模型与人、猴 IT 的表征差异矩阵。",
+   "keywords": [
+    "RSA",
+    "IT cortex",
+    "deep CNN",
+    "human and macaque"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1371/journal.pcbi.1003915",
+    "arxiv": "",
+    "doi": "10.1371/journal.pcbi.1003915",
+    "pmid": "25375136",
+    "pmcid": "PMC4222664",
+    "venue": "PLOS Computational Biology",
+    "title": "Deep Supervised, but Not Unsupervised, Models May Explain IT Cortical Representation"
+   },
+   "source_url": "https://doi.org/10.1371/journal.pcbi.1003915",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2e9b/4222664/b0a7edada374/pcbi.1003915.g001.jpg",
+     "kind": "figure",
+     "credit": "Khaligh-Razavi & Kriegeskorte 2014, PLOS Comput Biol, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4222664/"
+    }
+   ],
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "konkle-2022-self-supervised-ventral-stream",
+   "title": "A self-supervised domain-general learning framework for human ventral stream representation",
+   "year": 2022,
+   "date": "2022-01-25",
+   "authors": "Talia Konkle, George A. Alvarez",
+   "field": "alignment",
+   "sub": "vision",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "A fully self-supervised model learns to embed different views of the same image close together and apart from other recent views, with no category labels. Category information emerges in the local similarity structure, and the model's hierarchical features capture human ventral-stream responses on par with category-supervised models.",
+   "description_zh": "一个完全自监督的模型学会把同一图像的不同视角嵌入到相近位置，并与最近看到的其他视角分开，全程不用类别标签。类别信息自然出现在局部相似结构中，模型的层级特征对人类腹侧通路反应的刻画，与类别监督模型相当。",
+   "idea_en": "The ventral stream can be modelled without ever teaching categories.",
+   "idea_zh": "不教类别，也能得到腹侧通路的好模型。",
+   "method": "Instance-prototype contrastive learning; encoding and RSA comparison with ventral-stream fMRI.",
+   "method_zh": "实例-原型对比学习，并用编码模型和 RSA 与腹侧通路 fMRI 比较。",
+   "keywords": [
+    "self-supervised learning",
+    "ventral stream",
+    "fMRI"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-022-28091-4",
+    "arxiv": "",
+    "doi": "10.1038/s41467-022-28091-4",
+    "pmid": "35078981",
+    "pmcid": "PMC8789817",
+    "venue": "Nature Communications",
+    "title": "A self-supervised domain-general learning framework for human ventral stream representation"
+   },
+   "source_url": "https://doi.org/10.1038/s41467-022-28091-4",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/dd65/8789817/9d6a687bc801/41467_2022_28091_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Konkle & Alvarez 2022, Nature Communications, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8789817/"
+    }
+   ],
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "dobs-2022-functional-specialization-dnn",
+   "title": "Brain-like functional specialization emerges spontaneously in deep neural networks",
+   "year": 2022,
+   "date": "2022-03-16",
+   "authors": "Katharina Dobs, Julio Martinez, Alexander J. E. Kell, Nancy Kanwisher",
+   "field": "alignment",
+   "sub": "vision",
+   "also": [
+    "convergence"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "Networks trained on object recognition did poorly on face recognition and vice versa, but networks optimised for both tasks spontaneously split into separate systems for faces and objects. Similar segregation appeared to varying degrees for other visual categories, suggesting that optimisation alone, without task-specific built-in biases, tends to produce functional specialisation like the brain's.",
+   "description_zh": "只训练物体识别的网络不擅长人脸识别，反之亦然；而同时为两项任务优化的网络，会自发分化出分别处理人脸和物体的子系统。其他视觉类别也不同程度地出现了这种分化，说明仅靠优化、无需特定任务的内置偏置，就倾向于产生类似大脑的功能特化。",
+   "idea_en": "A face area can emerge in a network just because the task demands it.",
+   "idea_zh": "只要任务需要，网络里就会自己长出一个“面孔区”。",
+   "method": "Dual-task CNN training and lesion analyses of face- and object-selective units.",
+   "method_zh": "双任务 CNN 训练，并对人脸与物体选择性单元做损毁分析。",
+   "note": "Kanwisher lab (MIT); a computational answer to why cortex has specialised regions.",
+   "note_zh": "来自 Kanwisher 实验室（MIT）；从计算角度回答皮层为何有特化脑区。",
+   "keywords": [
+    "functional specialization",
+    "face recognition",
+    "Kanwisher"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1126/sciadv.abl8913",
+    "arxiv": "",
+    "doi": "10.1126/sciadv.abl8913",
+    "pmid": "",
+    "pmcid": "PMC8926347",
+    "venue": "Science Advances",
+    "title": "Brain-like functional specialization emerges spontaneously in deep neural networks"
+   },
+   "source_url": "https://doi.org/10.1126/sciadv.abl8913",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a41e/8926347/57425933a9cb/sciadv.abl8913-f1.jpg",
+     "kind": "figure",
+     "credit": "Dobs et al. 2022, Science Advances, Fig. 1",
+     "licence": "CC BY-NC 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8926347/"
+    }
+   ],
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "conwell-2024-inductive-biases-brains-machines",
+   "title": "A large-scale examination of inductive biases shaping high-level visual representation in brains and machines",
+   "year": 2024,
+   "date": "2024-10-30",
+   "authors": "Colin Conwell, Jacob S. Prince, Kendrick N. Kay, George A. Alvarez, Talia Konkle",
+   "field": "alignment",
+   "sub": "vision",
+   "also": [
+    "convergence"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Controlled comparisons among 224 diverse vision models, over 1.8 billion regressions and 50.3 thousand RSAs against human fMRI, show that very different architectures (CNNs versus Transformers) and objectives (contrastive versus vision-language) reach nearly the same brain predictivity when other factors are held constant. The training diet has the largest, most consistent effect, and many models with clearly different representations score similarly, suggesting the standard linking methods may be too flexible.",
+   "description_zh": "在 224 个多样视觉模型之间做受控比较（超过 18 亿次回归、5.03 万次 RSA，对照人类 fMRI），发现在其他因素相同时，差异很大的架构（CNN 与 Transformer）和目标（纯视觉对比学习与视觉-语言对齐）对大脑的预测力几乎相同。训练数据“食谱”的影响最大也最稳定；许多表征明显不同的模型得分相近，说明常用的模型-大脑关联方法可能过于宽松。",
+   "idea_en": "Architecture barely matters for brain scores; what the model sees matters most.",
+   "idea_zh": "对脑分数而言架构几乎无关紧要，最要紧的是模型看过什么。",
+   "method": "Encoding models and RSA of 224 models against the Natural Scenes Dataset, with controlled model sets.",
+   "method_zh": "用编码模型和 RSA，把 224 个模型与 Natural Scenes Dataset 比较，并设置受控模型组。",
+   "note": "Also a caution for convergence claims: near-equal brain scores from different representations.",
+   "note_zh": "对趋同论断也是一个提醒：不同的表征可以得到几乎相同的脑分数。",
+   "keywords": [
+    "inductive biases",
+    "Natural Scenes Dataset",
+    "224 models",
+    "training data diet"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-024-53147-y",
+    "arxiv": "",
+    "doi": "10.1038/s41467-024-53147-y",
+    "pmid": "39477923",
+    "pmcid": "PMC11526138",
+    "venue": "Nature Communications 15, 9383",
+    "title": "A large-scale examination of inductive biases shaping high-level visual representation in brains and machines"
+   },
+   "source_url": "https://doi.org/10.1038/s41467-024-53147-y",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/aadc/11526138/32f4222a8a1f/41467_2024_53147_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Conwell et al. 2024, Nature Communications, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526138/"
+    }
+   ],
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "doerig-2025-visual-cortex-llm-aligned",
+   "title": "High-level visual representations in the human brain are aligned with large language models",
+   "year": 2025,
+   "date": "2025-08-07",
+   "authors": "Adrien Doerig, Tim C. Kietzmann, Emily Allen, Yihan Wu, Thomas Naselaris, Kendrick Kay et al.",
+   "field": "alignment",
+   "sub": "vision",
+   "also": [
+    "convergence"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "LLM embeddings of scene captions characterise brain activity evoked by viewing natural scenes, well enough that accurate captions can be reconstructed from brain activity. Controlled comparisons trace the match to the LLM's ability to integrate the whole caption beyond single words, and networks trained to map images into LLM space became better aligned with the brain than many state-of-the-art vision models despite orders of magnitude less training data.",
+   "description_zh": "大语言模型对场景字幕的嵌入，能刻画人看自然场景时诱发的大脑活动，准确到可以从脑活动重建出字幕。受控比较表明，这种匹配来自 LLM 整合整句字幕信息、而不只是单个词的能力；把图像映射到 LLM 空间训练出的网络，与大脑的对齐甚至超过许多最先进的视觉模型，而所用训练数据少了几个数量级。",
+   "idea_en": "What visual cortex extracts from a scene looks like what a language model makes of its caption.",
+   "idea_zh": "视觉皮层从场景中提取的东西，很像语言模型从场景字幕中读出的东西。",
+   "method": "Encoding and decoding with LLM caption embeddings on the Natural Scenes Dataset; training image-to-LLM-embedding networks.",
+   "method_zh": "在 Natural Scenes Dataset 上用 LLM 字幕嵌入做编码与解码，并训练从图像到 LLM 嵌入的网络。",
+   "note": "A bridge between vision and language alignment; earlier preprint titled 'Visual representations in the human brain are aligned with large language models'.",
+   "note_zh": "连接视觉对齐与语言对齐的桥梁；早期预印本标题为“Visual representations in the human brain are aligned with large language models”。",
+   "keywords": [
+    "LLM embeddings",
+    "visual cortex",
+    "Natural Scenes Dataset",
+    "scene captions"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s42256-025-01072-0",
+    "arxiv": "",
+    "doi": "10.1038/s42256-025-01072-0",
+    "pmid": "40842485",
+    "pmcid": "PMC12364710",
+    "venue": "Nature Machine Intelligence",
+    "title": "High-level visual representations in the human brain are aligned with large language models"
+   },
+   "source_url": "https://doi.org/10.1038/s42256-025-01072-0",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/bcaf/12364710/3405fee21dc9/42256_2025_1072_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Doerig et al. 2025, Nature Machine Intelligence, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12364710/"
+    }
+   ],
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "du-2025-object-concepts-mllm",
+   "title": "Human-like object concept representations emerge naturally in multimodal large language models",
+   "year": 2025,
+   "date": "2025-06-09",
+   "authors": "Changde Du, Kaicheng Fu, Bin Wen, Yi Sun et al. (13 authors)",
+   "field": "alignment",
+   "sub": "vision",
+   "also": [
+    "convergence"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm",
+    "multimodal-model"
+   ],
+   "signals": [
+    "fmri",
+    "behaviour"
+   ],
+   "access": "non-invasive",
+   "description": "From 4.7 million triplet odd-one-out judgements collected from an LLM and a multimodal LLM, the authors derive stable 66-dimensional embeddings of 1,854 natural objects. The dimensions are interpretable and cluster semantically like human mental representations, and the model embeddings align strongly with activity in category-selective brain regions such as EBA, PPA, RSC and FFA.",
+   "description_zh": "作者从一个大语言模型和一个多模态大语言模型收集了 470 万次三选一“找不同”判断，得到 1,854 个自然物体稳定的 66 维嵌入。这些维度可解释，语义聚类方式与人的心理表征相似，并与 EBA、PPA、RSC、FFA 等类别选择性脑区的活动高度对齐。",
+   "idea_en": "Ask a model the same odd-one-out questions as people, and a human-like concept space falls out.",
+   "idea_zh": "像问人一样问模型“哪个不一样”，就能得到类似人类的概念空间。",
+   "method": "Triplet odd-one-out judgements from an LLM and an MLLM, low-dimensional embeddings, comparison with human behaviour and fMRI ROIs.",
+   "method_zh": "收集大模型的三元组判断，学习稀疏嵌入，并与人类行为和 fMRI 脑区比较。",
+   "note": "The RSA paper mentioned in the Digital Neural Transfer meeting. Institute of Automation, Chinese Academy of Sciences.",
+   "note_zh": "Digital Neural Transfer 会议上提到的那篇 RSA 论文。来自中国科学院自动化研究所。",
+   "keywords": [
+    "object concepts",
+    "THINGS",
+    "triplet odd-one-out",
+    "multimodal LLM"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s42256-025-01049-z",
+    "arxiv": "2407.01067",
+    "doi": "10.1038/s42256-025-01049-z",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature Machine Intelligence",
+    "title": "Human-like object concept representations emerge naturally in multimodal large language models"
+   },
+   "source_url": "https://doi.org/10.1038/s42256-025-01049-z",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2407.01067v3/main_Fig_1.png",
+     "kind": "figure",
+     "credit": "Du et al. 2024 preprint, arXiv:2407.01067, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://arxiv.org/html/2407.01067v3"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "du2025objects",
+   "verified": "OpenAlex + arxiv abs 2026-12-17"
+  },
+  {
+   "id": "schrimpf-2021-neural-architecture-language",
+   "title": "The neural architecture of language: Integrative modeling converges on predictive processing",
+   "year": 2021,
+   "date": "2021-11-04",
+   "authors": "Martin Schrimpf, Idan Asher Blank, Greta Tuckute, Carina Kauf, Eghbal A. Hosseini, Nancy Kanwisher, Joshua B. Tenenbaum, Evelina Fedorenko",
+   "field": "alignment",
+   "sub": "language",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "fmri",
+    "ecog",
+    "activations"
+   ],
+   "access": "",
+   "description": "A systematic integrative study of language models against human language processing. The most powerful transformer models predicted nearly 100% of the explainable variance in neural responses to sentences and generalised across datasets and modalities (fMRI and ECoG); models' neural fit ('brain score') and fit to behaviour both correlated strongly with next-word prediction accuracy, but not with other language tasks.",
+   "description_zh": "对语言模型与人类语言加工进行系统的整合式比较。最强的 transformer 模型能预测句子诱发神经反应中近 100% 的可解释方差，并能跨数据集和模态（fMRI 与 ECoG）泛化；模型的神经拟合度（“脑分数”）和行为拟合度都与下一个词预测的准确率高度相关，而与其他语言任务无关。",
+   "idea_en": "The better a model predicts the next word, the more it looks like the language network.",
+   "idea_zh": "模型越会预测下一个词，就越像语言网络。",
+   "method": "Brain-Score style benchmarking of many language models on fMRI, ECoG and behavioural (reading-time) datasets.",
+   "method_zh": "以 Brain-Score 的方式，在 fMRI、ECoG 与阅读时间数据集上评测语言模型。",
+   "note": "Fedorenko and Kanwisher labs (MIT). Later work (Feghhi et al. 2024; Hadidi et al. 2026) shows parts of this dataset's high scores came from shuffled splits and simple confounds. Video: authors discuss the paper on CBMM.",
+   "note_zh": "来自 MIT 的 Fedorenko 与 Kanwisher 实验室。后续工作（Feghhi 等 2024；Hadidi 等 2026）表明，该数据集上的部分高分来自打乱的训练/测试划分和简单混杂因素。视频为作者在 CBMM 上讨论本文。",
+   "keywords": [
+    "brain score",
+    "next-word prediction",
+    "language network",
+    "predictive processing"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1073/pnas.2105646118",
+    "arxiv": "",
+    "doi": "10.1073/pnas.2105646118",
+    "pmid": "34737231",
+    "pmcid": "PMC8694052",
+    "venue": "PNAS 118(45)",
+    "title": "The neural architecture of language: Integrative modeling converges on predictive processing"
+   },
+   "source_url": "https://doi.org/10.1073/pnas.2105646118",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LpOaXDwP1fQ",
+    "credit": "MITCBMM"
+   },
+   "collections": [
+    "start"
+   ],
+   "verified": "OpenAlex + PubMed 2026-12-17"
+  },
+  {
+   "id": "caucheteux-2022-brains-algorithms-converge",
+   "title": "Brains and algorithms partially converge in natural language processing",
+   "year": 2022,
+   "date": "2022-02-16",
+   "authors": "Charlotte Caucheteux, Jean-Rémi King",
+   "field": "alignment",
+   "sub": "language",
+   "also": [
+    "convergence"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "fmri",
+    "meg",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Compares many deep language models with brain responses to 400 isolated sentences in 102 subjects, each recorded for two hours with fMRI and MEG. The similarity between models and brain depends primarily on how well a model predicts words from context, and it reveals perceptual, lexical and compositional representations rising and persisting within each cortical region.",
+   "description_zh": "把多种深度语言模型与 102 名被试对 400 个独立句子的大脑反应进行比较，每人用 fMRI 和 MEG 各记录两小时。模型与大脑的相似性主要取决于模型根据上下文预测词语的能力，并揭示了知觉、词汇和组合表征在各个皮层区域中的出现与维持。",
+   "idea_en": "Language models and brains meet partway, and word prediction is the road between them.",
+   "idea_zh": "语言模型与大脑在半路相遇，连接它们的路是词语预测。",
+   "method": "Linear encoding of model activations onto fMRI and MEG; disentangling architecture, training and performance.",
+   "method_zh": "把模型激活线性映射到 fMRI 和 MEG，并区分架构、训练和性能各自的作用。",
+   "note": "Jean-Rémi King's group (Meta FAIR / ENS). 'Partially' is the important word.",
+   "note_zh": "来自 Jean-Rémi King 团队（Meta FAIR / 巴黎高师）。关键词是“部分地”。",
+   "keywords": [
+    "language models",
+    "fMRI",
+    "MEG",
+    "next-word prediction",
+    "Meta FAIR"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s42003-022-03036-1",
+    "arxiv": "",
+    "doi": "10.1038/s42003-022-03036-1",
+    "pmid": "35173264",
+    "pmcid": "PMC8850612",
+    "venue": "Communications Biology 5, 134",
+    "title": "Brains and algorithms partially converge in natural language processing"
+   },
+   "source_url": "https://doi.org/10.1038/s42003-022-03036-1",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4951/8850612/f1ceb8c9dcea/42003_2022_3036_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Caucheteux & King 2022, Communications Biology, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8850612/"
+    }
+   ],
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "caucheteux-2023-predictive-coding-hierarchy",
+   "title": "Evidence of a predictive coding hierarchy in the human brain listening to speech",
+   "year": 2023,
+   "date": "2023-03-02",
+   "authors": "Charlotte Caucheteux, Alexandre Gramfort, Jean-Rémi King",
+   "field": "alignment",
+   "sub": "language",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "fMRI from 304 participants listening to short stories confirmed that language-model activations map linearly onto brain responses to speech. Adding predictions that span multiple timescales improved the mapping, and these forecasts were organised hierarchically: frontoparietal cortices predicted higher-level, longer-range and more contextual representations than temporal cortices.",
+   "description_zh": "对 304 名听短篇故事的被试的 fMRI 分析证实，语言模型的激活能线性映射到大脑对语音的反应上。加入跨多个时间尺度的预测会改善这种映射，而且这些预测呈层级组织：额顶叶皮层预测的是比颞叶皮层更高层、更远程、更依赖上下文的表征。",
+   "idea_en": "The brain forecasts further ahead and more abstractly than a next-word model does.",
+   "idea_zh": "大脑预测得比“下一个词”模型更远、更抽象。",
+   "method": "Language-model activations augmented with forecasts of upcoming words at several distances, mapped onto story-listening fMRI.",
+   "method_zh": "在语言模型激活中加入对不同距离未来词的预测，再映射到听故事时的 fMRI 上。",
+   "keywords": [
+    "predictive coding",
+    "forecast window",
+    "speech",
+    "fMRI"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41562-022-01516-2",
+    "arxiv": "",
+    "doi": "10.1038/s41562-022-01516-2",
+    "pmid": "36864133",
+    "pmcid": "PMC10038805",
+    "venue": "Nature Human Behaviour",
+    "title": "Evidence of a predictive coding hierarchy in the human brain listening to speech"
+   },
+   "source_url": "https://doi.org/10.1038/s41562-022-01516-2",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c75f/10038805/b4868948eebe/41562_2022_1516_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Caucheteux, Gramfort & King 2023, Nature Human Behaviour, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10038805/"
+    }
+   ],
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "goldstein-2022-shared-computational-principles",
+   "title": "Shared computational principles for language processing in humans and deep language models",
+   "year": 2022,
+   "date": "2022-03-01",
+   "authors": "Ariel Goldstein, Zaid Zada, Eliav Buchnik, Mariano Schain et al. (… Uri Hasson)",
+   "field": "alignment",
+   "sub": "language",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "ecog",
+    "activations"
+   ],
+   "access": "invasive",
+   "description": "Nine epilepsy patients listened to a 30-minute podcast while ECoG was recorded. The brain and autoregressive language models share three principles while processing the same narrative: both continuously predict the next word before it arrives, both compare that prediction with the incoming word to compute surprise, and both represent words with contextual embeddings.",
+   "description_zh": "9 名癫痫患者在记录 ECoG 的同时收听一段 30 分钟的播客。在处理同一段叙事时，大脑与自回归语言模型共享三条原则：都会在词出现前持续预测下一个词；都会把预测与实际到来的词比较以计算“意外”；都用依赖上下文的嵌入来表示词。",
+   "idea_en": "Brains, like GPT, guess the next word and register their surprise.",
+   "idea_zh": "大脑像 GPT 一样猜下一个词，并记下自己的“意外”。",
+   "method": "Electrode-wise encoding of GPT-2 embeddings, predictability and surprise onto ECoG around word onset.",
+   "method_zh": "在词开始前后，把 GPT-2 嵌入、可预测性与意外度逐电极编码到 ECoG 上。",
+   "note": "Hasson and Goldstein labs (Princeton, Hebrew University). Invasive clinical recordings.",
+   "note_zh": "来自 Hasson 与 Goldstein 实验室（普林斯顿、希伯来大学）。数据为侵入式临床记录。",
+   "keywords": [
+    "ECoG",
+    "next-word prediction",
+    "surprise",
+    "contextual embeddings",
+    "GPT-2"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41593-022-01026-4",
+    "arxiv": "",
+    "doi": "10.1038/s41593-022-01026-4",
+    "pmid": "35260860",
+    "pmcid": "PMC8904253",
+    "venue": "Nature Neuroscience 25, 369-380",
+    "title": "Shared computational principles for language processing in humans and deep language models"
+   },
+   "source_url": "https://doi.org/10.1038/s41593-022-01026-4",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fb98/8904253/2772cbf9b43f/41593_2022_1026_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Goldstein et al. 2022, Nature Neuroscience, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8904253/"
+    }
+   ],
+   "collections": [
+    "start"
+   ],
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "toneva-2019-interpreting-nlp-brain",
+   "title": "Interpreting and improving natural-language processing (in machines) with natural language-processing (in the brain)",
+   "year": 2019,
+   "date": "2019-05-28",
+   "authors": "Mariya Toneva, Leila Wehbe",
+   "field": "alignment",
+   "sub": "language",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Uses brain recordings of people reading natural text to interpret the embeddings of ELMo, USE, BERT and Transformer-XL across layer depth, context length and attention type. Transformers showed interactions between layer depth and context length and between depth and attention type; removing the learned attention in BERT's shallow layers, guided by these results, improved performance on a range of syntactic tasks.",
+   "description_zh": "利用人在阅读自然文本时的脑记录，来解释 ELMo、USE、BERT 和 Transformer-XL 在不同层深、上下文长度和注意力类型下的嵌入。在 transformer 中，层深与上下文长度、层深与注意力类型之间存在交互；据此去掉 BERT 浅层的可学习注意力后，模型在一系列句法任务上的表现提升了。",
+   "idea_en": "Use the brain as a probe to understand and even improve language models.",
+   "idea_zh": "把大脑当探针，去理解甚至改进语言模型。",
+   "method": "Encoding models from model layers to brain recordings during reading; attention ablations in BERT.",
+   "method_zh": "从模型各层到阅读时脑记录的编码模型，以及 BERT 注意力消融。",
+   "note": "NeurIPS 2019. Mariya Toneva now leads a group at MPI for Software Systems; the video is her own overview of this line of work.",
+   "note_zh": "NeurIPS 2019。Mariya Toneva 现于马普软件系统研究所带领团队；视频是她本人对这条研究线的介绍。",
+   "keywords": [
+    "brain as probe",
+    "BERT",
+    "fMRI",
+    "MEG",
+    "Toneva"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/1905.11833",
+    "arxiv": "1905.11833",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2019",
+    "title": "Interpreting and improving natural-language processing (in machines) with natural language-processing (in the brain)"
+   },
+   "source_url": "https://arxiv.org/abs/1905.11833",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lDjZkmR5cVw",
+    "credit": "Mariya Toneva"
+   },
+   "verified": "arxiv abs + OpenAlex (NeurIPS) 2026-12-17"
+  },
+  {
+   "id": "antonello-2023-scaling-laws-encoding",
+   "title": "Scaling laws for language encoding models in fMRI",
+   "year": 2023,
+   "date": "2023-05-19",
+   "authors": "Richard Antonello, Aditya R. Vaidya, Alexander G. Huth",
+   "field": "alignment",
+   "sub": "language",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm",
+    "audio-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Brain prediction performance scaled logarithmically with language-model size from 125M to 30B parameters (OPT and LLaMA), with about 15% higher encoding performance on held-out data across 3 subjects; it also scaled logarithmically with the amount of fMRI training data. Acoustic models (HuBERT, WavLM, Whisper) showed comparable gains, and noise-ceiling analysis suggested performance is nearing the maximum in areas such as precuneus and higher auditory cortex.",
+   "description_zh": "大脑预测性能随语言模型规模（OPT 与 LLaMA，1.25 亿到 300 亿参数）呈对数增长，3 名被试在留出数据上的编码表现约提高 15%；随 fMRI 训练数据量增加也呈对数增长。声学模型（HuBERT、WavLM、Whisper）有类似收益；噪声上限分析显示，楔前叶和高级听觉皮层等区域的表现已接近理论最大值。",
+   "idea_en": "Bigger models, more scan hours: brain prediction follows a scaling law.",
+   "idea_zh": "模型更大、扫描更久：大脑预测也遵循规模律。",
+   "method": "Voxelwise encoding models from LLM and speech-model features on many hours of story-listening fMRI per subject.",
+   "method_zh": "用大语言模型和语音模型特征，在每位被试多小时听故事的 fMRI 上建立体素级编码模型。",
+   "note": "Huth lab (UT Austin). A protocol-specific scaling result; compare with the plateaus in AlKhamissi et al. 2025.",
+   "note_zh": "来自 Huth 实验室（得州大学奥斯汀分校）。这是特定实验范式下的规模结果；可与 AlKhamissi 等 2025 的平台期对照。",
+   "keywords": [
+    "scaling laws",
+    "encoding models",
+    "OPT",
+    "LLaMA",
+    "Huth"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2305.11863",
+    "arxiv": "2305.11863",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2023",
+    "title": "Scaling laws for language encoding models in fMRI"
+   },
+   "source_url": "https://arxiv.org/abs/2305.11863",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2305.11863v4/scaling_laws.png",
+     "kind": "figure",
+     "credit": "Antonello et al. 2023, arXiv:2305.11863, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2305.11863v4"
+    }
+   ],
+   "verified": "arxiv abs (comment: NeurIPS 2023) 2026-12-17"
+  },
+  {
+   "id": "hong-2026-larger-llms-align",
+   "title": "Larger language models better align with neural representations of natural language",
+   "year": 2026,
+   "date": "2026-09-16",
+   "authors": "Zhuoqiao Hong, Haocheng Wang, Zaid Zada, Harshvardhan Gazula et al. (… Uri Hasson, Samuel Nastase, Ariel Goldstein)",
+   "field": "alignment",
+   "sub": "language",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "ecog",
+    "activations"
+   ],
+   "access": "invasive",
+   "description": "ECoG from epilepsy patients listening to a 30-minute story was predicted from every hidden layer of several LLM families, including models trained on a fixed dataset so that size could be separated from architecture and data. Larger LLMs predicted neural activity better, the best-performing layer moved relatively earlier as size grew (a logarithmic relationship), and the best layer varied across regions in line with a language-processing hierarchy.",
+   "description_zh": "用多个大语言模型家族各个隐藏层的上下文嵌入，预测癫痫患者听 30 分钟故事时的 ECoG；其中一部分模型在固定数据集上训练，从而把规模与架构、数据量区分开。模型越大，预测神经活动越好；随着规模增大，最佳层相对位置前移（呈对数关系）；不同脑区的最佳层也不同，对应语言加工的层级。",
+   "idea_en": "In intracranial recordings, bigger language models still fit the brain better.",
+   "idea_zh": "在颅内记录中，更大的语言模型依然更贴合大脑。",
+   "method": "Electrode-wise encoding models from layer-wise LLM embeddings to word-level ECoG.",
+   "method_zh": "把逐层的大模型嵌入逐电极编码到词级 ECoG 信号上。",
+   "keywords": [
+    "scaling",
+    "ECoG",
+    "layer-wise encoding",
+    "Hasson lab"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.7554/eLife.101204",
+    "arxiv": "",
+    "doi": "10.7554/eLife.101204",
+    "pmid": "42746838",
+    "pmcid": "PMC13581289",
+    "venue": "eLife",
+    "title": "Larger language models better align with neural representations of natural language"
+   },
+   "source_url": "https://elifesciences.org/articles/101204",
+   "images": [
+    {
+     "url": "https://iiif.elifesciences.org/lax:101204%2Felife-101204-fig1-v1.tif/full/1500,/0/default.jpg",
+     "kind": "figure",
+     "credit": "Hong et al. 2026, eLife, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://elifesciences.org/articles/101204"
+    }
+   ],
+   "verified": "OpenAlex + eLife API 2026-12-17"
+  },
+  {
+   "id": "gao-2025-increasing-alignment-llm",
+   "title": "Increasing alignment of large language models with language processing in the human brain",
+   "year": 2025,
+   "date": "2025-09-16",
+   "authors": "Changjiang Gao, Zhengwu Ma, Jiajun Chen, Ping Li, Shujian Huang, Jixing Li",
+   "field": "alignment",
+   "sub": "language",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "fmri",
+    "behaviour"
+   ],
+   "access": "non-invasive",
+   "description": "Compares base and instruction-tuned LLMs of different sizes with eye-tracking and fMRI recorded during naturalistic reading. Simply making models larger brought them closer to the human brain than instruction tuning did.",
+   "description_zh": "比较不同规模的基础模型与指令微调模型，与自然阅读时记录的眼动和 fMRI 数据的匹配程度。单纯把模型做大，比指令微调更能让模型接近人脑。",
+   "idea_en": "Scale, not instruction tuning, moves LLMs toward the reading brain.",
+   "idea_zh": "让大模型更接近阅读中的大脑的，是规模，而不是指令微调。",
+   "method": "Encoding and behavioural fits for base versus instruction-tuned LLMs on naturalistic reading data.",
+   "method_zh": "在自然阅读数据上，比较基础模型与指令微调模型的编码拟合与行为拟合。",
+   "keywords": [
+    "instruction tuning",
+    "scaling",
+    "eye-tracking",
+    "naturalistic reading"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s43588-025-00863-0",
+    "arxiv": "",
+    "doi": "10.1038/s43588-025-00863-0",
+    "pmid": "40957989",
+    "pmcid": "PMC12638244",
+    "venue": "Nature Computational Science 5, 1080-1090",
+    "title": "Increasing alignment of large language models with language processing in the human brain"
+   },
+   "source_url": "https://doi.org/10.1038/s43588-025-00863-0",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e4a5/12638244/b6f183de5db2/43588_2025_863_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Gao et al. 2025, Nature Computational Science, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12638244/"
+    }
+   ],
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "kell-2018-task-optimized-auditory",
+   "title": "A Task-Optimized Neural Network Replicates Human Auditory Behavior, Predicts Brain Responses, and Reveals a Cortical Processing Hierarchy",
+   "year": 2018,
+   "date": "2018-04-19",
+   "authors": "Alexander J. E. Kell, Daniel L. K. Yamins, Erica N. Shook, Sam V. Norman-Haignere, Josh H. McDermott",
+   "field": "alignment",
+   "sub": "audio",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "audio-model"
+   ],
+   "signals": [
+    "fmri",
+    "behaviour",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Hierarchical networks optimised for speech and music recognition; the best one had separate speech and music pathways after shared early processing, performed both tasks as well as humans and made human-like errors. It predicted fMRI voxel responses throughout auditory cortex substantially better than spectrotemporal filter models, with primary and non-primary cortex best predicted by intermediate and late layers respectively.",
+   "description_zh": "把层级网络优化用于语音和音乐识别；最好的网络在共享的早期处理之后分出语音和音乐两条通路，两项任务都达到人类水平，还会犯和人类相似的错误。它对整个听觉皮层 fMRI 体素反应的预测明显优于频谱-时间滤波器模型，初级皮层和非初级皮层分别由中间层和深层预测得最好。",
+   "idea_en": "The goal-driven recipe that worked for vision also works for hearing.",
+   "idea_zh": "在视觉上奏效的“目标驱动”方法，在听觉上同样奏效。",
+   "method": "Architecture search for speech and music recognition networks; voxelwise fMRI encoding across layers.",
+   "method_zh": "为语音与音乐识别搜索网络架构，并逐层做体素级 fMRI 编码。",
+   "note": "McDermott lab (MIT). Neuron figures are not openly licensed; the video is a CBMM talk by Josh McDermott on neural network models of hearing.",
+   "note_zh": "来自 McDermott 实验室（MIT）。Neuron 的图片未开放许可；视频是 Josh McDermott 在 CBMM 关于听觉神经网络模型的报告。",
+   "keywords": [
+    "auditory cortex",
+    "task-optimized networks",
+    "speech",
+    "music",
+    "fMRI"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.neuron.2018.03.044",
+    "arxiv": "",
+    "doi": "10.1016/j.neuron.2018.03.044",
+    "pmid": "29681533",
+    "pmcid": "",
+    "venue": "Neuron 98(3), 630-644",
+    "title": "A Task-Optimized Neural Network Replicates Human Auditory Behavior, Predicts Brain Responses, and Reveals a Cortical Processing Hierarchy"
+   },
+   "source_url": "https://doi.org/10.1016/j.neuron.2018.03.044",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zrLulOXryVA",
+    "credit": "MITCBMM"
+   },
+   "verified": "PubMed 29681533 + OpenAlex 2026-12-17"
+  },
+  {
+   "id": "tuckute-2023-audio-models-brain",
+   "title": "Many but not all deep neural network audio models capture brain responses and exhibit correspondence between model stages and brain regions",
+   "year": 2023,
+   "date": "2023-12-13",
+   "authors": "Greta Tuckute, Jenelle Feather, Dana Boebinger, Josh H. McDermott",
+   "field": "alignment",
+   "sub": "audio",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "audio-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Evaluates publicly available audio networks plus in-house models trained on four tasks against auditory cortex fMRI. Most outpredicted standard spectrotemporal filter-bank models and showed stage-region correspondence (middle stages for primary, deep stages for non-primary cortex), but some state-of-the-art models predicted substantially worse; models trained to recognise speech in noise beat those trained in quiet, and multi-task training gave the best overall predictions.",
+   "description_zh": "用听觉皮层 fMRI 评估一批公开的音频网络，以及在四种任务上自训的模型。大多数模型优于标准的频谱-时间滤波器组模型，并呈现阶段与脑区的对应（中间阶段对应初级皮层，深层阶段对应非初级皮层）；但一些最先进的模型预测明显更差。在噪声中识别语音训练出的模型优于在安静环境中训练的模型，多任务训练的整体预测最好。",
+   "idea_en": "Hearing in noise makes models more brain-like.",
+   "idea_zh": "在噪声中“听”，让模型更像大脑。",
+   "method": "Voxelwise and component-wise encoding of many audio networks on two auditory fMRI datasets.",
+   "method_zh": "在两个听觉 fMRI 数据集上，对大量音频网络做体素级与成分级编码。",
+   "keywords": [
+    "audio models",
+    "auditory cortex",
+    "speech in noise",
+    "model-brain correspondence"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1371/journal.pbio.3002366",
+    "arxiv": "",
+    "doi": "10.1371/journal.pbio.3002366",
+    "pmid": "38091351",
+    "pmcid": "PMC10718467",
+    "venue": "PLOS Biology",
+    "title": "Many but not all deep neural network audio models capture brain responses and exhibit correspondence between model stages and brain regions"
+   },
+   "source_url": "https://doi.org/10.1371/journal.pbio.3002366",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/03ac/10718467/6db95b0abe64/pbio.3002366.g001.jpg",
+     "kind": "figure",
+     "credit": "Tuckute et al. 2023, PLOS Biology, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10718467/"
+    }
+   ],
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "millet-2022-wav2vec-speech-brain",
+   "title": "Toward a realistic model of speech processing in the brain with self-supervised learning",
+   "year": 2022,
+   "date": "2022-06-03",
+   "authors": "Juliette Millet, Charlotte Caucheteux, Pierre Orhan, Yves Boubenec, Alexandre Gramfort, Ewan Dunbar, Christophe Pallier, Jean-Rémi King",
+   "field": "alignment",
+   "sub": "audio",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "audio-model"
+   ],
+   "signals": [
+    "fmri",
+    "behaviour",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Compares the self-supervised speech model Wav2Vec 2.0 with fMRI from 412 English, French and Mandarin speakers listening to about an hour of audiobooks. The model learns brain-like representations with as little as 600 hours of unlabelled speech, its functional hierarchy aligns with the cortical speech hierarchy, and different training regimes yield sound-generic, speech-specific and language-specific representations resembling prefrontal and temporal cortices, confirmed against the behaviour of 386 further participants.",
+   "description_zh": "把自监督语音模型 Wav2Vec 2.0 与 412 名英语、法语和汉语使用者收听约一小时有声书时的 fMRI 比较。模型只需 600 小时无标注语音就能学到类似大脑的表征；它的功能层级与皮层语音层级对齐；不同训练方式分别产生通用声音、语音特异和语言特异的表征，类似前额叶与颞叶皮层，并在另外 386 名参与者的行为数据上得到印证。",
+   "idea_en": "An infant's worth of unlabelled speech is enough for a brain-like speech model.",
+   "idea_zh": "大约一个婴儿能听到的无标注语音量，就足以训练出像脑的语音模型。",
+   "method": "Encoding Wav2Vec 2.0 layers onto fMRI across three languages; controlled training regimes; behavioural phone discrimination.",
+   "method_zh": "在三种语言上把 Wav2Vec 2.0 各层编码到 fMRI，控制训练方式，并做音素辨别行为测试。",
+   "note": "Meta AI / ENS (Jean-Rémi King).",
+   "note_zh": "来自 Meta AI / 巴黎高师（Jean-Rémi King）。",
+   "keywords": [
+    "Wav2Vec 2.0",
+    "self-supervised speech",
+    "fMRI",
+    "multilingual"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2206.01685",
+    "arxiv": "2206.01685",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2022",
+    "title": "Toward a realistic model of speech processing in the brain with self-supervised learning"
+   },
+   "source_url": "https://arxiv.org/abs/2206.01685",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2206.01685v2/figures/Figure1.png",
+     "kind": "figure",
+     "credit": "Millet et al. 2022, arXiv:2206.01685, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2206.01685v2"
+    }
+   ],
+   "verified": "arxiv abs (journal ref NeurIPS 2022) 2026-12-17"
+  },
+  {
+   "id": "li-2023-auditory-pathway-dnn-speech",
+   "title": "Dissecting neural computations in the human auditory pathway using deep neural networks for speech",
+   "year": 2023,
+   "date": "2023-10-30",
+   "authors": "Yuanning Li, Gopala K. Anumanchipalli, Abdelrahman Mohamed, Peili Chen et al. (… Edward F. Chang)",
+   "field": "alignment",
+   "sub": "audio",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "audio-model"
+   ],
+   "signals": [
+    "ecog",
+    "activations"
+   ],
+   "access": "invasive",
+   "description": "Speech representations in deep networks were compared with neural activity from the auditory nerve to speech cortex. Layer representations correlated with activity throughout the ascending auditory system, unsupervised speech models did at least as well as supervised or fine-tuned ones, deeper layers matched higher-order auditory cortex with computations aligned to phonemic and syllabic structure, and models trained on English or Mandarin predicted cortical responses in native speakers of each language.",
+   "description_zh": "把深度网络中的语音表征，与从听神经到语言皮层的神经活动相比较。各层表征与整个上行听觉通路的活动相关；无监督语音模型至少与监督或微调模型一样好；更深的层对应更高级的听觉皮层，其计算与音素、音节结构对齐；用英语或汉语训练的模型，分别能预测相应母语者的皮层反应。",
+   "idea_en": "Speech models and the auditory pathway climb the same ladder, and the language you trained on matters.",
+   "idea_zh": "语音模型与听觉通路爬的是同一架梯子，训练用的语言也很重要。",
+   "method": "Layer-wise encoding of supervised and unsupervised speech DNNs onto activity along the ascending auditory pathway, including intracranial recordings, in English and Mandarin speakers.",
+   "method_zh": "把监督与无监督语音深度网络的各层，编码到上行听觉通路（包括英语与汉语使用者的颅内记录）的活动上。",
+   "note": "Chang lab (UCSF). Invasive recordings from neurosurgical patients.",
+   "note_zh": "来自 Chang 实验室（UCSF）。数据来自神经外科患者的侵入式记录。",
+   "keywords": [
+    "speech models",
+    "auditory pathway",
+    "intracranial",
+    "Mandarin",
+    "English"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41593-023-01468-4",
+    "arxiv": "",
+    "doi": "10.1038/s41593-023-01468-4",
+    "pmid": "37904043",
+    "pmcid": "PMC10689246",
+    "venue": "Nature Neuroscience",
+    "title": "Dissecting neural computations in the human auditory pathway using deep neural networks for speech"
+   },
+   "source_url": "https://doi.org/10.1038/s41593-023-01468-4",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3d8d/10689246/b44475f7d16a/41593_2023_1468_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Li et al. 2023, Nature Neuroscience, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10689246/"
+    }
+   ],
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "goldstein-2025-unified-acoustic-speech-language",
+   "title": "A unified acoustic-to-speech-to-language embedding space captures the neural basis of natural language processing in everyday conversations",
+   "year": 2025,
+   "date": "2025-03-07",
+   "authors": "Ariel Goldstein, Haocheng Wang, Leonard Niekerken, Mariano Schain et al. (… Uri Hasson)",
+   "field": "alignment",
+   "sub": "audio",
+   "also": [],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "audio-model",
+    "llm"
+   ],
+   "signals": [
+    "ecog",
+    "activations"
+   ],
+   "access": "invasive",
+   "description": "ECoG across 100 hours of speech production and comprehension in open-ended real-life conversations was predicted from acoustic, speech and word-level embeddings of Whisper. The model predicted neural activity at each level of the language hierarchy over hours of new conversation; sensory and motor regions aligned with its speech embeddings and higher language areas with its language embeddings, and it captured language-to-speech encoding before articulation and speech-to-language encoding after.",
+   "description_zh": "在开放式日常对话中，记录了长达 100 小时的说话与听话时的 ECoG，并用 Whisper 的声学、语音和词级嵌入来预测。模型能在数小时未用于训练的新对话上，预测语言层级各个层次的神经活动；感觉和运动区与其语音嵌入对齐，高级语言区与其语言嵌入对齐；它还捕捉到发音前“语言到语音”、发音后“语音到语言”的编码顺序。",
+   "idea_en": "One speech-to-text model spans the brain's whole path from sound to meaning in real conversation.",
+   "idea_zh": "一个语音转文字模型，就覆盖了真实对话中大脑从声音到意义的整条通路。",
+   "method": "Linear encoding of Whisper encoder and decoder embeddings onto intracranial recordings during natural conversations.",
+   "method_zh": "在自然对话中，把 Whisper 编码器与解码器嵌入线性编码到颅内记录上。",
+   "note": "Hasson and Goldstein labs; invasive clinical recordings.",
+   "note_zh": "来自 Hasson 与 Goldstein 实验室；侵入式临床记录。",
+   "keywords": [
+    "Whisper",
+    "ECoG",
+    "conversation",
+    "speech production",
+    "comprehension"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41562-025-02105-9",
+    "arxiv": "",
+    "doi": "10.1038/s41562-025-02105-9",
+    "pmid": "40055549",
+    "pmcid": "PMC12106081",
+    "venue": "Nature Human Behaviour",
+    "title": "A unified acoustic-to-speech-to-language embedding space captures the neural basis of natural language processing in everyday conversations"
+   },
+   "source_url": "https://doi.org/10.1038/s41562-025-02105-9",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9e03/12106081/0b04a6c6f04b/41562_2025_2105_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Goldstein et al. 2025, Nature Human Behaviour, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12106081/"
+    }
+   ],
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "bashivan-2019-neural-population-control",
+   "title": "Neural population control via deep image synthesis",
+   "year": 2019,
+   "date": "2019-05-02",
+   "authors": "Pouya Bashivan, Kohitij Kar, James J. DiCarlo",
+   "field": "alignment",
+   "sub": "tuning",
+   "also": [
+    "writing"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "macaque",
+    "vision-model"
+   ],
+   "signals": [
+    "intracortical",
+    "activations"
+   ],
+   "access": "invasive",
+   "description": "Using an ANN model of the ventral stream to synthesise images, the authors could predictably push the spiking of targeted macaque V4 sites beyond naturally occurring levels, and set the activity state of whole populations of V4 sites independently, even sites with overlapping receptive fields. The images are delivered through the eyes, so the control itself is non-invasive; recording used implanted arrays.",
+   "description_zh": "作者用腹侧通路的人工神经网络模型合成图像，能够可预测地把猕猴 V4 目标位点的放电推到自然情况下达不到的水平，并独立设定整群 V4 位点的活动状态，即使它们的感受野相互重叠。图像通过眼睛输入，所以“控制”本身是非侵入的；但记录使用了植入电极阵列。",
+   "idea_en": "If a model is good enough, its pictures can steer real neurons.",
+   "idea_zh": "模型足够好，它生成的图片就能操纵真实的神经元。",
+   "method": "Model-guided image synthesis for single-site 'stretch' and population-state control, tested on implanted V4 arrays.",
+   "method_zh": "模型引导的图像合成（单点“拉伸”与群体状态控制），在植入的 V4 电极阵列上检验。",
+   "note": "DiCarlo lab (MIT). The video is CBMM's discussion with the three authors.",
+   "note_zh": "来自 DiCarlo 实验室（MIT）。视频为 CBMM 对三位作者的访谈讨论。",
+   "keywords": [
+    "neural control",
+    "image synthesis",
+    "V4",
+    "model-guided stimulation"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1126/science.aav9436",
+    "arxiv": "",
+    "doi": "10.1126/science.aav9436",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Science 364(6439)",
+    "title": "Neural population control via deep image synthesis"
+   },
+   "source_url": "https://doi.org/10.1126/science.aav9436",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lUazMZ9jSV8",
+    "credit": "MITCBMM"
+   },
+   "collections": [
+    "dnt",
+    "start"
+   ],
+   "dnt": "bashivan2019",
+   "verified": "OpenAlex + Crossref 2026-12-17"
+  },
+  {
+   "id": "ponce-2019-xdream-evolving-images",
+   "title": "Evolving Images for Visual Neurons Using a Deep Generative Network Reveals Coding Principles and Neuronal Preferences",
+   "year": 2019,
+   "date": "2019-05-02",
+   "authors": "Carlos R. Ponce, Will Xiao, Peter F. Schade, Till S. Hartmann, Gabriel Kreiman, Margaret S. Livingstone",
+   "field": "alignment",
+   "sub": "tuning",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "macaque",
+    "vision-model"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "description": "A genetic algorithm searched the latent space of a generative network for images that maximised the firing of neurons in monkey inferotemporal cortex, with no assumptions about features or categories. It evolved rich synthetic images with complex combinations of shapes, colours and textures, sometimes resembling animals or familiar people and sometimes matching no clear category.",
+   "description_zh": "用遗传算法在生成网络的潜空间中搜索，寻找让猴子颞下皮层神经元放电最强的图像，不预设任何特征或类别。它“进化”出形状、颜色和纹理复杂组合的合成图像，有时像动物或熟悉的人，有时则对应不到任何明确的类别。",
+   "idea_en": "Let the neuron itself paint the picture it likes best.",
+   "idea_zh": "让神经元自己画出它最喜欢的图。",
+   "method": "Closed-loop XDREAM: generative network plus genetic algorithm driven by live recordings.",
+   "method_zh": "闭环 XDREAM：生成网络加遗传算法，由实时记录驱动。",
+   "note": "Livingstone lab (Harvard). Video: CBMM.",
+   "note_zh": "来自 Livingstone 实验室（哈佛）。视频来自 CBMM。",
+   "keywords": [
+    "XDREAM",
+    "generative network",
+    "IT cortex",
+    "closed loop"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cell.2019.04.005",
+    "arxiv": "",
+    "doi": "10.1016/j.cell.2019.04.005",
+    "pmid": "31051108",
+    "pmcid": "PMC6718199",
+    "venue": "Cell 177(4), 999-1009",
+    "title": "Evolving Images for Visual Neurons Using a Deep Generative Network Reveals Coding Principles and Neuronal Preferences"
+   },
+   "source_url": "https://doi.org/10.1016/j.cell.2019.04.005",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=w1YNa1LfbW4",
+    "credit": "MITCBMM"
+   },
+   "verified": "PubMed 31051108 + OpenAlex 2026-12-17"
+  },
+  {
+   "id": "tuckute-2024-driving-suppressing-language",
+   "title": "Driving and suppressing the human language network using large language models",
+   "year": 2024,
+   "date": "2024-01-03",
+   "authors": "Greta Tuckute, Aalok Sathe, Shashank Srikant, Maya Taliaferro, Mingye Wang, Martin Schrimpf, Kendrick Kay, Evelina Fedorenko",
+   "field": "alignment",
+   "sub": "tuning",
+   "also": [
+    "writing"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "An encoding model built on GPT, trained on fMRI responses to 1,000 diverse sentences, predicted how strongly each sentence would drive the language network. It was then used to pick new sentences predicted to drive or suppress responses, and these sentences did strongly drive and suppress language areas in new individuals; surprisal and well-formedness were key determinants of response strength.",
+   "description_zh": "以 GPT 为基础、用 1,000 个多样句子的 fMRI 反应训练的编码模型，能预测每个句子对语言网络的驱动强度。随后用它挑选预测会驱动或抑制反应的新句子，这些句子在新的被试身上确实强烈地驱动或抑制了语言区；意外度和合语法程度是决定反应强度的关键因素。",
+   "idea_en": "A language model can choose sentences that turn the brain's language network up or down.",
+   "idea_zh": "语言模型能挑出句子，把大脑的语言网络调高或调低。",
+   "method": "GPT-based encoding model of the language network; model-selected drive and suppress sentences tested prospectively with fMRI.",
+   "method_zh": "基于 GPT 的语言网络编码模型；用 fMRI 前瞻性检验模型挑选的“驱动”与“抑制”句子。",
+   "note": "Fedorenko lab (MIT). A prospective test, stronger than fitting archived data; it controls an aggregate regional response, not fine-grained content. Figure from the CC BY-NC-ND preprint version.",
+   "note_zh": "来自 Fedorenko 实验室（MIT）。这是前瞻性检验，比拟合已有数据更有说服力；它控制的是脑区整体反应强度，而不是细粒度内容。图片取自 CC BY-NC-ND 许可的预印本版本。",
+   "keywords": [
+    "language network",
+    "GPT",
+    "encoding model",
+    "neural control",
+    "fMRI"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41562-023-01783-7",
+    "arxiv": "",
+    "doi": "10.1038/s41562-023-01783-7",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature Human Behaviour 8, 544-561",
+    "title": "Driving and suppressing the human language network using large language models"
+   },
+   "source_url": "https://doi.org/10.1038/s41562-023-01783-7",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/01ea/10621371/75fbfa4f1770/nihpp-2023.04.16.537080v4-f0001.jpg",
+     "kind": "figure",
+     "credit": "Tuckute et al. 2023, bioRxiv preprint 10.1101/2023.04.16.537080, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10120732/"
+    }
+   ],
+   "collections": [
+    "start"
+   ],
+   "verified": "OpenAlex + nature.com abstract + PMC preprint 2026-12-17"
+  },
+  {
+   "id": "luo-2023-braindive",
+   "title": "Brain Diffusion for Visual Exploration: Cortical Discovery using Large Scale Generative Models",
+   "year": 2023,
+   "date": "2023-06-05",
+   "authors": "Andrew F. Luo, Margaret M. Henderson, Leila Wehbe, Michael J. Tarr",
+   "field": "alignment",
+   "sub": "tuning",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "BrainDiVE combines large diffusion models with brain-guided synthesis to generate images predicted to activate a chosen region of human visual cortex, learned from paired natural images and fMRI. It produces preferred images with the right semantic specificity for known category-selective regions, distinguishes regions selective for the same category, and reveals new functional subdivisions validated with behavioural data.",
+   "description_zh": "BrainDiVE 把大规模扩散模型与脑引导合成结合，用成对的自然图像和 fMRI 学习，生成预测会激活人类视觉皮层某一选定区域的图像。它能为已知的类别选择性区域生成语义上恰当的偏好图像，区分对同一类别选择的不同区域，还揭示了经行为数据验证的新功能分区。",
+   "idea_en": "Ask a diffusion model what a patch of visual cortex wants to see.",
+   "idea_zh": "问扩散模型：这一小块视觉皮层想看什么？",
+   "method": "Gradient guidance of a diffusion model by an fMRI encoder trained on the Natural Scenes Dataset.",
+   "method_zh": "用在 Natural Scenes Dataset 上训练的 fMRI 编码器，对扩散模型做梯度引导。",
+   "note": "NeurIPS 2023 oral. Images are predicted to drive regions; this paper validates them with behaviour, not new scans.",
+   "note_zh": "NeurIPS 2023 口头报告。图像是“预测会”激活某区域；本文用行为数据验证，而非新的扫描。",
+   "keywords": [
+    "BrainDiVE",
+    "diffusion models",
+    "visual cortex",
+    "brain-guided synthesis"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2306.03089",
+    "arxiv": "2306.03089",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2023",
+    "title": "Brain Diffusion for Visual Exploration: Cortical Discovery using Large Scale Generative Models"
+   },
+   "source_url": "https://www.cs.cmu.edu/~afluo/BrainDiVE/",
+   "images": [
+    {
+     "url": "https://www.cs.cmu.edu/~afluo/BrainDiVE/static/images/teaser.png",
+     "kind": "og",
+     "credit": "Luo, Henderson, Wehbe, Tarr",
+     "licence": "© Luo, Henderson, Wehbe, Tarr, from the project page",
+     "source": "https://www.cs.cmu.edu/~afluo/BrainDiVE/"
+    }
+   ],
+   "verified": "arxiv abs (comment: NeurIPS 2023 Oral) 2026-12-17"
+  },
+  {
+   "id": "moussa-2025-brain-tuning-speech",
+   "title": "Improving Semantic Understanding in Speech Language Models via Brain-tuning",
+   "year": 2025,
+   "date": "2024-10-11",
+   "authors": "Omer Moussa, Dietrich Klakow, Mariya Toneva",
+   "field": "alignment",
+   "sub": "tuning",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "audio-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Speech language models are fine-tuned directly on fMRI recordings of people listening to natural stories ('brain-tuning'). Across 3 pretrained model families, brain-tuning improved alignment with new brain recordings in semantic language regions, reduced reliance on low-level speech features, and gave consistent gains on a range of downstream tasks along with a more semantic representational space.",
+   "description_zh": "直接用人们听自然故事时的 fMRI 记录来微调语音语言模型（“脑调校”）。在 3 个预训练模型家族上，脑调校提高了模型与新脑记录在语义语言区的对齐，降低了对低层语音特征的依赖，并在一系列下游任务上带来稳定提升，表征空间也更偏向语义。",
+   "idea_en": "Fine-tune a model on brain data and it understands meaning better.",
+   "idea_zh": "用脑数据微调模型，它对意义的理解就更好。",
+   "method": "Fine-tuning 3 pretrained speech model families to predict fMRI responses to stories; downstream semantic evaluations.",
+   "method_zh": "微调语音模型以预测 fMRI 反应，并做下游语义任务评估。",
+   "note": "Toneva group (MPI-SWS), ICLR 2025.",
+   "note_zh": "来自 Toneva 团队（马普软件系统研究所），ICLR 2025。",
+   "keywords": [
+    "brain-tuning",
+    "speech language models",
+    "fMRI",
+    "Toneva"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2410.09230",
+    "arxiv": "2410.09230",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2025",
+    "title": "Improving Semantic Understanding in Speech Language Models via Brain-tuning"
+   },
+   "source_url": "https://arxiv.org/abs/2410.09230",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2410.09230v3/method_a_arxiv.png",
+     "kind": "figure",
+     "credit": "Moussa, Klakow & Toneva 2025, arXiv:2410.09230, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2410.09230v3"
+    }
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=YiXqvCLZS5Y",
+    "credit": "Mariya Toneva"
+   },
+   "verified": "arxiv abs (comment: ICLR 2025) 2026-12-17"
+  },
+  {
+   "id": "xiao-2026-brain-guided-reasoning",
+   "title": "Beyond representational alignment with brain-guided language models for robust reasoning",
+   "year": 2026,
+   "date": "2026-08-03",
+   "authors": "Mingqing Xiao, Kai Du, Zhouchen Lin",
+   "field": "alignment",
+   "sub": "tuning",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Focusing on deductive reasoning, LLM internal representations explained a substantial fraction of the explainable fMRI variance in reasoning-related regions in aggregate, but less within specific reasoning types. The authors then steered model representations along directions induced by the joint structure of model and brain data, at inference and in fine-tuning; across ten LLMs (1.5B to 72B parameters) task-evoked brain signals improved reasoning, with transfer across reasoning types and up to 13% absolute accuracy gain.",
+   "description_zh": "聚焦演绎推理：大语言模型的内部表示在整体上能解释推理相关脑区 fMRI 中相当一部分可解释方差，但在具体推理类型内解释得较少。作者随后沿着由模型与脑数据联合结构诱导出的方向操纵模型表示，既在推理时干预，也在训练时微调；在 10 个大模型（15 亿到 720 亿参数）上，任务诱发的脑信号提升了推理能力，可在推理类型间迁移，绝对准确率最多提升 13%。",
+   "idea_en": "From correlation to guidance: brain signals used as a steering wheel for LLM reasoning.",
+   "idea_zh": "从相关到引导：把脑信号当作大模型推理的方向盘。",
+   "method": "Neural predictivity of LLMs for task fMRI; intervention directions from paired brain-model representations; inference-time steering and fine-tuning.",
+   "method_zh": "测量大模型对任务 fMRI 的神经可预测性；从配对的脑与模型表示中得到干预方向；推理时操纵与训练时微调。",
+   "note": "Peking University (Zhouchen Lin). Figure from the arXiv version (CC BY-NC-SA).",
+   "note_zh": "来自北京大学（林宙辰团队）。图片取自 arXiv 版本（CC BY-NC-SA）。",
+   "keywords": [
+    "brain-guided LLM",
+    "reasoning",
+    "steering",
+    "fMRI"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s42256-026-01278-w",
+    "arxiv": "2606.11893",
+    "doi": "10.1038/s42256-026-01278-w",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature Machine Intelligence",
+    "title": "Beyond representational alignment with brain-guided language models for robust reasoning"
+   },
+   "source_url": "https://doi.org/10.1038/s42256-026-01278-w",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2606.11893v1/fig1_overview.png",
+     "kind": "figure",
+     "credit": "Xiao, Du & Lin 2026, arXiv:2606.11893, Fig. 1",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2606.11893v1"
+    }
+   ],
+   "collections": [
+    "dnt"
+   ],
+   "dnt": "xiao2026reasoning",
+   "verified": "OpenAlex + nature.com abstract + arxiv 2026-12-17"
+  },
+  {
+   "id": "hebart-2023-things-data",
+   "title": "THINGS-data, a multimodal collection of large-scale datasets for investigating object representations in human brain and behavior",
+   "year": 2023,
+   "date": "2023-02-27",
+   "authors": "Martin N. Hebart, Oliver Contier, Lina Teichmann, Adam H. Rockter et al.",
+   "field": "alignment",
+   "sub": "data",
+   "kind": "dataset",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri",
+    "meg",
+    "behaviour"
+   ],
+   "access": "non-invasive",
+   "description": "THINGS-data combines densely sampled fMRI and MEG with 4.70 million similarity judgements for thousands of photographs of up to 1,854 object concepts. Its breadth of richly annotated objects lets many hypotheses be tested at scale and lets the datasets be combined for a broad view of object processing.",
+   "description_zh": "THINGS-data 包含高密度采样的 fMRI 和 MEG，以及针对多达 1,854 个物体概念、数千张照片的 470 万次相似性判断。丰富标注的物体覆盖面，让许多假设可以大规模检验，也让不同数据集能联合起来，从更广的视角研究物体加工。",
+   "idea_en": "One object vocabulary, measured in brains, behaviour and now models.",
+   "idea_zh": "同一套物体词汇，在大脑、行为以及如今的模型中被测量。",
+   "method": "fMRI, MEG and online triplet odd-one-out judgements on THINGS images.",
+   "method_zh": "在 THINGS 图像上采集 fMRI、MEG 与在线三选一相似性判断。",
+   "note": "Hebart lab (MPI CBS / Giessen) and NIMH. Used by Mahner et al. 2026, van Bree & Hebart 2026 and Du et al. 2025 in this map.",
+   "note_zh": "来自 Hebart 实验室（马普认知与脑科学研究所 / 吉森大学）与 NIMH。本页的 Mahner 等 2026、van Bree 与 Hebart 2026、Du 等 2025 都用到它。",
+   "keywords": [
+    "THINGS",
+    "object concepts",
+    "fMRI",
+    "MEG",
+    "similarity judgements"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.7554/eLife.82580",
+    "arxiv": "",
+    "doi": "10.7554/eLife.82580",
+    "pmid": "36847339",
+    "pmcid": "PMC10038662",
+    "venue": "eLife",
+    "title": "THINGS-data, a multimodal collection of large-scale datasets for investigating object representations in human brain and behavior"
+   },
+   "source_url": "https://things-initiative.org/",
+   "data_url": "https://things-initiative.org/",
+   "images": [
+    {
+     "url": "https://iiif.elifesciences.org/lax:82580%2Felife-82580-fig1-v4.tif/full/1500,/0/default.jpg",
+     "kind": "figure",
+     "credit": "Hebart et al. 2023, eLife, Fig. 1",
+     "licence": "CC0 1.0 (public domain)",
+     "source": "https://elifesciences.org/articles/82580"
+    },
+    {
+     "url": "https://things-initiative.org/uploads/main/things.png?2",
+     "kind": "og",
+     "credit": "THINGS initiative",
+     "licence": "© THINGS initiative, from the project page",
+     "source": "https://things-initiative.org/"
+    }
+   ],
+   "verified": "OpenAlex + PMC + eLife API 2026-12-17"
+  },
+  {
+   "id": "lahner-2024-bold-moments",
+   "title": "Modeling short visual events through the BOLD moments video fMRI dataset and metadata",
+   "year": 2024,
+   "date": "2024-07-24",
+   "authors": "Benjamin Lahner, Kshitij Dwivedi, Polina Iamshchinina, Monika Graumann et al.",
+   "field": "alignment",
+   "sub": "data",
+   "kind": "dataset",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "The BOLD Moments Dataset: whole-brain fMRI responses from ten people to over 1,000 short (3 s) naturalistic video clips of visual events, with extensive metadata. The authors show how the brain represents word- and sentence-level descriptions of events, find correlates of video memorability extending into parietal cortex, and report a hierarchical match between cortical regions and video-computable deep networks.",
+   "description_zh": "BOLD Moments 数据集：10 名被试观看 1,000 多段 3 秒自然视觉事件短视频时的全脑 fMRI，附有丰富的元数据。作者展示了大脑如何表示事件的词级和句级描述，发现视频可记忆性的神经相关延伸到顶叶皮层，并报告了皮层区域与可处理视频的深度网络之间的层级对应。",
+   "idea_en": "Three-second moments: a benchmark for how brains and video models see events.",
+   "idea_zh": "三秒钟的瞬间：检验大脑与视频模型如何理解事件的基准。",
+   "method": "Event-related fMRI with repeated clips; encoding with video DNNs and caption embeddings.",
+   "method_zh": "重复呈现短片的事件相关 fMRI；用视频深度网络和字幕嵌入建立编码模型。",
+   "keywords": [
+    "BOLD Moments",
+    "video fMRI",
+    "visual events",
+    "memorability"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-024-50310-3",
+    "arxiv": "",
+    "doi": "10.1038/s41467-024-50310-3",
+    "pmid": "39048577",
+    "pmcid": "PMC11269733",
+    "venue": "Nature Communications",
+    "title": "Modeling short visual events through the BOLD moments video fMRI dataset and metadata"
+   },
+   "source_url": "https://doi.org/10.1038/s41467-024-50310-3",
+   "images": [
+    {
+     "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-024-50310-3/MediaObjects/41467_2024_50310_Fig1_HTML.png",
+     "kind": "figure",
+     "credit": "Lahner et al. 2024, Nature Communications, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.nature.com/articles/s41467-024-50310-3"
+    }
+   ],
+   "verified": "OpenAlex + PMC (CC BY) 2026-12-17"
+  },
+  {
+   "id": "nastase-2021-narratives-dataset",
+   "title": "The “Narratives” fMRI dataset for evaluating models of naturalistic language comprehension",
+   "year": 2021,
+   "date": "2021-09-28",
+   "authors": "Samuel A. Nastase, Yun-Fei Liu, Hanna Hillman, Asieh Zadbood et al. (… Uri Hasson)",
+   "field": "alignment",
+   "sub": "data",
+   "kind": "dataset",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Narratives aggregates fMRI from people listening to naturalistic spoken stories: 345 subjects, 891 functional scans and 27 stories totalling about 4.6 hours of unique stimuli (about 43,000 words). Standardised and preprocessed data come with the audio and time-stamped phoneme- and word-level transcripts, as a benchmark for models of language and narrative comprehension.",
+   "description_zh": "Narratives 汇集了人们收听自然口述故事时的 fMRI：345 名被试、891 次功能扫描、27 个故事，独特刺激共约 4.6 小时（约 4.3 万词）。数据经过标准化和预处理，并附有音频以及带时间戳的音素级、词级转写，作为语言和叙事理解模型的基准。",
+   "idea_en": "The shared story library on which many LLM-brain studies are run.",
+   "idea_zh": "许多大模型与大脑研究共用的“故事库”。",
+   "method": "Aggregated, BIDS-formatted naturalistic story-listening fMRI with aligned transcripts.",
+   "method_zh": "汇总并以 BIDS 格式整理的自然听故事 fMRI，附对齐的转写文本。",
+   "note": "Hasson lab (Princeton).",
+   "note_zh": "来自 Hasson 实验室（普林斯顿）。",
+   "keywords": [
+    "Narratives",
+    "naturalistic fMRI",
+    "story listening",
+    "benchmark"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41597-021-01033-3",
+    "arxiv": "",
+    "doi": "10.1038/s41597-021-01033-3",
+    "pmid": "34584100",
+    "pmcid": "PMC8479122",
+    "venue": "Scientific Data",
+    "title": "The “Narratives” fMRI dataset for evaluating models of naturalistic language comprehension"
+   },
+   "source_url": "https://doi.org/10.1038/s41597-021-01033-3",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/87e1/8479122/ea1d16ee7463/41597_2021_1033_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Nastase et al. 2021, Scientific Data, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8479122/"
+    }
+   ],
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "schrimpf-2018-brain-score",
+   "title": "Brain-Score: Which Artificial Neural Network for Object Recognition is most Brain-Like?",
+   "year": 2018,
+   "date": "2018-09-05",
+   "authors": "Martin Schrimpf, Jonas Kubilius, Ha Hong, Najib J. Majaj et al. (… Daniel L. K. Yamins, James J. DiCarlo)",
+   "field": "alignment",
+   "sub": "data",
+   "kind": "tool",
+   "status": "preprint",
+   "systems": [
+    "macaque",
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "intracortical",
+    "behaviour",
+    "activations"
+   ],
+   "access": "",
+   "description": "Brain-Score is a composite of neural and behavioural benchmarks that scores any network on how similar it is to the primate ventral stream for core object recognition. In the first round DenseNet-169, CORnet-S and ResNet-101 were most brain-like; gains in ImageNet accuracy led to gains on Brain-Score but the correlation weakened above about 70% top-1, and some smaller networks were more brain-like than many top ImageNet models. The platform (brain-score.org) now hosts vision and language leaderboards.",
+   "description_zh": "Brain-Score 是一组神经与行为基准的综合评分，衡量任意网络在核心物体识别上与灵长类腹侧通路的相似程度。首轮评测中 DenseNet-169、CORnet-S 和 ResNet-101 最像大脑；ImageNet 准确率提升会带来 Brain-Score 提升，但 top-1 超过约 70% 后相关性减弱；一些更小的网络比许多顶尖 ImageNet 模型更像大脑。如今平台（brain-score.org）同时提供视觉和语言排行榜。",
+   "idea_en": "A leaderboard that ranks AI models by how brain-like they are.",
+   "idea_zh": "一个按“像不像大脑”给 AI 模型排名的排行榜。",
+   "method": "Composite benchmark of V4 and IT neural predictivity and behavioural consistency; open submission platform.",
+   "method_zh": "由 V4、IT 神经可预测性和行为一致性组成的综合基准；开放提交平台。",
+   "note": "The 2018 paper is a bioRxiv preprint; the platform is maintained by DiCarlo (MIT) and Schrimpf (EPFL). Scores depend on benchmark composition and reliability. Video: Martin Schrimpf at MIT Quest.",
+   "note_zh": "2018 年的论文是 bioRxiv 预印本；平台由 DiCarlo（MIT）与 Schrimpf（EPFL）维护。分数依赖于基准的构成与可靠性。视频为 Martin Schrimpf 在 MIT Quest 的报告。",
+   "keywords": [
+    "Brain-Score",
+    "benchmark",
+    "leaderboard",
+    "ventral stream",
+    "language"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1101/407007",
+    "arxiv": "",
+    "doi": "10.1101/407007",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv",
+    "title": "Brain-Score: Which Artificial Neural Network for Object Recognition is most Brain-Like?"
+   },
+   "source_url": "https://www.brain-score.org/",
+   "demo_url": "https://www.brain-score.org/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-Hau9_8r2Ew",
+    "credit": "MIT Siegel Family Quest for Intelligence"
+   },
+   "images": [
+    {
+     "url": "https://www.brain-score.org/static/benchmarks/img/head_art_1.png",
+     "kind": "og",
+     "credit": "Brain-Score",
+     "licence": "© Brain-Score, from the project page",
+     "source": "https://www.brain-score.org/"
+    }
+   ],
+   "collections": [
+    "start"
+   ],
+   "verified": "Crossref/OpenAlex + site page 2026-12-17"
+  },
+  {
+   "id": "hadidi-2026-spurious-llm-brain-alignment",
+   "title": "Spurious alignment between large language models and brains can emerge from non-robust methods and overlooked confounds",
+   "year": 2026,
+   "date": "2026-04-27",
+   "authors": "Nima Hadidi, Ebrahim Feghhi, Bryan H. Song, Idan A. Blank, Jonathan C. Kao",
+   "field": "alignment",
+   "sub": "critique",
+   "also": [
+    "convergence"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "fmri",
+    "ecog",
+    "activations"
+   ],
+   "access": "",
+   "description": "A large-scale robustness check of LLM-brain alignment across many models, methods and three widely used neural datasets. Shuffled train-test splits produced influential but spurious findings, the way activations are extracted can favour particular model classes, and confounds, especially positional signals and word rate, performed competitively with trained LLMs and fully accounted for the neural predictivity of untrained LLMs.",
+   "description_zh": "在三个广泛使用的神经数据集上，对大量模型和方法做大规模稳健性检验。打乱的训练/测试划分导致了一些有影响力却是虚假的结论；激活的提取方式会偏向某些模型类别；而位置信号和词速等混杂因素的表现可与训练好的大模型相当，并完全解释了未训练大模型的神经可预测性。",
+   "idea_en": "Some of the brain-likeness of LLMs is the calendar and the word rate.",
+   "idea_zh": "大模型的“像脑”，有一部分其实是时间位置和说话速度。",
+   "method": "Re-analysis with contiguous splits, alternative feature extraction and simple confound baselines.",
+   "method_zh": "用连续划分、替代的特征提取方式和简单混杂基线重新分析。",
+   "note": "Essential reading before trusting any 'brain score' claim. Peer-reviewed follow-up of Feghhi et al. 2024.",
+   "note_zh": "相信任何“脑分数”结论之前必读。是 Feghhi 等 2024 的同行评审后续版本。",
+   "keywords": [
+    "confounds",
+    "train-test leakage",
+    "brain score",
+    "untrained models"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-026-72253-7",
+    "arxiv": "",
+    "doi": "10.1038/s41467-026-72253-7",
+    "pmid": "42045182",
+    "pmcid": "PMC13324000",
+    "venue": "Nature Communications 17, 5769",
+    "title": "Spurious alignment between large language models and brains can emerge from non-robust methods and overlooked confounds"
+   },
+   "source_url": "https://doi.org/10.1038/s41467-026-72253-7",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3ecb/13324000/e4037f0c9231/41467_2026_72253_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Hadidi et al. 2026, Nature Communications, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13324000/"
+    }
+   ],
+   "collections": [
+    "dnt",
+    "start"
+   ],
+   "dnt": "hadidi2026",
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "feghhi-2024-case-against-brain-scores",
+   "title": "What Are Large Language Models Mapping to in the Brain? A Case Against Over-Reliance on Brain Scores",
+   "year": 2024,
+   "date": "2024-06-03",
+   "authors": "Ebrahim Feghhi, Nima Hadidi, Bryan Song, Idan A. Blank, Jonathan C. Kao",
+   "field": "alignment",
+   "sub": "critique",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Re-analyses three datasets from an influential LLM-to-brain study. With shuffled train-test splits, a trivial feature encoding temporal autocorrelation outperformed LLMs and accounted for most of the neural variance they explained; untrained LLMs' high scores were explained by sentence length and position; and trained LLMs' scores on the main fMRI reading dataset were largely explained by sentence length, position and static word embeddings, with only a small extra contribution from contextual representations.",
+   "description_zh": "重新分析一项有影响力的大模型与大脑研究所用的三个数据集。在打乱的训练/测试划分下，一个只编码时间自相关的平凡特征就胜过了大模型，并解释了它们所解释神经方差的大部分；未训练模型的高分可由句子长度和位置解释；训练好的模型在主要 fMRI 阅读数据集上的得分，大体可由句长、位置和静态词向量解释，上下文表征只多贡献了一小部分。",
+   "idea_en": "Before you celebrate a brain score, check what it is actually predicting.",
+   "idea_zh": "庆祝脑分数之前，先看看它到底预测了什么。",
+   "method": "Contiguous train-test splits, simple feature baselines and variance partitioning on three neural datasets.",
+   "method_zh": "在三个神经数据集上使用连续划分、简单特征基线和方差分解。",
+   "keywords": [
+    "brain score",
+    "confounds",
+    "untrained LLMs",
+    "variance partitioning"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2406.01538",
+    "arxiv": "2406.01538",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "What Are Large Language Models Mapping to in the Brain? A Case Against Over-Reliance on Brain Scores"
+   },
+   "source_url": "https://arxiv.org/abs/2406.01538",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2406.01538v2/pereira_untrained.png",
+     "kind": "figure",
+     "credit": "Feghhi et al. 2024, arXiv:2406.01538, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2406.01538v2"
+    }
+   ],
+   "verified": "arxiv abs + OpenAlex abstract 2026-12-17"
+  },
+  {
+   "id": "alkhamissi-2025-llms-outgrow-language-network",
+   "title": "From Language to Cognition: How LLMs Outgrow the Human Language Network",
+   "year": 2025,
+   "date": "2025-03-03",
+   "authors": "Badr AlKhamissi, Greta Tuckute, Yingtian Tang, Taha Binhuraib, Antoine Bosselut, Martin Schrimpf",
+   "field": "alignment",
+   "sub": "critique",
+   "also": [
+    "convergence"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Benchmarks 34 training checkpoints spanning 300B tokens across 8 model sizes. Brain alignment tracks formal linguistic competence more closely than functional competence (world knowledge and reasoning); the link between next-word prediction, behavioural alignment and brain alignment fades once models surpass human language proficiency, and model size is not a reliable predictor of alignment when feature count is controlled. Language-alignment benchmarks remain unsaturated.",
+   "description_zh": "在 8 种模型规模、跨越 3000 亿 token 的 34 个训练检查点上做基准测试。与大脑的对齐更紧密地跟随形式语言能力（语法规则知识），而非功能语言能力（世界知识与推理）；一旦模型超过人类语言水平，下一个词预测、行为对齐与大脑对齐之间的关联就会减弱；控制特征数量后，模型规模并不能可靠地预测对齐程度。语言对齐基准仍未饱和。",
+   "idea_en": "LLMs match the language network early in training, then keep growing past it.",
+   "idea_zh": "大模型在训练早期就追上了语言网络，然后继续长到它之外。",
+   "method": "Language brain-alignment benchmarks over training checkpoints and model sizes, versus formal and functional competence tests.",
+   "method_zh": "在不同检查点与规模上运行 Brain-Score 语言基准，并与形式、功能语言能力测试对照。",
+   "note": "EMNLP 2025. Schrimpf lab (EPFL). A counterweight to simple 'bigger is more brain-like' stories.",
+   "note_zh": "EMNLP 2025。来自 Schrimpf 实验室（EPFL）。对“越大越像脑”简单叙事的一个平衡。",
+   "keywords": [
+    "formal competence",
+    "functional competence",
+    "training checkpoints",
+    "language network"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2503.01830",
+    "arxiv": "2503.01830",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "EMNLP 2025",
+    "title": "From Language to Cognition: How LLMs Outgrow the Human Language Network"
+   },
+   "source_url": "https://language-to-cognition.epfl.ch",
+   "images": [
+    {
+     "url": "https://language-to-cognition.epfl.ch/images/brain-score-llms-main.png",
+     "kind": "og",
+     "credit": "AlKhamissi et al. (EPFL)",
+     "licence": "© AlKhamissi et al. (EPFL), from the project page",
+     "source": "https://language-to-cognition.epfl.ch"
+    }
+   ],
+   "verified": "arxiv abs (comment: EMNLP 2025) + OpenAlex 2026-12-17"
+  },
+  {
+   "id": "feather-2023-model-metamers",
+   "title": "Model metamers reveal divergent invariances between biological and artificial neural networks",
+   "year": 2023,
+   "authors": "Jenelle Feather, Guillaume Leclerc, Aleksander Mądry, Josh H. McDermott",
+   "field": "alignment",
+   "sub": "critique",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "vision-model",
+    "audio-model"
+   ],
+   "signals": [
+    "behaviour",
+    "activations"
+   ],
+   "access": "",
+   "description": "Generates 'model metamers', stimuli whose activations at a model stage match those of a natural image or sound. For state-of-the-art supervised and unsupervised vision and audio models, metamers from late stages were often completely unrecognisable to humans; targeted changes improved but did not close the gap, and metamer recognisability dissociated from both standard brain-based benchmarks and adversarial vulnerability.",
+   "description_zh": "生成“模型同色异谱刺激”（model metamers）：在模型某一阶段的激活与某张自然图像或某段声音相同的刺激。对于最先进的监督和无监督视觉、听觉模型，取自深层阶段的 metamer 常常让人类完全认不出来；有针对性的改动能缓解但无法消除差距，而且 metamer 的可识别度与常规脑基准分数、对抗脆弱性都不相关。",
+   "idea_en": "Two stimuli a model calls identical can sound or look like noise to us.",
+   "idea_zh": "模型认为一模一样的两个刺激，在我们看来可能只是噪声。",
+   "method": "Gradient-based synthesis of stimuli matched at each model stage; human recognition experiments.",
+   "method_zh": "在模型每个阶段做基于梯度的匹配刺激合成，并进行人类识别实验。",
+   "note": "McDermott lab (MIT). Shows that high brain-benchmark scores can coexist with very unhuman invariances.",
+   "note_zh": "来自 McDermott 实验室（MIT）。表明高的脑基准分数可以与非常“不像人”的不变性并存。",
+   "keywords": [
+    "model metamers",
+    "invariances",
+    "vision",
+    "audition",
+    "benchmarks"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41593-023-01442-0",
+    "arxiv": "",
+    "doi": "10.1038/s41593-023-01442-0",
+    "pmid": "",
+    "pmcid": "PMC10620097",
+    "venue": "Nature Neuroscience",
+    "title": "Model metamers reveal divergent invariances between biological and artificial neural networks"
+   },
+   "source_url": "https://doi.org/10.1038/s41593-023-01442-0",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7703/10620097/49d671f16fa7/41593_2023_1442_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Feather et al. 2023, Nature Neuroscience, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10620097/"
+    }
+   ],
+   "verified": "nature.com abstract + PMC 2026-12-17"
+  },
+  {
+   "id": "schmitt-2026-decade-brains-dnns",
+   "title": "A decade of comparing brains to DNNs: Progress and perspectives",
+   "year": 2026,
+   "date": "2026-07-01",
+   "authors": "Lea-Maria Schmitt, Dota Tianai Dong, Emin Çelik, Floris P. de Lange, Mariya Toneva",
+   "field": "alignment",
+   "sub": "critique",
+   "also": [
+    "convergence"
+   ],
+   "kind": "review",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "vision-model",
+    "llm"
+   ],
+   "signals": [],
+   "access": "",
+   "description": "A feature review of ten years of brain-DNN comparison, from convolutional networks and vision to language models. It describes how the comparisons validated existing hypotheses and generated new ones about information processing, connectivity and computational goals, the persisting debates over interpretability and validity of the mappings, and argues for integrating vision and language insights with better models and experiments.",
+   "description_zh": "一篇回顾十年来大脑与深度网络比较的专题综述：从卷积网络与视觉，到语言模型。文章说明这些比较如何验证了已有假说，又在信息加工、连接方式和计算目标方面提出新假说；讨论了映射的可解释性与有效性方面仍存的争议，并主张整合视觉与语言的发现，配合更好的模型与实验。",
+   "idea_en": "The field's own ten-year report card.",
+   "idea_zh": "这个领域自己的十年成绩单。",
+   "method": "Review in Trends in Cognitive Sciences.",
+   "method_zh": "发表于 Trends in Cognitive Sciences 的综述。",
+   "note": "The best single starting review for this whole field. Open access (CC BY 4.0); the figure is its Fig. 1.",
+   "note_zh": "入门整个领域最好的一篇综述。开放获取（CC BY 4.0）；配图为文中图 1。",
+   "keywords": [
+    "review",
+    "brain-DNN comparison",
+    "vision",
+    "language",
+    "Toneva"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.tics.2026.06.011",
+    "arxiv": "",
+    "doi": "10.1016/j.tics.2026.06.011",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Trends in Cognitive Sciences",
+    "title": "A decade of comparing brains to DNNs: Progress and perspectives"
+   },
+   "source_url": "https://doi.org/10.1016/j.tics.2026.06.011",
+   "collections": [
+    "dnt",
+    "start"
+   ],
+   "dnt": "schmitt2026",
+   "verified": "OpenAlex + abstract 2026-12-17",
+   "images": [
+    {
+     "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1364661326001385-gr1.jpg",
+     "kind": "figure",
+     "credit": "Schmitt et al. 2026, Trends in Cognitive Sciences, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://doi.org/10.1016/j.tics.2026.06.011"
+    }
+   ]
+  },
+  {
+   "id": "gifford-2023-algonauts-2023",
+   "title": "The Algonauts Project 2023 Challenge: How the Human Brain Makes Sense of Natural Scenes",
+   "year": 2023,
+   "date": "2023-01-09",
+   "authors": "Alessandro T. Gifford, Benjamin Lahner, Sari Saba-Sadiya, Martina G. Vilas et al.",
+   "field": "alignment",
+   "sub": "data",
+   "kind": "project",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "The 2023 Algonauts challenge invited anyone to build computational models of the visual brain on the Natural Scenes Dataset, whose high-quality fMRI covers responses to about 73,000 different naturalistic colour scenes. A public leaderboard, updated automatically after each submission, made results directly comparable. The 2025 edition moved to multimodal movies (listed under Brain Foundation Models).",
+   "description_zh": "2023 年 Algonauts 挑战赛邀请所有人基于 Natural Scenes Dataset 构建视觉脑的计算模型；该数据集包含对约 73,000 张不同自然彩色场景的高质量 fMRI 反应。公开排行榜在每次提交后自动更新，让结果可直接比较。2025 年一届转向多模态电影（收录在“脑基础模型”栏目）。",
+   "idea_en": "Turning 'which model is most brain-like' into an open competition.",
+   "idea_zh": "把“哪个模型最像大脑”变成一场公开竞赛。",
+   "method": "Open encoding-model challenge on NSD with held-out test images and an automatic leaderboard.",
+   "method_zh": "基于 NSD 的开放编码模型挑战赛，使用留出测试图像和自动排行榜。",
+   "note": "The Natural Scenes Dataset itself (Allen et al. 2022) is listed under Brain Decoding.",
+   "note_zh": "Natural Scenes Dataset 本身（Allen 等 2022）收录在“脑解码”栏目。",
+   "keywords": [
+    "Algonauts",
+    "challenge",
+    "Natural Scenes Dataset",
+    "encoding models",
+    "leaderboard"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2301.03198",
+    "arxiv": "2301.03198",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "The Algonauts Project 2023 Challenge: How the Human Brain Makes Sense of Natural Scenes"
+   },
+   "source_url": "https://algonautsproject.com/",
+   "images": [
+    {
+     "url": "local:data/shots/convergence-alignment-algonauts.png",
+     "kind": "screenshot",
+     "credit": "Algonauts Project",
+     "licence": "Screenshot of https://algonautsproject.com/",
+     "source": "https://algonautsproject.com/"
+    }
+   ],
+   "verified": "arxiv abs + OpenAlex abstract + project page 2026-12-17"
+  },
+  {
+   "id": "muttenthaler-2025-aligning-abstraction-levels",
+   "title": "Aligning machine and human visual representations across abstraction levels",
+   "year": 2025,
+   "date": "2025-11-12",
+   "authors": "Lukas Muttenthaler, Klaus Greff, Frieda Born, Bernhard Spitzer et al. (9 authors, incl. Simon Kornblith)",
+   "field": "alignment",
+   "sub": "tuning",
+   "also": [
+    "convergence"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "behaviour",
+    "activations"
+   ],
+   "access": "",
+   "description": "Human conceptual knowledge is organised hierarchically from fine to coarse distinctions, but vision models do not capture all these levels. The authors train a teacher to imitate human similarity judgements, then transfer its human-aligned structure into pretrained vision foundation models by fine-tuning; the resulting models better approximate human behaviour and uncertainty across many similarity tasks and also generalise better, with more out-of-distribution robustness.",
+   "description_zh": "人的概念知识按从细到粗的层级组织，而视觉模型并不能捕捉所有这些层级。作者先训练一个模仿人类相似性判断的教师模型，再通过微调把它与人对齐的结构迁移到预训练视觉基础模型中；得到的模型在多种相似性任务上更接近人类的行为和不确定性，同时泛化更好、分布外更稳健。",
+   "idea_en": "Teach a model how people group things, and it becomes both more human and more robust.",
+   "idea_zh": "教会模型人是怎样归类事物的，它就既更像人，也更稳健。",
+   "method": "Teacher model fitted to human odd-one-out judgements; distillation of its similarity structure into vision foundation models.",
+   "method_zh": "用人类三选一判断拟合教师模型，再把其相似性结构蒸馏进视觉基础模型。",
+   "note": "Alignment with human behaviour, not neural recordings.",
+   "note_zh": "对齐的是人类行为，而非神经记录。",
+   "keywords": [
+    "human-aligned representations",
+    "abstraction levels",
+    "fine-tuning",
+    "similarity judgements"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-025-09631-6",
+    "arxiv": "",
+    "doi": "10.1038/s41586-025-09631-6",
+    "pmid": "41224979",
+    "pmcid": "PMC12611773",
+    "venue": "Nature",
+    "title": "Aligning machine and human visual representations across abstraction levels"
+   },
+   "source_url": "https://doi.org/10.1038/s41586-025-09631-6",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4098/12611773/d43ba6b5ba1c/41586_2025_9631_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Muttenthaler et al. 2025, Nature, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12611773/"
+    }
+   ],
+   "verified": "OpenAlex + PMC 2026-12-17"
+  },
+  {
+   "id": "gauthaman-2025-universal-scale-free",
+   "title": "Universal scale-free representations in human visual cortex",
+   "year": 2025,
+   "date": "2025-11-21",
+   "authors": "Raj Magesh Gauthaman, Brice Ménard, Michael F. Bonner",
+   "field": "convergence",
+   "sub": "brains",
+   "also": [
+    "codes"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Analysing fMRI responses to natural scenes across several people, the authors find that visual-cortex representations follow a consistent scale-free organisation: variance decays as a power law across four orders of magnitude of latent dimensions, in multiple visual regions and individuals. After hyperalignment across people, these dimensions are largely shared, a universal high-dimensional spectrum that emerges despite differences in anatomy and experience.",
+   "description_zh": "分析多名被试观看自然场景时的 fMRI，作者发现视觉皮层的表征遵循一致的无标度组织：方差随潜在维度按幂律衰减，跨越四个数量级，在多个视觉区域和个体中都成立。经超对齐后，这些维度在人与人之间大体共享，形成一个通用的高维谱，尽管人们的脑解剖和视觉经验各不相同。",
+   "idea_en": "People share not just a few big visual dimensions but a whole power-law spectrum of them.",
+   "idea_zh": "人与人共享的不只是几条主要视觉维度，而是一整条幂律谱。",
+   "method": "Cross-validated spectral analysis of fMRI (natural scenes) with hyperalignment across subjects.",
+   "method_zh": "对自然场景 fMRI 做交叉验证的谱分析，并跨被试超对齐。",
+   "note": "Bonner lab (Johns Hopkins). Convergence across human brains, complementing Marcos-Manchon et al. 2026.",
+   "note_zh": "来自 Bonner 实验室（约翰斯·霍普金斯大学）。说明不同人脑之间的趋同，可与 Marcos-Manchón 等 2026 互参。",
+   "keywords": [
+    "scale-free",
+    "power law",
+    "hyperalignment",
+    "visual cortex",
+    "high-dimensional"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1371/journal.pcbi.1013714",
+    "arxiv": "2409.06843",
+    "doi": "10.1371/journal.pcbi.1013714",
+    "pmid": "41270154",
+    "pmcid": "PMC12654933",
+    "venue": "PLOS Computational Biology",
+    "title": "Universal scale-free representations in human visual cortex"
+   },
+   "source_url": "https://doi.org/10.1371/journal.pcbi.1013714",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/96ff/12654933/b338bc5e8df9/pcbi.1013714.g001.jpg",
+     "kind": "figure",
+     "credit": "Gauthaman, Ménard & Bonner 2025, PLOS Comput Biol, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654933/"
+    }
+   ],
+   "verified": "OpenAlex + PMC + arxiv 2026-12-17"
+  }
+ ],
+ "leads": [
+  {
+   "title": "Local Intrinsic Dimension of Representations Predicts Alignment and Generalization in AI Models and Human Brain",
+   "url": "https://arxiv.org/abs/2601.22722",
+   "why": "convergence: ICML 2026 (per OpenAlex); lower local intrinsic dimension goes with stronger model-model and model-brain alignment. Verified, left out only because no open-licence image exists.",
+   "status": "open"
+  },
+  {
+   "title": "An Expanded Triple-N Dataset Reveals Hierarchical Dynamics and Cross-Species Correspondence from V1 to IT",
+   "url": "https://2026.visionsciences.org/presentation/?id=4266",
+   "why": "convergence/species: VSS 2026 poster with macaque V1-IT and human fMRI on 1,000 shared scenes; abstract only, wait for the full paper (DNT triplen2026).",
+   "status": "open"
+  },
+  {
+   "title": "Similarity of Neural Network Models: A Survey of Functional and Representational Measures",
+   "url": "https://arxiv.org/abs/2305.06329",
+   "why": "convergence/methods: ACM Computing Surveys 2025 survey of similarity measures; no usable image.",
+   "status": "open"
+  },
+  {
+   "title": "Deep problems with neural network models of human vision",
+   "url": "https://doi.org/10.1017/S0140525X22002813",
+   "why": "alignment/critique: Bowers et al., Behavioral and Brain Sciences; argues brain-prediction benchmarks do not test psychological hypotheses. No open image.",
+   "status": "open"
+  },
+  {
+   "title": "Inception loops discover what excites neurons most using deep predictive models",
+   "url": "https://doi.org/10.1038/s41593-019-0517-x",
+   "why": "alignment/tuning: Walker et al. 2019, model-synthesised most exciting inputs for mouse V1; no open image or author video found.",
+   "status": "open"
+  },
+  {
+   "title": "Better models of human high-level visual cortex emerge from natural language supervision with a large and diverse dataset",
+   "url": "https://doi.org/10.1038/s42256-023-00753-y",
+   "why": "alignment/vision: Wang et al. 2023 (CLIP explains up to R2 = 79% of voxel variance); no open image.",
+   "status": "open"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Harnessing the Universal Geometry of Embeddings",
+   "url": "https://arxiv.org/abs/2505.12540",
+   "why_dropped": "duplicate of jha-2025-vec2vec (foundation-transfer batch, transfer/features); verified and written here first, removed to avoid a double entry",
+   "from": "search"
+  },
+  {
+   "title": "Universal Sparse Autoencoders: Interpretable Cross-Model Concept Alignment",
+   "url": "https://arxiv.org/abs/2502.03714",
+   "why_dropped": "duplicate of thasarathan-2025-universal-saes (foundation-transfer batch); verified and written here first, removed to avoid a double entry",
+   "from": "search"
+  },
+  {
+   "title": "Preserved neural dynamics across animals performing similar behaviour",
+   "url": "https://doi.org/10.1038/s41586-023-06714-0",
+   "why_dropped": "duplicate of safaie-2023-preserved-dynamics (foundation-transfer batch, transfer/brains); verified and written here first, removed to avoid a double entry",
+   "from": "dnt"
+  },
+  {
+   "title": "Translating functional brain activity between humans and monkeys",
+   "url": "https://doi.org/10.64898/2026.10.01.755966",
+   "why_dropped": "duplicate of braunlich-2026-human-monkey-translation (foundation-transfer batch, transfer/brains); verified and written here first, removed to avoid a double entry",
+   "from": "dnt"
+  },
+  {
+   "title": "The Algonauts Project 2025 Challenge: How the Human Brain Makes Sense of Multimodal Movies",
+   "url": "https://arxiv.org/abs/2501.00504",
+   "why_dropped": "duplicate of gifford-2025-algonauts-2025 (foundation-transfer batch); verified and written here first, removed to avoid a double entry",
+   "from": "search"
+  },
+  {
+   "title": "A massive 7T fMRI dataset to bridge cognitive neuroscience and artificial intelligence",
+   "url": "https://doi.org/10.1038/s41593-021-00962-x",
+   "why_dropped": "duplicate of allen-2022-natural-scenes-dataset (decoding batch); verified and written here first, removed to avoid a double entry",
+   "from": "search"
+  }
+ ]
+}

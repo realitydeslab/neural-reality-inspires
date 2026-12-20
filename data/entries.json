@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-20",
  "taxonomy": {
   "fields": [
    {
@@ -1069,6 +1069,14 @@
  },
  "updates": [
   {
+   "date": "2026-12-20",
+   "en": "Latest research, December 2026: 22 new works",
+   "zh": "2026 年 12 月最新研究：新增 22 项",
+   "note_en": "New since 17 December: the BICCN's whole-mouse-brain circuit architecture (Nature) and the Allen Institute's cortico–thalamic–basal ganglia connectome; the IBL's electrophysiological atlas ElectRA; generative causal testing from the Huth lab; MIND-EEG, pretrained on 800,000 hours; an information budget for neural decoding; few-shot cross-day handwriting decoding; ultrasound stimulation of a human white matter tract; a test of plasticity in cortical organoids; BayesCompare; two papers on weight-space programming and on reading weights with LLMs; executable annotations of SAE features; and a diagnostic showing that latent communication between LLM agents is often inert. From the lead queue: Anthropic's improved natural language autoencoders, its interpretability priorities update, attention (QK) attributions and cross-architecture model diffing; Neuralink's 50,000-hour pretraining and VOICE engineering sprint; the EDPS TechDispatch on neurodata; and a negative result on decoding inner speech from EEG and MEG.",
+   "note_zh": "12 月 17 日以来的新增：BICCN 的小鼠全脑神经环路结构（Nature）和 Allen Institute 的皮层—丘脑—基底神经节连接组；IBL 的全脑电生理图谱 ElectRA；Huth 实验室的生成式因果检验；用 80 万小时数据预训练的 MIND-EEG；神经解码的信息预算；少样本跨日手写解码；对人类白质纤维束的超声刺激；对皮层类器官可塑性的检验；BayesCompare；两篇关于权重空间编程和用语言模型读权重的论文；可执行的 SAE 特征标注；以及一项表明语言模型智能体之间的潜在通信常常不起作用的诊断。来自线索队列的有：Anthropic 改进的自然语言自编码器、可解释性团队的方向更新、注意力（QK）归因和跨架构模型差分；Neuralink 的 5 万小时预训练和 VOICE 工程冲刺；EDPS 的神经数据技术简报；以及用 EEG 和 MEG 解码内部言语的阴性结果。",
+   "n": 22
+  },
+  {
    "date": "2026-12-17",
    "en": "Rebuilt from scratch",
    "zh": "从头重建",
@@ -1947,6 +1955,75 @@
    "added": "2026-12-17"
   },
   {
+   "authors": "Richard J. Antonello, Chandan Singh, Shailee Jain, Aliyah Hsu, … Alexander G. Huth",
+   "groups": [
+    "huth-lab"
+   ],
+   "also": [
+    "interp"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "generative causal testing",
+    "encoding models",
+    "language selectivity",
+    "automated explanation",
+    "fMRI"
+   ],
+   "source_url": "https://www.nature.com/articles/s41593-026-02526-3",
+   "code_url": "https://github.com/microsoft/automated-brain-explanations",
+   "demo_url": "",
+   "data_url": "https://openneuro.org/datasets/ds003020",
+   "images": [
+    {
+     "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41593-026-02526-3/MediaObjects/41593_2026_2526_Fig1_HTML.png",
+     "kind": "figure",
+     "credit": "Antonello et al. 2026, Nature Neuroscience, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.nature.com/articles/s41593-026-02526-3",
+     "src": "assets/img/809a2e59f68526ba.webp",
+     "w": 800,
+     "h": 433
+    }
+   ],
+   "collections": [],
+   "id": "antonello-2026-generative-causal-testing",
+   "title": "Generative causal testing bridges data-driven models and scientific theories in language neuroscience",
+   "year": 2026,
+   "date": "2024-10-01",
+   "field": "alignment",
+   "sub": "language",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "description": "Generative causal testing (GCT) turns LLM-based encoding models of the brain into statements that can be tested. An LLM writes a short natural-language explanation of what drives each voxel or region of interest, then writes new stories built to drive it, and follow-up fMRI experiments check the prediction. In three participants, each with 20 hours of story-listening fMRI, the explanations held for single voxels and for cortical regions, including newly identified micro-ROIs in prefrontal cortex, and explanatory accuracy tracked the predictive power and stability of the underlying models.",
+   "description_zh": "生成式因果检验（GCT）把基于大语言模型的大脑编码模型变成可以检验的陈述：先让语言模型用一句自然语言解释每个体素或脑区对什么内容有选择性，再生成专门驱动该处的新故事，最后用后续 fMRI 实验验证。在 3 名被试、每人 20 小时听故事的 fMRI 数据上，这些解释在单个体素和皮层感兴趣区上都成立，包括前额叶新发现的微型脑区；解释的准确度与底层预测模型的预测力和稳定性密切相关。",
+   "idea_en": "Let an LLM turn a brain encoding model into a hypothesis in plain language, then generate the stimuli that test it.",
+   "idea_zh": "让语言模型为大脑编码模型写出自然语言假说，再生成刺激去做实验检验，把数据驱动模型和科学理论接起来。",
+   "method": "Voxelwise encoding models fitted on LLM activations for 20 hours of narrative listening per participant; an LLM summarises each model into an explanation and writes stories to drive it; follow-up fMRI in the same participants tests the prediction.",
+   "method_zh": "用开源语言模型的激活为每个体素拟合编码模型，由语言模型总结出解释并生成针对性的故事，在同一批被试身上做后续 fMRI 实验检验。",
+   "note": "Open access (CC BY 4.0). First posted as arXiv:2410.00812 in October 2024 and published in Nature Neuroscience on 16 Dec 2026. Three participants only.",
+   "note_zh": "开放获取（CC BY 4.0）。2024 年 10 月先以 arXiv:2410.00812 发布，2026 年 12 月 16 日正式发表于 Nature Neuroscience。只有三名被试。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41593-026-02526-3",
+    "arxiv": "2410.00812",
+    "doi": "10.1038/s41593-026-02526-3",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature Neuroscience",
+    "title": "Generative causal testing bridges data-driven models and scientific theories in language neuroscience"
+   },
+   "verified": "crossref + nature.com page 2026-12-20",
+   "added": "2026-12-20"
+  },
+  {
    "id": "shen-2026-brain-ai-convergent-evolution",
    "title": "Alignment between Brains and AI: Evidence for Convergent Evolution across Modalities, Scales and Training Trajectories",
    "year": 2026,
@@ -2142,6 +2219,70 @@
    "added": "2026-12-17"
   },
   {
+   "authors": "Dylan Curtin, Juhi Walinjkar, Elsa F. Fouragnan, Joshua J. Hendrikse, James P. Coxon",
+   "groups": [],
+   "also": [],
+   "signals": [
+    "ultrasound",
+    "stimulation"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "transcranial ultrasound stimulation",
+    "white matter",
+    "corticospinal tract",
+    "neuromodulation",
+    "non-invasive"
+   ],
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.11.10.687582v2",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/16/2025.11.10.687582/F2.large.jpg",
+     "kind": "figure",
+     "credit": "Curtin et al. 2026, bioRxiv 10.1101/2025.11.10.687582 (preprint of the PNAS paper), Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.1101/2025.11.10.687582v2.full",
+     "src": "assets/img/2ead9d8b239f60ce.webp",
+     "w": 800,
+     "h": 692
+    }
+   ],
+   "collections": [],
+   "id": "curtin-2026-ultrasound-white-matter",
+   "title": "Transcranial ultrasound neuromodulation of a human white matter tract",
+   "year": 2026,
+   "date": "2025-11-11",
+   "field": "writing",
+   "sub": "noninvasive",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "Transcranial ultrasound stimulation (TUS) aimed at a white matter tract instead of grey matter. In a within-subject study, 15 healthy adults received 5 Hz repetitive TUS targeted at the left corticospinal tract at the level of the superior internal capsule, with the same tract in the opposite hemisphere and the ipsilateral motor cortex as comparison targets. Stimulating the tract increased corticomotor excitability and I-wave facilitation, whereas stimulating motor cortex reduced intracortical inhibition. The size of the changes depended jointly on ultrasound pressure and white matter microstructure (fractional anisotropy).",
+   "description_zh": "经颅超声刺激（TUS）这次瞄准的是白质纤维束，而不是灰质。在被试内设计的研究中，15 名健康成人接受 5 Hz 重复 TUS，靶点是内囊上部水平的左侧皮质脊髓束，并以对侧同名纤维束和同侧运动皮层作为对照靶点。刺激纤维束提高了皮质运动兴奋性和 I 波易化，刺激运动皮层则降低了皮层内抑制；效应大小同时取决于超声声压和白质微结构（各向异性分数）。",
+   "idea_en": "Focused ultrasound can causally modulate a human white matter tract without surgery.",
+   "idea_zh": "聚焦超声可以不经手术，对人的白质纤维束产生因果性的调控。",
+   "method": "Within-subject study in 15 healthy adults: 5 Hz repetitive TUS to the left corticospinal tract, with the opposite tract and the ipsilateral motor cortex as comparison targets; motor neurophysiology measures and diffusion tractography.",
+   "method_zh": "15 名健康成人的被试内研究：对左侧皮质脊髓束施加 5 Hz 重复 TUS，以对侧纤维束和同侧运动皮层为对照靶点，测量运动神经生理指标并结合弥散纤维束成像分析。",
+   "note": "Published in PNAS on 17 Dec 2026 (CC BY-NC-ND). The image is Fig. 2 of the CC BY 4.0 bioRxiv preprint of the same study (doi:10.1101/2025.11.10.687582), first posted on 11 Nov 2025 under the title 'Transcranial ultrasound stimulation induces white matter plasticity in the human corticospinal tract'.",
+   "note_zh": "2026 年 12 月 17 日发表于 PNAS（CC BY-NC-ND）。图片取自同一研究的 bioRxiv 预印本（CC BY 4.0，doi:10.1101/2025.11.10.687582）的图 2；该预印本 2025 年 11 月 11 日首次发布时题为 Transcranial ultrasound stimulation induces white matter plasticity in the human corticospinal tract。",
+   "paper": {
+    "url": "https://doi.org/10.1073/pnas.2601066123",
+    "arxiv": "",
+    "doi": "10.1073/pnas.2601066123",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "PNAS",
+    "title": "Transcranial ultrasound neuromodulation of a human white matter tract"
+   },
+   "verified": "crossref + biorxiv api 2026-12-20",
+   "added": "2026-12-20"
+  },
+  {
    "groups": [],
    "also": [
     "writing"
@@ -2319,6 +2460,73 @@
    "verified": "goodfire page 2026-12-17",
    "groups": [],
    "added": "2026-12-17"
+  },
+  {
+   "authors": "Thomas Jiralerspong, Trenton Bricken",
+   "groups": [
+    "anthropic-interpretability"
+   ],
+   "also": [
+    "transfer"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "model diffing",
+    "crosscoders",
+    "Dedicated Feature Crosscoder",
+    "open-weight models",
+    "Anthropic Fellows"
+   ],
+   "source_url": "https://www.anthropic.com/research/diff-tool",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://assets.claude.com/52a5aa3e6e5f222420bcc864eabf58563d82a0d7.jpg",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://www.anthropic.com/research/diff-tool",
+     "src": "assets/img/8c4539854b27b3b1.webp",
+     "w": 800,
+     "h": 420
+    }
+   ],
+   "collections": [],
+   "id": "jiralerspong-2026-cross-architecture-model-diffing",
+   "title": "Cross-Architecture Model Diffing with Crosscoders: Unsupervised Discovery of Differences Between LLMs",
+   "year": 2026,
+   "date": "2026-02-12",
+   "field": "interp",
+   "sub": "features",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Earlier model diffing compared a model with its own fine-tune; this Anthropic Fellows project extends it to models with entirely different architectures. A Dedicated Feature Crosscoder (DFC) learns a shared dictionary and reserves features for each model, so that features only one model has stand out. Comparing open-weight models, it surfaced a 'Chinese Communist Party alignment' feature in Qwen3-8B and DeepSeek-R1-0528-Qwen3-8B, an 'American exceptionalism' feature in Llama-3.1-8B-Instruct and a 'copyright refusal' feature exclusive to GPT-OSS-20B, each acting like a switch for the behaviour.",
+   "description_zh": "此前的模型差分只比较一个模型和它自己的微调版本；这个 Anthropic Fellows 项目把它扩展到架构完全不同的模型之间。专用特征交叉编码器（DFC）在共享词典之外为每个模型保留专属特征，让“只有某个模型才有”的特征凸显出来。在开源权重模型的比较中，它找到了 Qwen3-8B 和 DeepSeek-R1-0528-Qwen3-8B 中的“与中国共产党立场一致”特征、Llama-3.1-8B-Instruct 中的“美国例外论”特征，以及 GPT-OSS-20B 独有的“版权拒答”特征，每个特征都像开关一样控制相应的行为。",
+   "idea_en": "A diff tool for models: learn a shared feature dictionary across two different architectures and look at the features only one model has.",
+   "idea_zh": "给模型做一个 diff 工具：为两个不同架构的模型学习共享的特征词典，再去看只有其中一个模型才有的特征。",
+   "method": "Dedicated Feature Crosscoders trained on pairs of open-weight models (Llama-3.1-8B-Instruct, Qwen3-8B, GPT-OSS-20B, DeepSeek-R1-0528-Qwen3-8B); model-exclusive features are validated as switches for behaviour.",
+   "method_zh": "在成对的开源权重模型（Llama-3.1-8B-Instruct、Qwen3-8B、GPT-OSS-20B、DeepSeek-R1-0528-Qwen3-8B）上训练专用特征交叉编码器，并验证模型专属特征确实像开关一样控制行为。",
+   "note": "arXiv:2602.11729 (12 Feb 2026, CC BY 4.0), with the Anthropic research post 'A \"diff\" tool for AI' of 13 Mar 2026. The authors call it a high-recall screening tool: one diff surfaces thousands of features, few of them matter, and the method does not say whether a behaviour was trained in on purpose. Builds on lindsey-2024-crosscoders.",
+   "note_zh": "arXiv:2602.11729（2026 年 2 月 12 日，CC BY 4.0），Anthropic 于 2026 年 3 月 13 日发布了配套的研究博文。作者把它定位为高召回的筛查工具：一次差分会冒出上千个特征，其中只有少数真正重要，方法本身也无法判断某种行为是否是有意训练出来的。它建立在 lindsey-2024-crosscoders 之上。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2602.11729",
+    "arxiv": "2602.11729",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Cross-Architecture Model Diffing with Crosscoders: Unsupervised Discovery of Differences Between LLMs"
+   },
+   "verified": "arxiv abs page + anthropic.com page 2026-12-20",
+   "added": "2026-12-20"
   },
   {
    "id": "groger-2026-aristotelian-view",
@@ -5554,6 +5762,66 @@
    "added": "2026-12-17"
   },
   {
+   "authors": "Neuralink",
+   "groups": [
+    "neuralink"
+   ],
+   "also": [
+    "bci"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "keywords": [
+    "Neuralink",
+    "self-supervised pretraining",
+    "Mamba",
+    "bits per second",
+    "recalibration"
+   ],
+   "source_url": "https://neuralink.com/updates/pretraining-on-50000-hours/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://content.neuralink.com/images/updates/pretraining-on-50000-hours/pretraining-on-50000-hours-preview.png",
+     "kind": "og",
+     "credit": "Neuralink",
+     "licence": "© Neuralink, from the project page",
+     "source": "https://neuralink.com/updates/pretraining-on-50000-hours/",
+     "src": "assets/img/014d58fe5781a8e6.webp",
+     "w": 800,
+     "h": 420
+    }
+   ],
+   "collections": [],
+   "id": "neuralink-2026-pretraining-50000-hours",
+   "title": "Pretraining on 50,000 Hours of Unlabeled Brain Data",
+   "year": 2026,
+   "date": "2026-10-01",
+   "field": "foundation",
+   "sub": "spikes",
+   "kind": "model",
+   "status": "other",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "Neuralink describes self-supervised encoders pretrained on the unlabeled recordings its trial participants have streamed, more than 50,000 hours in total; the first participant alone has over 9,000 hours, or 22.4 billion spikes. Each participant-specific encoder uses a Mamba backbone and a Perceiver-based input that treats spikes as tokens, and is trained by spatially masked auto-Poisson regression: half the channels predict the other half. The company reports that six participants reached personal records, three passed its previous record of 10.39 bits per second and one reached 11.32 BPS, and that some decoders stayed usable for over three weeks without recalibration.",
+   "description_zh": "Neuralink 介绍了用试验参与者的无标注记录预训练的自监督编码器，数据总量超过 5 万小时，仅第一位参与者就有 9000 多小时、224 亿个 spike。每位参与者有自己的编码器（Mamba 主干，Perceiver 式输入层把每次放电当作 token），训练目标是空间掩蔽的自泊松回归：用一半通道预测另一半。公司报告有六位参与者刷新个人纪录，三位超过此前 10.39 BPS 的纪录，一位达到 11.32 BPS；有些解码器连续三周以上不重新校准仍然可用。",
+   "idea_en": "Thousands of hours of everyday, unlabeled implant recordings can pretrain an encoder that makes decoders more accurate and far longer-lived.",
+   "idea_zh": "日常使用中积累的数千小时无标注植入记录，可以预训练出让解码器更准、寿命长得多的编码器。",
+   "method": "Participant-specific encoders with a Mamba backbone and a Perceiver-based input that treats spikes as tokens, trained by spatially masked auto-Poisson regression; decoders are then fitted on the embeddings.",
+   "method_zh": "每位参与者各自的编码器采用 Mamba 主干和把放电当作 token 的 Perceiver 式输入层，以空间掩蔽的自泊松回归训练，再在嵌入之上拟合解码器。",
+   "note": "Company engineering post of 1 Oct 2026; all numbers are self-reported and not peer-reviewed. Models are still per participant: the post says decoders built from multi-participant models are not yet better in online use, though a model trained only on P9's data transferred to P2 with 99% of the weights frozen.",
+   "note_zh": "公司 2026 年 10 月 1 日的工程博文，所有数字均为公司自述，未经同行评议。模型目前仍是每人一个：文中说多参与者模型做出的解码器在线使用时还没有更好，不过一个只用 P9 数据训练的模型在冻结 99% 权重的情况下成功迁移到了 P2。",
+   "verified": "page neuralink.com/updates 2026-12-20",
+   "paper": {},
+   "added": "2026-12-20"
+  },
+  {
    "also": [
     "convergence"
    ],
@@ -6116,6 +6384,61 @@
    "also": [],
    "groups": [],
    "added": "2026-12-17"
+  },
+  {
+   "authors": "Neuralink",
+   "groups": [
+    "neuralink"
+   ],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "keywords": [
+    "Neuralink",
+    "VOICE study",
+    "speech BCI",
+    "voice activity detection",
+    "Bloom app"
+   ],
+   "source_url": "https://neuralink.com/updates/72-hour-voice-hackathon/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://content.neuralink.com/images/updates/72-hour-voice-hackathon/72-hour-voice-hackathon-preview.jpg",
+     "kind": "og",
+     "credit": "Neuralink",
+     "licence": "© Neuralink, from the project page",
+     "source": "https://neuralink.com/updates/72-hour-voice-hackathon/",
+     "src": "assets/img/9b45e03b8b85e8cb.webp",
+     "w": 800,
+     "h": 450
+    }
+   ],
+   "collections": [],
+   "id": "neuralink-2026-voice-engineering-sprint",
+   "title": "A 72-Hour Engineering Sprint for Translating Thought to Speech",
+   "year": 2026,
+   "date": "2026-10-29",
+   "field": "bci",
+   "sub": "speech",
+   "kind": "demo",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "Neuralink engineers spent 72 hours at the home of a participant in the company's VOICE study, prototyping speech-BCI features and testing each one with him. They built neural voice activity detection that starts and stops decoding without a button press, real-time visualisations of implant signals, a 'Hey Neuralink' trigger for a Grok computer-use agent, an iOS keyboard that routes BCI dictation into any app, a faster editing flow, a lock-screen entry point, and phone-call integration that injects BCI-generated speech into the call's microphone stream, all around the Bloom mobile app.",
+   "description_zh": "Neuralink 的工程师在一位 VOICE 研究参与者家中连续工作 72 小时，和他一起现场做原型、现场测试语音脑机接口的各种功能：自动判断用户是否想说话、不用按键就能开始和停止解码的“神经语音活动检测”；植入体信号的实时可视化；默念“Hey Neuralink”唤起 Grok 电脑操作智能体；把脑机接口听写送进任意应用的 iOS 键盘；更快的改错流程；锁屏直接开始说话；以及把合成语音直接注入通话麦克风流的电话功能。这些都围绕移动应用 Bloom 展开。",
+   "idea_en": "A speech BCI becomes usable day to day through interface details that can only be found by building next to the person who uses it.",
+   "idea_zh": "语音脑机接口要在日常中真正好用，靠的是界面细节，而这些细节只有坐在使用者身边一起做才能发现。",
+   "note": "Company engineering post of 29 Oct 2026 with screen recordings; it reports no decoding accuracy or speed, and results of the VOICE study itself remain unpublished.",
+   "note_zh": "公司 2026 年 10 月 29 日的工程博文，附有录屏；文中没有给出解码准确率或速度，VOICE 研究本身的结果仍未发表。",
+   "verified": "page neuralink.com/updates 2026-12-20",
+   "paper": {},
+   "added": "2026-12-20"
   },
   {
    "also": [
@@ -6695,6 +7018,71 @@
    "added": "2026-12-17"
   },
   {
+   "authors": "Marco Bazzani, Dan Mossing",
+   "groups": [
+    "anthropic-interpretability"
+   ],
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "natural language autoencoders",
+    "activation decoding",
+    "auditing evaluations",
+    "Anthropic Fellows",
+    "Qwen3-8B"
+   ],
+   "source_url": "https://transformer-circuits.pub/2026/december-update/index.html",
+   "code_url": "https://github.com/safety-research/nla-release",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://opengraph.githubassets.com/1/safety-research/nla-release",
+     "kind": "og",
+     "credit": "safety-research/nla-release repository",
+     "licence": "© the authors, from the project repository",
+     "source": "https://github.com/safety-research/nla-release",
+     "src": "assets/img/ece0e0ee6f128e23.webp",
+     "w": 800,
+     "h": 400
+    }
+   ],
+   "collections": [],
+   "id": "bazzani-2026-improving-natural-language-autoencoders",
+   "title": "Evaluating and Improving Natural Language Autoencoders",
+   "year": 2026,
+   "date": "2026-11-14",
+   "field": "interp",
+   "sub": "probing",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Natural language autoencoders (NLAs) turn an LLM's activations into text explanations. This Anthropic Fellows project builds evaluations from auditing tasks: can an NLA surface latent knowledge, tell whether the model was misled by a hint, and catch a silent fabrication? It also extends NLAs to read activations from many layers and to pool the preceding context through a learned attention layer, which makes explanations more sensitive to details of the text and reduces false claims. On Qwen3-8B the improved NLA beats the original recipe on most evaluations, and reinforcement learning beyond roughly the first 100 steps brings steeply diminishing returns.",
+   "description_zh": "自然语言自编码器（NLA）把语言模型的激活翻译成文字解释。这个 Anthropic Fellows 项目先用审计任务搭建评测：NLA 能否挖出模型的潜在知识，能否判断模型是否被提示误导，能否抓住不声不响的编造。在此基础上扩展 NLA，让它读取多层激活，并用一个学习到的注意力层把前文汇聚成额外输入，使解释对文本细节更敏感，错误陈述更少。在 Qwen3-8B 上，改进版在多数评测中超过原始方案；强化学习训练超过最初约 100 步之后，收益急剧递减。",
+   "idea_en": "Measure NLAs on auditing tasks, then let them read many layers and positions instead of a single activation.",
+   "idea_zh": "先用审计任务来衡量 NLA，再让它读取多层、多位置的激活，而不是只看单个激活。",
+   "method": "Auditing-based evaluations (latent knowledge, misleading hints, silent fabrication) and NLA extensions: multi-layer inputs, learned attention pooling over the context, factuality supervision and position-averaged activations; tested on Qwen3-8B.",
+   "method_zh": "基于审计任务的评测（潜在知识、误导性提示、无声编造），加上对 NLA 的扩展：多层输入、对上下文的注意力汇聚、事实性监督和按位置平均的激活；在 Qwen3-8B 上测试。",
+   "note": "arXiv:2611.19507 (CC BY 4.0), v1 14 Nov 2026 and v2 11 Dec 2026; summarised in Anthropic's Circuits Updates of December 2026, which says the multi-layer and attention-pooling changes are now used internally. Follow-up to fraser-taliente-2026-natural-language-autoencoders. The arXiv HTML has no figures, so the image is the code repository card.",
+   "note_zh": "arXiv:2611.19507（CC BY 4.0），v1 于 2026 年 11 月 14 日、v2 于 12 月 11 日发布；Anthropic 2026 年 12 月的 Circuits Updates 介绍了这项工作，并说多层输入和注意力汇聚两项改动已在内部采用。它是 fraser-taliente-2026-natural-language-autoencoders 的后续。arXiv 的 HTML 版没有图，卡片图片用的是代码仓库的预览图。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.19507",
+    "arxiv": "2611.19507",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Evaluating and Improving Natural Language Autoencoders"
+   },
+   "verified": "arxiv abs page + transformer-circuits page 2026-12-20",
+   "added": "2026-12-20"
+  },
+  {
    "also": [],
    "signals": [
     "activations"
@@ -6811,6 +7199,50 @@
    "also": [],
    "groups": [],
    "added": "2026-12-17"
+  },
+  {
+   "authors": "Jack Lindsey",
+   "groups": [
+    "anthropic-interpretability"
+   ],
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "Anthropic",
+    "white-box monitoring",
+    "activation decoding",
+    "monitorability",
+    "research agenda"
+   ],
+   "source_url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "id": "lindsey-2026-interpretability-priorities",
+   "title": "Interpretability team priorities update",
+   "year": 2026,
+   "date": "2026-12-03",
+   "field": "interp",
+   "sub": "probing",
+   "kind": "project",
+   "status": "other",
+   "systems": [
+    "llm"
+   ],
+   "description": "Jack Lindsey sets out how Anthropic's interpretability team has moved from a long-term agenda of fully decomposing models into interpretable components towards work meant to help AI safety now or within 6 to 18 months. The reasons given: black-box monitoring weakens as more reasoning goes unverbalised, alignment incidents call for forensic root-cause analysis, alignment training often generalises poorly, and decoding activations into text (natural language autoencoders and the Jacobian, template and oracle lenses) is proving tractable and already feeds white-box monitors run in production. Global mechanistic understanding has proven difficult, while locating the mechanisms behind specific misaligned behaviours is tractable.",
+   "description_zh": "Jack Lindsey 说明 Anthropic 可解释性团队的重心如何转移：过去的主线是把模型完全分解为可解释的部件，现在更多投入到眼下或 6 到 18 个月内就能帮到 AI 安全的研究。给出的理由是：越来越多的推理不再写进思维链，只看输出的黑盒监控在变弱；对齐事故需要取证式的根因分析；对齐训练常常泛化得很差；而把激活解码成文字（自然语言自编码器，以及 Jacobian、template、oracle 三种 lens）被证明可行，已经用于生产环境中的白盒监控。全局的机制性理解进展困难，但定位具体失准行为背后的机制是可行的。",
+   "idea_en": "Interpretability effort is moving from fully reverse-engineering models to tools that catch and explain misaligned behaviour now.",
+   "idea_zh": "可解释性研究的重心，正从彻底逆向工程整个模型，转向眼下就能发现并解释失准行为的工具。",
+   "note": "A direction-setting post published 3 Dec 2026, not a research result. It says white-box monitors are not yet reliable enough to be a primary line of defence. The page has no image, so the card shows the title only. Read with fraser-taliente-2026-natural-language-autoencoders and ostrow-2026-jacobian-lens-theory.",
+   "note_zh": "这是一篇 2026 年 12 月 3 日发布的方向性文章，不是研究结果。文中承认白盒监控目前还不够可靠，不能作为主要防线。页面没有图片，卡片只显示标题。可与 fraser-taliente-2026-natural-language-autoencoders 和 ostrow-2026-jacobian-lens-theory 一起读。",
+   "verified": "transformer-circuits page 2026-12-20",
+   "paper": {},
+   "added": "2026-12-20"
   },
   {
    "also": [
@@ -6948,6 +7380,71 @@
     "hsg-aiml"
    ],
    "added": "2026-12-17"
+  },
+  {
+   "authors": "Shenqin Yao, Hannah Choi, Eric M. Li, Nicholas A. Lusk, … Hongkui Zeng",
+   "groups": [
+    "allen-institute"
+   ],
+   "also": [],
+   "signals": [
+    "imaging"
+   ],
+   "access": "in-vitro",
+   "keywords": [
+    "Allen Mouse Brain Connectivity Atlas",
+    "rabies tracing",
+    "basal ganglia",
+    "thalamus",
+    "cell types"
+   ],
+   "source_url": "https://www.nature.com/articles/s41593-026-02525-4",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41593-026-02525-4/MediaObjects/41593_2026_2525_Fig1_HTML.png",
+     "kind": "figure",
+     "credit": "Yao et al. 2026, Nature Neuroscience, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://www.nature.com/articles/s41593-026-02525-4",
+     "src": "assets/img/830e40a7bb38abd2.webp",
+     "w": 800,
+     "h": 1000
+    }
+   ],
+   "collections": [],
+   "id": "yao-2026-cortico-thalamic-basal-ganglia",
+   "title": "The input–output connectivity of the cortico–thalamic–basal ganglia network and its molecular underpinnings",
+   "year": 2026,
+   "date": "2026-12-09",
+   "field": "connectome",
+   "sub": "mammal",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "mouse"
+   ],
+   "description": "A mesoscale input–output connectome of the mouse cortico–thalamic–basal ganglia network, related to transcriptomic cell types. Extending the Allen Mouse Brain Connectivity Atlas, the team generated 851 standardised retrograde monosynaptic rabies virus tracing experiments and integrated them with earlier anterograde data. The network is reciprocal, modular and hierarchical: five corresponding cortical, thalamic and striatal modules form parallel subnetworks with integrative nodes. Retrograde labelling with sequencing revealed previously unrecognised projection-specific cell types in visual cortex and superior colliculus.",
+   "description_zh": "一张小鼠皮层—丘脑—基底神经节网络的介观输入—输出连接组，并与转录组细胞类型对应起来。团队在 Allen Mouse Brain Connectivity Atlas 的基础上新做了 851 个标准化的逆行单突触狂犬病毒示踪实验，再与已有的顺行数据整合。这个网络是互惠、模块化、分层级的：皮层、丘脑、纹状体各有五个相互对应的模块，组成并行的子网络，并由整合节点相连；逆行标记加测序还在视觉皮层和上丘发现了此前未被识别的投射特异性细胞类型。",
+   "idea_en": "The cortico–thalamic–basal ganglia loop is built from five parallel modules, and its wiring can be tied to transcriptomic cell types.",
+   "idea_zh": "皮层—丘脑—基底神经节环路由五个并行模块构成，其连接方式可以对应到转录组定义的细胞类型。",
+   "method": "851 standardised retrograde monosynaptic rabies tracing experiments integrated with earlier anterograde tracing, compared with a spatial transcriptomic cell-type map, and checked by retrograde labelling with sequencing.",
+   "method_zh": "851 个标准化的逆行单突触狂犬病毒示踪实验与已有顺行示踪数据整合，与空间转录组细胞类型图谱比较，并用逆行标记加测序验证。",
+   "note": "Open access (CC BY-NC-ND 4.0), online 9 Dec 2026; a companion to the BICCN circuit paper of 16 Dec 2026 (mitra-2026-mouse-brain-circuit-architecture). Mesoscale tracing, not synapse resolution.",
+   "note_zh": "开放获取（CC BY-NC-ND 4.0），2026 年 12 月 9 日上线；与 2026 年 12 月 16 日的 BICCN 环路论文相配套（见 mitra-2026-mouse-brain-circuit-architecture）。这是介观尺度的示踪，不是突触分辨率。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41593-026-02525-4",
+    "arxiv": "",
+    "doi": "10.1038/s41593-026-02525-4",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature Neuroscience",
+    "title": "The input–output connectivity of the cortico–thalamic–basal ganglia network and its molecular underpinnings"
+   },
+   "verified": "crossref + nature.com page 2026-12-20",
+   "added": "2026-12-20"
   },
   {
    "also": [
@@ -7228,6 +7725,457 @@
    "added": "2026-12-17"
   },
   {
+   "authors": "Alon Saguy, Han Yu, Pranav Rai, Kateryna Bougrova, … International Brain Laboratory",
+   "groups": [
+    "international-brain-laboratory"
+   ],
+   "also": [],
+   "signals": [
+    "neuropixels"
+   ],
+   "access": "invasive",
+   "keywords": [
+    "ElectRA",
+    "Neuropixels",
+    "International Brain Laboratory",
+    "electrophysiological atlas",
+    "probe localisation"
+   ],
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773144v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/15/2026.12.12.773144/F1.large.jpg",
+     "kind": "figure",
+     "credit": "Saguy et al. 2026, bioRxiv 10.64898/2026.12.12.773144, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.12.12.773144v1.full",
+     "src": "assets/img/5ebfc842fc6c1b15.webp",
+     "w": 800,
+     "h": 1050
+    }
+   ],
+   "collections": [],
+   "id": "saguy-2026-electrophysiological-atlas",
+   "title": "An electrophysiological atlas of the mouse brain",
+   "year": 2026,
+   "date": "2026-12-15",
+   "field": "codes",
+   "sub": "recording",
+   "kind": "dataset",
+   "status": "preprint",
+   "systems": [
+    "mouse"
+   ],
+   "description": "The Electrophysiological Reference Atlas (ElectRA) is a brain-wide atlas of electrical signatures in the mouse brain, built from 956 Neuropixels recordings across 12 laboratories of the International Brain Laboratory. It maps local field potential and action potential features throughout the brain, together with the distribution of single-neuron phenotypes at each location. The atlas recovers anatomical boundaries, predicts features in held-out recordings, and can identify where a probe sits from its electrophysiology alone.",
+   "description_zh": "电生理参考图谱 ElectRA 是一张小鼠全脑电活动特征图谱，由 International Brain Laboratory 12 个实验室的 956 次 Neuropixels 记录构建。它绘出全脑各处的局部场电位和动作电位特征，以及每个位置上单神经元电生理表型的分布；图谱能重现解剖边界，预测留出记录中的特征，还能仅凭电生理信号判断探针所在的脑区。",
+   "idea_en": "Gene expression, cell types and connectivity each have a brain-wide reference atlas; electrical activity should have one too.",
+   "idea_zh": "基因表达、细胞类型和连接都有全脑参考图谱，电活动也应该有一张。",
+   "method": "Local field potential, action potential and waveform features extracted from standardised Neuropixels recordings in 12 laboratories and mapped to common brain coordinates; models predict the features of held-out recordings and the location of a probe.",
+   "method_zh": "从 12 个实验室按统一流程采集的 Neuropixels 记录中提取局部场电位、动作电位和波形特征，映射到标准脑坐标，并训练模型预测留出记录的特征和探针位置。",
+   "note": "Preprint (CC BY 4.0), posted 15 Dec 2026. The abstract announces public release of the dataset, trained models, pipelines and interactive tools. Builds on the IBL brain-wide map (ibl-2025-brain-wide-map).",
+   "note_zh": "预印本（CC BY 4.0），2026 年 12 月 15 日发布。摘要称数据集、训练好的模型、处理流程和交互工具都会公开。它建立在 IBL 全脑图谱（ibl-2025-brain-wide-map）之上。",
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.12.12.773144",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.12.773144",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv",
+    "title": "An electrophysiological atlas of the mouse brain"
+   },
+   "verified": "crossref + biorxiv api 2026-12-20",
+   "added": "2026-12-20"
+  },
+  {
+   "authors": "Michael X Cohen",
+   "groups": [],
+   "also": [
+    "decoding",
+    "society"
+   ],
+   "signals": [
+    "eeg",
+    "ecog",
+    "intracortical"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "information budget",
+    "ideal observer",
+    "decoding ceiling",
+    "EEG",
+    "ECoG",
+    "neural data"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/mikexcohen/ephysbudget",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.25541v1/fig2.png",
+     "kind": "figure",
+     "credit": "Cohen 2026, arXiv:2612.25541, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.25541v1",
+     "src": "assets/img/b900b3ee769720a6.webp",
+     "w": 800,
+     "h": 658
+    }
+   ],
+   "collections": [],
+   "id": "cohen-2026-decoding-information-budget",
+   "title": "An information budget for neural decoding",
+   "year": 2026,
+   "date": "2026-12-15",
+   "field": "codes",
+   "sub": "recording",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human"
+   ],
+   "description": "Decoding accuracy serves as evidence for neural representations, as the goal of brain-computer interfaces and as the premise of neural-data regulation, yet it mixes how much information a recording holds with how well a decoder extracts it. This paper proposes a decoding information budget that follows an explicit neural code from spikes to electrodes and computes what an ideal observer could know at each stage. It separates the losses due to measurement physics, instrument noise, unrelated brain and body activity, decoders and training data, and differences between people, and converts information into the recording time needed for a given accuracy.",
+   "description_zh": "解码准确率既被当作神经表征的证据，又是脑机接口的目标，还是神经数据监管的前提，但它把“记录里有多少信息”和“解码器提取得多好”混在了一起。这篇论文提出“解码信息预算”：沿着一个明确的神经编码从放电一路追到电极，计算理想观察者在每一步能得到多少信息，把损失分别归因于测量的物理限制、仪器噪声、与编码无关的脑和身体活动、解码器与训练数据，以及个体差异，并把信息量换算成达到给定准确率所需的记录时长。",
+   "idea_en": "Before asking how well a decoder works, compute how much information the recording could contain at all.",
+   "idea_zh": "先算清一段记录里最多能有多少信息，再谈解码器做得好不好。",
+   "method": "Simulations combine biophysical transfer kernels with a realistic head model for EEG and near-field models for ECoG and intracortical recordings; released as a Python package in which every assumption is an explicit parameter.",
+   "method_zh": "把生物物理传递核与真实头模型（EEG）及近场模型（ECoG、皮层内记录）结合起来做模拟，并发布为 Python 包，每个假设都是显式参数。",
+   "note": "Single-author preprint (CC BY 4.0), posted 15 Dec 2026; a simulation framework, not new recordings. Useful as a ceiling when reading the decoding and BCI entries, and for debates about what neural data can reveal.",
+   "note_zh": "单作者预印本（CC BY 4.0），2026 年 12 月 15 日发布；这是模拟框架，没有新的记录数据。读解码和脑机接口条目时可以把它当作上限参照，也可用于讨论神经数据究竟能透露什么。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.25541",
+    "arxiv": "2612.25541",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "An information budget for neural decoding"
+   },
+   "verified": "arxiv abs page 2026-12-20",
+   "added": "2026-12-20"
+  },
+  {
+   "authors": "Sezan Oral, Heiko H. Schütt",
+   "groups": [],
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "BayesCompare",
+    "representational similarity",
+    "RSA",
+    "CKA",
+    "linear readout"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.24517v1/figures/illustration.png",
+     "kind": "figure",
+     "credit": "Oral & Schütt 2026, arXiv:2612.24517, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.24517v1",
+     "src": "assets/img/001552ccd5e8439d.webp",
+     "w": 800,
+     "h": 229
+    }
+   ],
+   "collections": [],
+   "id": "oral-2026-bayescompare",
+   "title": "Comparing Neural Network Representations with Bayesian Prior Predictive Distributions",
+   "year": 2026,
+   "date": "2026-12-15",
+   "field": "convergence",
+   "sub": "methods",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model"
+   ],
+   "description": "BayesCompare compares two networks' representations through the prior predictive distributions of linear readouts from them, using metrics or divergences between probability distributions. On six ImageNet-1k architectures it is tested against RSA, CKA and other measures. Some BayesCompare metrics retrieve the matching layer across five instances of an architecture better than all existing methods, and results stay highly reliable with only 50 input images, where RSA is the least consistent. On agreement with functional similarity (linear probe predictions) it performs like existing methods, while Jaccard distance and unbiased CKA do noticeably better.",
+   "description_zh": "BayesCompare 从贝叶斯线性读出的角度比较两个网络的表征：比较从各自表征做线性读出时的先验预测分布，用概率分布之间的度量或散度来衡量。作者在 6 种 ImageNet-1k 架构上把它与 RSA、CKA 等方法系统对比：BayesCompare 的部分度量在同一架构五个实例之间找回对应层的能力超过所有现有方法，只用 50 张输入图像结果也很稳定，而 RSA 的一致性最低；在与功能相似性（线性探针预测的相似度）的吻合上它与现有方法相当，Jaccard 距离和无偏 CKA 则明显更好。",
+   "idea_en": "Two representations are similar if linear readouts drawn from a prior would behave alike on them.",
+   "idea_zh": "如果从先验中抽取的线性读出在两种表征上表现相似，这两种表征就是相似的。",
+   "method": "Prior predictive distributions of linear readouts compared with distribution metrics and divergences; tested on layer retrieval, gradual change across depth, consistency across image sets and agreement with functional similarity, on six ImageNet-1k architectures.",
+   "method_zh": "用分布度量和散度比较线性读出的先验预测分布；在 6 种 ImageNet-1k 架构上检验层检索、随深度的渐变、不同图像集之间的一致性以及与功能相似性的吻合。",
+   "note": "Preprint (CC BY 4.0), posted 15 Dec 2026. A new option next to RSA and CKA; the paper also reports where it does not win (agreement with functional similarity).",
+   "note_zh": "预印本（CC BY 4.0），2026 年 12 月 15 日发布。可作为 RSA 和 CKA 之外的新选择；论文也报告了它不占优的地方（与功能相似性的吻合）。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.24517",
+    "arxiv": "2612.24517",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Comparing Neural Network Representations with Bayesian Prior Predictive Distributions"
+   },
+   "verified": "arxiv abs page 2026-12-20",
+   "added": "2026-12-20"
+  },
+  {
+   "authors": "Sebastian Johann Wetzel, Andreas Athenodorou, Adam Lantos",
+   "groups": [],
+   "also": [],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "reading weights",
+    "symbolic features",
+    "conserved quantities",
+    "AI for science",
+    "LLM interpreter"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.24624v1/candidate_evidence.png",
+     "kind": "figure",
+     "credit": "Wetzel et al. 2026, arXiv:2612.24624, Fig. 4",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.24624v1",
+     "src": "assets/img/8a3ae7650d47276d.webp",
+     "w": 800,
+     "h": 783
+    }
+   ],
+   "collections": [],
+   "id": "wetzel-2026-symbolic-features-from-weights",
+   "title": "LLMs can discover symbolic features by looking at the weights of trained neural networks",
+   "year": 2026,
+   "date": "2026-12-15",
+   "field": "weights",
+   "sub": "read",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Asks whether an LLM can read scientific concepts straight out of network weights. Given only the weights and the activation functions of eight supervised classifiers and twelve unsupervised scalar embedding models trained on scientific data, the LLM (GPT 6.1 sol ultra, with numerical tools) reconstructs the networks and recovers decision boundaries, symmetry invariants and conserved quantities, which are checked against human symbolic-gradient analyses. It struggles when the training data have ambiguous ground truths and when several features interact inside one network.",
+   "description_zh": "大语言模型能不能直接从网络权重里读出科学概念？作者只把权重和隐藏层之间的激活函数交给配有数值工具的语言模型（论文用的是 GPT 6.1 sol ultra），对象是在科学数据上训练的 8 个监督分类器和 12 个无监督标量嵌入模型。语言模型重建出这些网络，并找回决策边界、对称不变量和守恒量，结果与人工做的符号梯度分析相互对照；但当训练数据的真值有歧义，或多个特征在网络里交织时，它就会吃力。",
+   "idea_en": "An LLM with numerical tools can read human-understandable symbolic features straight from a trained network's weights.",
+   "idea_zh": "配上数值工具的语言模型，可以直接从训练好的网络权重里读出人能看懂的符号特征。",
+   "method": "The LLM receives only the weights and activation functions of small networks trained on scientific data; its interpretations are compared with human symbolic-gradient analyses.",
+   "method_zh": "只给语言模型提供在科学数据上训练的小网络的权重和激活函数，把它的解读与人工符号梯度分析的结果比较。",
+   "note": "Preprint (CC BY 4.0), posted 15 Dec 2026. The networks read here are small scientific models, far from the scale of the weight-space foundation models elsewhere in this field.",
+   "note_zh": "预印本（CC BY 4.0），2026 年 12 月 15 日发布。被解读的都是小型科学模型，规模远小于本领域其他条目里的权重空间基础模型。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.24624",
+    "arxiv": "2612.24624",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "LLMs can discover symbolic features by looking at the weights of trained neural networks"
+   },
+   "verified": "arxiv abs page 2026-12-20",
+   "added": "2026-12-20"
+  },
+  {
+   "authors": "Zhige Chen, Zehao Liu, Chengxuan Qin, Rui Yang, Kay Chen Tan, Jibin Wu",
+   "groups": [],
+   "also": [],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "MIND-EEG",
+    "EEG foundation model",
+    "scaling",
+    "800k hours",
+    "topography-aware"
+   ],
+   "source_url": "https://mind.eeg.fm",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://mind.eeg.fm/mind/scene/head.webp",
+     "kind": "og",
+     "credit": "MIND-EEG authors",
+     "licence": "© the authors, from the project page",
+     "source": "https://mind.eeg.fm",
+     "src": "assets/img/3d81a56c05445c22.webp",
+     "w": 800,
+     "h": 800
+    }
+   ],
+   "collections": [],
+   "id": "chen-2026-mind-eeg",
+   "title": "MIND-EEG: Scaling EEG Foundation Models with 800k Hours of Heterogeneous Data",
+   "year": 2026,
+   "date": "2026-12-15",
+   "field": "foundation",
+   "sub": "eeg",
+   "kind": "model",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "description": "MIND-EEG is a topography-aware EEG foundation model pretrained on about 800,000 hours of heterogeneous EEG from 353 datasets, which the authors call the largest reported multi-domain pretraining corpus for a general-purpose EEG model. Across 20 downstream datasets and 20 comparison models it scores highest in both cross-subject and within-subject evaluation. Growing the pretraining data from 56k to 800k hours adds 3.5% cross-subject balanced accuracy, and growing the model from 18M to 108M parameters adds 5.1%.",
+   "description_zh": "MIND-EEG 是一个考虑电极空间分布的 EEG 基础模型，在来自 353 个数据集、约 80 万小时的异质 EEG 数据上预训练；作者称这是目前报道的最大的通用 EEG 多领域预训练语料。在 20 个下游数据集上与 20 个模型比较，它在跨被试和被试内评估中都排名第一。预训练数据从 5.6 万小时增加到 80 万小时，跨被试平衡准确率提高 3.5%；参数量从 1800 万增加到 1.08 亿，提高 5.1%。",
+   "idea_en": "EEG foundation models do scale: more pretraining data and more parameters both improve downstream generalisation.",
+   "idea_zh": "EEG 基础模型是可以放大的：更多的预训练数据和更多的参数都能提升下游泛化。",
+   "method": "A topography-aware model pretrained on about 800,000 hours of EEG from 353 datasets; scaling experiments vary the data (56k to 800k hours) and the parameters (18M to 108M); evaluation on 20 downstream datasets.",
+   "method_zh": "在 353 个数据集、约 80 万小时 EEG 上预训练带电极拓扑信息的模型，分别改变数据量（5.6 万到 80 万小时）和参数量（1800 万到 1.08 亿），在 20 个下游数据集上评估。",
+   "note": "Preprint posted 15 Dec 2026. The abstract promises code and pretrained checkpoints at mind.eeg.fm. arXiv default licence, so no paper figure: the image is from the project page.",
+   "note_zh": "预印本，2026 年 12 月 15 日发布。摘要承诺在 mind.eeg.fm 公开代码和预训练权重。论文为 arXiv 默认许可，不能使用论文图，图片取自项目页面。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.24072",
+    "arxiv": "2612.24072",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "MIND-EEG: Scaling EEG Foundation Models with 800k Hours of Heterogeneous Data"
+   },
+   "verified": "arxiv abs page + project page 2026-12-20",
+   "added": "2026-12-20"
+  },
+  {
+   "authors": "Esmaeil S. Nadimi, Anne W. Mikkelsen, Vinay C. Gogineni, Jan-Matthias Braun, … Helle Bogetofte",
+   "groups": [],
+   "also": [],
+   "signals": [
+    "mea",
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "keywords": [
+    "organoid intelligence",
+    "cortical organoids",
+    "HD-MEA",
+    "bidirectional plasticity",
+    "reproducibility"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.24080v1/Fig_1.png",
+     "kind": "figure",
+     "credit": "Nadimi et al. 2026, arXiv:2612.24080, Fig. 1",
+     "licence": "CC0 1.0",
+     "source": "https://arxiv.org/html/2612.24080v1",
+     "src": "assets/img/f00b8864517a8954.webp",
+     "w": 800,
+     "h": 1122
+    }
+   ],
+   "collections": [],
+   "id": "nadimi-2026-organoid-evoked-dynamics",
+   "title": "Stimulus-Evoked Network Dynamics in Human Cortical Organoids: An Invariant Synchronous Response, Frequency-Dependent Bidirectional Plasticity, and the Reproducibility of Organoid Intelligence",
+   "year": 2026,
+   "date": "2026-12-15",
+   "field": "organoid",
+   "sub": "learning",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "organoid"
+   ],
+   "description": "Organoid intelligence assumes that stimulus-evoked plasticity is a stable, reliable property of the tissue. The authors test this directly in human cortical organoids on high-density microelectrode arrays. Under both stimulation regimes the evoked response was a fast, near-synchronous, network-wide burst with no measurable outward propagation. The direction of plasticity depended on the regime: bursts of ten pulses at 1 kHz progressively depressed and spatially contracted the response, while bursts of ten pulses at 20 Hz facilitated it.",
+   "description_zh": "类器官智能有一个默认前提：刺激诱发的可塑性是组织稳定可靠的属性。作者在高密度微电极阵列上的人类皮层类器官中直接检验这一点。无论哪种刺激方案，诱发反应都是一次快速、近乎同步的全网络爆发，测不到向外传播。可塑性的方向则取决于刺激方案：高频串（10 个脉冲，1 kHz）反复刺激会让反应逐渐减弱并在空间上收缩，低频串（10 个脉冲，20 Hz）则让反应逐步增强。",
+   "idea_en": "Whether an organoid seems to learn from stimulation depends on the stimulation regime, so plasticity cannot be assumed to be stable.",
+   "idea_zh": "类器官会不会从刺激中“学习”，取决于刺激方案，不能把可塑性当作稳定不变的属性。",
+   "method": "Human cortical organoids on high-density microelectrode arrays, two burst regimes that differ in intra-burst frequency, and a graph-computational framework that quantifies how evoked signals propagate.",
+   "method_zh": "把人类皮层类器官放在高密度微电极阵列上，施加串内频率不同的两种刺激方案，并用图计算框架量化诱发信号的传播。",
+   "note": "Preprint (CC0 1.0), posted 15 Dec 2026. A caution for the organoid-learning entries: the same tissue shows depression or facilitation depending on the stimulation regime.",
+   "note_zh": "预印本（CC0 1.0），2026 年 12 月 15 日发布。对类器官学习类条目是一个提醒：同一块组织在不同刺激方案下会表现为抑制或易化。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.24080",
+    "arxiv": "2612.24080",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Stimulus-Evoked Network Dynamics in Human Cortical Organoids: An Invariant Synchronous Response, Frequency-Dependent Bidirectional Plasticity, and the Reproducibility of Organoid Intelligence"
+   },
+   "verified": "arxiv abs page 2026-12-20",
+   "added": "2026-12-20"
+  },
+  {
+   "authors": "Kuiye Ding, Zhen Huang, Han Chen, Ying Zhang, Lu Qin, Hanchen Wang",
+   "groups": [],
+   "also": [],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "Weight-Space Programming",
+    "GRPO",
+    "post-training",
+    "Format-Content Split",
+    "negative result"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.25872v1/fig1_compare.png",
+     "kind": "figure",
+     "credit": "Ding et al. 2026, arXiv:2612.25872, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.25872v1",
+     "src": "assets/img/edc1772a5b7dd126.webp",
+     "w": 800,
+     "h": 379
+    }
+   ],
+   "collections": [],
+   "id": "ding-2026-wsp-versus-grpo",
+   "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+   "year": 2026,
+   "date": "2026-12-16",
+   "field": "weights",
+   "sub": "edit",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Tests whether weight-space programming (WSP), in which an LLM agent edits another model's weights directly without gradients, can replace reinforcement learning for post-training. WSP and GRPO are compared under a matched protocol on four reasoning benchmarks, with a Format-Content Split that separates recovering unparsed correct answers from real content gains. WSP turns out to be format and termination repair: on questions whose base answer was already parsed it improves 1 of 20 settings, against 12 for GRPO. Most of its gain comes from rescaling the embeddings of one or two tokens, and constrained decoding with no weight change matches it.",
+   "description_zh": "检验“权重空间编程”（WSP，让语言模型智能体不用梯度直接改写另一个模型的权重）能否取代强化学习做后训练。在四个推理基准上用对等的实验方案与 GRPO 比较，并用“格式—内容拆分”把“救回原本答对但没被解析的答案”与真正的内容提升区分开。结论是 WSP 修的是格式和终止：在基础答案已能被解析的题目上，它只在 20 个设置中的 1 个有提升，GRPO 是 12 个。增益主要来自缩放一两个 token 的嵌入，而完全不改权重的约束解码就能达到同样效果。",
+   "idea_en": "Much of weight-space programming's reported gain is format and stopping repair, not better reasoning.",
+   "idea_zh": "权重空间编程报告的增益，大部分是在修格式和终止，而不是让模型推理得更好。",
+   "method": "WSP and GRPO compared under a matched protocol across language models and four reasoning benchmarks, with a Format-Content Split, ablations of the edits, a constrained-decoding baseline and cross-task transfer tests.",
+   "method_zh": "在多个语言模型和四个推理基准上以对等方案比较 WSP 与 GRPO，配合格式—内容拆分、对编辑的消融、约束解码基线和跨任务迁移测试。",
+   "note": "Preprint (CC BY 4.0), posted 16 Dec 2026. A critical follow-up to takehi-2026-weight-space-programming; read the two together.",
+   "note_zh": "预印本（CC BY 4.0），2026 年 12 月 16 日发布。这是对 takehi-2026-weight-space-programming 的批评性跟进，建议两篇对照着读。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.25872",
+    "arxiv": "2612.25872",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?"
+   },
+   "verified": "arxiv abs page 2026-12-20",
+   "added": "2026-12-20"
+  },
+  {
    "signals": [
     "imaging"
    ],
@@ -7286,6 +8234,248 @@
    "also": [],
    "groups": [],
    "added": "2026-12-17"
+  },
+  {
+   "authors": "Yue Chen, Menghan Li, Tatsuo S. Okubo",
+   "groups": [],
+   "also": [],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "keywords": [
+    "FALCON H2",
+    "attempted handwriting",
+    "neural drift",
+    "few-shot calibration",
+    "MAML"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/CIBR-Okubo-Lab/FALCON_H2",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.25948v1/fig1a.png",
+     "kind": "figure",
+     "credit": "Chen et al. 2026, arXiv:2612.25948, Fig. 1a",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.25948v1",
+     "src": "assets/img/15ff98c3a26f19d3.webp",
+     "w": 800,
+     "h": 165
+    }
+   ],
+   "collections": [],
+   "id": "chen-2026-few-shot-handwriting-decoding",
+   "title": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting",
+   "year": 2026,
+   "date": "2026-12-16",
+   "field": "bci",
+   "sub": "speech",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "description": "FALCON H2 is a few-shot benchmark for decoding attempted handwriting from one participant's intracortical recordings, with three calibration sentences per held-out session. The authors compare the usual joint training with session-specific input layers against a two-stage alternative. A GRU trained on pooled sessions with no session-specific layers cuts word error rate after language-model decoding from 26.99% to 12.10% without using calibration labels. Freezing that backbone and meta-learning the initialisation of a compact input aligner (a MAML variant) reaches 7.41% with three calibration sentences.",
+   "description_zh": "FALCON H2 是一个少样本解码基准：从一名被试的皮层内记录解码尝试书写，每个留出的记录日只有三句校准数据。作者把常规做法（带各记录日专属输入层的联合训练）与一种两阶段方案比较。不设专属层、直接在合并数据上训练的 GRU，在不使用任何校准标签的情况下，把语言模型解码后的词错误率从 26.99% 降到 12.10%；随后冻结主干，用 MAML 的变体元学习一个小型输入对齐器的初始化，用三句校准数据达到 7.41%。",
+   "idea_en": "Train the decoder backbone on pooled sessions first, then meta-learn a small input aligner that adapts to a new day from a few sentences.",
+   "idea_zh": "先在合并的多日数据上训练解码主干，再元学习一个小型输入对齐器，只用几句话就能适应新的一天。",
+   "method": "A GRU decoder trained on pooled sessions without session-specific layers; a frozen backbone plus a MAML variant for a compact input aligner; evaluated on FALCON H2 with three calibration sentences per held-out session.",
+   "method_zh": "不设记录日专属层的 GRU 解码器在合并数据上训练；冻结主干后用 MAML 变体优化小型输入对齐器；在 FALCON H2 上评估，每个留出记录日只有三句校准数据。",
+   "note": "CC BY 4.0; the arXiv comment says it is accepted at NeurIPS 2026. One participant and one task, as the authors state. It addresses the day-to-day drift that the handwriting BCI (willett-2021-handwriting-bci) has to be recalibrated for.",
+   "note_zh": "CC BY 4.0；arXiv 备注称已被 NeurIPS 2026 接收。作者自己说明只涉及一名被试和一个任务。它针对的正是手写脑机接口（willett-2021-handwriting-bci）需要反复校准的逐日漂移问题。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.25948",
+    "arxiv": "2612.25948",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2026",
+    "title": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting"
+   },
+   "verified": "arxiv abs page 2026-12-20",
+   "added": "2026-12-20"
+  },
+  {
+   "authors": "Partha P. Mitra, Carolina Tecuatl, Linus Manubens-Gil, Chris Mezias, … Giorgio A. Ascoli",
+   "groups": [],
+   "also": [],
+   "signals": [
+    "imaging"
+   ],
+   "access": "in-vitro",
+   "keywords": [
+    "BICCN",
+    "mouse brain",
+    "mesoscale connectome",
+    "single-neuron reconstruction",
+    "cell types",
+    "reference atlas"
+   ],
+   "source_url": "https://www.nature.com/articles/s41586-026-11381-y",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41586-026-11381-y/MediaObjects/41586_2026_11381_Fig4_HTML.png",
+     "kind": "figure",
+     "credit": "Mitra et al. 2026, Nature, Fig. 4",
+     "licence": "CC BY 4.0",
+     "source": "https://www.nature.com/articles/s41586-026-11381-y",
+     "src": "assets/img/f9a9f595eda2729c.webp",
+     "w": 800,
+     "h": 490
+    }
+   ],
+   "collections": [],
+   "id": "mitra-2026-mouse-brain-circuit-architecture",
+   "title": "The neuronal circuit architecture of mouse brains",
+   "year": 2026,
+   "date": "2026-12-16",
+   "field": "connectome",
+   "sub": "mammal",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "mouse"
+   ],
+   "description": "The BRAIN Initiative Cell Census Network's integrative summary of its circuit mapping across the whole mouse brain: projection mapping, reconstructions of single axons and dendrites, and distributions of cell bodies, all with cell-type specificity. It brings about 10^4 tracer injections and about 10^5 single-neuron reconstructions into one common space with atlas annotations, extends the consortium's earlier pilot in motor cortex to the entire brain, and releases the datasets freely together with multimodal reference atlases.",
+   "description_zh": "BRAIN Initiative Cell Census Network（BICCN）对小鼠全脑环路测绘工作的整合性总结：投射图谱、单个轴突与树突的重建、胞体分布，全部带有细胞类型信息。它把约 10^4 次示踪剂注射和约 10^5 个单神经元重建汇入带图谱标注的统一坐标空间，把此前仅限运动皮层的试点扩展到整个大脑，并连同多模态参考图谱一起向学界免费开放。",
+   "idea_en": "A mammalian brain's wiring can be charted at whole-brain scale by putting tracer injections, single-neuron reconstructions and cell-type maps into one coordinate space.",
+   "idea_zh": "把示踪注射、单神经元重建和细胞类型图谱放进同一个坐标空间，就能在全脑尺度上描绘哺乳动物大脑的连接。",
+   "method": "Consortium-wide light-microscopy pipelines: anterograde and retrograde tracer injections, sparse labelling with whole-brain imaging and single-neuron tracing, and cell-type density mapping, all registered to common reference atlases.",
+   "method_zh": "联盟范围的光学显微流程：顺行与逆行示踪注射、稀疏标记后全脑成像并追踪单个神经元、细胞类型密度测绘，全部配准到统一的参考图谱。",
+   "note": "Open access (CC BY 4.0), published 16 Dec 2026 with a companion Perspective (doi:10.1038/s41586-026-11366-x) and with Yao et al. in Nature Neuroscience (yao-2026-cortico-thalamic-basal-ganglia). This is mesoscale and single-neuron light microscopy, not a synapse-resolution connectome; compare the MICrONS entries. The image is Fig. 4, which carries no third-party credit line.",
+   "note_zh": "开放获取（CC BY 4.0），2026 年 12 月 16 日发表，同期有一篇展望文章（doi:10.1038/s41586-026-11366-x）以及 Nature Neuroscience 上的 Yao 等人论文（见 yao-2026-cortico-thalamic-basal-ganglia）。这是介观尺度和单神经元水平的光学显微数据，不是突触分辨率的连接组，可与 MICrONS 条目对照。图片是论文的图 4，该图没有第三方版权说明。",
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-026-11381-y",
+    "arxiv": "",
+    "doi": "10.1038/s41586-026-11381-y",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature",
+    "title": "The neuronal circuit architecture of mouse brains"
+   },
+   "verified": "crossref + nature.com page 2026-12-20",
+   "added": "2026-12-20"
+  },
+  {
+   "authors": "Aditya N. Singh",
+   "groups": [],
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "sparse autoencoders",
+    "feature descriptions",
+    "natural prevalence",
+    "linear threshold function",
+    "GemmaScope"
+   ],
+   "source_url": "",
+   "code_url": "https://github.com/ansingh1214/feature-dissection",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.29416v1/fig4.png",
+     "kind": "figure",
+     "credit": "Singh 2026, arXiv:2612.29416, Fig. 4",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.29416v1",
+     "src": "assets/img/f657035325100be7.webp",
+     "w": 660,
+     "h": 330
+    }
+   ],
+   "collections": [],
+   "id": "singh-2026-executable-sae-annotations",
+   "title": "Executable annotations of SAE features",
+   "year": 2026,
+   "date": "2026-12-17",
+   "field": "interp",
+   "sub": "features",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Sparse autoencoder (SAE) features are used through their text descriptions, but those are scored on balanced accuracy while features fire at a prevalence near 10^-4. Rescored at natural prevalence, LLM descriptions fall to 0.01–0.05 F1 and describe concepts 40–200× more common than the feature. The paper instead annotates each feature with an executable Boolean detector, a monotone linear threshold function over (offset, token) literals. These annotations beat LLM descriptions on the field's own benchmarks and score about 5–24× higher at natural prevalence; 147k features across three GemmaScope dictionaries were annotated and evaluated in 7 hours with no LLM in the pipeline.",
+   "description_zh": "稀疏自编码器（SAE）的特征是靠文字描述来用的，但这些描述按平衡准确率打分，而特征的真实触发率只有约 10^-4。按自然出现率重新打分，语言模型写的描述 F1 掉到 0.01–0.05，而且描述的概念比特征本身常见 40–200 倍。作者改为给每个特征学一个可执行的布尔检测器（定义在“偏移，token”文字上的单调线性阈值函数），它在领域现有基准上超过语言模型描述，在自然出现率下得分高约 5–24 倍；三个 GemmaScope 词典共 14.7 万个特征在 7 小时内完成标注和评估，全程不用语言模型。",
+   "idea_en": "Annotate an SAE feature with a small executable detector over tokens and context, and score it at the feature's true firing rate.",
+   "idea_zh": "用一个定义在 token 及其上下文上的小型可执行检测器来标注 SAE 特征，并按特征真实的触发率来评分。",
+   "method": "A monotone linear threshold function over (offset, token) literals is learned for every feature of three GemmaScope dictionaries and evaluated as a per-token detector on held-out text; the same method is applied unchanged to a protein language model.",
+   "method_zh": "为三个 GemmaScope 词典的每个特征学习一个定义在（偏移，token）文字上的单调线性阈值函数，在留出文本上作为逐 token 检测器评估；同一方法也原样用于蛋白质语言模型。",
+   "note": "Preprint (CC BY 4.0), posted 17 Dec 2026; the arXiv comment says it is accepted at ICLR 2027. On a protein language model the method recovers zinc-finger spacing, Kelch repeats and P-loop motifs.",
+   "note_zh": "预印本（CC BY 4.0），2026 年 12 月 17 日发布；arXiv 备注称已被 ICLR 2027 接收。用在蛋白质语言模型上，同一方法能找回锌指间距、Kelch 重复和 P-loop 等结构基序。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.29416",
+    "arxiv": "2612.29416",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint (accepted at ICLR 2027)",
+    "title": "Executable annotations of SAE features"
+   },
+   "verified": "arxiv abs page 2026-12-20",
+   "added": "2026-12-20"
+  },
+  {
+   "authors": "Qinglin Zeng, Jusheng Zhang, Luozhang Xu, Jiangqi Huang, … Keze Wang",
+   "groups": [],
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "latent communication",
+    "KV-cache",
+    "multi-agent LLMs",
+    "usable information",
+    "negative result"
+   ],
+   "source_url": "",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "id": "zeng-2026-lossless-but-meaningless",
+   "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
+   "year": 2026,
+   "date": "2026-12-17",
+   "field": "transfer",
+   "sub": "latent",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "A line of work lets LLM agents communicate through latent signals (KV-caches, hidden states, embeddings, fused caches) instead of text and reports gains in speed and accuracy. The Latent Channel Utility diagnostic combines causal ablation, decodability and attention probes across four channel types, two model families and seven tasks. Training-free channels are inert: ablating or shuffling them leaves accuracy unchanged, their contents decode to question-independent placeholders, and the receiver barely attends to them. Only a trained channel carries decodable information, and it is fragile: its effect flips sign across tasks, it never beats simply using the stronger model, and its gains vanish once the baseline may use a chain of thought.",
+   "description_zh": "有一类工作让语言模型智能体不用文字、而用潜在信号（KV 缓存、隐藏状态、嵌入、融合缓存）交流，并报告了速度和准确率的提升。作者提出“潜在通道效用”（LCU）诊断，把因果消融、可解码性和注意力利用三种探针放在一起，在四类通道、两个模型家族、七个任务上检验。无需训练的通道是惰性的：消融或打乱后准确率不变，内容解码出来是与问题无关的占位符，接收方也几乎不去注意它。只有经过训练的通道携带可解码的信息，而且很脆弱：效果在不同任务间正负翻转，从未超过直接用更强的那个模型，基线一旦允许思维链，增益就消失。",
+   "idea_en": "Passing activations between agents without loss is not passing meaning: the receiver must be able to use what arrives.",
+   "idea_zh": "在智能体之间无损地传递激活，不等于传递了意义：接收方得用得上才算数。",
+   "method": "Latent Channel Utility reads causal ablation, decodability and attention utilisation through a usable-information lens, under configurations matched against text-based and single-agent baselines.",
+   "method_zh": "“潜在通道效用”从可用信息的角度综合因果消融、可解码性和注意力利用三种探针，在对等配置下与文本通信和单智能体基线比较。",
+   "note": "Preprint posted 17 Dec 2026; the arXiv comment says it is accepted at AAAI 2027. arXiv default licence and no project page found, so the card has no image. A counterweight to the latent-communication entries in this field.",
+   "note_zh": "预印本，2026 年 12 月 17 日发布；arXiv 备注称已被 AAAI 2027 接收。论文为 arXiv 默认许可，也没有找到项目页面，所以卡片没有图片。可与本领域中主张潜在通信的条目对照着读。",
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.28783",
+    "arxiv": "2612.28783",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint (accepted at AAAI 2027)",
+    "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs"
+   },
+   "verified": "arxiv abs page 2026-12-20",
+   "added": "2026-12-20"
   },
   {
    "signals": [
@@ -11440,6 +12630,71 @@
    "added": "2026-12-17"
   },
   {
+   "authors": "Harish Kamath, Emmanuel Ameisen, Isaac Kauvar, Rodrigo Luger, … Jack Lindsey",
+   "groups": [
+    "anthropic-interpretability"
+   ],
+   "also": [],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "keywords": [
+    "QK attributions",
+    "attention heads",
+    "attribution graphs",
+    "induction",
+    "transcoders"
+   ],
+   "source_url": "https://transformer-circuits.pub/2025/attention-qk/index.html",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://transformer-circuits.pub/images/attention-qk.png",
+     "kind": "og",
+     "credit": "Anthropic",
+     "licence": "© Anthropic, from the project page",
+     "source": "https://transformer-circuits.pub/2025/attention-qk/index.html",
+     "src": "assets/img/583eba73792feed3.webp",
+     "w": 497,
+     "h": 497
+    }
+   ],
+   "collections": [],
+   "id": "kamath-2025-attention-qk-attributions",
+   "title": "Tracing Attention Computation Through Feature Interactions",
+   "year": 2025,
+   "date": "2025-07-31",
+   "field": "interp",
+   "sub": "circuits",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "description": "Extends attribution graphs so that they also explain where attention heads look. QK attributions describe each attention head's score as a bilinear function of feature activations at the query and key positions, and the contribution of each head to the graph's edges is added to the graph. Case studies confirm earlier hypotheses, for example that query-side 'X' features interact with key-side 'preceded by X' features in induction, and reveal new mechanisms such as concordance/discordance heads that sanity-check statements, and several heuristics running in parallel even in simple prompts.",
+   "description_zh": "把归因图扩展到注意力：不仅解释信息怎么流动，也解释注意力头为什么看向某个位置。“QK 归因”把每个注意力头的打分写成查询位置和键位置上特征激活的双线性函数，并把各个头对图中连边的贡献并入归因图。案例研究证实了此前的猜想，例如归纳任务中查询侧的“X”特征与键侧的“前面是 X”特征相互作用；也发现了新机制，比如用来核对陈述是否一致的“一致/不一致头”，以及即使在简单语境里也有多种计算和启发式并行运作。",
+   "idea_en": "Explain an attention pattern as interactions between query-side and key-side features, and put that into the attribution graph.",
+   "idea_zh": "把注意力模式解释为查询侧特征与键侧特征之间的相互作用，并把它放进归因图。",
+   "method": "QK attributions decompose attention scores into bilinear terms over feature activations; head contributions are attached to attribution-graph edges; case studies on induction, opposites and multiple-choice prompts.",
+   "method_zh": "QK 归因把注意力分数分解为特征激活的双线性项，并把各注意力头的贡献标到归因图的连边上；案例包括归纳、反义词和选择题提示。",
+   "note": "Transformer Circuits Thread, published 31 July 2025. Fills the attention gap left by ameisen-2025-circuit-tracing and lindsey-2025-biology-llm; the authors call the case studies first attempts.",
+   "note_zh": "发表于 Transformer Circuits Thread，2025 年 7 月 31 日。补上了 ameisen-2025-circuit-tracing 和 lindsey-2025-biology-llm 留下的注意力空白；作者称这些案例只是初步尝试。",
+   "paper": {
+    "url": "https://transformer-circuits.pub/2025/attention-qk/index.html",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Transformer Circuits Thread",
+    "title": "Tracing Attention Computation Through Feature Interactions"
+   },
+   "verified": "transformer-circuits page 2026-12-20",
+   "added": "2026-12-20"
+  },
+  {
    "id": "khajehnejad-2025-sample-efficiency",
    "title": "Dynamic Network Plasticity and Sample Efficiency in Biological Neural Cultures: A Comparative Study with Deep Reinforcement Learning",
    "year": 2025,
@@ -12108,6 +13363,71 @@
    "verified": "arxiv abs + OpenAlex abstract 2026-12-17",
    "groups": [],
    "added": "2026-12-17"
+  },
+  {
+   "authors": "Richard Csaky, Mats W.J. van Es, Oiwi Parker Jones, Mark Woolrich",
+   "groups": [],
+   "also": [],
+   "signals": [
+    "eeg",
+    "meg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "inner speech",
+    "EEG",
+    "MEG",
+    "OPM",
+    "negative result",
+    "silent reading"
+   ],
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.10.13.682161v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://www.biorxiv.org/content/biorxiv/early/2025/10/14/2025.10.13.682161/F2.large.jpg",
+     "kind": "figure",
+     "credit": "Csaky et al. 2025, bioRxiv 10.1101/2025.10.13.682161, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.1101/2025.10.13.682161v1.full",
+     "src": "assets/img/215d4b3615d475a1.webp",
+     "w": 800,
+     "h": 230
+    }
+   ],
+   "collections": [],
+   "id": "csaky-2025-inner-speech-eeg-meg",
+   "title": "Towards decoding inner speech from EEG and MEG",
+   "year": 2025,
+   "date": "2025-10-14",
+   "field": "decoding",
+   "sub": "language",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human"
+   ],
+   "description": "A mostly negative result on decoding inner speech without surgery. A few participants each gave a large number of trials in three paradigms (silent reading, repetitive inner speech and generative inner speech), recorded with EEG and MEG. Silent reading could be decoded at 30–40% accuracy across 5 words, but both kinds of inner speech stayed mostly at chance, which ruled out transfer learning between tasks. A comparison in 3 participants found optically pumped magnetometers comparable to EEG but below conventional MEG.",
+   "description_zh": "一项以阴性结果为主的非侵入式内部言语解码研究。少数几名被试各自完成了大量试次，涵盖三种范式：默读、重复式内部言语和生成式内部言语，用 EEG 和 MEG 记录。默读在 5 个词上的解码准确率为 30–40%，两种内部言语却基本停留在随机水平，因此无法进一步做任务间的迁移学习。另在 3 名被试身上比较了几种非侵入式记录方式，光泵磁强计（OPM）的表现与 EEG 相当，但不及传统 MEG。",
+   "idea_en": "With non-invasive recordings, silent reading can be decoded but genuine inner speech mostly cannot, even with many trials per person.",
+   "idea_zh": "用非侵入式记录，默读可以解码，真正的内部言语却基本解不出来，哪怕每个人都采集了大量试次。",
+   "method": "Many trials per participant over multiple sessions in three paradigms, with EEG and MEG and several decoding methods; a 3-participant comparison of silent-reading decoding across EEG, Elekta and CTF MEG, and optically pumped magnetometers.",
+   "method_zh": "少数被试、多次记录、每人大量试次，三种范式，EEG 与 MEG 并用并尝试多种解码方法；另在 3 名被试身上比较 EEG、Elekta 与 CTF 两种 MEG 以及光泵磁强计的默读解码表现。",
+   "note": "Preprint (CC BY 4.0), posted 14 Oct 2025. A useful negative result to read next to the intracortical inner-speech entries; the authors offer the dataset for its large number of trials per participant. Fig. 1 of the preprint is a third-party figure, so the image is Fig. 2.",
+   "note_zh": "预印本（CC BY 4.0），2025 年 10 月 14 日发布。与皮层内记录的内部言语解码条目对照，是一个有参考价值的阴性结果；数据集每人试次数很多，作者认为对社区有用。预印本的图 1 来自第三方，所以这里用图 2。",
+   "paper": {
+    "url": "https://doi.org/10.1101/2025.10.13.682161",
+    "arxiv": "",
+    "doi": "10.1101/2025.10.13.682161",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv",
+    "title": "Towards decoding inner speech from EEG and MEG"
+   },
+   "verified": "crossref + biorxiv api 2026-12-20",
+   "added": "2026-12-20"
   },
   {
    "signals": [
@@ -15619,6 +16939,57 @@
    "verified": "arxiv abs page 2026-12-17",
    "groups": [],
    "added": "2026-12-17"
+  },
+  {
+   "authors": "European Data Protection Supervisor",
+   "groups": [],
+   "also": [],
+   "signals": [],
+   "access": "",
+   "keywords": [
+    "EDPS",
+    "neurodata",
+    "GDPR",
+    "special categories of data",
+    "AI Act"
+   ],
+   "source_url": "https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2024-06-03-techdispatch-12024-neurodata_en",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://www.edps.europa.eu/sites/default/files/inline-images/figure%201%20Neurodata.png",
+     "kind": "og",
+     "credit": "European Data Protection Supervisor",
+     "licence": "© European Data Protection Supervisor, from the project page",
+     "source": "https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2024-06-03-techdispatch-12024-neurodata_en",
+     "src": "assets/img/72284b9747e646de.webp",
+     "w": 800,
+     "h": 490
+    }
+   ],
+   "collections": [],
+   "id": "edps-2024-techdispatch-neurodata",
+   "title": "TechDispatch #1/2024 - Neurodata",
+   "year": 2024,
+   "date": "2024-06-03",
+   "field": "society",
+   "sub": "law",
+   "kind": "policy",
+   "status": "other",
+   "systems": [
+    "human"
+   ],
+   "description": "The European Union's data protection supervisor explains what neurodata are, how they are collected and used, and what EU law requires. It warns that certain uses of neurodata pose unacceptable risks to fundamental rights and are likely unlawful under EU law, and states that neurodata often constitute special categories of personal data (biometric data or data concerning health), whose processing is prohibited in principle with limited exceptions. It also ties the topic to the AI Act, which bans manipulative AI and emotion recognition systems at school and in the workplace.",
+   "description_zh": "欧盟数据保护监督机构（EDPS）用一份技术简报说明什么是神经数据、它如何被采集和使用，以及欧盟法律对此有何要求。报告警告，神经数据的某些用途对基本权利构成不可接受的风险，很可能违反欧盟法律；并指出神经数据常常属于特殊类别的个人数据（生物识别数据或健康数据），原则上禁止处理，只有有限的例外。报告还把这一问题与《人工智能法》联系起来：该法禁止操纵性 AI，也禁止在学校和工作场所使用情绪识别系统。",
+   "idea_en": "Under EU law neurodata will usually be special-category personal data, and some uses of it should simply not happen.",
+   "idea_zh": "按欧盟法律，神经数据通常属于特殊类别的个人数据，有些用途根本就不应该出现。",
+   "note": "Published 3 June 2024; an explainer and a position, not binding law. For the UK regulator's view see ico-2023-tech-futures-neurotechnology.",
+   "note_zh": "2024 年 6 月 3 日发布；这是说明性和立场性文件，不是有约束力的法律。英国监管机构的看法见 ico-2023-tech-futures-neurotechnology。",
+   "verified": "page edps.europa.eu 2026-12-20",
+   "paper": {},
+   "added": "2026-12-20"
   },
   {
    "id": "feghhi-2024-case-against-brain-scores",
@@ -33616,7 +34987,7 @@
     "h": 638
    },
    "amber": true,
-   "n_works": 0
+   "n_works": 1
   },
   {
    "id": "jean-remi-king",
@@ -34021,7 +35392,7 @@
     "w": 800,
     "h": 532
    },
-   "n_works": 0
+   "n_works": 1
   },
   {
    "id": "anthropic-interpretability",
@@ -34059,7 +35430,7 @@
     "w": 128,
     "h": 128
    },
-   "n_works": 4
+   "n_works": 8
   },
   {
    "id": "arxiv",
@@ -35155,7 +36526,7 @@
     "w": 800,
     "h": 328
    },
-   "n_works": 0
+   "n_works": 1
   },
   {
    "id": "international-neuroethics-society",
@@ -35724,7 +37095,7 @@
     "w": 800,
     "h": 420
    },
-   "n_works": 0
+   "n_works": 2
   },
   {
    "id": "neurips",

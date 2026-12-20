@@ -1,0 +1,308 @@
+{
+ "build_dropped": [],
+ "media_problems": [
+  {
+   "id": "levy-2026-brain2qwerty",
+   "what": "arxiv-title-mismatch",
+   "key": "arxiv:2502.17480",
+   "source_title": "Brain-to-Text Decoding: A Non-invasive Approach via Typing",
+   "title": "Noninvasive decoding of typed sentences from human brain activity"
+  },
+  {
+   "id": "denk-2026-brain2music",
+   "what": "arxiv-title-mismatch",
+   "key": "arxiv:2307.11078",
+   "source_title": "Brain2Music: Reconstructing Music from Human Brain Activity",
+   "title": "Text-to-music generation models capture musical semantic representations in the human brain"
+  },
+  {
+   "id": "park-2025-sound-reconstruction",
+   "what": "arxiv-title-mismatch",
+   "key": "arxiv:2306.11629",
+   "source_title": "Sound reconstruction from human brain activity via a generative model with brain-like auditory features",
+   "title": "Natural sounds can be reconstructed from human neuroimaging data using deep neural network representation"
+  },
+  {
+   "id": "mesgarani-2012-attended-speaker",
+   "what": "image",
+   "url": "https://www.ucsf.edu/sites/default/files/legacy_files/most-read-image/hearing-most-read-04232012.jpg",
+   "error": "ValueError: too small (98, 114)"
+  }
+ ],
+ "research_dropped": [
+  {
+   "title": "BrainNet: A Multi-Person Brain-to-Brain Interface for Direct Collaboration Between Brains",
+   "url": "https://doi.org/10.1038/s41598-019-41895-7",
+   "why_dropped": "duplicate of jiang-2019-brainnet (foundation-transfer batch); verified here too (PubMed 30992474)",
+   "from": "dnt",
+   "batch": "bci-writing"
+  },
+  {
+   "title": "Human Mind Control of Rat Cyborg's Continuous Locomotion with Wireless Brain-to-Brain Interface",
+   "url": "https://doi.org/10.1038/s41598-018-36885-0",
+   "why_dropped": "duplicate of zhang-2019-human-rat-cyborg (foundation-transfer batch)",
+   "from": "dnt",
+   "batch": "bci-writing"
+  },
+  {
+   "title": "A Brain-to-Brain Interface for Real-Time Sharing of Sensorimotor Information",
+   "url": "https://doi.org/10.1038/srep01319",
+   "why_dropped": "duplicate of paisvieira-2013-rat-brain-to-brain (foundation-transfer batch)",
+   "from": "dnt",
+   "batch": "bci-writing"
+  },
+  {
+   "title": "Optogenetic stimulation of a hippocampal engram activates fear memory recall",
+   "url": "https://doi.org/10.1038/nature11028",
+   "why_dropped": "duplicate of liu-2012-engram-recall (brains batch)",
+   "from": "search",
+   "batch": "bci-writing"
+  },
+  {
+   "title": "Induction of speech arrest and counting errors with rapid-rate transcranial magnetic stimulation (Pascual-Leone et al., Neurology 1991)",
+   "url": "https://doi.org/10.1212/wnl.41.5.697",
+   "why_dropped": "off-topic: old-v1 item (PubMed 2027485, verified); historical disruption study, weaker fit than SAINT/SNT for TMS writing, and no image available",
+   "from": "old-v1",
+   "batch": "bci-writing"
+  },
+  {
+   "title": "Neural population control via deep image synthesis (Bashivan et al., Science 2019)",
+   "url": "https://doi.org/10.1126/science.aav9436",
+   "why_dropped": "duplicate of bashivan-2019-neural-population-control (convergence-alignment batch)",
+   "from": "dnt",
+   "batch": "bci-writing"
+  },
+  {
+   "title": "Human Replay Spontaneously Reorganizes Experience",
+   "url": "https://doi.org/10.1016/j.cell.2019.06.012",
+   "why_dropped": "duplicate of liu-2019-human-replay (already in decoding batch)",
+   "from": "search",
+   "batch": "brains"
+  },
+  {
+   "title": "Gallant lab Huth 2016 viewer at gallantlab.org/huth2016",
+   "url": "https://gallantlab.org/huth2016/",
+   "why_dropped": "broken link (does not load); entry uses https://gallantlab.org/brain-viewers/ instead",
+   "from": "search",
+   "batch": "brains"
+  },
+  {
+   "title": "Whole Brain Emulation: A Roadmap at fhi.ox.ac.uk",
+   "url": "https://www.fhi.ox.ac.uk/brain-emulation-roadmap-report.pdf",
+   "why_dropped": "broken link (FHI site offline); entry uses the futureofhumanityinstitute.org archive PDF",
+   "from": "search",
+   "batch": "brains"
+  },
+  {
+   "title": "BAAIWorm GitHub repository",
+   "url": "https://github.com/Jiang-Xinrui/BAAIWorm",
+   "why_dropped": "broken link (404); entry cites the paper only",
+   "from": "search",
+   "batch": "brains"
+  },
+  {
+   "title": "The brain dictionary (Nature Video)",
+   "url": "https://www.youtube.com/watch?v=k61nJkx5aDQ",
+   "why_dropped": "publisher video, not by the authors/lab; replaced by Huth's own talk",
+   "from": "search",
+   "batch": "brains"
+  },
+  {
+   "title": "Doris Tsao group October 2026 preprint on face reconstruction during unaware periods",
+   "url": "",
+   "why_dropped": "could not verify (only a secondary video mention)",
+   "from": "search",
+   "batch": "brains"
+  },
+  {
+   "title": "Harnessing the Universal Geometry of Embeddings",
+   "url": "https://arxiv.org/abs/2505.12540",
+   "why_dropped": "duplicate of jha-2025-vec2vec (foundation-transfer batch, transfer/features); verified and written here first, removed to avoid a double entry",
+   "from": "search",
+   "batch": "convergence-alignment"
+  },
+  {
+   "title": "Universal Sparse Autoencoders: Interpretable Cross-Model Concept Alignment",
+   "url": "https://arxiv.org/abs/2502.03714",
+   "why_dropped": "duplicate of thasarathan-2025-universal-saes (foundation-transfer batch); verified and written here first, removed to avoid a double entry",
+   "from": "search",
+   "batch": "convergence-alignment"
+  },
+  {
+   "title": "Preserved neural dynamics across animals performing similar behaviour",
+   "url": "https://doi.org/10.1038/s41586-023-06714-0",
+   "why_dropped": "duplicate of safaie-2023-preserved-dynamics (foundation-transfer batch, transfer/brains); verified and written here first, removed to avoid a double entry",
+   "from": "dnt",
+   "batch": "convergence-alignment"
+  },
+  {
+   "title": "Translating functional brain activity between humans and monkeys",
+   "url": "https://doi.org/10.64898/2026.10.01.755966",
+   "why_dropped": "duplicate of braunlich-2026-human-monkey-translation (foundation-transfer batch, transfer/brains); verified and written here first, removed to avoid a double entry",
+   "from": "dnt",
+   "batch": "convergence-alignment"
+  },
+  {
+   "title": "The Algonauts Project 2025 Challenge: How the Human Brain Makes Sense of Multimodal Movies",
+   "url": "https://arxiv.org/abs/2501.00504",
+   "why_dropped": "duplicate of gifford-2025-algonauts-2025 (foundation-transfer batch); verified and written here first, removed to avoid a double entry",
+   "from": "search",
+   "batch": "convergence-alignment"
+  },
+  {
+   "title": "A massive 7T fMRI dataset to bridge cognitive neuroscience and artificial intelligence",
+   "url": "https://doi.org/10.1038/s41593-021-00962-x",
+   "why_dropped": "duplicate of allen-2022-natural-scenes-dataset (decoding batch); verified and written here first, removed to avoid a double entry",
+   "from": "search",
+   "batch": "convergence-alignment"
+  },
+  {
+   "title": "A massive 7T fMRI dataset to bridge cognitive neuroscience and artificial intelligence",
+   "url": "https://doi.org/10.1038/s41593-021-00962-x",
+   "why_dropped": "duplicate of allen-2022-natural-scenes-dataset (convergence-alignment batch)",
+   "from": "search",
+   "batch": "decoding"
+  },
+  {
+   "title": "Human Replay Spontaneously Reorganizes Experience",
+   "url": "https://doi.org/10.1016/j.cell.2019.06.012",
+   "why_dropped": "duplicate of liu-2019-human-replay (brains batch); Amber's Memory row answered here by schreiner-2021-sleep-reactivation",
+   "from": "search",
+   "batch": "decoding"
+  },
+  {
+   "title": "Brain Perception Decoder demo screenshot",
+   "url": "https://aidemos.atmeta.com/brain-perception-decoder/",
+   "why_dropped": "screenshot shows a consent modal over film frames and the demo forbids redistributing its media; used the repository's own Figure 1 instead",
+   "from": "amber",
+   "batch": "decoding"
+  },
+  {
+   "title": "Estimating workload using EEG spectral power and ERPs in the n-back task (Brouwer et al. 2012)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22832068/",
+   "why_dropped": "verified, but replaced by hogervorst-2014-mental-workload (same TNO group, open-licence figure)",
+   "from": "old-v1",
+   "batch": "decoding"
+  },
+  {
+   "title": "Odor quality coding and categorization in human posterior piriform cortex (Howard et al. 2009)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19483688/",
+   "why_dropped": "verified; left out for lack of an allowed image, cited in the note of kehl-2024-odour-single-neurons",
+   "from": "old-v1",
+   "batch": "decoding"
+  },
+  {
+   "title": "Tool-use induces morphological updating of the body schema (Cardinali et al. 2009)",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0960982209011099",
+   "why_dropped": "off-topic: behavioural kinematics, no neural decoding; Body Schema row answered by hauser-2026-limb-ownership-meg",
+   "from": "old-v1",
+   "batch": "decoding"
+  },
+  {
+   "title": "Direction decoding of imagined hand movements using subject-specific features from parietal EEG (Sagila & Vinod 2022)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35901779/",
+   "why_dropped": "verified but minor; Intention row answered by haynes-2007-hidden-intentions",
+   "from": "old-v1",
+   "batch": "decoding"
+  },
+  {
+   "title": "Mental image reconstruction from human brain activity (Koide-Majima, Nishimoto & Majima, Neural Networks 2024)",
+   "url": "https://doi.org/10.1016/j.neunet.2023.11.024",
+   "why_dropped": "verified, but its claims are contested by an independent reanalysis (shirakawa-2025-imagery-reanalysis); kept only as context in that entry",
+   "from": "search",
+   "batch": "decoding"
+  },
+  {
+   "title": "Meta strives to transcribe what our brain sees into video (Le Monde, DNT meta2026dates)",
+   "url": "https://www.lemonde.fr/en/science/article/2026/12/15/meta-strives-to-transcribe-what-our-brain-sees-into-video-with-universal-ai-neuroscience-model_6804481_10.html",
+   "why_dropped": "press coverage, not a work; the decoder itself is careil-2026-brain-perception-decoder",
+   "from": "dnt",
+   "batch": "decoding"
+  },
+  {
+   "title": "Universal Neuralese: Cross-Family KV-Cache Communication for Multi-Agent LLM Swarms",
+   "url": "https://arxiv.org/abs/2612.08683",
+   "why_dropped": "verified, but left out to keep the latent sub-field focused (no image; overlaps cheng-2026-latent-audit as a foil); can be added later",
+   "from": "dnt",
+   "batch": "foundation-transfer"
+  },
+  {
+   "title": "MindEye2: Shared-Subject Models Enable fMRI-To-Image With 1 Hour of Data",
+   "url": "https://arxiv.org/abs/2403.11207",
+   "why_dropped": "duplicate of scotti-2024-mindeye2 in the decoding batch",
+   "from": "search",
+   "batch": "foundation-transfer"
+  },
+  {
+   "title": "Monkey-to-human transfer of brain-computer interface decoders (bioRxiv 2022)",
+   "url": "https://doi.org/10.1101/2022.11.12.515040",
+   "why_dropped": "duplicate of rizzoglio-2023-monkeys-to-humans (peer-reviewed version cited instead)",
+   "from": "dnt",
+   "batch": "foundation-transfer"
+  },
+  {
+   "title": "EEGPT: Pretrained Transformer for Universal and Reliable Representation of EEG Signals",
+   "url": "",
+   "why_dropped": "could not verify an identifier quickly; EEG sub-field already covered",
+   "from": "search",
+   "batch": "foundation-transfer"
+  },
+  {
+   "title": "Whole Brain Emulation as an Anchor for AI Welfare (Sturb, LessWrong, 26 Dec 2025)",
+   "url": "https://www.lesswrong.com/posts/ooCiXHFzoob8FiFDm/whole-brain-emulation-as-an-anchor-for-ai-welfare",
+   "why_dropped": "could not verify: LessWrong returned 429/Vercel checkpoint and the GreaterWrong mirror was unreachable from this machine",
+   "from": "dnt",
+   "batch": "interp-society"
+  },
+  {
+   "title": "Neuralink Receives FDA Approval to Launch LINK Pivotal Study (Neuralink, 25 Nov 2026)",
+   "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
+   "why_dropped": "duplicate of neuralink-2026-telepathy-device-control",
+   "from": "search",
+   "batch": "latest-2026-12"
+  },
+  {
+   "title": "Ethics of brain emulations (Sandberg 2014)",
+   "url": "https://doi.org/10.1080/0952813X.2014.895113",
+   "why_dropped": "could not verify content (publisher returns 403; no readable abstract)",
+   "from": "search",
+   "batch": "neuroethics"
+  },
+  {
+   "title": "Brain leaks and consumer neurotechnology (Ienca et al. 2018)",
+   "url": "https://doi.org/10.1038/nbt.4240",
+   "why_dropped": "could not verify content (paywalled; PubMed has no abstract)",
+   "from": "search",
+   "batch": "neuroethics"
+  },
+  {
+   "title": "Can a dish of brain cells be intelligent? Organoid intelligence, every experiment counted (Falkner 2026)",
+   "url": "https://doi.org/10.5281/zenodo.23909340",
+   "why_dropped": "could not verify: DOI returns 404 at Crossref/Zenodo",
+   "from": "dnt",
+   "batch": "organoid"
+  },
+  {
+   "title": "Indiana University news release on Brainoware (Dec 2023)",
+   "url": "https://news.iu.edu/",
+   "why_dropped": "original IU release page not found (old URL redirects to an unrelated story); used the co-author institution's (Cincinnati Children's) post for the image instead",
+   "from": "search",
+   "batch": "organoid"
+  },
+  {
+   "title": "J. Frankle & M. Carbin: The Lottery Ticket Hypothesis (YouTube)",
+   "url": "https://www.youtube.com/watch?v=s7DqRZVvRiQ",
+   "why_dropped": "third-party re-upload of the ICLR talk, not the authors' or the conference's channel",
+   "from": "search",
+   "batch": "weights"
+  },
+  {
+   "title": "Drag-and-Drop LLMs project video",
+   "url": "https://jerryliang24.github.io/static/videos/DnD_video.mp4",
+   "why_dropped": "broken link (404); open-licence figure used instead",
+   "from": "search",
+   "batch": "weights"
+  }
+ ],
+ "removed_since_last_build": []
+}

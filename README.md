@@ -30,7 +30,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 /add-work Kamitani lab, Brain-JEPA
 ```
 
-`/add-work` (in [`.claude/commands/`](.claude/commands/)) verifies the work against its source, finds an allowed image or video, writes it in both languages, rebuilds and commits locally. Rules: [`data/RESEARCH_BRIEF.md`](data/RESEARCH_BRIEF.md) (inclusion, verification, images) and [`data/SCHEMA.md`](data/SCHEMA.md) (data format and image licence rules).
+`/add-work` (in [`.claude/commands/`](.claude/commands/)) verifies the work against its source, finds an allowed image or video, writes it in both languages, rebuilds and publishes. Rules: [`data/RESEARCH_BRIEF.md`](data/RESEARCH_BRIEF.md) (inclusion, verification, images) and [`data/SCHEMA.md`](data/SCHEMA.md) (data format and image licence rules).
 
 | Script | Purpose |
 |---|---|
@@ -40,17 +40,13 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `python3 tools/validate.py data/raw/<file>.json` (or `--all`) | Check a batch: bilingual fields, taxonomy ids, image credits and licences, duplicates |
 | `python3 tools/build_data.py [--recheck]` | Merge batches, verify ids and videos, download and compress images to `assets/img/` (WebP, ≤ 800 px), write `data/entries.*`, catalogs and `llms.txt` |
 | `python3 tools/mktax.py` | Regenerate `data/taxonomy.json` (fields, sub-fields, vocabularies) |
-| `tools/release.sh <dir>` | Copy only the public files (`tools/release-files.txt`) into a release folder |
+| `tools/publish.sh "<message>"` | Validate all, rebuild, refuse on errors or unexpected removals, commit and push |
 
 ## Run locally
 
 ```bash
 ./serve.sh   # rebuilds data/ and serves http://localhost:8939
 ```
-
-## Publishing
-
-Only the files in [`tools/release-files.txt`](tools/release-files.txt) are public: `index.html`, `CNAME`, `.nojekyll`, `README.md`, `llms.txt`, `catalog.md`, `catalog.zh.md`, `assets/`, `data/entries.js`, `data/entries.json`, `data/details.json`. Research notes (`notes/`), raw batches, caches and tools stay private. All paths are relative, so the site works at https://realitydeslab.github.io/neural-reality-inspires/ and at https://neural.reality.design.
 
 ## Data layout
 
