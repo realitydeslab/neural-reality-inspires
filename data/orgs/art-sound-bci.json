@@ -1,0 +1,265 @@
+{
+ "batch": "art-sound-bci",
+ "orgs": [
+  {
+   "id": "alvin-lucier",
+   "name": "Alvin Lucier",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Alvin Lucier"
+   ],
+   "based": "US",
+   "based_zh": "美国",
+   "description": "American composer whose Music for Solo Performer (1965) was the first piece played with amplified brainwaves; much of his later work explores the physical behaviour of sound.",
+   "description_zh": "美国作曲家，1965 年的 Music for Solo Performer 是第一部用放大脑电波演奏的作品；他后来的许多作品探讨声音的物理行为。",
+   "note": "Start with Music for Solo Performer, the founding work of the whole 'brainwave music' line.",
+   "note_zh": "先看 Music for Solo Performer，它是整条“脑波音乐”脉络的起点。",
+   "known_for": [
+    "Music for Solo Performer (1965)",
+    "I am sitting in a room (1969)"
+   ],
+   "url": "https://brahms.ircam.fr/en/composer/alvin-lucier",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Alvin_Lucier_%28headshot%29.jpg/1280px-Alvin_Lucier_%28headshot%29.jpg",
+    "kind": "photo",
+    "credit": "Stephen Malagodi / Non Event, Wikimedia Commons (Le Laboratoire Cambridge, 2017)",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alvin_Lucier_(headshot).jpg"
+   }
+  },
+  {
+   "id": "richard-teitelbaum",
+   "name": "Richard Teitelbaum",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Richard Teitelbaum"
+   ],
+   "based": "US",
+   "based_zh": "美国",
+   "description": "Composer and synthesist (1939–2020), co-founder of Musica Elettronica Viva in Rome, who wired performers' brainwaves, heartbeat and breath into the Moog synthesizer from the late 1960s.",
+   "description_zh": "作曲家、合成器演奏家（1939–2020），罗马 Musica Elettronica Viva 的创始成员之一，自 1960 年代末起把表演者的脑电波、心跳和呼吸接入 Moog 合成器。",
+   "note": "In Tune (1968) is the key brainwave work; its schematic is in Rosenboom's Biofeedback and the Arts.",
+   "note_zh": "代表性的脑波作品是 In Tune（1968），电路图收在 Rosenboom 编的 Biofeedback and the Arts 中。",
+   "known_for": [
+    "In Tune (1968)",
+    "Musica Elettronica Viva"
+   ],
+   "url": "https://brahms.ircam.fr/en/composer/richard-teitelbaum"
+  },
+  {
+   "id": "david-rosenboom",
+   "name": "David Rosenboom",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "David Rosenboom"
+   ],
+   "based": "US",
+   "based_zh": "美国",
+   "description": "Composer and performer who has made brainwave music since the early 1970s, from Portable Gold and Philosophers' Stones and On Being Invisible to the four-person hyperscanning piece Ringing Minds (2014); editor of Biofeedback and the Arts.",
+   "description_zh": "作曲家、演奏家，自 1970 年代初起创作脑波音乐，从 Portable Gold and Philosophers' Stones、On Being Invisible 到 2014 年的四人超扫描作品 Ringing Minds；编有 Biofeedback and the Arts 一书。",
+   "note": "The most sustained body of EEG music; listen to the 2019 Black Truffle reissue Brainwave Music.",
+   "note_zh": "持续时间最长、最成体系的 EEG 音乐创作；可以先听 2019 年 Black Truffle 再版的 Brainwave Music。",
+   "known_for": [
+    "Portable Gold and Philosophers' Stones (1972)",
+    "On Being Invisible (1976–77)",
+    "Ringing Minds (2014)",
+    "Biofeedback and the Arts (1975/76)"
+   ],
+   "url": "https://davidrosenboom.com",
+   "image": {
+    "url": "https://images.squarespace-cdn.com/content/v1/5c11836af407b49fcf28218b/1558631662380-J6XLT0QALE32J8L7S205/brainwave.jpg",
+    "kind": "lab",
+    "credit": "Cover of Brainwave Music (Black Truffle 2019), from davidrosenboom.com",
+    "licence": "© David Rosenboom, from the lab page",
+    "source": "https://davidrosenboom.com/compositions-19711980"
+   }
+  },
+  {
+   "id": "lisa-park",
+   "name": "Lisa Park",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Lisa Park"
+   ],
+   "based": "US",
+   "based_zh": "美国",
+   "description": "Artist who works with biofeedback sensors (EEG, heart rate) to turn her own and participants' inner states into sound, water and light.",
+   "description_zh": "用生物反馈传感器（EEG、心率）把自己和参与者的内在状态转化为声音、水与光的艺术家。",
+   "known_for": [
+    "Eunoia (2013)",
+    "Eunoia II (2014)"
+   ],
+   "url": "https://www.thelisapark.com"
+  },
+  {
+   "id": "masaki-batoh",
+   "name": "Masaki Batoh",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Masaki Batoh"
+   ],
+   "based": "JP",
+   "based_zh": "日本",
+   "description": "Leader of the Japanese psychedelic band Ghost, who built the BPM (Brain Pulse Music) machine and used it on the 2012 album Brain Pulse Music.",
+   "description_zh": "日本迷幻乐队 Ghost 的主创；自制 BPM（Brain Pulse Music）机器，并用于 2012 年专辑 Brain Pulse Music。",
+   "known_for": [
+    "Brain Pulse Music (2012)",
+    "Ghost"
+   ],
+   "url": "https://www.dragcity.com/artists/masaki-batoh"
+  },
+  {
+   "id": "iccmr-plymouth",
+   "name": "Interdisciplinary Centre for Computer Music Research (ICCMR), University of Plymouth",
+   "type": "lab",
+   "fields": [
+    "art",
+    "bci"
+   ],
+   "people": [
+    "Eduardo Reck Miranda",
+    "Joel Eaton"
+   ],
+   "based": "Plymouth, UK",
+   "based_zh": "英国普利茅斯",
+   "description": "Eduardo Miranda's centre for computer music, where brain–computer music interfacing (BCMI) was developed for people with severe disability, leading to the Paramusical Ensemble.",
+   "description_zh": "Eduardo Miranda 领导的计算机音乐研究中心，为重度残障者开发脑机音乐接口（BCMI），并由此组建 Paramusical Ensemble。",
+   "note": "Read the 2011 Music and Medicine paper, then watch the Activating Memory excerpt; Miranda's Guide to Brain-Computer Music Interfacing (2014) is the field's handbook.",
+   "note_zh": "先读 2011 年 Music and Medicine 的论文，再看 Activating Memory 的演出片段；Miranda 编的 Guide to Brain-Computer Music Interfacing（2014）是这个领域的手册。",
+   "known_for": [
+    "Activating Memory (2015)",
+    "BCMI for locked-in syndrome (2011)",
+    "The Space Between Us (2014)"
+   ],
+   "url": "https://www.plymouth.ac.uk/research/iccmr",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Eduardo_Reck_Miranda_2011b.jpg/1280px-Eduardo_Reck_Miranda_2011b.jpg",
+    "kind": "photo",
+    "credit": "Andy Miah, Wikimedia Commons: Eduardo Reck Miranda, 2011",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eduardo_Reck_Miranda_2011b.jpg"
+   }
+  },
+  {
+   "id": "kubler-wuerzburg",
+   "name": "Kübler group, Interventionspsychologie, University of Würzburg",
+   "type": "lab",
+   "fields": [
+    "art",
+    "bci"
+   ],
+   "people": [
+    "Andrea Kübler"
+   ],
+   "based": "Würzburg, DE",
+   "based_zh": "德国维尔茨堡",
+   "description": "Andrea Kübler's chair, which develops brain–computer interfaces for people with ALS and locked-in syndrome, including P300 Brain Painting used at home by artists with ALS.",
+   "description_zh": "Andrea Kübler 的教席，为 ALS 与闭锁综合征患者开发脑机接口，其中包括被 ALS 艺术家在家使用的 P300 脑绘画。",
+   "known_for": [
+    "Brain Painting (with Adi Hösle)",
+    "BackHome (EU FP7)",
+    "Heide Pfützner exhibitions (2013–2014)"
+   ],
+   "url": "https://www.psychologie.uni-wuerzburg.de/int/projekte/brain-painting/"
+  },
+  {
+   "id": "adi-hoesle",
+   "name": "Adi Hösle",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Adi Hösle"
+   ],
+   "based": "Germany",
+   "based_zh": "德国",
+   "description": "Artist and former intensive-care nurse (born 1959) who co-developed Brain Painting from BCI software for locked-in patients and showed it at Ars Electronica in 2012.",
+   "description_zh": "艺术家，曾为重症监护护士（1959 年生），从为闭锁患者开发的脑机接口软件出发共同发展出脑绘画，并于 2012 年在 Ars Electronica 展出。",
+   "known_for": [
+    "Brain Painting",
+    "Pingo ergo sum (Ars Electronica Center, 2012)"
+   ],
+   "url": "https://ars.electronica.art/mediaservice/en/2012/04/03/exhibition-opening-pingo-ergo-sum/"
+  },
+  {
+   "id": "thomas-deuel",
+   "name": "Thomas Deuel (DXARTS Art + Brain Lab)",
+   "type": "artist",
+   "fields": [
+    "art",
+    "bci"
+   ],
+   "people": [
+    "Thomas Deuel",
+    "Juan Pampin"
+   ],
+   "based": "Seattle, US",
+   "based_zh": "美国西雅图",
+   "description": "Neurologist, neuroscientist and sound artist at the University of Washington's DXARTS and the Swedish Neuroscience Institute who built the Encephalophone, an EEG instrument for people with motor disability.",
+   "description_zh": "华盛顿大学 DXARTS 与 Swedish Neuroscience Institute 的神经科医生、神经科学家兼声音艺术家，开发了为运动障碍者设计的 EEG 乐器 Encephalophone。",
+   "known_for": [
+    "The Encephalophone (2017)",
+    "Performing with the Brain (2019)",
+    "Encephalophone clinical pilot (2025)"
+   ],
+   "url": "https://dxarts.washington.edu/people/thomas-deuel"
+  },
+  {
+   "id": "nathan-copeland",
+   "name": "Nathan Copeland",
+   "type": "artist",
+   "fields": [
+    "art",
+    "bci"
+   ],
+   "people": [
+    "Nathan Copeland"
+   ],
+   "based": "US",
+   "based_zh": "美国",
+   "description": "Long-term participant in the University of Pittsburgh intracortical BCI study (implanted 2014) who draws with his implants, sold BCI-drawn NFTs and showed work in the 2023 BCI Exhibit.",
+   "description_zh": "匹兹堡大学皮层内脑机接口研究的长期参与者（2014 年植入），用植入物画画，出售过用脑机接口画的 NFT，并参加了 2023 年的 BCI 艺术展。",
+   "known_for": [
+    "Using BCI to Draw a Cat! (2021)",
+    "The BCI Exhibit (2023)"
+   ],
+   "url": "https://blackrockneurotech.com/insights/nathan-copeland-bci-pioneer/"
+  },
+  {
+   "id": "audrey-crews",
+   "name": "Audrey Crews (NeuraArt Studio)",
+   "type": "artist",
+   "fields": [
+    "art",
+    "bci"
+   ],
+   "people": [
+    "Audrey Crews"
+   ],
+   "based": "US",
+   "based_zh": "美国",
+   "description": "Neuralink trial participant who makes abstract digital art by controlling a cursor with her implant and sells prints through her NeuraArt Studio.",
+   "description_zh": "Neuralink 试验参与者，用植入物控制光标创作抽象数字艺术，并通过自己的 NeuraArt Studio 出售版画。",
+   "known_for": [
+    "Art made with Neuralink Telepathy (2025–2026)"
+   ],
+   "url": "https://neuraartstudio.com/"
+  }
+ ]
+}

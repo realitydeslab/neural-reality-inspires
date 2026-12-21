@@ -11,7 +11,8 @@
   const COLS = TAX.collections || [];
   const UPDATES = DATA.updates || [];
   let ORGS = DATA.orgs || [];
-  const VIEWS = ["atlas", ...(UPDATES.length ? ["new"] : []), ...FIELDS.map((f) => f.id), "orgs", "works", "papers", "starred"];
+  const ART = FIELDS.filter((f) => f.id === "art").map((f) => f.id);  // the art column sits up front, next to What's New
+  const VIEWS = ["atlas", ...(UPDATES.length ? ["new"] : []), ...ART, ...FIELDS.map((f) => f.id).filter((id) => !ART.includes(id)), "orgs", "works", "papers", "starred"];
   const FILTERED = ["works", "papers"];
   const ERAS = [["2009", 0, 2009, "≤2009"], ["2010", 2010, 2019, "2010–19"], ["2020", 2020, 2023, "2020–23"], ["2024", 2024, 2025, "2024–25"], ["2026", 2026, 2030, "2026"]];
 

@@ -125,6 +125,17 @@ FIELDS = [
         S("minds","Organoids, emulations & digital minds","类器官、仿真与数字心智","Moral status and research ethics for brain tissue in a dish and brains copied into software.","培养皿中的脑组织与被复制进软件的大脑的道德地位与研究伦理。"),
         S("models","Model welfare & model internals","模型福利与模型内部","The mirror side: whether AI systems could matter morally, and what follows for probing, editing, retiring and preserving their weights.","镜像的一面：AI 系统是否可能具有道德意义，以及这对探查、编辑、退役与保存其权重意味着什么。"),
         S("culture","Stories & futures","故事与未来","Fiction and speculation about minds that can be read, copied or translated.","关于可被读取、复制或翻译的心智的小说与推想。")]),
+ dict(id="art", en="Neural Art", zh="神经艺术",
+  desc_en="Art made with these technologies, not only about them: brainwave music since Alvin Lucier's 1965 alpha-wave concert, installations and performances driven by EEG, artworks built on fMRI decoding of mental images, living neurons and organoids that draw and play, art read out of neural networks treated as brains, connectomes turned into images, and works made by people who use a brain–computer interface.",
+  desc_zh="用这些技术做出来的艺术，而不只是关于它们的艺术：从 Alvin Lucier 1965 年的 α 波音乐会开始的脑波音乐，由 EEG 驱动的装置与表演，建立在 fMRI 心像解码之上的作品，会画画、会演奏的活体神经元与类器官，把神经网络当作大脑来读取的艺术，被转化为图像的连接组，以及脑机接口使用者自己的创作。",
+  subs=[S("sound","Brainwave music & sound","脑波音乐与声音","Concerts, compositions and instruments played with EEG and other brain signals, from Lucier and Rosenboom to brain–computer music interfaces.","用 EEG 等脑信号演奏的音乐会、作品与乐器，从 Lucier、Rosenboom 到脑机音乐接口。"),
+        S("visual","Brain-data visuals & installations","脑数据视觉与装置","Images, sculptures, light and spaces generated from recorded brain activity.","由记录到的脑活动生成的图像、雕塑、光与空间。"),
+        S("decoded","Decoded minds & dream images","被解码的心智与梦境图像","Artworks built on fMRI or EEG reconstructions of what someone sees, imagines or dreams.","建立在 fMRI 或 EEG 对所见、所想、所梦之重建上的作品。"),
+        S("performance","Performance & shared brains","表演与共享的大脑","Live works in which performers and audiences are wired up, from mutual gaze to brain operas and synchronised crowds.","表演者与观众接上设备的现场作品，从相互凝视到脑歌剧与同步的人群。"),
+        S("living","Living neurons as artists","作为艺术家的活体神经元","Semi-living artworks: cultured neurons and organoids that draw, play or listen.","半活体艺术：会画画、演奏或聆听的培养神经元与类器官。"),
+        S("machine","Neural networks as brains","作为大脑的神经网络","Art made by looking inside artificial networks the way neuroscience looks inside brains: dreams, features and latent spaces.","像神经科学观察大脑那样观察人工网络而做出的艺术：梦境、特征与潜空间。"),
+        S("connectome","Connectomes & neuroimaging as art","作为艺术的连接组与神经影像","Wiring diagrams, cell labelling and brain scans turned into images, prints and films.","把接线图、细胞标记与脑扫描转化为图像、版画与影片。"),
+        S("bci","Art by BCI users","脑机接口使用者的创作","Paintings, music and writing made by people who create through a brain–computer interface.","通过脑机接口进行创作的人所完成的绘画、音乐与文字。")]),
 ]
 
 GROUPS = [
@@ -132,6 +143,7 @@ GROUPS = [
  {"id": "meet", "en": "Where brains and models meet", "zh": "大脑与模型相遇", "fields": ["alignment", "convergence", "foundation", "transfer"]},
  {"id": "rw", "en": "Reading and writing brains", "zh": "读写大脑", "fields": ["decoding", "bci", "writing"]},
  {"id": "machines", "en": "Machines and living tissue as brains", "zh": "作为大脑的机器与活组织", "fields": ["interp", "weights", "organoid", "society"]},
+ {"id": "art", "en": "Art made with it", "zh": "用它创作的艺术", "fields": ["art"]},
 ]
 
 SYSTEMS = [
@@ -158,6 +170,7 @@ KINDS = [
  ["paper", "Paper", "论文"], ["review", "Review / perspective", "综述与观点"], ["dataset", "Dataset", "数据集"], ["model", "Model", "模型"],
  ["tool", "Tool / method", "工具与方法"], ["demo", "Demo", "演示"], ["device", "Device / product", "设备与产品"], ["trial", "Clinical trial", "临床试验"],
  ["project", "Project / programme", "项目与计划"], ["talk", "Talk / video", "演讲与视频"], ["policy", "Law / policy", "法律与政策"], ["book", "Book / fiction", "书籍与小说"],
+ ["artwork", "Artwork / installation", "艺术作品与装置"], ["performance", "Performance / concert", "表演与音乐会"], ["music", "Music / sound work", "音乐与声音作品"], ["film", "Film / moving image", "影片与影像"],
 ]
 STATUS = [["peer-reviewed", "Peer-reviewed", "同行评审"], ["preprint", "Preprint", "预印本"], ["other", "Not a paper", "非论文"]]
 ORG_TYPES = [
@@ -166,6 +179,7 @@ ORG_TYPES = [
  ["industry", "Industry labs & companies", "企业实验室与公司", "AI labs, neurotech and biocomputing companies.", "AI 实验室、神经技术与生物计算公司。"],
  ["consortium", "Institutes & consortia", "研究所与联盟", "Institutes, consortia and big-science projects.", "研究所、联盟与大科学项目。"],
  ["resource", "Datasets & resources", "数据集与资源", "Shared data, benchmarks and tools.", "共享数据、基准与工具。"],
+ ["artist", "Artists & studios", "艺术家与工作室", "Artists, studios and art–science labs making work with brains and neural networks.", "用大脑与神经网络创作的艺术家、工作室与艺术科学实验室。"],
  ["venue", "Where it is published", "发表在哪里", "Conferences, journals and workshops where this work appears.", "这类工作出现的会议、期刊与研讨会。"],
 ]
 COLLECTIONS = [

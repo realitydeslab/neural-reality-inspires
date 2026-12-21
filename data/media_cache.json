@@ -20508,5 +20508,1443 @@
 "src": "assets/img/3d81a56c05445c22.webp",
 "w": 800,
 "h": 800
+},
+"video:youtube:enx-vyWn7UU": {
+"url": "https://www.youtube.com/watch?v=enx-vyWn7UU",
+"ok": true,
+"platform": "youtube",
+"id": "enx-vyWn7UU",
+"title": "Pierre Huyghe: UUmwelt | Serpentine",
+"author": "Serpentine",
+"thumbnail": "https://i.ytimg.com/vi/enx-vyWn7UU/hqdefault.jpg"
+},
+"video:youtube:AN3CM7WBmBA": {
+"url": "https://www.youtube.com/watch?v=AN3CM7WBmBA",
+"ok": true,
+"platform": "youtube",
+"id": "AN3CM7WBmBA",
+"title": "Sónar+D CCCB 2020 Music: \"Daito Manabe: morphecore\"",
+"author": "Sónar+D | Archive",
+"thumbnail": "https://i.ytimg.com/vi/AN3CM7WBmBA/hqdefault.jpg"
+},
+"video:youtube:NKqlwUOwF88": {
+"url": "https://www.youtube.com/watch?v=NKqlwUOwF88",
+"ok": true,
+"platform": "youtube",
+"id": "NKqlwUOwF88",
+"title": "Squid - Pamphlets (Official Audio)",
+"author": "Squid",
+"thumbnail": "https://i.ytimg.com/vi/NKqlwUOwF88/hqdefault.jpg"
+},
+"video:youtube:DwcKed26KQ8": {
+"url": "https://www.youtube.com/watch?v=DwcKed26KQ8",
+"ok": true,
+"platform": "youtube",
+"id": "DwcKed26KQ8",
+"title": "Maison book girl / 夢 / MV",
+"author": "Maison book girl",
+"thumbnail": "https://i.ytimg.com/vi/DwcKed26KQ8/hqdefault.jpg"
+},
+"video:youtube:PM5Ui5KwmXQ": {
+"url": "https://www.youtube.com/watch?v=PM5Ui5KwmXQ",
+"ok": true,
+"platform": "youtube",
+"id": "PM5Ui5KwmXQ",
+"title": "MEART - the Semi Living Artist",
+"author": "Guy Ben-Ary",
+"thumbnail": "https://i.ytimg.com/vi/PM5Ui5KwmXQ/hqdefault.jpg"
+},
+"doi:10.3389/neuro.12.005.2007": {
+"doi": "10.3389/neuro.12.005.2007",
+"ok": true,
+"type": "doi",
+"title": "MEART: The semi-living artist",
+"authors": [
+"Douglas J. Bakkum"
+],
+"n_authors": 1,
+"year": 2007,
+"venue": "Frontiers in Neurorobotics",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.3389/neuro.12.005.2007"
+},
+"video:youtube:aaIJoXlXHZM": {
+"url": "https://www.youtube.com/watch?v=aaIJoXlXHZM",
+"ok": true,
+"platform": "youtube",
+"id": "aaIJoXlXHZM",
+"title": "Silent Barrage",
+"author": "Guy Ben-Ary",
+"thumbnail": "https://i.ytimg.com/vi/aaIJoXlXHZM/hqdefault.jpg"
+},
+"video:youtube:99S6TEDT0w8": {
+"url": "https://www.youtube.com/watch?v=99S6TEDT0w8",
+"ok": true,
+"platform": "youtube",
+"id": "99S6TEDT0w8",
+"title": "In Potentia",
+"author": "Guy Ben-Ary",
+"thumbnail": "https://i.ytimg.com/vi/99S6TEDT0w8/hqdefault.jpg"
+},
+"video:youtube:8yGsmU4hryg": {
+"url": "https://www.youtube.com/watch?v=8yGsmU4hryg",
+"ok": true,
+"platform": "youtube",
+"id": "8yGsmU4hryg",
+"title": "The Premier of cellF (2015)",
+"author": "Guy Ben-Ary",
+"thumbnail": "https://i.ytimg.com/vi/8yGsmU4hryg/hqdefault.jpg"
+},
+"video:youtube:O2sWa23PyTU": {
+"url": "https://www.youtube.com/watch?v=O2sWa23PyTU",
+"ok": true,
+"platform": "youtube",
+"id": "O2sWa23PyTU",
+"title": "Music for Surrogate Performer",
+"author": "Guy Ben-Ary",
+"thumbnail": "https://i.ytimg.com/vi/O2sWa23PyTU/hqdefault.jpg"
+},
+"video:youtube:ysGUO5vsRJE": {
+"url": "https://www.youtube.com/watch?v=ysGUO5vsRJE",
+"ok": true,
+"platform": "youtube",
+"id": "ysGUO5vsRJE",
+"title": "Revivification - Video Documentation",
+"author": "Guy Ben-Ary",
+"thumbnail": "https://i.ytimg.com/vi/ysGUO5vsRJE/hqdefault.jpg"
+},
+"video:youtube:FTxXHvZRLHM": {
+"url": "https://www.youtube.com/watch?v=FTxXHvZRLHM",
+"ok": true,
+"platform": "youtube",
+"id": "FTxXHvZRLHM",
+"title": "Research Trailer | Brain Processing Unit - 生命とコンピューターが融合する未来 -",
+"author": "ソフトバンク（SoftBank）",
+"thumbnail": "https://i.ytimg.com/vi/FTxXHvZRLHM/hqdefault.jpg"
+},
+"video:vimeo:210205037": {
+"url": "https://vimeo.com/210205037",
+"ok": true,
+"platform": "vimeo",
+"id": "210205037",
+"embeddable": true,
+"title": "Self Reflected - A First Look",
+"thumbnail": "https://i.vimeocdn.com/video/625932971-b8b4d93ffc5aea6e71fed90907ee158691bb741c53e49a8df4c53eeee97b56b5-d?f=webp&region=us"
+},
+"doi:10.1038/nature06293": {
+"doi": "10.1038/nature06293",
+"ok": true,
+"type": "doi",
+"title": "Transgenic strategies for combinatorial expression of fluorescent proteins in the nervous system",
+"authors": [
+"Jean Livet",
+"Tamily A. Weissman",
+"Hyuno Kang",
+"Ryan W. Draft",
+"Ju Lu",
+"Robyn A. Bennis",
+"…"
+],
+"n_authors": 8,
+"year": 2007,
+"venue": "Nature",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://www.springer.com/tdm",
+"is_cc": false,
+"url": "https://doi.org/10.1038/nature06293"
+},
+"video:youtube:GCdpUTbLHsM": {
+"url": "https://www.youtube.com/watch?v=GCdpUTbLHsM",
+"ok": true,
+"platform": "youtube",
+"id": "GCdpUTbLHsM",
+"title": "science matters/ machine minds with Refik Anadol/",
+"author": "allen institute",
+"thumbnail": "https://i.ytimg.com/vi/GCdpUTbLHsM/hqdefault.jpg"
+},
+"doi:10.23915/distill.00007": {
+"doi": "10.23915/distill.00007",
+"ok": true,
+"type": "doi",
+"title": "Feature Visualization",
+"authors": [
+"Chris Olah",
+"Alexander Mordvintsev",
+"Ludwig Schubert"
+],
+"n_authors": 3,
+"year": 2017,
+"venue": "Distill",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.23915/distill.00007"
+},
+"doi:10.23915/distill.00012": {
+"doi": "10.23915/distill.00012",
+"ok": true,
+"type": "doi",
+"title": "Differentiable Image Parameterizations",
+"authors": [
+"Alexander Mordvintsev",
+"Nicola Pezzotti",
+"Ludwig Schubert",
+"Chris Olah"
+],
+"n_authors": 4,
+"year": 2018,
+"venue": "Distill",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.23915/distill.00012"
+},
+"doi:10.23915/distill.00015": {
+"doi": "10.23915/distill.00015",
+"ok": true,
+"type": "doi",
+"title": "Activation Atlas",
+"authors": [
+"Shan Carter",
+"Zan Armstrong",
+"Ludwig Schubert",
+"Ian Johnson",
+"Chris Olah"
+],
+"n_authors": 5,
+"year": 2019,
+"venue": "Distill",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.23915/distill.00015"
+},
+"video:vimeo:246047871": {
+"url": "https://vimeo.com/246047871",
+"ok": true,
+"platform": "vimeo",
+"id": "246047871",
+"embeddable": true,
+"title": "Submission for NIPS 2017",
+"thumbnail": "https://i.vimeocdn.com/video/671365202-2f2ca7691d9a153a2bc2096b83198c870ee6533b453b6440147fd8171072e8a8-d?f=webp&region=us"
+},
+"video:youtube:Gu0MkmynWkw": {
+"url": "https://www.youtube.com/watch?v=Gu0MkmynWkw",
+"ok": true,
+"platform": "youtube",
+"id": "Gu0MkmynWkw",
+"title": "What convolutional neural networks see",
+"author": "Gene Kogan",
+"thumbnail": "https://i.ytimg.com/vi/Gu0MkmynWkw/hqdefault.jpg"
+},
+"video:vimeo:213923669": {
+"url": "https://vimeo.com/213923669",
+"ok": true,
+"platform": "vimeo",
+"id": "213923669",
+"embeddable": true,
+"title": "Machine Learning Porn",
+"thumbnail": "https://i.vimeocdn.com/video/645532387-66a34be2bd0155f1582ced9f37cb226ae40760d600be8c4c9edf83a2c69988fe-d?f=webp&region=us"
+},
+"video:vimeo:219526743": {
+"url": "https://vimeo.com/219526743",
+"ok": true,
+"platform": "vimeo",
+"id": "219526743",
+"embeddable": true,
+"title": "Latent Space (9 minute exract)",
+"thumbnail": "https://i.vimeocdn.com/video/652602515-78aee2b3628f58a037d812e3c040a49cc5c6e279fbf64d4a8f377e54ff730fd6-d?f=webp&region=us"
+},
+"video:vimeo:206500912": {
+"url": "https://vimeo.com/206500912",
+"ok": true,
+"platform": "vimeo",
+"id": "206500912",
+"embeddable": true,
+"title": "Closed Loop (extract)",
+"thumbnail": "https://i.vimeocdn.com/video/1683925120-4c4eebffd0ef5e7fbf4ae8fb69e3f257687f62dff24a66ebad38f865e9dfba4f-d?f=webp&region=us"
+},
+"video:vimeo:260612034": {
+"url": "https://vimeo.com/260612034",
+"ok": true,
+"platform": "vimeo",
+"id": "260612034",
+"embeddable": true,
+"title": "Learning to see: Gloomy Sunday (2017)",
+"thumbnail": "https://i.vimeocdn.com/video/1604699068-89cc1952bce06668bac2f0dde8dab2c39eda16184d06fb4ca2d3328742b7fcb4-d?f=webp&region=us"
+},
+"video:vimeo:486087661": {
+"url": "https://vimeo.com/486087661",
+"ok": true,
+"platform": "vimeo",
+"id": "486087661",
+"embeddable": true,
+"title": "Memo Akten - &quot;Deep Meditations&quot; (2018) at UCCA Center for Contemporary Art, Beijing, CN (2020)",
+"thumbnail": "https://i.vimeocdn.com/video/1604700096-e3de3e180f1b75e246ed3c93aadd714a3530bca1db75d27b8230590a4258a1a8-d?f=webp&region=us"
+},
+"video:vimeo:298000366": {
+"url": "https://vimeo.com/298000366",
+"ok": true,
+"platform": "vimeo",
+"id": "298000366",
+"embeddable": true,
+"title": "Memories of Passersby I by Mario Klingemann",
+"thumbnail": "https://i.vimeocdn.com/video/736490421-8e50e2ff6a046186226d6d775ae2713dc82c8c9b10e4908cb56d9c348338882e-d?f=webp&region=us"
+},
+"video:vimeo:778348607": {
+"url": "https://vimeo.com/778348607",
+"ok": true,
+"platform": "vimeo",
+"id": "778348607",
+"embeddable": true,
+"title": "Unsupervised - MoMA",
+"thumbnail": "https://i.vimeocdn.com/video/1713514885-df40dcb6e801761f44cf37702abf1ef1d8c1e9429fd401458660c6bf5eb95428-d?f=webp&region=us"
+},
+"video:vimeo:1195133272": {
+"url": "https://vimeo.com/1195133272",
+"ok": true,
+"platform": "vimeo",
+"id": "1195133272",
+"embeddable": true,
+"title": "artefact(s): LeNet-1 (prototype)",
+"thumbnail": "https://i.vimeocdn.com/video/2160943513-0fb2947636aee45214464ea8e48377577692f3935673f21adf2042e9259e3fc8-d?f=webp&region=us"
+},
+"video:vimeo:239325478": {
+"url": "https://vimeo.com/239325478",
+"ok": true,
+"platform": "vimeo",
+"id": "239325478",
+"embeddable": true,
+"title": "Portable Gold and Philosophers&#x27; Stones + Music for Unstable Circuits at CalArts Digital Arts Expo 2017",
+"thumbnail": "https://i.vimeocdn.com/video/662287447-f9a706e5e4b74dee3cd369757bbc9ae457951fd811ec04881c2f53272592ea53-d?f=webp&region=us"
+},
+"video:vimeo:65175792": {
+"url": "https://vimeo.com/65175792",
+"ok": true,
+"platform": "vimeo",
+"id": "65175792",
+"embeddable": true,
+"title": "Eunoia",
+"thumbnail": "https://i.vimeocdn.com/video/436219161-550b55d7bd750faad6bcafa02624d995897203473e341ccb0285b8c581058d9e-d?f=webp&region=us"
+},
+"doi:10.3389/fnhum.2017.00213": {
+"doi": "10.3389/fnhum.2017.00213",
+"ok": true,
+"type": "doi",
+"title": "The Encephalophone: A Novel Musical Biofeedback Device using Conscious Control of Electroencephalogram (EEG)",
+"authors": [
+"Thomas A. Deuel",
+"Juan Pampin",
+"Jacob Sundstrom",
+"Felix Darvas"
+],
+"n_authors": 4,
+"year": 2017,
+"venue": "Frontiers in Human Neuroscience",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.3389/fnhum.2017.00213"
+},
+"doi:10.1177/1943862111399290": {
+"doi": "10.1177/1943862111399290",
+"ok": true,
+"type": "doi",
+"title": "Brain-Computer Music Interfacing (BCMI): From Basic Research to the Real World of Special Needs",
+"authors": [
+"E. R. Miranda",
+"W. L. Magee",
+"J. J. Wilson",
+"J. Eaton",
+"R. Palaniappan"
+],
+"n_authors": 5,
+"year": 2011,
+"venue": "Music and Medicine",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1177/1943862111399290"
+},
+"video:vimeo:134839600": {
+"url": "https://vimeo.com/134839600",
+"ok": true,
+"platform": "vimeo",
+"id": "134839600",
+"embeddable": true,
+"title": "CMMR 2015 concert performances - highlights",
+"thumbnail": "https://i.vimeocdn.com/video/528512631-61bbd049ab8cc4e79b057df5713701294d974e5d16abb64d2d3c928dc0d4822f-d?f=webp&region=us"
+},
+"video:vimeo:116013316": {
+"url": "https://vimeo.com/116013316",
+"ok": true,
+"platform": "vimeo",
+"id": "116013316",
+"embeddable": true,
+"title": "The Space Between Us",
+"thumbnail": "https://i.vimeocdn.com/video/502791857-579cd0950a65eb665d6278f4e23adc30e0c7515f2fb4613e0d7b0f77a15adf5d-d?f=webp&region=us"
+},
+"doi:10.3389/fnins.2010.00182": {
+"doi": "10.3389/fnins.2010.00182",
+"ok": true,
+"type": "doi",
+"title": "Brain Painting: First Evaluation of a New Brain–Computer Interface Application with ALS-Patients and Healthy Volunteers",
+"authors": [
+"Jana I. Münßinger",
+"Sebastian Halder",
+"Sonja C. Kleih",
+"Adrian Furdea",
+"Valerio Raco",
+"Adi Hösle",
+"…"
+],
+"n_authors": 7,
+"year": 2010,
+"venue": "Frontiers in Neuroscience",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.3389/fnins.2010.00182"
+},
+"video:youtube:D61ewavGWL8": {
+"url": "https://www.youtube.com/watch?v=D61ewavGWL8",
+"ok": true,
+"platform": "youtube",
+"id": "D61ewavGWL8",
+"title": "Pingo Ergo Sum, Ars Electronica Center, Deep Space",
+"author": "Ars Electronica",
+"thumbnail": "https://i.ytimg.com/vi/D61ewavGWL8/hqdefault.jpg"
+},
+"video:youtube:7Ktu1Yfxp0U": {
+"url": "https://www.youtube.com/watch?v=7Ktu1Yfxp0U",
+"ok": true,
+"platform": "youtube",
+"id": "7Ktu1Yfxp0U",
+"title": "Using BCI to Draw a Cat!",
+"author": "BCI Can Do Better",
+"thumbnail": "https://i.ytimg.com/vi/7Ktu1Yfxp0U/hqdefault.jpg"
+},
+"video:youtube:eW0jn7jAe1w": {
+"url": "https://www.youtube.com/watch?v=eW0jn7jAe1w",
+"ok": true,
+"platform": "youtube",
+"id": "eW0jn7jAe1w",
+"title": "A mind controlled masterpiece: James Johnson creates art in Photoshop with BCI",
+"author": "Blackrock Neurotech",
+"thumbnail": "https://i.ytimg.com/vi/eW0jn7jAe1w/hqdefault.jpg"
+},
+"video:youtube:R03-DWvWmAY": {
+"url": "https://www.youtube.com/watch?v=R03-DWvWmAY",
+"ok": true,
+"platform": "youtube",
+"id": "R03-DWvWmAY",
+"title": "Neuralnauts | Audrey",
+"author": "Neuralink",
+"thumbnail": "https://i.ytimg.com/vi/R03-DWvWmAY/hqdefault.jpg"
+},
+"video:youtube:T6E5hAdhgUQ": {
+"url": "https://www.youtube.com/watch?v=T6E5hAdhgUQ",
+"ok": true,
+"platform": "youtube",
+"id": "T6E5hAdhgUQ",
+"title": "Wirehead: Music Created From Brain Signals | SIGGY (Official Music Video + Behind the Scenes)",
+"author": "Siggy",
+"thumbnail": "https://i.ytimg.com/vi/T6E5hAdhgUQ/hqdefault.jpg"
+},
+"video:vimeo:21252134": {
+"url": "https://vimeo.com/21252134",
+"ok": true,
+"platform": "vimeo",
+"id": "21252134",
+"embeddable": true,
+"title": "The Ascent, interface testing round 2",
+"thumbnail": "https://i.vimeocdn.com/video/136594114-d42f92e71d5f7ff92667184cb4cb87c4fb763e16ea9f28470a59db67f790478c-d?f=webp&region=us"
+},
+"video:youtube:SVKr8CpBGcg": {
+"url": "https://www.youtube.com/watch?v=SVKr8CpBGcg",
+"ok": true,
+"platform": "youtube",
+"id": "SVKr8CpBGcg",
+"title": "Mind Art",
+"author": "Jody Xiong",
+"thumbnail": "https://i.ytimg.com/vi/SVKr8CpBGcg/hqdefault.jpg"
+},
+"video:vimeo:67714066": {
+"url": "https://vimeo.com/67714066",
+"ok": true,
+"platform": "vimeo",
+"id": "67714066",
+"embeddable": true,
+"title": "NeuroKnitting",
+"thumbnail": "https://i.vimeocdn.com/video/439724464-f7f42aa0cc0ceca3e2a3f77435241b383bc0da959d8d6bf4d87811a55d87bbe8-d?f=webp&region=us"
+},
+"video:youtube:ZQmA5X47ewU": {
+"url": "https://www.youtube.com/watch?v=ZQmA5X47ewU",
+"ok": true,
+"platform": "youtube",
+"id": "ZQmA5X47ewU",
+"title": "INTERACTIVE BRAINLIGHT- Brain Sculpture Lights Up Your Thoughts",
+"author": "Laura Jade",
+"thumbnail": "https://i.ytimg.com/vi/ZQmA5X47ewU/hqdefault.jpg"
+},
+"video:vimeo:264369157": {
+"url": "https://vimeo.com/264369157",
+"ok": true,
+"platform": "vimeo",
+"id": "264369157",
+"embeddable": true,
+"title": "Engram : Data Sculpture for Melting Memories",
+"thumbnail": "https://i.vimeocdn.com/video/695981447-211835848a1887875d006c12975f7ae7acff22d19a35e2fbfc20b85d21f2e718-d?f=webp&region=us"
+},
+"video:youtube:z7zeaNviG6U": {
+"url": "https://www.youtube.com/watch?v=z7zeaNviG6U",
+"ok": true,
+"platform": "youtube",
+"id": "z7zeaNviG6U",
+"title": "Resonance",
+"author": "MIT Media Lab",
+"thumbnail": "https://i.ytimg.com/vi/z7zeaNviG6U/hqdefault.jpg"
+},
+"video:youtube:Ut9oPo8sLJw": {
+"url": "https://www.youtube.com/watch?v=Ut9oPo8sLJw",
+"ok": true,
+"platform": "youtube",
+"id": "Ut9oPo8sLJw",
+"title": "Measuring the Magic of Mutual Gaze",
+"author": "Suzanne Dikker",
+"thumbnail": "https://i.ytimg.com/vi/Ut9oPo8sLJw/hqdefault.jpg"
+},
+"video:youtube:nmMy42SuBns": {
+"url": "https://www.youtube.com/watch?v=nmMy42SuBns",
+"ok": true,
+"platform": "youtube",
+"id": "nmMy42SuBns",
+"title": "Mutual Wave Machine (filmed at EYE Amsterdam 2013)",
+"author": "Suzanne Dikker",
+"thumbnail": "https://i.ytimg.com/vi/nmMy42SuBns/hqdefault.jpg"
+},
+"doi:10.1371/journal.pone.0130129": {
+"doi": "10.1371/journal.pone.0130129",
+"ok": true,
+"type": "doi",
+"title": "‘My Virtual Dream’: Collective Neurofeedback in an Immersive Art Environment",
+"authors": [
+"Natasha Kovacevic",
+"Petra Ritter",
+"William Tays",
+"Sylvain Moreno",
+"Anthony Randal McIntosh"
+],
+"n_authors": 5,
+"year": 2015,
+"venue": "PLOS ONE",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1371/journal.pone.0130129"
+},
+"video:vimeo:134936018": {
+"url": "https://vimeo.com/134936018",
+"ok": true,
+"platform": "vimeo",
+"id": "134936018",
+"embeddable": true,
+"title": "&quot;Enheduanna - A Manifesto of Falling&quot; Live Brain-Computer Cinema trailer",
+"thumbnail": "https://i.vimeocdn.com/video/528648468-803b9d5789bddf9864da054a0ed5baf71c52000005cc4092764e83b064b7dfe4-d?f=webp&region=us"
+},
+"doi:10.3389/fnins.2018.00191": {
+"doi": "10.3389/fnins.2018.00191",
+"ok": true,
+"type": "doi",
+"title": "“Enheduanna—A Manifesto of Falling” Live Brain-Computer Cinema Performance: Performer and Audience Participation, Cognition and Emotional Engagement Using Multi-Brain BCI Interaction",
+"authors": [
+"Polina Zioga",
+"Frank Pollick",
+"Minhua Ma",
+"Paul Chapman",
+"Kristian Stefanov"
+],
+"n_authors": 5,
+"year": 2018,
+"venue": "Frontiers in Neuroscience",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.3389/fnins.2018.00191"
+},
+"video:youtube:18tqDS0VelM": {
+"url": "https://www.youtube.com/watch?v=18tqDS0VelM",
+"ok": true,
+"platform": "youtube",
+"id": "18tqDS0VelM",
+"title": "Aibo 5MIN CG VertigoSTARTS",
+"author": "ellenluminescense",
+"thumbnail": "https://i.ytimg.com/vi/18tqDS0VelM/hqdefault.jpg"
+},
+"doi:10.1016/j.isci.2025.112922": {
+"doi": "10.1016/j.isci.2025.112922",
+"ok": true,
+"type": "doi",
+"title": "Delta-band audience brain synchrony tracks engagement with live and recorded dance",
+"authors": [
+"Laura A. Rai",
+"Haeeun Lee",
+"Emma Becke",
+"Carlos Trenado",
+"Sonia Abad-Hernando",
+"Matthias Sperling",
+"…"
+],
+"n_authors": 11,
+"year": 2025,
+"venue": "iScience",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1016/j.isci.2025.112922"
+},
+"video:youtube:6YyTBTF8fXM": {
+"url": "https://www.youtube.com/watch?v=6YyTBTF8fXM",
+"ok": true,
+"platform": "youtube",
+"id": "6YyTBTF8fXM",
+"title": "The Bloom",
+"author": "xiongchao7312",
+"thumbnail": "https://i.ytimg.com/vi/6YyTBTF8fXM/hqdefault.jpg"
+},
+"pmid:18958276": {
+"pmid": "18958276",
+"ok": true,
+"type": "pmid",
+"title": "MEART: The Semi-Living Artist",
+"authors": [
+"Bakkum DJ",
+"Gamblen PM",
+"Ben-Ary G",
+"Chao ZC",
+"Potter SM"
+],
+"journal": "Frontiers in neurorobotics",
+"year": 2007,
+"pubtype": [
+"Journal Article"
+],
+"doi": "10.3389/neuro.12.005.2007",
+"pmcid": "PMC2533587",
+"url": "https://pubmed.ncbi.nlm.nih.gov/18958276/"
+},
+"arxiv:2509.02924": {
+"arxiv": "2509.02924",
+"ok": true,
+"type": "arxiv",
+"title": "Simulacra Naturae: Generative Ecosystem driven by Agent-Based Simulations and Brain Organoid Collective Intelligence",
+"authors": [
+"Manoudaki, Nefeli",
+"Toka, Mert",
+"Paterakis, Iason",
+"Flatley, Diarmid"
+],
+"n_authors": 4,
+"year": 2025,
+"date": "2025-09-03",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2509.02924"
+},
+"arxiv:1912.04217": {
+"arxiv": "1912.04217",
+"ok": true,
+"type": "arxiv",
+"title": "Shared Visual Abstractions",
+"authors": [
+"White, Tom"
+],
+"n_authors": 1,
+"year": 2019,
+"date": "2019-11-19",
+"licence": "http://creativecommons.org/publicdomain/zero/1.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/1912.04217"
+},
+"pmid:28491030": {
+"pmid": "28491030",
+"ok": true,
+"type": "pmid",
+"title": "The Encephalophone: A Novel Musical Biofeedback Device using Conscious Control of Electroencephalogram (EEG)",
+"authors": [
+"Deuel TA",
+"Pampin J",
+"Sundstrom J",
+"Darvas F"
+],
+"journal": "Frontiers in human neuroscience",
+"year": 2017,
+"pubtype": [
+"Journal Article"
+],
+"doi": "10.3389/fnhum.2017.00213",
+"pmcid": "PMC5405117",
+"url": "https://pubmed.ncbi.nlm.nih.gov/28491030/"
+},
+"pmid:21151375": {
+"pmid": "21151375",
+"ok": true,
+"type": "pmid",
+"title": "Brain Painting: First Evaluation of a New Brain-Computer Interface Application with ALS-Patients and Healthy Volunteers",
+"authors": [
+"Münßinger JI",
+"Halder S",
+"Kleih SC",
+"Furdea A",
+"Raco V",
+"Hösle A"
+],
+"journal": "Frontiers in neuroscience",
+"year": 2010,
+"pubtype": [
+"Journal Article"
+],
+"doi": "10.3389/fnins.2010.00182",
+"pmcid": "PMC2996245",
+"url": "https://pubmed.ncbi.nlm.nih.gov/21151375/"
+},
+"pmid:40950718": {
+"pmid": "40950718",
+"ok": true,
+"type": "pmid",
+"title": "Delta-band audience brain synchrony tracks engagement with live and recorded dance",
+"authors": [
+"Rai LA",
+"Lee H",
+"Becke E",
+"Trenado C",
+"Abad-Hernando S",
+"Sperling M"
+],
+"journal": "iScience",
+"year": 2025,
+"pubtype": [
+"Journal Article"
+],
+"doi": "10.1016/j.isci.2025.112922",
+"pmcid": "PMC12432844",
+"url": "https://pubmed.ncbi.nlm.nih.gov/40950718/"
+},
+"loc:https://grayarea.org/wp-content/uploads/2016/01/3057368-slide-s-8-inside-the-first-deep-dream-art-show.jpg": {
+"src": "assets/img/f09a4b967891df44.webp",
+"w": 689,
+"h": 500
+},
+"loc:https://i.vimeocdn.com/video/625932971-b8b4d93ffc5aea6e71fed90907ee158691bb741c53e49a8df4c53eeee97b56b5-d?f=webp&region=us": {
+"src": "assets/img/54873dceee6bff92.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/eW0jn7jAe1w/maxresdefault.jpg": {
+"src": "assets/img/126270cf751e5c7e.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Eduardo_Reck_Miranda_2011.jpg/1280px-Eduardo_Reck_Miranda_2011.jpg": {
+"src": "assets/img/bbc8405e4f016859.webp",
+"w": 800,
+"h": 623
+},
+"loc:https://images.squarespace-cdn.com/content/v1/646b6fcf5b9b063357774859/1687894750211-FVK4UYNPX3M78NB1TX68/Ann_Lrg_LiaChavez7.png": {
+"src": "assets/img/6cf5fe1e428b5445.webp",
+"w": 733,
+"h": 550
+},
+"loc:https://i.ytimg.com/vi/6YyTBTF8fXM/hqdefault.jpg": {
+"src": "assets/img/9244b46736ab50dc.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/NKqlwUOwF88/hqdefault.jpg": {
+"src": "assets/img/4b849cdfee3b1ffb.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://guybenary.com/images/music-for-surrogate-performer.jpg": {
+"src": "assets/img/4ff0fe5d1505e846.webp",
+"w": 800,
+"h": 533
+},
+"loc:https://www.goodfire.com/_astro/paint-new-objects.Y0Tujip4.gif": {
+"src": "assets/img/0b65dda4ffd21833.webp",
+"w": 800,
+"h": 392
+},
+"loc:https://i.vimeocdn.com/video/136594114-d42f92e71d5f7ff92667184cb4cb87c4fb763e16ea9f28470a59db67f790478c-d?f=webp&region=us": {
+"src": "assets/img/9247b531b4d820c6.webp",
+"w": 640,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/7Ktu1Yfxp0U/maxresdefault.jpg": {
+"src": "assets/img/aa8ea5f1cfed802f.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://static1.squarespace.com/static/5d80747c843cc1282b82d420/5d80769988353d1b2d069fb9/5d825f8b8637a727e65aabfc/1791197360049/eunoia.jpg?format=1500w": {
+"src": "assets/img/ba207531b041bd4a.webp",
+"w": 800,
+"h": 451
+},
+"loc:https://www.publicartfund.org/wp-content/uploads/2019/06/MoriM_1235_horizontal.jpg": {
+"src": "assets/img/6a0539167d5727dc.webp",
+"w": 460,
+"h": 290
+},
+"loc:https://www.guybenary.com/images/bio-hero.jpg": {
+"src": "assets/img/8554a10b7e0bb8dd.webp",
+"w": 800,
+"h": 572
+},
+"loc:https://media.superradiance.net/cdn-cgi/image/width=1200,fit=scale-down,format=auto,onerror=redirect/memotv/projects/2017/learning-to-see/images/learning-to-see.jpg": {
+"src": "assets/img/e52a5f431f66f650.webp",
+"w": 800,
+"h": 444
+},
+"loc:https://i.vimeocdn.com/video/695981447-211835848a1887875d006c12975f7ae7acff22d19a35e2fbfc20b85d21f2e718-d?f=webp&region=us": {
+"src": "assets/img/709f5805c2560f7a.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://rhizomatiks.com/wp-content/uploads/2022/06/dissonant-imaginary-2018.jpeg": {
+"src": "assets/img/2a450a6d6153d60d.webp",
+"w": 580,
+"h": 387
+},
+"loc:https://i.ytimg.com/vi/ZQmA5X47ewU/hqdefault.jpg": {
+"src": "assets/img/352a67964a74d41c.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/GCdpUTbLHsM/hqdefault.jpg": {
+"src": "assets/img/1221f6c37b85d4f5.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/FTxXHvZRLHM/hqdefault.jpg": {
+"src": "assets/img/74a5fc18ec732511.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/SVKr8CpBGcg/maxresdefault.jpg": {
+"src": "assets/img/b8dca561f6974aa7.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.vimeocdn.com/video/662287447-f9a706e5e4b74dee3cd369757bbc9ae457951fd811ec04881c2f53272592ea53-d?f=webp&region=us": {
+"src": "assets/img/2d0b6f92b8366ae5.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7c0c/12432844/72c8f23a5cf8/fx1.jpg": {
+"src": "assets/img/942224963128377d.webp",
+"w": 664,
+"h": 664
+},
+"loc:https://sofiacrespo.com/wp-content/uploads/2024/08/SOFIA-CRESPO-2018-2022-neural-zoo-trinity_9542.jpg": {
+"src": "assets/img/1c11e1488a72828d.webp",
+"w": 800,
+"h": 786
+},
+"loc:https://i.ytimg.com/vi/R03-DWvWmAY/hqdefault.jpg": {
+"src": "assets/img/1068500be81ee425.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d712/4496007/1a157459faee/pone.0130129.g001.jpg": {
+"src": "assets/img/7df33e42231f4544.webp",
+"w": 800,
+"h": 427
+},
+"loc:https://dreamachine.world/wp-content/uploads/2024/02/Untitled-design-21-1024x512.png": {
+"src": "assets/img/29d289a185fcca17.webp",
+"w": 800,
+"h": 400
+},
+"loc:https://i.ytimg.com/vi/aaIJoXlXHZM/hqdefault.jpg": {
+"src": "assets/img/16b4eeae554d4990.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://media.superradiance.net/cdn-cgi/image/width=1200,fit=scale-down,format=auto,onerror=redirect/memotv/projects/2015/all-watched-over-by-machines-of-loving-grace-deepdream-edition/gallery/02_memo_akten_deepdream-gchq_inception_4b_c3_9_MASTER_1920x1080.jpg": {
+"src": "assets/img/f5ce0dcc5be2648a.webp",
+"w": 800,
+"h": 449
+},
+"loc:https://i.ytimg.com/vi/SVKr8CpBGcg/hqdefault.jpg": {
+"src": "assets/img/ded7af6a0c4700ba.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://images.squarespace-cdn.com/content/v1/5c11836af407b49fcf28218b/1544724621136-Z3RFY24MF35EOBGP7PII/IMG_0690.jpg": {
+"src": "assets/img/80012225a6085f7d.webp",
+"w": 680,
+"h": 453
+},
+"loc:https://i.vimeocdn.com/video/528512631-61bbd049ab8cc4e79b057df5713701294d974e5d16abb64d2d3c928dc0d4822f-d?f=webp&region=us": {
+"src": "assets/img/eb69231d4f71dc81.webp",
+"w": 640,
+"h": 360
+},
+"loc:https://i.vimeocdn.com/video/1683925120-4c4eebffd0ef5e7fbf4ae8fb69e3f257687f62dff24a66ebad38f865e9dfba4f-d?f=webp&region=us": {
+"src": "assets/img/5a2c972f22c4ab2c.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://d37zoqglehb9o7.cloudfront.net/uploads/2020/04/1269-pierre-serpentine.jpg": {
+"src": "assets/img/9017618a07bb7757.webp",
+"w": 800,
+"h": 533
+},
+"loc:https://i.ytimg.com/vi/D61ewavGWL8/hqdefault.jpg": {
+"src": "assets/img/cfafaaf77d8bdafd.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/D61ewavGWL8/maxresdefault.jpg": {
+"src": "assets/img/92b82213cc138fc8.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://freight.cargo.site/t/original/i/28311d0994164c688012d24ad4f09114ae25ab77f48266b368efa52209d142bd/facebook_126724.png": {
+"src": "assets/img/dbbbe2acc95a61a7.webp",
+"w": 512,
+"h": 512
+},
+"loc:https://media.superradiance.net/cdn-cgi/image/width=1200,fit=scale-down,format=auto,onerror=redirect/memotv/projects/2018/deep-meditations/images/deep-meditations.jpg": {
+"src": "assets/img/4ca681a152f6b4f2.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://images.squarespace-cdn.com/content/v1/65c15750b4373d4d47ed59fe/2088f6be-684e-444d-b5f3-2087b3e44470/moon-home-page-eclipse-final.png?format=1500w": {
+"src": "assets/img/251cd6cb12661382.webp",
+"w": 800,
+"h": 800
+},
+"loc:https://i.vimeocdn.com/video/528648468-803b9d5789bddf9864da054a0ed5baf71c52000005cc4092764e83b064b7dfe4-d?f=webp&region=us": {
+"src": "assets/img/75a446ae444d6a1c.webp",
+"w": 650,
+"h": 433
+},
+"loc:https://i.ytimg.com/vi/GCdpUTbLHsM/maxresdefault.jpg": {
+"src": "assets/img/2bf09e4f89cf9d2e.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://upload.wikimedia.org/wikipedia/commons/5/58/Brainbow_%28Lichtman_2008%29.jpg": {
+"src": "assets/img/27d6b27021c2210a.webp",
+"w": 717,
+"h": 252
+},
+"loc:https://refikanadol.com/wp-content/uploads/2018/04/Data-Collection-EEG-Channels-2400x1350.jpg": {
+"src": "assets/img/4e3986a4edae2f86.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://genekogan.com/images/neural-synth/G2-42+H6-72_n15_o07_r1.33.jpg": {
+"src": "assets/img/decb97c68baf0b4b.webp",
+"w": 800,
+"h": 497
+},
+"loc:https://i.vimeocdn.com/video/439724464-f7f42aa0cc0ceca3e2a3f77435241b383bc0da959d8d6bf4d87811a55d87bbe8-d?f=webp&region=us": {
+"src": "assets/img/be268d2f56d0952e.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://images.squarespace-cdn.com/content/v1/63a2ce0664014f2264b055d4/86cbdcaa-5934-4198-9276-276dc86b21b3/4.jpeg": {
+"src": "assets/img/6e0d62c3471f31b6.webp",
+"w": 800,
+"h": 531
+},
+"loc:https://i.ytimg.com/vi/FTxXHvZRLHM/maxresdefault.jpg": {
+"src": "assets/img/23bcdb3eeea5e76d.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://3.bp.blogspot.com/-R15_fyB-ZpE/VYIV-Uu9iwI/AAAAAAAAAl4/o3heQNGpVRU/s640/Funny-Animals.png": {
+"src": "assets/img/20d0a75d6b697660.webp",
+"w": 640,
+"h": 172
+},
+"loc:https://i.vimeocdn.com/video/436219161-550b55d7bd750faad6bcafa02624d995897203473e341ccb0285b8c581058d9e-d?f=webp&region=us": {
+"src": "assets/img/5cf4ae06965a008a.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Eduardo_Reck_Miranda_2011b.jpg/1280px-Eduardo_Reck_Miranda_2011b.jpg": {
+"src": "assets/img/f85a8d061203ad21.webp",
+"w": 800,
+"h": 506
+},
+"loc:https://guybenary.com/images/ma-1.jpg": {
+"src": "assets/img/7a0c656f1e812271.webp",
+"w": 800,
+"h": 600
+},
+"loc:https://distill.pub/2018/differentiable-parameterizations/images/printed_bunny_extended.jpg": {
+"src": "assets/img/1983529cf1f0cd5e.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/8yGsmU4hryg/hqdefault.jpg": {
+"src": "assets/img/13cfbef184a766e8.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://www.psychologie.uni-wuerzburg.de/fileadmin/_processed_/8/8/csm_Matrix2_60004eadca.png": {
+"src": "assets/img/c2e847a152148a45.webp",
+"w": 400,
+"h": 301
+},
+"loc:https://i.vimeocdn.com/video/1713514885-df40dcb6e801761f44cf37702abf1ef1d8c1e9429fd401458660c6bf5eb95428-d?f=webp&region=us": {
+"src": "assets/img/0618ae5de9814747.webp",
+"w": 800,
+"h": 422
+},
+"loc:https://i.ytimg.com/vi/nmMy42SuBns/maxresdefault.jpg": {
+"failed": true,
+"error": "HTTPError: HTTP Error 404: Not Found"
+},
+"loc:https://i.ytimg.com/vi/aaIJoXlXHZM/maxresdefault.jpg": {
+"failed": true,
+"error": "HTTPError: HTTP Error 404: Not Found"
+},
+"loc:https://quasimondo.com/wordpress/wp-content/uploads/2018/10/1535527707.png": {
+"src": "assets/img/7054624de150311c.webp",
+"w": 800,
+"h": 800
+},
+"loc:https://i.ytimg.com/vi/z7zeaNviG6U/hqdefault.jpg": {
+"src": "assets/img/aa766155c3f76432.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://thecvf-art.com/images/2026/nick-oh/art_6a130d88b9f78.png": {
+"src": "assets/img/2e57696a54ba4450.webp",
+"w": 800,
+"h": 600
+},
+"loc:https://var-mar.info/static/artworks/neuroknitting/neuroKniting_thumbnail.jpg": {
+"src": "assets/img/800b8068deef3ee9.webp",
+"w": 600,
+"h": 400
+},
+"loc:https://images.squarespace-cdn.com/content/v1/5c11836af407b49fcf28218b/1544733262091-GDQHWN18IFZB669O1L8H/On-Being-Invis-Syst.jpg": {
+"src": "assets/img/7a0514df4e19a8c7.webp",
+"w": 386,
+"h": 480
+},
+"loc:https://static-assets.artlogic.net/w_5000,h_5000,c_limit,f_auto,fl_lossy,q_auto/ws-mariangoodman/usr/exhibitions/images/feature_panels/3784/28356huyghe_photocreditalexyudzon_approvedpress_option1_1st-floor-video-installation_29_option1_main-image.jpg": {
+"src": "assets/img/a821c11b51845620.webp",
+"w": 800,
+"h": 600
+},
+"loc:https://i.vimeocdn.com/video/502791857-579cd0950a65eb665d6278f4e23adc30e0c7515f2fb4613e0d7b0f77a15adf5d-d?f=webp&region=us": {
+"src": "assets/img/ea177ff77a2770d3.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://www.sussex.ac.uk/broadcast/images/uploads/2022/06/15096.item.jpg": {
+"src": "assets/img/2d8e2855c80d241e.webp",
+"w": 350,
+"h": 233
+},
+"loc:https://guybenary.com/images/cellf.jpg": {
+"src": "assets/img/b3f3740c1d5d6ca0.webp",
+"w": 800,
+"h": 533
+},
+"loc:https://i.vimeocdn.com/video/652602515-78aee2b3628f58a037d812e3c040a49cc5c6e279fbf64d4a8f377e54ff730fd6-d?f=webp&region=us": {
+"src": "assets/img/84ad3789f933ef2a.webp",
+"w": 800,
+"h": 605
+},
+"loc:https://benayoun.com/wp-content/uploads/2017/01/Brain-Factory01-e1484552032254.webp": {
+"src": "assets/img/1662e022943a0417.webp",
+"w": 800,
+"h": 533
+},
+"loc:https://www.isea-symposium-archives.org/wp-content/uploads/2019/06/2016_Pearlman_Noor_A_Brain_Opera.jpg": {
+"src": "assets/img/e7737fd2d1f644c7.webp",
+"w": 800,
+"h": 460
+},
+"loc:https://i.vimeocdn.com/video/2160943513-0fb2947636aee45214464ea8e48377577692f3935673f21adf2042e9259e3fc8-d?f=webp&region=us": {
+"src": "assets/img/9cde004f253e4fc2.webp",
+"w": 800,
+"h": 1067
+},
+"loc:https://i.ytimg.com/vi/Gu0MkmynWkw/maxresdefault.jpg": {
+"src": "assets/img/3c6085c2040825e9.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/nmMy42SuBns/hqdefault.jpg": {
+"src": "assets/img/e447f9d8e2f4cfa9.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/O2sWa23PyTU/maxresdefault.jpg": {
+"src": "assets/img/37fd3fdc4d4158a0.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/NKqlwUOwF88/maxresdefault.jpg": {
+"src": "assets/img/65bfe728a5e98c1f.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.vimeocdn.com/video/1604700096-e3de3e180f1b75e246ed3c93aadd714a3530bca1db75d27b8230590a4258a1a8-d?f=webp&region=us": {
+"src": "assets/img/c43ff7a5936fd397.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://dam-prod.media.mit.edu/thumb/2026/02/09/Figure%201%28Hero%20Image%29.jpg.1400x1400.jpg": {
+"src": "assets/img/2c0a65583457680a.webp",
+"w": 800,
+"h": 439
+},
+"loc:https://www.uh.edu/news-events/stories/2024/january/_images/watchscienceinmotionasdancersdonbraincapsinoriginalperformance_opengraph.jpg": {
+"src": "assets/img/fb2bb42c25d39d0c.webp",
+"w": 800,
+"h": 420
+},
+"loc:https://static-assets.artlogic.net/w_5000,h_5000,c_limit,f_auto,fl_lossy,q_auto/ws-mariangoodman/usr/exhibitions/images/feature_panels/3784/28435_28357_26966huyghe_photocreditalexyudzon_approvedpress_tobeusedwith28356installation34_1st-floor-installation-6.jpg": {
+"src": "assets/img/e3cac70779b11bc3.webp",
+"w": 800,
+"h": 600
+},
+"loc:https://www.psychologie.uni-wuerzburg.de/fileadmin/_processed_/2/4/csm_Bild_Ein3_9edbff90bb.png": {
+"src": "assets/img/693351c0ef8f9007.webp",
+"w": 300,
+"h": 137
+},
+"loc:https://benayoun.com/wp-content/uploads/2017/03/shareFB.webp": {
+"src": "assets/img/6ae937d198e2a9f6.webp",
+"w": 800,
+"h": 395
+},
+"loc:https://webarchive.ars.electronica.art/festival/2017/ai/files/2017/09/Latent-Space_JakeElwes_web.jpg": {
+"src": "assets/img/9debf97593303b7d.webp",
+"w": 800,
+"h": 400
+},
+"loc:https://www.gregadunn.com/wp-content/uploads/2026/11/SR-Neon-768x576.jpg": {
+"src": "assets/img/29c590f8d40c0c8d.webp",
+"w": 768,
+"h": 576
+},
+"loc:https://distill.pub/2019/activation-atlas/thumbnail.jpg": {
+"src": "assets/img/e13f2cf1cff30a38.webp",
+"w": 800,
+"h": 471
+},
+"loc:https://www.gregadunn.com/wp-content/uploads/2016/03/Brainbow-Hippocampus-in-Color-2020-remastered.jpg": {
+"src": "assets/img/f94606fd4303415a.webp",
+"w": 800,
+"h": 600
+},
+"loc:https://i.ytimg.com/vi/AN3CM7WBmBA/maxresdefault.jpg": {
+"src": "assets/img/2772bfce928ac26b.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://arxiv.org/html/1912.04217v1/paper/pengines.jpg": {
+"src": "assets/img/384bbc2d78d879ed.webp",
+"w": 800,
+"h": 332
+},
+"loc:https://artgallery.wa.gov.au/wp-content/uploads/2025/03/revivification_header.jpg": {
+"src": "assets/img/24c14a36711c4901.webp",
+"w": 800,
+"h": 279
+},
+"loc:https://i.ytimg.com/vi/PM5Ui5KwmXQ/hqdefault.jpg": {
+"src": "assets/img/593d90a13507c77b.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/eW0jn7jAe1w/hqdefault.jpg": {
+"src": "assets/img/a66d161f64031f3c.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/18tqDS0VelM/hqdefault.jpg": {
+"src": "assets/img/c2d28340433a5c70.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/99S6TEDT0w8/hqdefault.jpg": {
+"src": "assets/img/df2f832e2dfbd152.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/ysGUO5vsRJE/maxresdefault.jpg": {
+"src": "assets/img/90a6907da426149a.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/8yGsmU4hryg/maxresdefault.jpg": {
+"src": "assets/img/d1d8013b71bbb2f5.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/Gu0MkmynWkw/hqdefault.jpg": {
+"src": "assets/img/587931d3342c6cd5.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.vimeocdn.com/video/736490421-8e50e2ff6a046186226d6d775ae2713dc82c8c9b10e4908cb56d9c348338882e-d?f=webp&region=us": {
+"src": "assets/img/cf4a00da21292227.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/DwcKed26KQ8/hqdefault.jpg": {
+"src": "assets/img/7290354e672e8f03.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/PM5Ui5KwmXQ/maxresdefault.jpg": {
+"failed": true,
+"error": "HTTPError: HTTP Error 404: Not Found"
+},
+"loc:https://i.ytimg.com/vi/O2sWa23PyTU/hqdefault.jpg": {
+"src": "assets/img/713bdb9fb8a46b06.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/Ut9oPo8sLJw/maxresdefault.jpg": {
+"src": "assets/img/f611506e8877526a.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/AN3CM7WBmBA/hqdefault.jpg": {
+"src": "assets/img/0e5d37b1d406aca5.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/ysGUO5vsRJE/hqdefault.jpg": {
+"src": "assets/img/fd896ff8ed6d4388.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://images.squarespace-cdn.com/content/v1/52cd9799e4b00ae3ac706ed4/1504379010658-6K9DJPYRQANH6X2TOC3M/factoryworker_in_row.jpg": {
+"src": "assets/img/32841b4661bdf3fc.webp",
+"w": 800,
+"h": 539
+},
+"loc:https://i.ytimg.com/vi/Ut9oPo8sLJw/hqdefault.jpg": {
+"src": "assets/img/ad8da358e03723d7.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://music.washington.edu/sites/music/files/styles/slideshow_content/public/images/dxarts_pampin_karpen.jpg?h=4be6e015&itok=z-j3wMyN": {
+"src": "assets/img/07e61a69c35193e2.webp",
+"w": 800,
+"h": 377
+},
+"loc:https://distill.pub/2017/feature-visualization/thumbnail.jpg": {
+"src": "assets/img/1479d2a176f19bc2.webp",
+"w": 800,
+"h": 421
+},
+"loc:https://i.ytimg.com/vi/R03-DWvWmAY/maxresdefault.jpg": {
+"src": "assets/img/991e73dfdb5dc2fd.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://laurajade.com.au/wp-content/uploads/RED-e1465135775510.jpg": {
+"src": "assets/img/451e7b2a16d99243.webp",
+"w": 700,
+"h": 467
+},
+"loc:https://laurajade.com.au/wp-content/uploads/Laurajade_sm.jpg": {
+"src": "assets/img/b82336f2861c4348.webp",
+"w": 500,
+"h": 214
+},
+"loc:https://dragcity.com/uploads/products/1940/images/782/large_DC471.jpg": {
+"src": "assets/img/d47b9b7959486052.webp",
+"w": 259,
+"h": 259
+},
+"loc:https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/AlvinLucier-MusicForSoloPerformer-DenHaag2010.jpg/1280px-AlvinLucier-MusicForSoloPerformer-DenHaag2010.jpg": {
+"src": "assets/img/e27caa377e1bb294.webp",
+"w": 800,
+"h": 1424
+},
+"loc:https://i.ytimg.com/vi/18tqDS0VelM/maxresdefault.jpg": {
+"src": "assets/img/5e696a4d49e78056.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/DwcKed26KQ8/maxresdefault.jpg": {
+"src": "assets/img/4881724a6b3198bd.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.vimeocdn.com/video/671365202-2f2ca7691d9a153a2bc2096b83198c870ee6533b453b6440147fd8171072e8a8-d?f=webp&region=us": {
+"src": "assets/img/5b028c3d6facf70e.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i0.wp.com/potterlab.org/wp-content/uploads/2020/10/SteveholdingMEA.jpg?resize=273%2C399&ssl=1": {
+"src": "assets/img/15e441ae94ad5ffe.webp",
+"w": 273,
+"h": 399
+},
+"loc:https://paglen.studio/wp-content/uploads/2020/06/Palgen-Vampire_2017-818x1024.jpg": {
+"src": "assets/img/9fa369d0b41ba113.webp",
+"w": 800,
+"h": 1001
+},
+"loc:https://images.squarespace-cdn.com/content/v1/5c11836af407b49fcf28218b/1558631662380-J6XLT0QALE32J8L7S205/brainwave.jpg": {
+"src": "assets/img/f60e62aa4334702d.webp",
+"w": 800,
+"h": 800
+},
+"loc:https://images.squarespace-cdn.com/content/v1/5c11836af407b49fcf28218b/1544723152425-8GA2OM0MBTPV84JH49LT/JAMU-performance-close-shot-1.jpg": {
+"src": "assets/img/251c871938ec0e25.webp",
+"w": 586,
+"h": 497
+},
+"loc:https://i.ytimg.com/vi/T6E5hAdhgUQ/hqdefault.jpg": {
+"src": "assets/img/e8b627dca9ffac9b.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://guybenary.com/images/silent-barrage.jpg": {
+"src": "assets/img/4d5298f98782f017.webp",
+"w": 800,
+"h": 533
+},
+"loc:https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Alvin_Lucier_%28headshot%29.jpg/1280px-Alvin_Lucier_%28headshot%29.jpg": {
+"src": "assets/img/3aab7e27aa7cc3c7.webp",
+"w": 800,
+"h": 645
+},
+"loc:https://guybenary.com/images/Revivification_install36.jpg": {
+"src": "assets/img/b05567a2f0338d8a.webp",
+"w": 800,
+"h": 533
+},
+"loc:https://i.ytimg.com/vi/T6E5hAdhgUQ/maxresdefault.jpg": {
+"src": "assets/img/651278be71378507.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://dam-prod.media.mit.edu/thumb/2024/09/23/Copy%20of%20gaze.jpg.1400x1400.jpg": {
+"src": "assets/img/e90bcc8b318f3ab0.webp",
+"w": 800,
+"h": 439
+},
+"loc:https://i.vimeocdn.com/video/645532387-66a34be2bd0155f1582ced9f37cb226ae40760d600be8c4c9edf83a2c69988fe-d?f=webp&region=us": {
+"src": "assets/img/f0892d176f0cfc80.webp",
+"w": 800,
+"h": 533
+},
+"loc:https://i.ytimg.com/vi/enx-vyWn7UU/maxresdefault.jpg": {
+"src": "assets/img/b8cbc1ba83483d02.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://arxiv.org/html/2509.02924v1/teaser.png": {
+"src": "assets/img/041b65cbedb9cc9a.webp",
+"w": 800,
+"h": 349
+},
+"loc:https://i.ytimg.com/vi/z7zeaNviG6U/maxresdefault.jpg": {
+"src": "assets/img/4988b45ae13d65be.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.vimeocdn.com/video/1604699068-89cc1952bce06668bac2f0dde8dab2c39eda16184d06fb4ca2d3328742b7fcb4-d?f=webp&region=us": {
+"src": "assets/img/d7c964d92108b734.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/enx-vyWn7UU/hqdefault.jpg": {
+"src": "assets/img/40f98bb305ee0467.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://mediasvc.eurekalert.org/Api/v1/Multimedia/51afb735-6d8b-41ad-a4af-125b14dc7460/Rendition/low-res/Content/Public": {
+"src": "assets/img/8d9bbe096adc0625.webp",
+"w": 800,
+"h": 442
+},
+"loc:https://guybenary.com/images/in-potentia.jpg": {
+"src": "assets/img/9d21e730512de48b.webp",
+"w": 800,
+"h": 533
+},
+"loc:https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b6a5/5405117/6816c6273eeb/fnhum-11-00213-g0001.jpg": {
+"src": "assets/img/f1cc3c1029c2102b.webp",
+"w": 669,
+"h": 456
+},
+"loc:https://images.squarespace-cdn.com/content/v1/5c3518f55cfd7963746dd576/1609721536034-7SU963UJO2QP104FXYBO/cello_16_095_240_thumbnail.jpg": {
+"src": "assets/img/e4fbb95c862d1018.webp",
+"w": 640,
+"h": 640
+},
+"loc:https://i.ytimg.com/vi/7Ktu1Yfxp0U/hqdefault.jpg": {
+"src": "assets/img/f3b234647904a014.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/ZQmA5X47ewU/maxresdefault.jpg": {
+"src": "assets/img/52b6b4406db33671.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto:best/artlogicstorage/estherschipper/images/view/beaa1cc31dd761ff95049aa9efbb1e1ap.png": {
+"src": "assets/img/b4b56db081f335f5.webp",
+"w": 800,
+"h": 420
+},
+"loc:https://i.ytimg.com/vi/99S6TEDT0w8/maxresdefault.jpg": {
+"src": "assets/img/65937aaac872ff74.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/6YyTBTF8fXM/maxresdefault.jpg": {
+"src": "assets/img/7c83f4e515d4801b.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://rhizomatiks.com/wp-content/uploads/2022/06/recon_img-TH-VC-nVol_1-All-149-1200x900.jpg": {
+"src": "assets/img/32f4314e8a536b9f.webp",
+"w": 800,
+"h": 600
+},
+"loc:https://zkm.de/system/files/styles/img_node_media_detail/private/field_media_image/2023/09/22/004101/ZKM000170649.jpg?itok=qRl43xoG": {
+"src": "assets/img/b6f76903acf55fe5.webp",
+"w": 768,
+"h": 576
+},
+"loc:https://cdn.sanity.io/images/ccct9dns/production/5cd1e91c122bc725c312d4bf1040f8fa04bc3a40-1952x2500.webp": {
+"src": "assets/img/36f1693915853df0.webp",
+"w": 800,
+"h": 1025
 }
 }

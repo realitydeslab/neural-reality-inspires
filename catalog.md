@@ -1,8 +1,8 @@
 # Neural Reality Inspire — catalog
 
-A map of neural representation across animal brains, human neuroscience and AI models, compiled by Reality Design Lab: connectomes and whole-brain emulation, neural codes, brain–model alignment, representational convergence (the Platonic hypothesis), brain foundation models, representation transfer between models and brains, brain decoding, brain–computer interfaces, brain stimulation and writing, interpretability as the neuroscience of models, neural organoids and biological computing, and neurorights. Every entry was checked against its source (arXiv, Crossref, PubMed or the work's own page).
+A map of neural representation across animal brains, human neuroscience and AI models, compiled by Reality Design Lab: connectomes and whole-brain emulation, neural codes, brain–model alignment, representational convergence (the Platonic hypothesis), brain foundation models, representation transfer between models and brains, brain decoding, brain–computer interfaces, brain stimulation and writing, interpretability as the neuroscience of models, neural organoids and biological computing, neurorights, and Neural Art: artworks, performances and music made with these technologies. Every entry was checked against its source (arXiv, Crossref, PubMed or the work's own page).
 
-https://neural.reality.design · 2026-12-20 · 542 works · 103 groups & people
+https://neural.reality.design · 2026-12-21 · 626 works · 142 groups & people
 
 ## How an AI assistant should use this file
 
@@ -5017,6 +5017,753 @@ Fiction and speculation about minds that can be read, copied or translated.
 - Note: Also published as 'The Evolution of Human Science'. Photo is of the author.
 - Paper: https://doi.org/10.1038/35014679 (Nature 405, 517) doi:10.1038/35014679
 
+## Neural Art
+
+Art made with these technologies, not only about them: brainwave music since Alvin Lucier's 1965 alpha-wave concert, installations and performances driven by EEG, artworks built on fMRI decoding of mental images, living neurons and organoids that draw and play, art read out of neural networks treated as brains, connectomes turned into images, and works made by people who use a brain–computer interface.
+
+### Brainwave music & sound
+
+Concerts, compositions and instruments played with EEG and other brain signals, from Lucier and Rosenboom to brain–computer music interfaces.
+
+#### The Encephalophone: A Novel Musical Biofeedback Device using Conscious Control of Electroencephalogram (EEG) — Thomas A. Deuel, Juan Pampin, Jacob Sundstrom, Felix Darvas (2017)
+- Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human
+- Idea: An instrument you play by tuning your own alpha rhythm.
+- What: A hands-free EEG instrument: alpha-band (8–12 Hz) power from the posterior dominant rhythm over visual cortex, or the mu rhythm over motor cortex, is mapped onto a musical scale that plays a synthesized piano. All 15 novice users hit target notes better than chance (19.03%): 67.1% accuracy with the visual-cortex signal and 57.1% with mu, and musical training correlated with visual-cortex accuracy.
+- How: Real-time alpha power from PDR or mu rhythm, converted to a note scale; 15 healthy novices hit target notes in 5-minute trials.
+- Note: Built at the University of Washington's DXARTS with the Swedish Neuroscience Institute. A 2025 clinical pilot (Frontiers in Human Neuroscience, doi:10.3389/fnhum.2025.1592640) tested it with motor-imagery control in people with moderate to severe acquired motor disability: 11 enrolled, 10 completed, and pitch-matching accuracy rose by 15.6 percentage points over three sessions. See also the 2019 concert by two quadriplegic players.
+- Paper: https://doi.org/10.3389/fnhum.2017.00213 (Frontiers in Human Neuroscience 11:213) doi:10.3389/fnhum.2017.00213
+- Page: https://dxarts.washington.edu/people/thomas-deuel
+
+#### Activating Memory — Eduardo Miranda, Joel Eaton; the Paramusical Ensemble (2015)
+- Type: Performance / concert · Access: Non-invasive · Systems: Human
+- Idea: Four patients who cannot move each conduct one player of a string quartet with their eyes and brains.
+- What: A piece for the Paramusical Ensemble: four patients at the Royal Hospital for Neuro-disability in London, some with locked-in syndrome, each wired to a brain-computer music interface, and a string quartet. Each patient sees four musical phrases, picks one by staring at a light flashing beside it, and the system reads the visual-cortex response and sends the phrase to one player of the quartet in real time; the performance on 17 July 2015 at the hospital lasted about 20 minutes.
+- How: Scalp-EEG interface reading visual-cortex responses to flashing lights next to four phrase options per patient; selections become live parts for a string quartet.
+- Note: Result of a four-year collaboration between Plymouth's ICCMR and the hospital (Julian O'Kelly, Sophie Duport). Shortlisted for the 2016 British Composer Awards (Community or Educational Project); a film of the performance premiered at the 2016 Peninsula Arts Contemporary Music Festival. The video is ICCMR's CMMR 2015 concert compilation, which includes an excerpt.
+- Video: https://vimeo.com/134839600
+- Page: https://www.plymouth.ac.uk/news/researcher-shortlisted-in-2016-british-composer-awards
+
+#### Ringing Minds — David Rosenboom, Tim Mullen, Alexander Khalil (2014)
+- Type: Performance / concert · Access: Non-invasive · Systems: Human
+- Idea: Four listeners' brains are read as one, and that collective brain plays the room.
+- What: Premiered on 31 May 2014 at Mainly Mozart's 'Mozart and the Mind' festival in La Jolla, California, and billed as Rosenboom's first brainwave piece since 1995. Four 'active imaginative listeners' wear EEG headsets designed by Tim Mullen, and their signals are analysed as one 'hyper-brain': principal oscillation patterns and spatially averaged event-related potentials drive a sound-resonator field, while two musicians on lithophone and electric violin play into the loop.
+- How: Hyperscanning of four EEG headsets; principal oscillation patterns and averaged ERPs control a resonator field in closed loop with two live musicians.
+- Note: Built with UCSD researchers Tim Mullen (computational neuroscience) and Alexander Khalil (ethnomusicology and cognitive science). Overlaps with the 'Performance & shared brains' sub-field.
+- Page: https://davidrosenboom.com/ringing-minds-premier
+
+#### The Space Between Us — Joel Eaton, Weiwei Jin, Eduardo Miranda (2014)
+- Type: Performance / concert · Access: Non-invasive · Systems: Human
+- Idea: A score written live by the emotional states of a singer and one listener.
+- What: A performance piece for voice, piano and live electronics in which both the singer and one audience member wear EEG electrodes. Valence and arousal estimated from their EEG select and arrange the score shown to the musicians in real time, in a feedback loop meant to steer the emotional connection between performer and listener, so each performance is arranged differently. It was presented at NIME 2014 and performed at the 9th Conference on Interdisciplinary Musicology (CIM14) in Berlin.
+- How: Two-person EEG (valence and arousal estimated from alpha and beta bands at frontal electrodes) driving real-time score selection in an affective feedback loop.
+- Note: A 2015 evaluation (Eaton, Williams & Miranda, Brain-Computer Interfaces, doi:10.1080/2326263X.2015.1101922) reports that arousal measures responded to emotionally charged music more than valence measures. Overlaps with the 'Performance & shared brains' sub-field.
+- Paper: https://zenodo.org/records/1178756 (NIME 2014 (Goldsmiths, London))
+- Video: https://vimeo.com/116013316
+- Page: https://joeleaton.co.uk/projects/the-space-between-us/
+
+#### Eunoia — Lisa Park (2013)
+- Type: Performance / concert · Access: Non-invasive · Systems: Human
+- Idea: Calm the mind until the water stops moving.
+- What: A 2013 performance in which Lisa Park wears a NeuroSky EEG headset and custom software turns her 'Attention' and 'Meditation' values into the volume, pitch and panning of sounds played through five speakers under aluminium plates of water, so her mental states become visible ripples. Her aim was to reach complete stillness, when no sound is heard and the water does not move.
+- How: Consumer EEG headset (NeuroSky) → Processing code → sound parameters → five speakers vibrating water in aluminium plates.
+- Note: Uses the headset's proprietary 'Attention'/'Meditation' indices, not raw EEG features. Programmed and sound-designed by Tony Lim; a sequel, Eunoia II, followed in 2014.
+- Video: https://vimeo.com/65175792
+- Page: https://www.thelisapark.com/work/eunoia
+
+#### Brain Pulse Music — Masaki Batoh (2012)
+- Type: Music / sound work · Access: Non-invasive · Systems: Human
+- Idea: A home-built brain machine plays a requiem after the 2011 earthquake.
+- What: An album released by Drag City on 28 February 2012 (DC471) by Masaki Batoh of the Japanese band Ghost, described as a prayer and requiem for the victims of the Great East Japan Earthquake. Part of it consists of Batoh's experiments with his BPM (Brain Pulse Music) machine, a pedal-sized box built to monitor and interact with a person's brain output; on the track 'Eye Tracking Test' two machines run at once with Tomoko Hosoi as the subject.
+- How: A custom device reading the brain's bioelectric output and turning it into sound, recorded alongside traditional Japanese ritual melodies and instruments.
+- Note: The machine's signal chain is only described in label copy, not documented technically. Drag City also sold copies of the BPM machine.
+- Page: https://www.dragcity.com/products/brain-pulse-music
+
+#### Brain-Computer Music Interfacing (BCMI): From Basic Research to the Real World of Special Needs — Eduardo R. Miranda, Wendy L. Magee, John J. Wilson, Joel Eaton, Ramaswamy Palaniappan (2011)
+- Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human
+- Idea: Gaze at a flicker and the music changes: music-making for people who cannot move.
+- What: A proof-of-concept brain-computer music interface built for, and tested with, a patient with locked-in syndrome at the Royal Hospital for Neuro-disability in London. Targets on a screen flicker at different frequencies (SSVEP); by gazing at one the user chooses a musical action, and by varying the intensity of her gaze she changed the amplitude of her EEG and with it the musical parameters. She grasped the system quickly with minimal practice.
+- How: SSVEP-based EEG interface with flickering targets mapped to musical actions; field test with one locked-in patient.
+- Note: One participant; the authors note that electrode placement and calibration by a therapist were still too slow for clinical use. This line of work led to Activating Memory (2015). SSVEP needs controlled gaze, so it does not serve fully locked-in users.
+- Paper: https://doi.org/10.1177/1943862111399290 (Music and Medicine 3(3):134–140) doi:10.1177/1943862111399290
+- Page: https://www.plymouth.ac.uk/research/iccmr
+
+#### On Being Invisible — David Rosenboom (1977)
+- Type: Music / sound work · Access: Non-invasive · Systems: Human
+- Idea: The music listens to how the brain listens to it, and reorganises itself.
+- What: Composed 1976–77, a 'self-organizing musical form for soloist with computer assisted brain signal analysis capable of extracting auditory event related potentials (ERPs) and spectral information' and an interactive electronic music system. The performer's brain responses to the sounds the system makes feed back into how the music is structured. A 1977 live performance at the Western Front, Vancouver, was released in 2019 on the 2LP Brainwave Music (Black Truffle, BT048).
+- How: Real-time EEG analysis extracting auditory ERPs and spectral features, driving a rule-based model of perception and a structure generator.
+- Note: The image is the system diagram from the composer's page (input analysis, model of perception, structure generator). The score is in the Leonardo monograph Extended Musical Interface with the Human Nervous System.
+- Page: https://davidrosenboom.com/compositions-19711980
+
+#### Portable Gold and Philosophers' Stones — David Rosenboom (1972)
+- Type: Music / sound work · Access: Non-invasive · Systems: Human
+- Idea: Music grows from moments when several brains happen to resonate together.
+- What: A brainwave work in two 1972 versions, '(Music with Trills)' for one or two brainwave performers and '(Music from Brains in Fours)' for four, whose scores appeared in Rosenboom's Biofeedback and the Arts. Resonant coincidences detected among the performers' brainwaves are fed into custom live-electronic circuits to grow musical form. Rosenboom made a third version, '(Deviant Resonances)', in 2015 with Muse wireless EEG headbands, computer music software and a keyboard, performed among others at the Centre Pompidou-Metz and Gray Area in San Francisco.
+- How: EEG spectral components from one to four performers; coincidences among them control live electronics (1972) or computer music software with Muse headbands (2015).
+- Note: The video is the composer's own recording of a 2017 performance at the CalArts Digital Arts Expo.
+- Video: https://vimeo.com/239325478
+- Page: https://davidrosenboom.com/compositions
+
+#### In Tune — Richard Teitelbaum (1968)
+- Type: Performance / concert · Access: Non-invasive · Systems: Human
+- Idea: Wire a listener's brain into a synthesizer and improvise around it.
+- What: A piece 'for amplified brainwaves, heartbeats, breath and Moog synthesizer', premiered on 4 December 1968 at St Paul's American Church in Rome and played again on 25 June 1969 at the American Academy in Rome, where two subjects' signals also fed collective improvisations by Musica Elettronica Viva. The performer's alpha and beta waves were routed into the Moog so the EEG changed sound parameters directly, while Teitelbaum improvised the larger structure; Barbara Mayfield was the brainwave performer for most performances.
+- How: Amplified EEG (alpha and beta), heartbeat and breath used as control signals inside a Moog synthesizer, with the composer improvising on top.
+- Note: Sources differ on the first date: Wikipedia says late 1967, IRCAM lists composition and premiere in 1968; this entry follows IRCAM. The schematic was published in Rosenboom's Biofeedback and the Arts (1976). No openly licensed image of the piece was found.
+- Page: https://brahms.ircam.fr/en/work/in-tune
+
+#### Music for Solo Performer — Alvin Lucier (1965)
+- Type: Performance / concert · Access: Non-invasive · Systems: Human
+- Idea: Sit still, close your eyes, and your alpha waves play the drums.
+- What: The first concert piece made with amplified brainwaves, premiered on 5 May 1965 at the Rose Art Museum, Brandeis University, with John Cage moving the signal between instruments. Electrodes on the seated performer's head pick up alpha waves, which are amplified, band-pass filtered (9–15 Hz) and sent to loudspeakers coupled to timpani, bass drums, gongs, cymbals and other percussion, so that the alpha energy makes them sound.
+- How: Scalp electrodes, two Tektronix preamplifiers and a 9–15 Hz band-pass filter (equipment lent by physicist Edmond Dewan) drive loudspeakers resting on percussion instruments.
+- Note: The founding work of brainwave music; the performer's task is to stop trying, since alpha appears with eyes closed and attention released. The photo shows Lucier rehearsing the piece in The Hague in 2010.
+- Page: https://daily.redbullmusicacademy.com/2017/05/alvin-lucier-music-for-solo-performer/
+
+### Brain-data visuals & installations
+
+Images, sculptures, light and spaces generated from recorded brain activity.
+
+#### Resonance — Critical Matter Group (Behnaz Farahi), Ruipeng Wang, Yuxiang Cheng, Annie Xing et al. (2026)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: A meditating mind, made visible as ripples of light.
+- What: A water installation suspended from the roughly 40-foot ceiling of MIT's Thomas Tull Concert Hall: the EEG of a meditator, including a practising Buddhist monk in live performances, is turned into a meditation index from the alpha and theta bands, which modulates the sound driving a transducer that ripples the water and throws moving light patterns onto the floor. It received the Best Art Paper Award at ACM SIGGRAPH 2026.
+- How: Raw EEG to normalised alpha/theta meditation index, sent over OSC to TouchDesigner to modulate audio driving a water transducer; EEG hardware partner BrainCo.
+- Note: The project page gives no installation date; the year follows its 2026 images and SIGGRAPH 2026 award.
+- Video: https://www.youtube.com/watch?v=z7zeaNviG6U
+- Page: https://www.media.mit.edu/projects/resonance_criticalmattergroup/overview/
+
+#### Brainstorms: A Great Gig in the Sky — Pollen Music Group (JJ Wiesler), Gala Wright; Imogen Heap (2024)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: An album as 125 people's brains heard it.
+- What: An immersive exhibition at Frameless, London (2024) built on EEG recorded from 125 volunteers, with Emotiv headsets, while they listened to Pink Floyd's 'The Great Gig in the Sky'; their brain activity drives Unreal-engine auroras, solar flares and a gallery of personal clouds across four rooms, and visitors can pay to have their own EEG summarised afterwards.
+- How: Pre-recorded consumer EEG synced to the track and mapped to real-time game-engine visuals.
+- Note: Commercial immersive show; numbers are from press coverage (TechCrunch), not a paper.
+- Page: https://www.brainstorms.uk/
+
+#### Melting Memories — Refik Anadol Studio; scientific support Adam Gazzaley / UCSF Neuroscape (2018)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: What a memory looks like while it is being remembered.
+- What: Data paintings, augmented data sculptures and light projections made from EEG recorded with a 32-channel Enobio headset while participants concentrated on specific long-term memories; twelve electrodes and the theta (3–7 Hz) and beta (13–17 Hz) bands were turned into procedural forms on a 5 × 6 m LED wall and 4K screens. Shown at Pilevneli Gallery, Istanbul, from 7 February to 17 March 2018, with scientific support from Adam Gazzaley's Neuroscape lab at UCSF.
+- How: Artifact-filtered EEG from 12 channels, theta and beta bands, driving procedural noise fields in real-time graphics.
+- Note: Anadol's brain-data work; his AI-only works (e.g. Unsupervised) are in the 'Neural networks as brains' sub-field.
+- Video: https://vimeo.com/264369157
+- Page: https://refikanadol.com/works/melting-memories/
+
+#### Mind in the Machine: Psyche in the Age of Mechanical Production — Ani Liu (2017)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: Cloth that carries the stress of the person who made it.
+- What: Ani Liu spent a month working in a factory in China and recorded a garment worker's EEG over a working day; custom knitting software turned the data into the tension of the knit, so calmer states make looser stitches and anxious ones tighter, and the cloth ripples with the worker's stress. Developed at the MIT Media Lab (June–August 2017) and shown at the Queens Museum, Design Society Shenzhen and elsewhere.
+- How: Day-long EEG recording mapped to knit tension through custom knitting software.
+- Page: https://ani-liu.com/mind-in-machine
+
+#### Brain Factory Prototype — Maurice Benayoun, Tobias Klein (2016)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: A factory where thinking is the labour and thoughts become things.
+- What: Visitors wearing an EEG headset think about an abstract concept such as LOVE or FREEDOM, and their brain activity shapes a 3D form that can then be printed as an object, a process the artists call 'reification'. The prototype by Maurice Benayoun and Tobias Klein was shown at Bains Numériques 2016, Enghien-les-Bains, France, and the series continued in Hong Kong (Microwave 2018) and later works.
+- How: EEG brain-computer interaction steering a particle-system form generator, output to 3D printing.
+- Page: https://benayoun.com/moben/?p=15648
+
+#### The Octave of Visible Light: A Meditation Nightclub — Lia Chavez (2015)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: A nightclub whose light show is your meditation.
+- What: At P3Studio in The Cosmopolitan of Las Vegas (7 January – 8 February 2015, with Art Production Fund), up to ten guests at a time wore an EEG headset while Lia Chavez led a short meditation; the headset sent a signal over Bluetooth whose frequency and strength followed each wearer's brainwaves and set the colour and sound of the room, so the deeper the meditation, the further the guest travelled across the spectrum.
+- How: EEG headset streaming a custom-coded signal to an audiovisual system; neuroscience advice from Joydeep Bhattacharya and Caroline Di Bernardi Luft.
+- Page: https://artproductionfund.org/projects/lia-chavez-p3studio
+
+#### Brainlight — Laura Jade, Peter Simpson-Young, Sam Gentle, Sami Sabik (2015)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: See your own thoughts light up a glass brain.
+- What: A brain-shaped sculpture of laser-cut, engraved perspex that lights up from inside according to the live EEG of a visitor wearing a wireless Emotiv EPOC headset, showing states such as relaxation, focus and excitement as changing light. Laura Jade made it for her Master of Illumination Design at UTS Sydney and launched it at the Culture at Work art + science residency in 2015, with neuroscientist Peter Simpson-Young.
+- How: Wireless 14-channel EEG headset mapped in real time to LED lighting inside an engraved perspex brain.
+- Video: https://www.youtube.com/watch?v=ZQmA5X47ewU
+- Page: https://laurajade.com.au/interactive-brain-light-research-project/
+
+#### Mind Art — Jody Xiong (2014)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: A paint splash that needs no hands, only a mind.
+- What: Shanghai artist Jody Xiong had 16 people with disabilities each choose a paint colour, fill a balloon with it and wear a NeuroSky EEG headset; when their brain signal crossed a threshold a processing unit fired a small detonator and the balloon burst onto the surrounding canvases. Made with Winsor & Newton in 2014; the paintings were auctioned for disability charities.
+- How: Single-channel consumer EEG thresholded to trigger detonators on paint-filled balloons.
+- Note: Commissioned as a brand campaign (Winsor & Newton); amounts raised differ between sources and are left out.
+- Video: https://www.youtube.com/watch?v=SVKr8CpBGcg
+- Page: https://www.vice.com/en/article/this-art-project-lets-anyone-paint-with-brainwaves
+
+#### NeuroKnitting — Varvara Guljajeva, Mar Canet, Sebastian Mealla (2013)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: Wear the record of how a piece of music moved you.
+- What: Scarves knitted from brain activity: a wearer listened to about ten minutes of Bach's Goldberg Variations (the aria and first seven variations) in a 14-channel EEG headset; relaxation, excitement and cognitive load, sampled once a second, became a two-colour pattern that the artists' open-source Knitic machine knitted stitch by stitch.
+- How: EEG-derived affect metrics downsampled to one value per second and mapped to stitches on an open-hardware knitting machine.
+- Note: A 2023 follow-up, Interactive NeuroKnitting, drives a circular knitting machine directly from EEG.
+- Video: https://vimeo.com/67714066
+- Page: https://var-mar.info/neuroknitting/
+
+#### The Ascent — Yehuda Duenyas (xxxy), Michael Todd (2011)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: Calm your mind and you levitate.
+- What: An installation and ride at EMPAC, Rensselaer Polytechnic Institute (12 May 2011): a participant in a theatrical flying harness wears an EEG headset, and when their measured alpha/theta activity drops below a threshold (eyes closed, slow breathing) the rig lifts them into the air while lights, sound and video change around them.
+- How: Consumer EEG headset linked by custom C programs to a theatrical flying rig and show control.
+- Video: https://vimeo.com/21252134
+- Page: https://news.rpi.edu/luwakkey/2866
+
+#### Wave UFO — Mariko Mori (2003)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: Three minds in one pod; the ring appears only when they are in tune.
+- What: A droplet-shaped pod for three visitors at a time: each wears brainwave sensors, and their alpha, beta and theta activity drives coloured orbs projected on the ceiling; when the three fall into the same rhythm, a ring of 'coherence spheres' lights up. Public Art Fund showed it in the glass atrium of 590 Madison Avenue, New York, from 10 May to 31 July 2003.
+- How: Brainwave interface feeding real-time computer graphics inside a fibreglass 'vision dome'.
+- Note: Sources disagree on the exact colour mapping of each band, so it is not given here.
+- Page: https://www.publicartfund.org/exhibitions/view/wave-ufo/
+
+#### BrainWave Drawings — Nina Sobell, with Mike Trivich (1973)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: Two people draw a single picture with their brainwaves, and watch it happen.
+- What: Begun in 1973, Nina Sobell's BrainWave Drawings wired two participants to an EEG and let them watch, on closed-circuit video showing their own faces, whether their brainwave patterns came into alignment while they tried to communicate without words. Made with systems engineer Mike Trivich, the series ran for a decade; a 1978 video, Electro Encephalographic Interactive Video Brainwave Drawings, is in the ZKM collection, and later versions moved onto the internet (ICA London, 2004).
+- How: Two-person EEG mixed live with closed-circuit video of the participants, as an improvised feedback loop.
+- Note: An early ancestor of today's two-brain 'synchrony' installations (compare Mutual Wave Machine). Details of the original lab set-up vary between sources, so only the common facts are given.
+- Page: https://leonardo.info/led/22339
+
+### Decoded minds & dream images
+
+Artworks built on fMRI or EEG reconstructions of what someone sees, imagines or dreams.
+
+#### Annlee – UUmwelt — Pierre Huyghe, with Kamitani Lab (Kyoto University / ATR) (2024)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human, Vision model
+- Idea: An empty character receives a face from someone else's decoded imagination.
+- What: Mental images of Annlee, the fictional anime character Huyghe has used since No Ghost Just a Shell (2000), produced by brain decoding as a person imagines her. Dated 2018–2024, the work is listed as deep image reconstruction generated in real time, with face recognition, sensors and brain-wave sound; it was shown in Liminal at Punta della Dogana, Venice (17 March – 24 November 2024), and in In Imaginal at Marian Goodman, New York (6 May – 21 June 2025).
+- How: Deep image reconstruction of a person imagining Annlee, regenerated in real time and modulated by sensors and the presence of visitors.
+- Note: The gallery text calls the source a brain–computer interface; the Pinault Collection caption credits the Kamitani Lab for the deep image reconstruction.
+- Page: https://www.mariangoodman.com/exhibitions/606-pierre-huyghe-in-imaginal/
+
+#### IMAGINE — Obvious (Hugo Caselles-Dupré et al.), with Alizée Lopez-Persem, Paris Brain Institute (2024)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human, Vision model
+- Idea: Neuro-surrealism: automatic writing replaced by a decoder of imagination.
+- What: A series of surrealist prints made from fMRI recordings of the Obvious artists imagining paintings. Each member spent 8–10 hours in the scanner at the Paris Brain Institute: first viewing over 1,000 surreal portraits and landscapes, then recalling briefly shown images, and finally imagining a painting from automatic-writing prompts; their Mind-to-Image model turned the imagination-phase brain data into images, printed in deep blacks on textured paper and shown at Galerie Danysz, Paris, in autumn 2024.
+- How: Per-artist fMRI training (viewing, then recall) to learn a brain-to-image mapping, applied to pure imagination with the collective's Mind-to-Image pipeline.
+- Note: Obvious reports six hours of scans for the model; the reconstructions are not independently evaluated.
+- Page: https://www.obvious-art.com/serie/physical/imagine-
+
+#### Mind's Eye — Pierre Huyghe, with Kamitani Lab (Kyoto University / ATR) (2021)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human, Vision model
+- Idea: A decoded mental image turned into an object that micro-organisms keep changing.
+- What: A series of three sculptures that materialise deep image reconstructions: mental images extracted from a person's mind for UUmwelt (2018) and Annlee – UUmwelt (2018–24), made physical as aggregates of synthetic and biological matter. The Kamitani Lab lists the material as sugar, resin and stainless steel with micro-organisms; the series was shown at Hauser & Wirth Hong Kong (2022) and Marian Goodman New York (2025).
+- How: 3D forms derived from fMRI deep image reconstructions, built in sugar, resin and steel and seeded with micro-organisms.
+- Page: https://kamitani-lab.ist.i.kyoto-u.ac.jp/art/2022-huyghe-minds-eye/
+
+#### Bright Green Field — Squid; artwork with Kamitani Lab (2021)
+- Type: Music / sound work · Access: Non-invasive · Systems: Human, Vision model
+- Idea: An album cover drawn from what listeners' brains saw while hearing the album.
+- What: Debut album by the Brighton band Squid (Warp Records, 7 May 2021) whose cover and booklet use brain-scan images generated by the Kamitani Lab with deep image reconstruction. The band sent images tied to moments on the album (high-rise buildings, burning cars, a picture of Louis Theroux) to Yukiyasu Kamitani, who showed them to subjects while playing snippets of the music; the returned reconstructions became elements of the artwork, such as the grass on the cover.
+- How: Subjects viewed band-chosen images in an fMRI scanner while hearing the music; deep image reconstructions from their brain activity were used in the artwork.
+- Note: Details of the process come from a band interview (DIY Magazine) and the lab's own page.
+- Video: https://www.youtube.com/watch?v=NKqlwUOwF88
+- Page: https://kamitani-lab.ist.i.kyoto-u.ac.jp/art/2021-squid-bright-green-field/
+
+#### morphecore — Daito Manabe, with Kamitani Lab (2020)
+- Type: Performance / concert · Access: Non-invasive · Systems: Human, Vision model
+- Idea: A lecture, a dance and a concert built around images decoded from brains.
+- What: An audiovisual performance at Sónar+D CCCB in Barcelona (29 October 2020) that the Kamitani Lab describes as falling between audiovisual performance, dance and a lecture, incorporating brain-decoding imagery. The lab lists it among its art collaborations.
+- How: Live audiovisual set combining Manabe's music and visuals with brain-decoding imagery from the Kamitani Lab.
+- Note: Only the lab's short description is available; the exact decoding pipeline used is not documented.
+- Video: https://www.youtube.com/watch?v=AN3CM7WBmBA
+- Page: https://kamitani-lab.ist.i.kyoto-u.ac.jp/art/2020-manabe-morphecore/
+
+#### Of Ideal — Pierre Huyghe, with Kamitani Lab (Kyoto University / ATR) (2019)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human, Vision model
+- Idea: Treat decoded mental images as raw material: chimeras assembled from images no one chose.
+- What: Part of Huyghe's series in which human imagination is visualised through AI: test subjects imagined things such as living organisms, prehistoric tools, machine code and artworks while an fMRI scanner recorded their brains, and a deep neural network tried to rebuild those mental images. The installation (2019–ongoing) shows a shifting, only partly recognisable stream of deep image reconstructions and real-time generated reconstructions, with face recognition, screens, sensors and sound.
+- How: Deep image reconstruction from fMRI of imagined content, plus real-time generated reconstructions driven by face recognition and sensors.
+- Page: https://www.estherschipper.com/artists/41-pierre-huyghe/works/25655/
+
+#### UUmwelt — Pierre Huyghe, with Kamitani Lab (Kyoto University / ATR) (2018)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human, Vision model
+- Idea: A machine's thousands of failed attempts to see a human thought, shown inside a living ecosystem.
+- What: Huyghe gave a set of images and descriptions to one person; while that person recreated them in their mind, an fMRI scanner recorded their brain activity and a deep neural network tried to reconstruct the images, collaging elements from its own image bank. Thousands of these attempts ran on large LED screens through the Serpentine Gallery (3 October 2018 – 10 February 2019), their rhythm modulated by sensors for light, temperature, humidity, insects and visitors, while a community of flies lived in the central gallery.
+- How: fMRI recordings of a person imagining chosen images, decoded by the Kamitani Lab's deep image reconstruction and played on sensor-driven LED screens.
+- Note: The reconstructions are the lab's research method applied to imagined images, so they are rough and only partly recognisable; MoMA lists the work as 2018–ongoing.
+- Video: https://www.youtube.com/watch?v=enx-vyWn7UU
+- Page: https://www.serpentinegalleries.org/whats-on/pierre-huyghe-uumwelt/
+
+#### dissonant imaginary — Daito Manabe + Kamitani Lab, Kyoto University and ATR (2018)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human, Vision model
+- Idea: Watch what the brain 'sees' when it only hears.
+- What: An audiovisual installation (16 one-minute segments) that visualises image reconstruction from brain activity in the visual and association cortex as it changes while people listen to sound. It came out of Manabe's brain-decoding research with Kamitani since 2014, premiered at the Kirishima Open-Air Museum (16 November 2018 – 14 January 2019) and toured to Sónar Barcelona, MUTEK, the Centre Pompidou's Neurons: Simulated Intelligence (2020) and the Museum of Contemporary Art Tokyo (2021).
+- How: fMRI recorded while subjects listened to sound, decoded into images with the Kamitani Lab's deep-network reconstruction and set to Manabe's audiovisual composition.
+- Page: https://rhizomatiks.com/work/dissonant-imaginary/
+
+#### 夢 (Yume) — Maison book girl; dir. suzzken; tech. dir. 浦川通 (Qosmo / Dentsu Lab Tokyo); with Kamitani Lab (2018)
+- Type: Film / moving image · Access: Non-invasive · Systems: Human, Vision model
+- Idea: A pop video about dreams, made of images decoded from brains.
+- What: Music video for the track Yume (Dream) from Maison book girl's second album yume, built from dream-visualisation imagery generated with neural decoding data from the Kamitani Lab (Kyoto University and ATR). It was directed by suzzken, with technical direction from Qosmo / Dentsu Lab Tokyo.
+- How: Decoded image sequences from the Kamitani Lab's neural decoding data, edited into a music video.
+- Video: https://www.youtube.com/watch?v=DwcKed26KQ8
+- Page: https://kamitani-lab.ist.i.kyoto-u.ac.jp/art/2018-maison-book-girl-yume/
+
+### Performance & shared brains
+
+Live works in which performers and audiences are wired up, from mutual gaze to brain operas and synchronised crowds.
+
+#### Delta-band audience brain synchrony tracks engagement with live and recorded dance — Laura A. Rai, Haeeun Lee, Emma Becke, Carlos Trenado et al. (2025)
+- Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human
+- Idea: Liveness is social: audiences' brains sync most when they watch together, in the room.
+- What: NEUROLIVE wired up to 23 audience members at a time with mobile wet-electrode EEG during three live performances of the dance duet Detective Work (choreographer Seke Chimutengwende with Stephanie McMann), N = 59. Delta-band (1–4 Hz) inter-brain synchrony was highest when the dancers interacted directly with spectators; it persisted when the recording was watched together in a cinema but weakened when watched alone in a lab.
+- How: Mobile EEG hyperscanning of theatre audiences with dynamic inter-brain synchrony analysis, compared with cinema and lab screenings.
+- Paper: https://doi.org/10.1016/j.isci.2025.112922 (iScience 28(7):112922) doi:10.1016/j.isci.2025.112922
+- Page: https://www.gold.ac.uk/news/2025/neurolive-study/
+
+#### Meeting of the Minds — Musiqa, NobleMotion Dance, Jose Luis Contreras-Vidal (UH BRAIN Center) (2024)
+- Type: Performance / concert · Access: Non-invasive · Systems: Human
+- Idea: Watch dancers' brains fall into step on stage.
+- What: A dance and music premiere at MATCH, Houston (19–20 January 2024) in which NobleMotion dancers wear EEG caps while performing new scores by Musiqa composers, and the University of Houston BRAIN Center projects their brain activity, including inter-brain synchrony, on screen for the audience. It follows the team's 2022 LiveWire, which was also restaged at Wolf Trap.
+- How: Mobile EEG caps on dancers streamed to a projection interface showing inter-brain synchrony.
+- Page: https://www.uh.edu/news-events/stories/2024/january/01172024-contreras-vidal-meeting-minds-dance-match.php
+
+#### The Bloom (绽放) — Jody Xiong (creative director), Zhang Yimou (chief director); brainwave technology: Shiyou Technology (2022)
+- Type: Performance / concert · Access: Non-invasive · Systems: Human
+- Idea: Mind-triggered painting, staged for a stadium and a global TV audience.
+- What: Part of the opening ceremony of the Beijing 2022 Winter Paralympics at the Bird's Nest (4 March 2022): 12 people with disabilities stood around an 8-metre circular canvas wearing brainwave devices, and their signals fired detonators on paint-filled balloons whose splashes formed a smiling face. Jody Xiong reworked his 2014 Mind Art for the ceremony with Zhang Yimou's team.
+- How: Wearable EEG devices thresholded to fire paint-balloon detonators around a shared canvas.
+- Note: Video uploaded by the channel 'xiongchao7312', apparently the artist (Xiong Chao); the device and signal processing are not described in the sources.
+- Video: https://www.youtube.com/watch?v=6YyTBTF8fXM
+- Page: https://www.designboom.com/art/jody-xiong-the-bloom-installation-05-29-2022/
+
+#### Dreamachine — Collective Act (Jennifer Crook), Assemble, Jon Hopkins; science lead Anil Seth (University of Sussex) (2022)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: Light flicker as a brush that paints inside each viewer's own visual cortex.
+- What: A collective experience in which audiences lie back with eyes closed under flickering white light and 360-degree sound by Jon Hopkins, and see vivid patterns and colours that their own brains generate. Based on Brion Gysin's 1959 flicker device, it toured London, Cardiff, Belfast and Edinburgh in 2022 for UNBOXED, with Sussex neuroscientists studying whether flicker imposes a rhythm on brain activity and launching the Perception Census from it.
+- How: Rhythmic stroboscopic stimulation through closed eyelids plus spatial sound; audience reports collected by questionnaire, drawing and software.
+- Note: Stimulation, not recording: nothing is measured from the brain during the show. Flicker can trigger seizures in photosensitive people.
+- Page: https://dreamachine.world/
+
+#### AIBO: An Emotionally Intelligent Artificial Intelligence Brainwave Opera — Ellen Pearlman, Aleksander Väljamäe, Taavet Jansen, Hans-Gunther Lock, Sniedze Strauta et al. (2020)
+- Type: Performance / concert · Access: Non-invasive · Systems: Human
+- Idea: A love story between a brain-wired singer and a biased AI.
+- What: A brainwave opera between a human character, Eva, and an AI character, AIBO, premiered on 21 February 2020 in the black box theatre of the Estonian Academy of Music, Tallinn: performer Sniedze Strauta wears an Emotiv EPOC+ headset linked to a bodysuit of light that shows her emotions as colours, and her brainwaves also trigger emotionally themed video and sound. Developed with Tallinn University's HCI group through an EU VERTIGO STARTS residency.
+- How: EEG emotion metrics driving a wearable light suit and media banks, alongside a cloud-based conversational AI character.
+- Video: https://www.youtube.com/watch?v=18tqDS0VelM
+- Page: https://www.aiartonline.com/art-2020/ellen-pearlman/
+
+#### Noor: A Brain Opera — Ellen Pearlman (2016)
+- Type: Performance / concert · Access: Non-invasive · Systems: Human
+- Idea: An opera conducted by the singer's emotions, about the limits of surveillance.
+- What: An immersive 360-degree 'brain opera' premiered at ISEA2016 Hong Kong (Run Run Shaw Creative Media Centre): a performer in a wireless Emotiv EEG headset moves among the audience, and her states of relaxation, engagement, interest and stress launch databanks of video, sound and a spoken libretto on four screens while a fifth shows her live brainwaves. The story follows WWII wireless operator Noor Inayat Khan and asks whether there is a place in consciousness that surveillance cannot reach.
+- How: Consumer EEG emotion metrics routed through Max/MSP to trigger media banks on five screens.
+- Note: Emotion labels come from the headset vendor's proprietary metrics, not validated measures.
+- Page: https://www.isea-symposium-archives.org/art-events/noor-a-brain-opera-by-ellen-pearlman/
+
+#### Enheduanna – A Manifesto of Falling — Polina Zioga, Anastasia Katsinavaki, Minas Borboudakis (GSA Digital Design Studio) (2015)
+- Type: Performance / concert · Access: Non-invasive · Systems: Human
+- Idea: Theatre where the audience's brains help edit the film on stage.
+- What: Billed as the first live brain-computer cinema performance, premiered at CCA Glasgow on 30–31 July 2015: the real-time brain activity of one performer and two audience members, read by MyndPlay dry-electrode headsets in a passive multi-brain BCI, controls the live video projections and atmosphere of the stage. The piece draws on the Akkadian poet-priestess Enheduanna; a 2018 Frontiers in Neuroscience study recorded seven participants across three performances.
+- How: Passive multi-brain EEG BCI (two-sensor prefrontal headsets, OpenViBE, Max/MSP/Jitter) driving live audiovisual projection.
+- Paper: https://doi.org/10.3389/fnins.2018.00191 (Frontiers in Neuroscience 12:191 (2018)) doi:10.3389/fnins.2018.00191
+- Video: https://vimeo.com/134936018
+- Page: https://vimeo.com/134936018
+
+#### Mutual Wave Machine — Suzanne Dikker, Matthias Oostrik, Peter Burr, Diederik Schoorl et al. (2013)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: A machine that shows two people when they are on the same wavelength.
+- What: Two visitors sit face to face inside a shell-shaped capsule wearing EEG headsets, and for about ten minutes see and hear an audiovisual rendering of the correlation between their brain signals: more synchrony, more light. From TodaysArt The Hague (2013) to Espacio Telefónica Madrid (2019) it travelled to 14 venues with nearly 5,000 participants, and the data were analysed as a crowd-sourced hyperscanning experiment.
+- How: Two 14-channel Emotiv EPOC headsets; real-time EEG correlation as neurofeedback; offline analysis in MATLAB/FieldTrip.
+- Note: The artists stress that EEG correlation is a proxy for 'synchrony' and say nothing about which brain regions are involved.
+- Video: https://www.youtube.com/watch?v=nmMy42SuBns
+- Page: https://www.suzannedikker.net/mutualwavemachine
+
+#### My Virtual Dream — Baycrest / Rotman Research Institute and University of Toronto; paper: Natasha Kovacevic, Petra Ritter, William Tays, Sylvain Moreno, Anthony Randal McIntosh (2013)
+- Type: Performance / concert · Access: Non-invasive · Systems: Human
+- Idea: An all-night art party that doubled as a 500-person brain experiment.
+- What: An 18-metre geodesic dome at Toronto's Nuit Blanche (5 October 2013) where, in front of an audience, groups of 20 people wore Muse EEG headsets and played a collective neurofeedback game, relaxing and concentrating to steer video animations and soundscapes accompanied by live musicians. Over one night 577 people took part; the PLOS ONE paper analysed 523 and reports learning-related changes in alpha and beta power within about a minute.
+- How: 20 prototype Muse headsets (two frontal channels analysed), group alpha/beta neurofeedback driving dome projections.
+- Paper: https://doi.org/10.1371/journal.pone.0130129 (PLOS ONE (2015)) doi:10.1371/journal.pone.0130129
+- Page: https://pmc.ncbi.nlm.nih.gov/articles/PMC4496007/
+
+#### Measuring the Magic of Mutual Gaze — Marina Abramović, Suzanne Dikker, Matthias Oostrik, and participants of the Watermill Art & Science workshop (2011)
+- Type: Performance / concert · Access: Non-invasive · Systems: Human
+- Idea: Does looking into each other's eyes make two brains move together?
+- What: A restaging of Abramović's The Artist is Present as an art-science experiment: two volunteers sit facing each other in silence while both wear EEG headsets, and the synchrony between their brainwaves is shown live as light animations above them. It grew out of the 2011 Watermill Art & Science workshop and was shown at the Garage Center for Contemporary Culture, Moscow, in 2011.
+- How: Dual consumer EEG with real-time inter-brain correlation rendered as light.
+- Note: Starting point of the Dikker–Oostrik series (Mutual Wave Machine, Compatibility Racer, classroom hyperscanning).
+- Video: https://www.youtube.com/watch?v=Ut9oPo8sLJw
+- Page: https://www.sciencefriday.com/segments/marina-abramovic-experimenting-on-consciousness-through-art
+
+### Living neurons as artists
+
+Semi-living artworks: cultured neurons and organoids that draw, play or listen.
+
+#### Revivification — Guy Ben-Ary, Nathan Thompson, Stuart Hodgetts, Matt Gingold, in collaboration with Alvin Lucier (2025)
+- Type: Artwork / installation · Access: In vitro · Systems: Organoid, Human
+- Idea: A composer who keeps composing after death, through his own grown brain tissue.
+- What: Cerebral organoids grown from the late composer Alvin Lucier's (1931–2021) blood, reprogrammed at Harvard Medical School into stem cells, live in an incubator at the centre of the room and drive 20 curved brass plates on the walls, composing in real time for the length of the show. Microphones pick up the room's sound and feed it back to the organoids; it opened at the Art Gallery of Western Australia in 2025 and travelled to the Now or Never festival, Melbourne, in August 2026.
+- How: iPSC-derived cerebral organoids on a 64-electrode suspended-mesh MEA, with custom real-time electrophysiology software driving transducers and reading microphones.
+- Note: Described by its makers and the gallery as a 'historic first'; claims about the organoids' creativity are artistic framing, not measured.
+- Video: https://www.youtube.com/watch?v=ysGUO5vsRJE
+- Page: https://guybenary.com/projects/revivification.html
+
+#### Cellular Ears — Daito Manabe, SoftBank Research Institute of Advanced Technology, Ikeuchi Lab (University of Tokyo) (2025)
+- Type: Artwork / installation · Access: In vitro · Systems: Organoid, Human
+- Idea: Play music to a dish of mini-brains and listen to how they answer.
+- What: One of three works in the exhibition Brain Processing Unit (fil, Ebisu, Tokyo, 1–9 February 2025), made since 2022 by Daito Manabe with SoftBank's research institute and Yoshiho Ikeuchi's lab at the University of Tokyo. It probes how music is recognised by stimulating iPS-derived cerebral organoids with music and analysing their responses; companion works used organoid circuits to control a robot and to explore rhythm.
+- How: Stimulation of cerebral organoids with music-derived patterns and analysis of their recorded activity, presented as an installation.
+- Note: Part of a corporate R&D programme (SoftBank's 'Brain Processing Unit'); the exact stimulation method is described only briefly.
+- Video: https://www.youtube.com/watch?v=FTxXHvZRLHM
+- Page: https://www.softbank.jp/en/corp/technology/research/bpu/
+
+#### Simulacra Naturae: Generative Ecosystem driven by Agent-Based Simulations and Brain Organoid Collective Intelligence — Nefeli Manoudaki, Mert Toka, Iason Paterakis, Diarmid Flatley (2025)
+- Type: Artwork / installation · Access: In vitro · Systems: Organoid
+- Idea: Organoid activity as a co-creator of an ecosystem, not a joystick.
+- What: A data-driven installation from UC Santa Barbara that turns pre-recorded neural activity of brain organoids into a multisensory environment of generative visuals, spatial audio, living plants and fabricated clay pieces with embedded solenoids. Rather than using the biosignals as direct controls, it lets organoid activity modulate agent behaviours modelled on termite colonies and slime moulds; it builds on the authors' earlier Organoid Protonoesis and was accepted to IEEE VISAP 2025.
+- How: Recorded organoid spiking modulates agent-based simulations that drive visuals, sound and clay solenoid pieces.
+- Note: Uses pre-recorded organoid data for ethical and logistical reasons; live coupling is future work.
+- Paper: https://arxiv.org/abs/2509.02924 (arXiv preprint (to be published in IEEE VISAP 2025))
+- Page: https://arxiv.org/abs/2509.02924
+
+#### Music for Surrogate Performer — Guy Ben-Ary, Nathan Thompson, Darren Moore, Andrew Fitch, Stuart Hodgetts (2023)
+- Type: Performance / concert · Access: In vitro · Systems: Cultured neurons, Human
+- Idea: Lucier's 1965 brainwave piece, performed after his death by his own neurons.
+- What: Commissioned by the Venice Biennale music programme in 2023, this piece uses living neural networks grown from blood that Alvin Lucier donated in 2020 to play percussion instruments in the spirit of his Music for Solo Performer (1965), in which his amplified alpha waves drove resonating percussion. Lucier endorsed the project before his death in December 2021; it was later shown at Ectopia, Lisbon (2024) and KONTEJNER, Zagreb (2025).
+- How: Neural networks derived from Lucier's blood cells on electrode dishes; their aperiodic activity triggers percussion like the original setup.
+- Video: https://www.youtube.com/watch?v=O2sWa23PyTU
+- Page: https://guybenary.com/projects/music-for-surrogate-performer.html
+
+#### cellF — Guy Ben-Ary, Nathan Thompson, Darren Moore, Andrew Fitch, Stuart Hodgetts, Michael Edel, Douglas Bakkum (2015)
+- Type: Performance / concert · Access: In vitro · Systems: Cultured neurons, Human
+- Idea: A self-portrait as a rock star in a Petri dish.
+- What: Billed as the world's first neural synthesiser: a neural network bio-engineered from the artist's own skin cells (via iPS cells) grows in a Petri dish and controls, in real time and without computers, a custom set of analogue modular synthesisers. At the premiere in Perth on 4 October 2015, sound from drummer Darren Moore was fed to the neurons as electrical stimulation and they answered through the synthesisers; it later played MONA, CTM/HKW Berlin and Ars Electronica (Honorary Mention 2017), and toured to 2025.
+- How: iPS-derived neurons from the artist on an MEA, coupled through an all-analogue neural interface to modular synths; live musicians' audio becomes stimulation.
+- Video: https://www.youtube.com/watch?v=8yGsmU4hryg
+- Page: https://guybenary.com/projects/cellf.html
+
+#### In Potēntia — Guy Ben-Ary, Kirsten Hudson, Stuart Hodgetts, Mark Lawson (2012)
+- Type: Artwork / installation · Access: In vitro · Systems: Cultured neurons, Human
+- Idea: A brain grown from foreskin: not dead, but not fully alive.
+- What: Human foreskin cells bought online were reprogrammed with iPS technology into stem cells and then into neurons, growing a functioning neural network inside a purpose-built sculptural incubator with a DIY bioreactor and a multi-electrode array that turns its electrical activity into a soundscape. Shown at Kibla, Maribor (2012), ISEA at the Powerhouse Museum Sydney, PB43 Copenhagen (2014) and Łaźnia, Gdańsk (2015), it questions consciousness as the measure of personhood.
+- How: iPS reprogramming of skin cells into neurons, cultured on an MEA whose signals are sonified in a gallery incubator.
+- Video: https://www.youtube.com/watch?v=99S6TEDT0w8
+- Page: https://guybenary.com/projects/in-potentia.html
+
+#### Silent Barrage — Guy Ben-Ary, Phil Gamblen, Peter Gee, Riley Zeller-Townson, Steve Potter (2009)
+- Type: Artwork / installation · Access: In vitro · Systems: Cultured neurons, Robot / body
+- Idea: Walk through a room-sized amplification of a dish of neurons, and try to calm it.
+- What: An architectural installation of noisy pole robots, each standing for a region of a culture dish of nerve cells and moving with the level of activity there, leaving marks on the poles. Visitors' movements through the space are fed back to the culture as stimulation in an attempt to quiet its epilepsy-like bursts ('barrages'). It received an Honorary Mention at Ars Electronica 2009 and first prize at VIDA 12.0 (2010), and was shown at Exit Art New York (2009), Science Gallery Dublin (2010) and the Beijing National Art Museum (2011).
+- How: MEA recording from cultured neurons drives pole robots; tracked audience movement is returned to the culture as electrical stimulation.
+- Note: The artist's site dates the work 2007–ongoing; its first exhibitions were in 2009.
+- Video: https://www.youtube.com/watch?v=aaIJoXlXHZM
+- Page: https://guybenary.com/projects/silent-barrage.html
+
+#### MEART – The Semi-Living Artist — Guy Ben-Ary, Phil Gamblen, Ian Sweatman, Douglas Bakkum, Steve Potter (SymbioticA / Potter Lab) (2001)
+- Type: Artwork / installation · Access: In vitro · Systems: Cultured neurons, Rat, Robot / body
+- Idea: A brain in Atlanta, a drawing hand in Perth: what counts as the artist?
+- What: A geographically split 'semi-living artist': its brain was embryonic rat cortex neurons grown on a multi-electrode array in Steve Potter's lab at Georgia Tech in Atlanta, its body a robotic drawing arm in the gallery, and the two talked in real time over the internet. A camera watching the drawing fed back into stimulation of the culture; the work was shown at Eyebeam New York (2003), ACMI Melbourne (2004), the 1st Moscow Biennale (2005) and Zendai MoMA Shanghai (2006).
+- How: Closed loop between a 60-electrode MEA culture and pneumatic drawing arms, with camera input setting stimulation patterns.
+- Note: The artist dates the project 2001–2007; the Potter Lab dates the collaboration from 2002. Bakkum et al. (Frontiers in Neurorobotics 2007) report that plasticity occurred but the network did not learn to draw shapes.
+- Paper: https://doi.org/10.3389/neuro.12.005.2007 (Frontiers in Neurorobotics 1:5 (2007)) doi:10.3389/neuro.12.005.2007
+- Video: https://www.youtube.com/watch?v=PM5Ui5KwmXQ
+- Page: https://guybenary.com/projects/meart.html
+
+### Neural networks as brains
+
+Art made by looking inside artificial networks the way neuroscience looks inside brains: dreams, features and latent spaces.
+
+#### LeNet-1 — Nick Oh, Alex Park (socius labs) (2026)
+- Type: Artwork / installation · Access: In silico · Systems: Vision model
+- Idea: Not a sculpture of a neural network: a neural network that happens to be a sculpture.
+- What: A 1989 convolutional network, LeNet-1, rebuilt layer for layer as a sculpture of transparent circuit boards and individually addressable LEDs. As it loops through handwritten digits, each digit passes through the structure in slow light and the activations rise and fall as brightness; architecture, layer sizes and order of operations follow the original paper. Shortlisted in the CVPR 2026 Art Gallery.
+- How: The original LeNet-1 architecture (28x28 input, four hidden layers, ten outputs) computed in embedded hardware with activations shown as LED brightness.
+- Video: https://vimeo.com/1195133272
+- Page: https://thecvf-art.com/project.php?year=2026&artist=nick-oh&id=992
+
+#### Paint with Ember (Painting with concepts using diffusion model latents) — Nick Cammarata, Mark Bissell, Nam Nguyen, Max Loeffler, … Daniel Balsam (Goodfire) (2025)
+- Type: Tool / method · Access: In silico · Systems: Vision model
+- Idea: Paint directly with a model's features instead of describing them in words.
+- What: A public image tool that replaces the prompt box with a canvas wired to the internal features of an image model: users paint, drag and erase concepts at locations on a 16x16 grid. It reads SDXL-Turbo's down.2.1 block with a BatchTopK sparse autoencoder (10,240 features, k=10) and groups features into 3-8 'concepts' per image with non-negative matrix factorisation.
+- How: SAE on SDXL-Turbo activations (building on Surkov et al.), NMF factors, spatial editing of feature activations during generation.
+- Note: A tool rather than an artwork, but the clearest case so far of sparse-autoencoder features used as an artistic medium. No exhibited artwork using SAE features or steering vectors could be verified for this batch.
+- Page: https://www.goodfire.com/blog/painting-with-concepts
+- Demo: https://paint.goodfire.ai/
+- Code: https://github.com/goodfire-ai/sdxl-turbo-interpretability
+
+#### Unsupervised — Machine Hallucinations — MoMA — Refik Anadol Studio (2022)
+- Type: Artwork / installation · Access: In silico · Systems: Vision model
+- Idea: A museum's collection, turned into a latent space you can watch dreaming.
+- What: A large lobby installation at The Museum of Modern Art (19 November 2022 to 29 October 2023) that asks what a machine would dream after seeing MoMA's collection. A StyleGAN2-ADA model was trained on 138,151 items of collection data spanning more than 200 years, and the main 16-minute work moves continuously through its latent space, rendering connections coloured by the density of neighbouring latent coordinates.
+- How: StyleGAN2-ADA trained on MoMA collection images, explored with the studio's Latent Space Browser; UMAP for the 'Data Universe' work.
+- Note: Spectacular rather than analytic; included for its explicit use of a model's latent space as the work.
+- Video: https://vimeo.com/778348607
+- Page: https://refikanadol.com/works/unsupervised/
+
+#### Activation Atlas — Shan Carter, Zan Armstrong, Ludwig Schubert, Ian Johnson, Chris Olah (2019)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: A map of a network's visual world you can zoom into like a satellite image.
+- What: A zoomable map of what InceptionV1 has learned: about one million activations from ImageNet images are laid out in 2D with UMAP, averaged on a grid, and each cell is drawn with feature visualisation. Browsing it shows how 'fireboat' is assembled from windows, cranes and water, and how a baseball-stitching detector also fires on shark teeth; hand-made patches built from such atlas features could flip the classifier's prediction.
+- How: UMAP of ~1M spatial activations, grid-averaged and rendered with feature visualisation, labelled by attribution.
+- Note: Text and diagrams CC BY 4.0. Its sequel for language models is the feature work listed under Interpretability.
+- Paper: https://distill.pub/2019/activation-atlas/ (Distill) doi:10.23915/distill.00015
+- Page: https://distill.pub/2019/activation-atlas/
+- Demo: https://distill.pub/2019/activation-atlas/app.html
+- Code: https://github.com/distillpub/post--activation-atlas
+
+#### Deep Meditations — Memo Akten (2018)
+- Type: Film / moving image · Access: In silico · Systems: Vision model, Speech / audio model
+- Idea: Latent space as a place to compose a journey, not to sample at random.
+- What: A series of abstract films and installations that treat the latent space of a generative model as a medium for storytelling: instead of random walks, Akten builds precise paths through it. The image model (ProGAN) was trained on hundreds of thousands of CC0 Flickr images tagged with words such as love, pain, faith, grief and joy; the sound model on recordings of chants and prayers from around the world.
+- How: Directed trajectories through ProGAN latent space, with a custom audio model (GranNMA); presented at the NeurIPS 2018 creativity workshop.
+- Note: The model 'learned what we think they look like', the artist writes: images of inner states as photographed online.
+- Video: https://vimeo.com/486087661
+- Page: https://memo.tv/projects/2018/deep-meditations/
+
+#### Memories of Passersby I — Mario Klingemann (2018)
+- Type: Artwork / installation · Access: In silico · Systems: Vision model
+- Idea: A machine that only remembers faces by dreaming new ones.
+- What: An installation in which an 'AI brain' housed in a handmade chestnut-wood console drives two 4K screens with an endless stream of new portraits, generated pixel by pixel in real time. It holds no database of images, only GANs trained on thousands of 17th-19th-century portraits; at times the faces melt into abstraction. Sotheby's offered it in its 2019 Contemporary Art Day Auction (estimate GBP 30,000-40,000).
+- How: Chained GANs running live on dedicated hardware, with no stored images.
+- Note: Generative rather than analytic; included because the work is framed as a self-contained artificial brain. Edition 2 of 3 per Sotheby's.
+- Video: https://vimeo.com/298000366
+- Page: https://www.sothebys.com/en/auctions/ecatalogue/2019/contemporary-art-day-auction-l19021/lot.109.html
+
+#### Neural Glitch / Mistaken Identity — Mario Klingemann (2018)
+- Type: Artwork / installation · Access: In silico · Systems: Vision model
+- Idea: Lesion a trained network and watch how it misperceives.
+- What: A technique Klingemann began in April 2018: he takes fully trained GANs and randomly alters, deletes or swaps their learned weights, a kind of lesion study on an artificial brain. The damaged models misread their inputs at both texture and meaning level; chained models can 'heal' earlier glitches into what he calls 'Neurealism'. 'Mistaken Identity', three videos of almost two hours each, was shown at the Beyond Festival, ZKM Karlsruhe, in October 2018.
+- How: Random edits to the trained weights of chained image-to-image GANs, driven by face-marker input.
+- Page: https://quasimondo.com/2018/10/28/neural-glitch/
+
+#### Neural Zoo — Sofia Crespo (2018)
+- Type: Artwork / installation · Access: In silico · Systems: Vision model
+- Idea: A natural history of what a network learned nature looks like.
+- What: An ongoing series (2018-2022) of creatures and plants that look like nature but are not: convolutional networks recombine the textures and forms they have learned from images of real species into speculative specimens. Crespo frames it as a study of creativity as 'recombination of known elements into novel ones'. Shown at, among others, the Deutsches Hygiene-Museum (2021-22) and Ulsan Art Museum (2024).
+- How: CNN-based texture and image synthesis from species image datasets.
+- Note: Closer to generative art than to network analysis; included as a widely shown example of art built from a network's learned features.
+- Page: https://sofiacrespo.com/neural-zoo/
+
+#### Perception Engines — Tom White (dribnet) (2018)
+- Type: Artwork / installation · Access: In silico · Systems: Vision model
+- Idea: Abstract drawings that machines and people both read as the same thing.
+- What: Ten A3 risograph prints 'drawn by neural networks': a drawing system lets image classifiers place abstract ink strokes to maximise their response to one ImageNet category each (cello, cabbage, hammerhead shark, iron, tick, starfish, binoculars, measuring cup, blow dryer, jack-o'-lantern). In White's follow-up paper the drawings were recognised across different architectures, and all students tested matched every drawing to its category.
+- How: Constrained stroke-based drawing optimised against an ensemble of ImageNet classifiers, printed as two-colour risographs.
+- Note: The paper 'Shared Visual Abstractions' (arXiv:1912.04217, SVRHM workshop 2019, CC0) describes the system and the human test.
+- Paper: https://arxiv.org/abs/1912.04217 (arXiv preprint (SVRHM workshop 2019))
+- Page: https://drib.net/perception-engines
+
+#### Differentiable Image Parameterizations — Alexander Mordvintsev, Nicola Pezzotti, Ludwig Schubert, Chris Olah (2018)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Change the canvas, and the same neurons paint in light, glass and sandstone.
+- What: A Distill article that turns feature visualisation into an artistic toolkit by changing how the image is parameterised. It shows aligned interpolation between neuron visualisations, style transfer on networks other than VGG, CPPN 'light paintings' at any resolution, semi-transparent patterns, and textures optimised through renders of 3D models; one 3D style-transferred Stanford Bunny was printed in full-colour sandstone.
+- How: Optimising neuron or style objectives through alternative parameterisations: Fourier, CPPN, alpha channel and 3D texture via differentiable rendering.
+- Note: Text and diagrams CC BY 4.0.
+- Paper: https://distill.pub/2018/differentiable-parameterizations/ (Distill) doi:10.23915/distill.00012
+- Page: https://distill.pub/2018/differentiable-parameterizations/
+
+#### Adversarially Evolved Hallucinations — Trevor Paglen (2017)
+- Type: Artwork / installation · Access: In silico · Systems: Vision model
+- Idea: Train a machine on symbols and omens, then ask it what they look like.
+- What: Paglen trained classifiers on corpora of 'irrational' things (Freudian dream symbols, omens and portents, American predators, monsters of capitalism) and then had a generator draw images until the classifier accepted them as examples. The resulting 'hallucinations', such as 'Vampire' and 'Comet', have no real-world referent; they show what the trained network takes its categories to look like. Shown in 'A Study of Invisible Images', Metro Pictures, New York, 2017.
+- How: A generator and a custom-trained discriminator play thousands to millions of rounds until the generator reliably fools it; outputs printed as dye-sublimation prints.
+- Page: https://paglen.studio/2020/04/09/hallucinations/
+
+#### Closed Loop — Jake Elwes (2017)
+- Type: Film / moving image · Access: In silico · Systems: Vision model, Multimodal model
+- Idea: Two machine perceptions describing each other forever.
+- What: A two-channel, 200-minute video of two networks talking: a captioning network (DenseCap, trained on 4.1 million captioned images) describes images that a generator (trained on ImageNet's 14.2 million photographs) makes from the previous caption. The artist gives no textual or visual input; the loop drifts from the logical to the incomprehensible.
+- How: Feedback loop between a dense-captioning RNN and a Plug & Play generative network.
+- Video: https://vimeo.com/206500912
+- Page: https://www.jakeelwes.com/project-closedLoop.html
+
+#### Latent Space — Jake Elwes (2017)
+- Type: Film / moving image · Access: In silico · Systems: Vision model
+- Idea: Wander the spaces between a network's categories.
+- What: A looping video (45 minutes in 2017; a 6-hour iteration with sound in 2021) that travels not between recognisable categories but through the in-between regions of what a network learned from 14.2 million ImageNet photographs, continuously producing new images. Shown at Ars Electronica 2017 and Sculpture in the City, London (2021).
+- How: Plug & Play Generative Networks (Nguyen et al. 2016) driven along new paths through latent space.
+- Video: https://vimeo.com/219526743
+- Page: https://www.jakeelwes.com/project-latentSpace.html
+
+#### Learning to See — Memo Akten (2017)
+- Type: Artwork / installation · Access: In silico · Systems: Vision model
+- Idea: A network can only see what it has already seen; so can we.
+- What: A series in which custom networks watch a live camera feed of everyday objects on a table and try to reconstruct the scene in real time from what they learned in training. Akten uses it to show how prior experience shapes what we 'see'. Shown at Ars Electronica (2017), the Barbican's 'AI: More than Human' (2019) and Taikang Art Museum, Beijing (2024-25).
+- How: Image-to-image networks (webcam-pix2pix) trained on one domain and fed live, preprocessed camera input.
+- Note: Foundation paper: SIGGRAPH 2019 (per the artist's page). Video: 'Learning to see: Gloomy Sunday' (2017).
+- Video: https://vimeo.com/260612034
+- Page: https://memo.tv/projects/2017/learning-to-see/
+- Code: https://github.com/memo/webcam-pix2pix-tensorflow
+
+#### What Neural Networks See — Gene Kogan (2017)
+- Type: Demo · Access: In silico · Systems: Vision model
+- Idea: A webcam window into a network's layers.
+- What: An open-source app in Google's AI Experiments collection: turn on a webcam and watch, live, how each layer of a convolutional network responds to what the camera sees. It is part of Kogan's openFrameworks toolkit for artists (ml4a-ofx).
+- How: Live webcam input through a pretrained CNN, with layer activations displayed in real time (openFrameworks).
+- Video: https://www.youtube.com/watch?v=Gu0MkmynWkw
+- Page: https://experiments.withgoogle.com/what-neural-nets-see
+- Code: https://github.com/ml4a/ml4a-ofx
+
+#### Feature Visualization — Chris Olah, Alexander Mordvintsev, Ludwig Schubert (2017)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: A field guide to the visual vocabulary inside a vision network.
+- What: An interactive Distill article on how to make images that show what a neuron, channel or layer of GoogLeNet responds to. It explains the objectives (neuron, channel, layer as in DeepDream, class logits), diversity terms that reveal several facets of one feature, and regularisers (frequency penalties, transformation robustness, learned priors, decorrelated Fourier parameterisation) that turn adversarial noise into legible images. Its appendix visualises every channel of the network.
+- How: Activation maximisation with diversity and regularisation, implemented in the open-source Lucid library.
+- Note: Not an artwork, but the technique and image language behind much of the art in this sub-field. Text and diagrams CC BY 4.0.
+- Paper: https://distill.pub/2017/feature-visualization/ (Distill) doi:10.23915/distill.00007
+- Page: https://distill.pub/2017/feature-visualization/
+- Code: https://github.com/tensorflow/lucid
+
+#### Neural synthesis — Gene Kogan (2017)
+- Type: Film / moving image · Access: In silico · Systems: Vision model
+- Idea: Mixing several neurons' wishes on one canvas, frame by frame.
+- What: A video made for the machine-learning-for-creativity exhibition at NIPS 2017. It extends DeepDream: each frame starts from the previous one, the pixel gradients of several channels of Google's Inceptionism network are masked and mixed by patterns, and the canvas is distorted as it goes, producing flowing fields of neuron imagery.
+- How: Feedback DeepDream with per-channel gradient masks and canvas warping; notebook published in ml4a.
+- Note: Kogan credits Mike Tyka's early feedback and zoom experiments as the starting point.
+- Video: https://vimeo.com/246047871
+- Page: https://genekogan.com/works/neural-synth/
+- Code: https://github.com/ml4a/ml4a-guides/blob/master/notebooks/neural-synth.ipynb
+
+#### Machine Learning Porn — Jake Elwes (2016)
+- Type: Film / moving image · Access: In silico · Systems: Vision model
+- Idea: Ask a censor what it is looking for, and it shows you its fantasies.
+- What: A 12-minute looped film of what a censorship network 'imagines'. Elwes took Yahoo's open NSFW classifier, trained to flag explicit images, and reverse-engineered it with a generator network to synthesise the images that most excite it. The results morph between the yonic and the phallic and are not gendered in a binary sense.
+- How: Activation maximisation of Yahoo's NSFW CNN through a deep generator network (Nguyen et al. 2016), technique first paired by Gabriel Goh.
+- Video: https://vimeo.com/213923669
+- Page: https://www.jakeelwes.com/project-MLPorn.html
+
+#### DeepDream: The Art of Neural Networks — Gray Area Foundation for the Arts, Research at Google (curated by Joshua To) (2016)
+- Type: Project / programme · Access: In silico · Systems: Vision model
+- Idea: The moment network visualisation became an art market.
+- What: A benefit auction and exhibition of DeepDream art at Gray Area, San Francisco, on 26-27 February 2016, presented with Research at Google, with a symposium on art and machine learning. Artists included Mike Tyka, Memo Akten, Mario Klingemann, JT Nimoy, Samim Winiger, Jessica Brillhart, Alexander Mordvintsev and Ross Goodwin. Gray Area reported that the auction raised almost $98,000 for the foundation.
+- How: Group exhibition and live auction of prints made with DeepDream and related neural-network visualisation code.
+- Note: Often described as the first exhibition of neural-network art. Image: a work by Mike Tyka, from Gray Area's event page.
+- Page: https://grayarea.org/event/deepdream-the-art-of-neural-networks/
+
+#### All watched over by machines of loving grace: Deepdream edition — Memo Akten (2015)
+- Type: Artwork / installation · Access: In silico · Systems: Vision model
+- Idea: A surveillance building, seen from 'the cloud' by a machine that hallucinates.
+- What: A 1800 x 1000 mm print: a Google Maps satellite view of GCHQ in Cheltenham run through Google's DeepDream code until the network's hallucinations cover the surveillance agency's headquarters. Akten made it for the 2016 Gray Area DeepDream auction, where it sold for $8,000, the highest price of the night (per the artist's page).
+- How: DeepDream (GoogLeNet, file names reference layer inception_4b) applied to a satellite image, printed at large scale.
+- Page: https://memo.tv/projects/2015/all-watched-over-by-machines-of-loving-grace-deepdream-edition/
+
+#### Just before DeepDream: 1000 classes; Sunset; Father Cat (early DeepDream images) — Alexander Mordvintsev (2015)
+- Type: Artwork / installation · Access: In silico · Systems: Vision model
+- Idea: The first DeepDreams were a researcher poking at a network's middle layers at night.
+- What: Mordvintsev's own first images from the months that led to DeepDream, shown by Kate Vass Galerie for the method's 10th anniversary. From January 2015 he experimented with AlexNet ('Just before DeepDream: 1000 classes'); on the night of 18 May 2015 he stopped the network partway and manipulated its middle layers, producing works such as 'Sunset' and 'Father Cat' (May 2015).
+- How: An image classifier (AlexNet) run partway, with mid-layer activations amplified back into the image.
+- Note: Dates and titles are as listed by the gallery; the gallery page does not give media or edition sizes.
+- Page: https://www.katevassgalerie.com/blog/deepdream-by-alexander-mordvintsev
+
+#### Inceptionism: Going Deeper into Neural Networks — Alexander Mordvintsev, Christopher Olah, Mike Tyka (2015)
+- Type: Project / programme · Access: In silico · Systems: Vision model
+- Idea: Ask a network to show you more of what it already sees, and it starts to dream.
+- What: The Google Research post that introduced the images later called DeepDream. A photo is fed into an image classifier (GoogLeNet), a layer is chosen, and the image is changed to amplify whatever that layer detects. Repeated in a feedback loop, faint resemblances grow into birds, pagodas and animals. Lower layers give strokes and ornaments; higher layers give whole objects. Starting from noise, the network produces its own 'dreams'.
+- How: Gradient ascent on the input image to amplify a chosen GoogLeNet layer, iterated with zoom in a feedback loop.
+- Note: The founding image of this sub-field. The post also shows how visualisation reveals training flaws: the network's 'dumbbells' come with arms attached. Images in the post are CC BY 4.0 (Google), except those based on MIT Places.
+- Page: https://research.google/blog/inceptionism-going-deeper-into-neural-networks/
+
+### Connectomes & neuroimaging as art
+
+Wiring diagrams, cell labelling and brain scans turned into images, prints and films.
+
+#### Living Connectome — Refik Anadol, with the Allen Institute (MICrONS) (2026)
+- Type: Artwork / installation · Systems: Mouse
+- Idea: A painting that changes every time scientists fix a neuron.
+- What: The first work from Refik Anadol's residency at the Allen Institute, previewed in Seattle on 8 December 2026. It is built from MICrONS, the map of a cubic millimetre of mouse visual cortex tracing about 200,000 cells and more than 500 million synapses; because researchers are still proofreading the AI-traced map, the piece redraws itself each time the map is corrected and is 'finished when the map is'.
+- How: Generative visualisation driven directly by the live, continuously proofread MICrONS connectome data.
+- Note: Only a preview so far; a version is planned for Anadol's DATALAND and an Allen Institute art–science event in mid-2027 (reported by GeekWire).
+- Video: https://www.youtube.com/watch?v=GCdpUTbLHsM
+- Page: https://www.geekwire.com/2026/ai-artist-refik-anadol-turns-allen-institute-brain-map-into-a-living-painting-that-grows-with-research/
+
+#### Self Reflected — Greg Dunn, Brian Edwards (with John Pyles, Carnegie Mellon University) (2016)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human, Brain model
+- Idea: The brain looking at a picture of itself, lit up as it would fire.
+- What: A reflective microetching in gold, 122 × 88 inches at full size, in which moving light animates the circuit dynamics of half a million neurons in an oblique sagittal slice of the human brain over 500 microseconds of simulated 'brain time'. Made 2014–2016 with NSF funding, it combines hand drawing, region-by-region data from the literature, an algorithmic simulation of neural circuitry, and white-matter tractography from diffusion spectrum imaging of CMU scientist John Pyles's own brain; the prototype is on permanent display at the Franklin Institute, Philadelphia.
+- How: Photolithographic gold microetching whose millions of micro-mirrors encode simulated neural activity, informed by DSI tractography and the regional neuroscience literature.
+- Note: Neural activity is simulated and stylised for the artwork, not recorded; some structures were moved in or out of the plane for clarity.
+- Video: https://vimeo.com/210205037
+- Page: https://www.gregadunn.com/self-reflected/
+
+#### Brainbow Hippocampus — Greg Dunn, Brian Edwards (2014)
+- Type: Artwork / installation · Systems: Mouse
+- Idea: Brainbow done with angles of light instead of fluorescent proteins.
+- What: A 22K gold microetching (24 × 32 inches, edition of 10) of the rodent hippocampus showing the trisynaptic loop from the perforant path through the dentate gyrus to CA3 and CA1. It translates the Brainbow labelling technique into light: each neuron catches light from a specific angle, so coloured lamps give every cell its own hue, and the colours change with the viewer's position just as Brainbow colours differ from mouse to mouse.
+- How: Hand-designed reflective microetching in which each neuron's micro-grooves face a different direction, lit by independently dimmable white and coloured lights.
+- Page: https://www.gregadunn.com/microetchings/brainbow-hippocampus/
+
+#### Transgenic strategies for combinatorial expression of fluorescent proteins in the nervous system — Jean Livet, Tamily A. Weissman, Hyuno Kang, Ryan W. Draft, … Jeff W. Lichtman (2007)
+- Type: Paper · Status: Peer-reviewed · Systems: Mouse
+- Idea: Give every neuron its own colour, and the connectome becomes a painting.
+- What: The Brainbow paper: transgenic mice in which Cre recombination mixes red, yellow and cyan fluorescent proteins so that individual neurons take on one of many distinct colours, making it possible to trace them through dense tissue. Its images became some of the best-known pictures in neuroscience; a Brainbow image of the hippocampus and cortex by co-author Tamily Weissman won first place in an international competition in 2006 and is in the permanent art collection of the Barcelona Science Museum.
+- How: Cre/lox-based stochastic expression of several fluorescent proteins in transgenic mice, imaged by confocal microscopy.
+- Note: A science paper, listed here for its imagery; the paper is not open access, so the card uses an openly licensed Brainbow image from Lichtman and Sanes (2008).
+- Paper: https://doi.org/10.1038/nature06293 (Nature 450 (2007)) doi:10.1038/nature06293
+- Page: https://www.lclark.edu/live/news/20162-tamily-weissmanunni-and-the-amazing-technicolor
+
+### Art by BCI users
+
+Paintings, music and writing made by people who create through a brain–computer interface.
+
+#### Audrey Crews: art made with Neuralink Telepathy — Audrey Crews (2026)
+- Type: Artwork / installation · Access: Invasive · Systems: Human
+- Idea: 'My mind feels a little free': an implant used for art, not only for tasks.
+- What: Audrey Crews, the first woman in Neuralink's trials, had not directly controlled a computer for nearly two decades after a spinal cord injury; with the Telepathy implant she taught herself to make intricate abstract digital art by moving a cursor with her mind. Neuralink's 'Two Years of Telepathy' update (28 January 2026) presents her work and her plan to open a physical gallery, and she sells prints through her own NeuraArt Studio.
+- How: Neuralink implant (Telepathy) decoding intended cursor movement, used in digital painting software at home.
+- Note: Company-reported and artist-reported; no peer-reviewed description of her use. Video: Neuralink's 'Neuralnauts | Audrey'.
+- Video: https://www.youtube.com/watch?v=R03-DWvWmAY
+- Page: https://neuralink.com/updates/two-years-of-telepathy/
+
+#### Wirehead — Siggy (with Galen Buckwalter); BCI software by Sean Darcy (2026)
+- Type: Music / sound work · Access: Invasive · Systems: Human
+- Idea: Single neurons become notes in a punk song.
+- What: The title track of the 2026 album by the Los Angeles punk band Siggy uses sound that band member Galen Buckwalter, a 69-year-old research psychologist who is quadriplegic, generated with brain implants in a Caltech BCI study. He has six Blackrock Neurotech arrays (64 channels each, 384 in total); software by Caltech graduate student Sean Darcy assigns a tone to individual neurons, whose pitch rises when Buckwalter activates the neuron and falls when he suppresses it.
+- How: Firing rates of individual neurons from six intracortical arrays mapped to pitch; tones sound above a threshold, with Darcy adjusting parameters live.
+- Note: Reported by VICE (3 April 2026) and others from a Wired interview; not a peer-reviewed result. Buckwalter can currently produce two tones at once, and channels drift so the system is recalibrated each session.
+- Video: https://www.youtube.com/watch?v=T6E5hAdhgUQ
+- Page: https://www.vice.com/en/article/a-quadriplegic-punk-rocker-got-brain-implants-that-let-him-make-music-well-have-a-complete-dj-booth-coming-out-of-my-head/
+
+#### The BCI Exhibit — AAAS and Blackrock Neurotech; artists Nathan Copeland, James Johnson and others (2023)
+- Type: Artwork / installation · Access: Invasive · Systems: Human
+- Idea: A gallery wall where every picture was drawn by an implant user's motor cortex.
+- What: Billed as the first art exhibition of works made with brain–computer interfaces, at AAAS headquarters in Washington, D.C., from 14 April to 15 November 2023 (preview 13 April). People with paralysis who use implanted Blackrock 'thought-to-cursor' BCIs, among them Nathan Copeland and James Johnson, made digital art in software such as Photoshop and MS Paint; the show also displayed the implants and a history of neurotechnology, alongside micro-etchings by neuroscientist-artist Greg Dunn.
+- How: Implanted intracortical BCIs decoding cursor control, used with ordinary drawing software; exhibition with devices and educational panels.
+- Note: Organised by a BCI company; 'first' is the organisers' claim. The video is Blackrock's film of James Johnson making a picture in Photoshop.
+- Video: https://www.youtube.com/watch?v=eW0jn7jAe1w
+- Page: https://www.aaas.org/news/creating-art-thought-alone-first-bci-generated-art-exhibit-opens-washington-dc
+
+#### Using BCI to Draw a Cat! — Nathan Copeland (2021)
+- Type: Artwork / installation · Access: Invasive · Systems: Human
+- Idea: A research implant, used off-hours to draw a cat and sell it.
+- What: A video posted by Nathan Copeland on 23 March 2021 showing him drawing a cat with his brain implants; he called it the first cat drawn with a BCI and planned to sell it as an NFT. Copeland, paralysed from the chest down after a 2004 car accident, had then been in a University of Pittsburgh intracortical BCI study for six years; Blackrock Neurotech describes him as having made and sold NFTs, including this cat drawn entirely by thought.
+- How: Intracortical arrays (Blackrock) decoding intended cursor movement, used to draw in a painting program.
+- Note: Self-reported by the artist; the 'first' claim is his. His work was later shown in the AAAS/Blackrock BCI Exhibit (2023).
+- Video: https://www.youtube.com/watch?v=7Ktu1Yfxp0U
+- Page: https://blackrockneurotech.com/insights/nathan-copeland-bci-pioneer/
+
+#### Music of Today: Performing with the Brain — Thomas Deuel, Juan Pampin, Richard Karpen (directors); Jeremy Best, Jonathan Sari (Encephalophone); Allan Loucks (composer) (2019)
+- Type: Performance / concert · Access: Non-invasive · Systems: Human
+- Idea: Paralysed players join a jazz band on a brain instrument.
+- What: A concert on 19 April 2019 at Meany Hall Studio Theatre, University of Washington, in which Jeremy Best and Jonathan Sari, two quadriplegic participants in the Encephalophone clinical trial, improvised hands-free with EEG alongside a jazz quartet. Allan Loucks wrote pieces for the setup, including 'Jeremy's Changes' (after Mingus's 'Sue's Changes'), 'Motor Neuron' and 'Epilogue', a Disklavier duet for the two Encephalophone players, and the evening ended with an open improvisation on 'So What'.
+- How: Encephalophone (EEG alpha/mu control of notes) played live with a professional ensemble; new compositions written for it.
+- Note: Hosted by DXARTS' Art + Brain Lab with the Swedish Neuroscience Institute, funded by an NEA Creativity Connects grant. See deuel-2017-encephalophone for the instrument.
+- Page: https://music.washington.edu/events/2019-04-20/music-today-performing-brain
+
+#### Brain Paintings by Heide Pfützner — Heide Pfützner (2012)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: 'Brain Painting is like Sunday breakfast for the soul.'
+- What: Heide Pfützner, a retired teacher and painter born in 1939 and diagnosed with ALS in 2007, began making brain paintings with the University of Würzburg in January 2012 and went on painting independently at home with the P300 Brain Painting system. Her work was shown at the 'Psychologie und Gehirn' congress in Würzburg (May–June 2013), in a solo show in Easdale, Scotland (July 2013), and in Germany's first Brain Painting exhibition at the FORUM in Würzburg (3 July–31 December 2014).
+- How: Home-installed P300 Brain Painting (EEG cap, amplifier, two screens) from the BackHome project, used weekly without researchers present.
+- Note: Facts from the artist's CV and the exhibition notice on the Würzburg chair's site. The image is the poster of the 2014 FORUM exhibition, itself a brain painting.
+- Page: https://www.psychologie.uni-wuerzburg.de/int/seite-2
+
+#### Pingo ergo sum — Adi Hösle (2012)
+- Type: Artwork / installation · Access: Non-invasive · Systems: Human
+- Idea: I paint, therefore I am: brain painting shown as art, not therapy.
+- What: An exhibition of brain paintings ('The Picture Emerges from the Brain') in Deep Space at the Ars Electronica Center, Linz, from 6 April to 27 May 2012. At the opening a woman with locked-in syndrome painted live from the Kunsthalle Rostock while Hösle made a brain painting on site; the show also presented time-lapse videos by painters Erwin Wurm, Franz West and Christian Stock, and visitors could try the BCI themselves.
+- How: P300 EEG brain painting system; live painting streamed from Rostock, time-lapse videos and a visitor station.
+- Note: Hösle, trained as an intensive-care nurse and then as an artist, developed brain painting from BCI software for locked-in patients, together with Andrea Kübler's group (see kubler-2010-brain-painting).
+- Video: https://www.youtube.com/watch?v=D61ewavGWL8
+- Page: https://ars.electronica.art/mediaservice/en/2012/04/03/exhibition-opening-pingo-ergo-sum/
+
+#### Brain Painting — Andrea Kübler, Adi Hösle, Jana I. Münßinger et al. (2010)
+- Type: Project / programme · Access: Non-invasive · Systems: Human
+- Idea: A spelling BCI turned into a paintbox, for painters who can no longer move.
+- What: A P300 brain–computer interface for painting, started in the mid-2000s by Andrea Kübler's group with artist Adi Hösle: colours, shapes and brushes flash in rows and columns of a matrix, and the brain's P300 response to the chosen item 'prints' it onto a second, digital canvas. In the first evaluation three ALS patients and 20 healthy volunteers tested it, two patients reaching above 89% accuracy. Since 2012 the EU project BackHome has adapted it for independent use at home, where two locked-in artists with ALS paint weekly.
+- How: Non-invasive EEG cap; P300 oddball responses to a flashing matrix of painting tools; evaluated with ALS patients (n=3) and healthy participants (n=20).
+- Note: Key papers: Münßinger et al. 2010 (Frontiers in Neuroscience, first evaluation), Zickler et al. 2013 (usability), Holz, Botrel & Kübler 2013 (long-term home use). The image is the P300 painting matrix from the Würzburg project page; the 2010 paper's figures are not openly licensed.
+- Paper: https://doi.org/10.3389/fnins.2010.00182 (Frontiers in Neuroscience 4:182) doi:10.3389/fnins.2010.00182
+- Page: https://www.psychologie.uni-wuerzburg.de/int/projekte/brain-painting/
+
 ## Groups & people
 
 ### Researchers
@@ -5047,6 +5794,7 @@ Fiction and speculation about minds that can be read, copied or translated.
 - **AIML Lab, University of St. Gallen · Damian Borth** (St. Gallen, CH) — The Artificial Intelligence and Machine Learning chair at the University of St. Gallen's Institute of Computer Science, working on representation learning, remote sensing and, since about 2019, learning from populations of trained networks (weight space learning). Curator note: The academic home of the weight-space line behind Weight Space Labs. Read Hyper-Representations, the Model Zoos dataset, then SANE. https://hsg-aiml.github.io/
 - **ATR Brain Information Communication Research Laboratory · Mitsuo Kawato** (Kyoto, JP) — Computational neuroscience lab that developed decoded neurofeedback (DecNef): fMRI decoders feed back reward so that people learn to produce a target brain pattern without knowing what it is. Curator note: The clearest non-invasive example of 'writing' into representations. Read Shibata et al. 2011 (Science): perceptual learning without the stimulus ever being shown. https://bicr.atr.jp/
 - **Bau Lab (Northeastern University) · David Bau** (Boston, US) — Locates and edits knowledge inside neural networks and runs NDIF, the US National Deep Inference Fabric, which gives researchers remote access to the internals of large open-weight models. Curator note: Read ROME, 'Locating and Editing Factual Associations in GPT' (NeurIPS 2022), then the NNsight/NDIF paper if you want to run experiments on large models without your own GPUs. https://baulab.info/
+- **Critical Matter Group (MIT Media Lab, Behnaz Farahi)** (Cambridge, MA, US) — MIT Media Lab group directed by Behnaz Farahi, making responsive materials and installations driven by bodies and brains. https://www.media.mit.edu/groups/critical-matter/overview/
 - **DiCarlo Lab (MIT) · James DiCarlo** (Cambridge, US) — Reverse-engineers primate object recognition: records from monkey ventral visual cortex, tests deep networks as models of it, and uses those models to synthesize images that drive chosen neurons. Curator note: Read Yamins et al. 2014 (PNAS), which showed that task-optimized networks predict IT responses, then Bashivan, Kar & DiCarlo 2019 (Science) on controlling neurons with synthesized images. The lab co-founded Brain-Score. https://dicarlolab.mit.edu/
 - **E11 Bio** (Alameda, US) — Non-profit focused research organization working to make whole-brain connectomics cheap enough for a mouse brain, using protein barcodes, expansion microscopy and machine learning (PRISM). Curator note: Read the PRISM technology page and its 2025 preprint; it traces neurons with light microscopes instead of electron microscopes. Its 2024 roadmap is a sober estimate of what a mouse connectome would cost. https://e11.bio/
 - **Eleos AI Research** (US (nonprofit)) — A nonprofit working to understand and address the potential moral status of AI systems: it researches AI consciousness and welfare, assesses frontier models and advises AI companies and policymakers. Curator note: The model-welfare side of this field. Start with 'Taking AI Welfare Seriously' (Long et al. 2024) and 'Consciousness in Artificial Intelligence' (Butlin et al. 2023), both on this site. https://eleosai.org/
@@ -5056,13 +5804,18 @@ Fiction and speculation about minds that can be read, copied or translated.
 - **Hebart Lab (Justus Liebig University Giessen / MPI CBS) · Martin Hebart** (Giessen / Leipzig, DE) — Studies object representations in mind and brain at scale, and leads the THINGS initiative: a shared set of object concepts and images with fMRI, MEG and millions of behavioural judgements. Curator note: Read THINGS-data (eLife 2023). The same stimuli are used by many brain–model comparison papers, which makes results comparable. https://hebartlab.com/
 - **Insight + Interaction Lab (Harvard) · Fernanda Viégas & Martin Wattenberg** (Cambridge, US) — Visualization and HCI for AI internals: probes for world models in sequence models (Othello-GPT) and a dashboard that shows and lets users steer a chatbot's internal model of them (TalkTuner). Curator note: The closest precedent to Pat's Neural Transparency. Read 'Designing a Dashboard for Transparency and Control of Conversational AI' (arXiv 2406.07882). The lab site now says it is no longer active and stays up as an archive. https://insight.seas.harvard.edu/
 - **Intelligent Biomedical Systems Lab (Indiana University) · Feng Guo** (Bloomington, US) — Bioengineering lab that built Brainoware, a brain organoid on a multielectrode array used as an adaptive reservoir computer for speech recognition and time-series prediction. Curator note: Read Cai et al. 2023 (Nature Electronics), on Amber's list. The tasks are small and the organoid acts as a reservoir; it is not trained like a network. https://luddy.iu.edu/people/guo-feng.html
+- **Interdisciplinary Centre for Computer Music Research (ICCMR), University of Plymouth** (Plymouth, UK) — Eduardo Miranda's centre for computer music, where brain–computer music interfacing (BCMI) was developed for people with severe disability, leading to the Paramusical Ensemble. Curator note: Read the 2011 Music and Medicine paper, then watch the Activating Memory excerpt; Miranda's Guide to Brain-Computer Music Interfacing (2014) is the field's handbook. https://www.plymouth.ac.uk/research/iccmr
 - **Kanwisher Lab (MIT) · Nancy Kanwisher** (Cambridge, US) — Maps the functional organization of the human brain with fMRI, from the fusiform face area onward, and now uses deep networks to ask why the brain has specialized regions. Curator note: The FFA paper (J Neurosci 1997) is the classic; her recent work trains networks on faces and objects to see whether specialization emerges on its own. https://web.mit.edu/bcs/nklab/
+- **Kübler group, Interventionspsychologie, University of Würzburg** (Würzburg, DE) — Andrea Kübler's chair, which develops brain–computer interfaces for people with ALS and locked-in syndrome, including P300 Brain Painting used at home by artists with ALS. https://www.psychologie.uni-wuerzburg.de/int/projekte/brain-painting/
 - **Lichtman Lab (Harvard) · Jeff Lichtman** (Cambridge, US) — Electron-microscopy connectomics; with Google reconstructed a cubic millimetre of human temporal cortex at synaptic resolution (H01, about 1.4 petabytes). Curator note: Read Shapson-Coe et al. 2024 (Science), 'A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution'. The lab site blocks scripts, so the link goes to his Harvard MCB profile. https://www.mcb.harvard.edu/directory/jeff-lichtman/
 - **MedARC · Paul Scotti** (Online / open collaboration) — Open, community-run research group behind MindEye and MindEye2, which reconstruct seen images from fMRI with contrastive learning and diffusion priors; MindEye2 needs about 1 hour of data from a new subject. Curator note: Read MindEye2 (arXiv 2403.11207; ICML 2024). The work is done in public on Discord, a model for how outsiders can join brain decoding. https://www.medarc.ai/
 - **NerDS Lab (University of Pennsylvania) · Eva Dyer** (Philadelphia, US) — Machine learning for neural data; built POYO, a transformer that tokenizes individual spikes so one model can be trained across many animals, sessions and recording setups. Curator note: Read 'A Unified, Scalable Framework for Neural Population Decoding' (NeurIPS 2023), a founding paper for spike-level foundation models. https://nerdslab.github.io/
+- **NEUROLIVE** (London, UK) — ERC-funded project (Goldsmiths, UCL, Max Planck Institute for Empirical Aesthetics, Siobhan Davies Studios) that records audiences' brains and bodies during live dance. https://neurolive.info/
 - **Organoid Intelligence group (Johns Hopkins) · Thomas Hartung & Lena Smirnova** (Baltimore, US) — Coined 'organoid intelligence' (OI) and set out a research programme for biocomputing with brain organoids, with ethicists and the public involved from the start (the Baltimore Declaration). Curator note: Read the Frontiers in Science lead article (2023). Hartung himself estimates that a mouse-level OI system is likely decades away. https://www.frontiersin.org/journals/science/article-hubs/organoid-intelligence-a-new-biocomputing-frontier
 - **Pașca Lab (Stanford) · Sergiu Pașca** (Stanford, US) — Builds human brain organoids and assembloids to study development and disease, and transplanted human cortical organoids into rat brains, where they integrated into circuits. Curator note: Read Revah et al. 2022 (Nature) on transplanted organoids, the reference point for grafts and for the ethics debate around them. https://med.stanford.edu/pascalab.html
 - **Stanford NeuroAI Lab · Daniel Yamins** (Stanford, US) — Builds task-optimized and self-supervised neural networks as models of the sensory cortex and of how children and animals learn. Curator note: The 'goal-driven' modelling approach starts here: Yamins et al. 2014 (PNAS), then Zhuang et al. 2021 (PNAS), which shows self-supervised models match the ventral stream about as well as supervised ones. https://neuroailab.stanford.edu/
+- **Steve M. Potter Lab (Georgia Tech)** (Atlanta, US) — Neuroengineering lab that grew neural cultures on multi-electrode arrays and embodied them in 'animats' and robots; it hosted the living 'brain' of MEART and Silent Barrage. https://potterlab.org/
+- **SymbioticA (University of Western Australia)** (Perth, AU) — An artistic laboratory at the University of Western Australia dedicated to research, learning and hands-on engagement with the life sciences; home of MEART, cellF and Revivification. https://www.symbiotica.uwa.edu.au/
 - **Tolias Lab (Stanford) · Andreas Tolias** (Stanford, US) — Large-scale recordings of mouse visual cortex and 'digital twin' foundation models of neural activity; a lead group in MICrONS and the Enigma Project. Curator note: Read Wang et al. 2025 (Nature), a foundation model of mouse visual cortex that generalizes to new stimulus types, then follow the Enigma Project for the scaled-up version. The lab moved from Baylor to Stanford. https://toliaslab.org/
 - **Transluce** (San Francisco, US) — Non-profit research lab building open tools for understanding AI systems, including automatic descriptions of every neuron in an LLM and Monitor, an observability interface for exploring model internals. Curator note: Another group, besides Pat's, that treats interpretability as an interface problem. Try the Monitor interface, then read 'Scaling Automatic Neuron Description'. https://transluce.org/
 - **Tsao Lab (UC Berkeley) · Doris Tsao** (Berkeley, US) — Studies how primate brains represent faces, objects and 3D scenes; showed that face cells encode axes of a low-dimensional face space, so faces can be reconstructed from about 200 neurons. Curator note: Read Chang & Tsao 2017 (Cell), 'The Code for Facial Identity in the Primate Brain', a clear example of a neural code that looks like a deep network's latent space. https://tsaolab.berkeley.edu/
@@ -5113,6 +5866,41 @@ Fiction and speculation about minds that can be read, copied or translated.
 - **The Algonauts Project** (International) — Open challenges in which teams build models that predict brain responses to images, videos and movies; recent editions use NSD and naturalistic movie fMRI. Curator note: Read the 2023 challenge paper (arXiv 2301.03198). Meta's TRIBE won the 2025 edition. https://algonautsproject.com/
 - **THINGS initiative** (International) — A shared set of 1,854 object concepts and their images, with fMRI, MEG, EEG, monkey recordings and behavioural similarity judgements collected on the same stimuli. Curator note: Use it when you want one stimulus set across species, methods and models. Read THINGS-data (eLife 2023). https://things-initiative.org/
 
+### Artists & studios
+
+- **Adi Hösle** (Germany) — Artist and former intensive-care nurse (born 1959) who co-developed Brain Painting from BCI software for locked-in patients and showed it at Ars Electronica in 2012. https://ars.electronica.art/mediaservice/en/2012/04/03/exhibition-opening-pingo-ergo-sum/
+- **Alexander Mordvintsev** — Google researcher who created DeepDream in May 2015 and co-authored the Distill articles on feature visualisation and differentiable image parameterisations; his site now presents his artificial-life research. https://znah.net/
+- **Alvin Lucier** (US) — American composer whose Music for Solo Performer (1965) was the first piece played with amplified brainwaves; much of his later work explores the physical behaviour of sound. Curator note: Start with Music for Solo Performer, the founding work of the whole 'brainwave music' line. https://brahms.ircam.fr/en/composer/alvin-lucier
+- **Ani Liu** (New York, US) — Research-based artist working between art, science and gender; several works use EEG, including Mind in the Machine (2017). https://ani-liu.com/
+- **Audrey Crews (NeuraArt Studio)** (US) — Neuralink trial participant who makes abstract digital art by controlling a cursor with her implant and sells prints through her NeuraArt Studio. https://neuraartstudio.com/
+- **Collective Act (Dreamachine)** (London, UK) — Production company led by Jennifer Crook that created Dreamachine with Assemble, Jon Hopkins and Sussex consciousness scientists. https://dreamachine.world/
+- **Daito Manabe (Rhizomatiks / Studio Daito Manabe)** (Tokyo, JP) — Tokyo-born (1976) artist, programmer and DJ who founded Rhizomatiks in 2006; he has worked on brain decoding with Yukiyasu Kamitani since 2014 and on cerebral organoids with SoftBank and the University of Tokyo since 2022. Curator note: Bridges both decoded images (dissonant imaginary) and living tissue (Brain Processing Unit). https://www.daito.ws
+- **David Rosenboom** (US) — Composer and performer who has made brainwave music since the early 1970s, from Portable Gold and Philosophers' Stones and On Being Invisible to the four-person hyperscanning piece Ringing Minds (2014); editor of Biofeedback and the Arts. Curator note: The most sustained body of EEG music; listen to the 2019 Black Truffle reissue Brainwave Music. https://davidrosenboom.com
+- **Dikker + Oostrik (Suzanne Dikker & Matthias Oostrik)** (New York, US / Amsterdam, NL) — Cognitive neuroscientist Suzanne Dikker and interactive media artist Matthias Oostrik make installations and performances on brain-to-brain synchrony that double as crowd-sourced EEG experiments. Curator note: Start with Measuring the Magic of Mutual Gaze (with Marina Abramović, 2011), then Mutual Wave Machine; Dikker's classroom hyperscanning paper sits in the decoding field. https://www.suzannedikker.net/
+- **Gene Kogan** — Artist and engineer who made machine learning accessible to artists (ml4a) and made early feature-synthesis videos and layer-viewing apps. https://genekogan.com/
+- **Greg Dunn (Greg A. Dunn Design)** (Philadelphia, US / Sofia, BG) — Neuroscientist-turned-artist whose ink paintings, gold-leaf works and reflective microetchings (invented with physicist Brian Edwards) depict neurons and brain circuits with scientific accuracy. https://www.gregadunn.com
+- **Guy Ben-Ary** (Perth, AU) — Perth-based artist and researcher at SymbioticA (University of Western Australia) who has made semi-living artworks from cultured neurons and organoids for over two decades, from MEART to Revivification. Curator note: The central figure of the 'living neurons as artists' line; his site documents every project with video. https://guybenary.com
+- **Jake Elwes** — Artist whose early works reverse-engineer classifiers and travel through latent spaces; later known for the Zizi project. https://www.jakeelwes.com/
+- **Laura Jade** (Sydney, AU) — Australian light artist whose Brainlight sculptures turn live EEG into light. https://laurajade.com.au/
+- **Lia Chavez** (New York, US) — Artist working with light, meditation and EEG; made The Octave of Visible Light: A Meditation Nightclub (2015). https://www.liachavez.com/
+- **Lisa Park** (US) — Artist who works with biofeedback sensors (EEG, heart rate) to turn her own and participants' inner states into sound, water and light. https://www.thelisapark.com
+- **Mario Klingemann (Quasimondo)** — Artist working with neural networks since the DeepDream era; known for altering trained networks' weights (Neural Glitch) and for autonomous GAN installations. https://quasimondo.com/
+- **Masaki Batoh** (JP) — Leader of the Japanese psychedelic band Ghost, who built the BPM (Brain Pulse Music) machine and used it on the 2012 album Brain Pulse Music. https://www.dragcity.com/artists/masaki-batoh
+- **Maurice Benayoun** (Paris, FR / Hong Kong) — New-media artist and theorist; his Brain Factory series turns visitors' EEG into 3D-printed objects. https://benayoun.com/
+- **Memo Akten** — Artist and researcher working with machine learning, perception and meaning; his works range from a DeepDream print of GCHQ (2015) to real-time 'Learning to See' and latent-space films. https://memo.tv/
+- **Nathan Copeland** (US) — Long-term participant in the University of Pittsburgh intracortical BCI study (implanted 2014) who draws with his implants, sold BCI-drawn NFTs and showed work in the 2023 BCI Exhibit. https://blackrockneurotech.com/insights/nathan-copeland-bci-pioneer/
+- **Nina Sobell** (New York, US) — Video and internet artist who began EEG-based BrainWave Drawings in 1973, one of the earliest interactive two-person brainwave artworks. http://www.ninasobell.com/
+- **Obvious** (Paris, FR) — French art collective working with AI, known for the AI-generated work it sold at Christie's in 2018; its IMAGINE series (2024) reconstructs the artists' imagined paintings from fMRI with a Mind-to-Image model. https://www.obvious-art.com
+- **Pierre Huyghe** (Paris / New York) — Artist who builds porous, contingent environments of living and non-living agents; since UUmwelt (2018) he has worked with the Kamitani Lab's deep image reconstruction of mental images from fMRI. Curator note: Start with UUmwelt (Serpentine 2018), then Of Ideal and Annlee – UUmwelt from Liminal (2024). https://www.estherschipper.com/artists/41-pierre-huyghe/
+- **Refik Anadol Studio** — Media-art studio that turns large datasets and the latent spaces of generative models into immersive installations. https://refikanadol.com/
+- **Richard Teitelbaum** (US) — Composer and synthesist (1939–2020), co-founder of Musica Elettronica Viva in Rome, who wired performers' brainwaves, heartbeat and breath into the Moog synthesizer from the late 1960s. Curator note: In Tune (1968) is the key brainwave work; its schematic is in Rosenboom's Biofeedback and the Arts. https://brahms.ircam.fr/en/composer/richard-teitelbaum
+- **socius labs (Nick Oh, Alex Park)** — An experimental intelligence lab whose 'artefact(s)' series rebuilds historical neural networks as physical objects. https://socius.org/
+- **Sofia Crespo** (Lisbon, PT) — Argentine artist who uses neural networks to imagine speculative forms of life; also works as part of the duo Entangled Others. https://sofiacrespo.com/
+- **Thomas Deuel (DXARTS Art + Brain Lab)** (Seattle, US) — Neurologist, neuroscientist and sound artist at the University of Washington's DXARTS and the Swedish Neuroscience Institute who built the Encephalophone, an EEG instrument for people with motor disability. https://dxarts.washington.edu/people/thomas-deuel
+- **Tom White (dribnet)** — Artist who makes abstract prints drawn by image classifiers so that machines recognise them as specific objects. https://drib.net/
+- **Trevor Paglen** — Artist investigating surveillance and machine vision, including how training sets shape what networks 'see'. https://paglen.studio/
+- **Varvara & Mar (Varvara Guljajeva & Mar Canet)** (Tallinn, EE / Barcelona, ES) — Artist duo working with machines, data and textiles, including the open-source Knitic knitting machine and EEG-driven NeuroKnitting. https://var-mar.info/
+
 ### Where it is published
 
 - **arXiv (cs.LG, q-bio.NC)** (Preprint server) — Preprint server where AI-side work appears first; q-bio.NC (neurons and cognition) and cs.LG carry most NeuroAI, brain-decoding and representation papers. Curator note: Answers Amber's question 'where is this work usually published?'. Not peer-reviewed. Many arXiv papers carry a CC BY licence, which lets this site show their figures. https://arxiv.org/
@@ -5121,6 +5909,7 @@ Fiction and speculation about minds that can be read, copied or translated.
 - **CCN (Cognitive Computational Neuroscience)** (Annual) — Conference built for exactly the brain–AI–cognition intersection, with short peer-reviewed papers, tutorials and the Generative Adversarial Collaborations format. Curator note: Answers Amber's question 'where is this work usually published?'. The best single meeting for NeuroAI people; papers are short, so the full version usually appears later in a journal or at NeurIPS. https://www.ccneuro.org/
 - **Cosyne (Computational and Systems Neuroscience)** (Annual, March) — Main meeting for computational and systems neuroscience, with abstract-based posters and talks; neural-population models and spike foundation models are often first shown here. Curator note: Answers Amber's question 'where is this work usually published?'. Abstracts, not full papers: use it to see what is coming a year before publication. https://www.cosyne.org/
 - **eLife** (Continuous publication) — Open-access life-science journal with public peer review; publishes datasets and methods such as THINGS-data, OpenNeuro and the fly hemibrain. Curator note: Answers Amber's question 'where is this work usually published?'. Figures are CC BY, so they can be reused with credit. https://elifesciences.org/
+- **Gray Area Foundation for the Arts** (San Francisco, US) — San Francisco non-profit for art and technology that hosted the first DeepDream exhibition and auction with Research at Google in 2016. https://grayarea.org/
 - **ICLR (International Conference on Learning Representations)** (Annual, spring) — Machine-learning conference focused on representation learning, with open reviews; a common home for representation-similarity, latent-space transfer and interpretability papers, and for the Re-Align workshop. Curator note: Answers Amber's question 'where is this work usually published?'. Reviews are public on OpenReview, which helps when judging a paper's reception. https://iclr.cc/
 - **ICLR 2025 Workshop on Weight Space Learning** (Singapore, 27 April 2025) — The first workshop to frame neural network weights as a new data modality: weight-space symmetries, model zoos, inferring model properties from weights, generating weights, merging and pruning. Curator note: Organised with Weight Space Labs' founders. Its second edition is the NeurIPS 2026 Neural Artifacts workshop. https://weight-space-learning.github.io/
 - **ICML (International Conference on Machine Learning)** (Annual, summer) — One of the three main machine-learning conferences; publishes position papers such as the Platonic Representation Hypothesis and fMRI-to-image work such as MindEye2. Curator note: Answers Amber's question 'where is this work usually published?'. Peer-reviewed; treat it like NeurIPS for AI-side contributions. https://icml.cc/

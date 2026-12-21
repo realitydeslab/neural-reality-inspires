@@ -2,7 +2,7 @@
 
 一张关于神经表征的地图，横跨动物大脑、人类神经科学与 AI 模型，由 Reality Design Lab 整理：连接组与全脑仿真、神经编码、大脑与模型对齐、表征趋同（柏拉图表征假说）、脑基础模型、模型与大脑之间的表征迁移、脑解码、脑机接口、脑刺激与写入、作为模型神经科学的可解释性、神经类器官与生物计算，以及神经权利。每一项都对照原始来源（arXiv、Crossref、PubMed 或作品自己的页面）核实过。
 
-https://neural.reality.design · 2026-12-20 · 542 项 · 103 个团队与人物
+https://neural.reality.design · 2026-12-21 · 626 项 · 142 个团队与人物
 
 ## AI 助手应如何使用这个文件
 
@@ -5017,6 +5017,753 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 注: 后以《人类科学的演化》为题收录。图片为作者照片。
 - 论文: https://doi.org/10.1038/35014679 (Nature 405, 517) doi:10.1038/35014679
 
+## 神经艺术
+
+用这些技术做出来的艺术，而不只是关于它们的艺术：从 Alvin Lucier 1965 年的 α 波音乐会开始的脑波音乐，由 EEG 驱动的装置与表演，建立在 fMRI 心像解码之上的作品，会画画、会演奏的活体神经元与类器官，把神经网络当作大脑来读取的艺术，被转化为图像的连接组，以及脑机接口使用者自己的创作。
+
+### 脑波音乐与声音
+
+用 EEG 等脑信号演奏的音乐会、作品与乐器，从 Lucier、Rosenboom 到脑机音乐接口。
+
+#### The Encephalophone: A Novel Musical Biofeedback Device using Conscious Control of Electroencephalogram (EEG) — Thomas A. Deuel, Juan Pampin, Jacob Sundstrom, Felix Darvas (2017)
+- 类型: 论文 · 状态: 同行评审 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 一件靠调节自己 α 节律来演奏的乐器。
+- 内容: 一件不用动手的 EEG 乐器：把视觉皮层后部优势节律或运动皮层 μ 节律的 α 频段（8–12 Hz）功率映射到音阶上，驱动合成钢琴发声。15 位从未用过的受试者都比随机（19.03%）更准地弹中目标音：用视觉皮层信号准确率 67.1%，用 μ 节律 57.1%，且音乐训练年数与视觉皮层控制的准确率相关。
+- 方法: 实时计算 PDR 或 μ 节律的 α 功率并转换为音阶；15 位健康新手在 5 分钟试验中弹目标音。
+- 注: 由华盛顿大学 DXARTS 与 Swedish Neuroscience Institute 合作开发。2025 年的临床先导研究（Frontiers in Human Neuroscience，doi:10.3389/fnhum.2025.1592640）让中重度获得性运动障碍患者用运动想象控制它：入组 11 人、完成 10 人，三次训练后音高匹配准确率平均提高 15.6 个百分点。另见 2019 年两位四肢瘫痪演奏者参加的音乐会。
+- 论文: https://doi.org/10.3389/fnhum.2017.00213 (Frontiers in Human Neuroscience 11:213) doi:10.3389/fnhum.2017.00213
+- 页面: https://dxarts.washington.edu/people/thomas-deuel
+
+#### Activating Memory — Eduardo Miranda, Joel Eaton; the Paramusical Ensemble (2015)
+- 类型: 表演与音乐会 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 四位无法动弹的患者，各用双眼和大脑指挥弦乐四重奏中的一位演奏者。
+- 内容: 为 Paramusical Ensemble 而作：伦敦 Royal Hospital for Neuro-disability 的四位患者（其中有闭锁综合征患者）各自接上脑机音乐接口，与一个弦乐四重奏合作。每位患者面前有四个乐句，注视其中一个旁边闪烁的灯就选中它，系统读取视觉皮层的反应，把这个乐句实时发给四重奏中的一位演奏者；2015 年 7 月 17 日在医院的演出持续约 20 分钟。
+- 方法: 头皮 EEG 接口读取视觉皮层对乐句选项旁闪光的反应；每人四个选项，选中的乐句成为弦乐四重奏的现场声部。
+- 注: 普利茅斯大学 ICCMR 与该医院（Julian O'Kelly、Sophie Duport）四年合作的成果。入围 2016 年英国作曲家奖（社区或教育项目类）；演出纪录片在 2016 年 Peninsula Arts 当代音乐节首映。视频是 ICCMR 发布的 CMMR 2015 音乐会合集，其中有这部作品的片段。
+- 视频: https://vimeo.com/134839600
+- 页面: https://www.plymouth.ac.uk/news/researcher-shortlisted-in-2016-british-composer-awards
+
+#### Ringing Minds — David Rosenboom, Tim Mullen, Alexander Khalil (2014)
+- 类型: 表演与音乐会 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 四位聆听者的大脑被当作一个来读取，这个集体大脑演奏整个空间。
+- 内容: 2014 年 5 月 31 日在加州 La Jolla 的 Mainly Mozart“Mozart and the Mind”音乐节首演，被称为 Rosenboom 自 1995 年以来的第一部脑波作品。四位“主动想象的聆听者”戴着 Tim Mullen 设计的 EEG 头戴设备，他们的信号被当作一个“超脑”来分析：主振荡模式和空间平均的事件相关电位驱动一个声音共振场，另有两位乐手用石琴和电小提琴加入这个反馈回路。
+- 方法: 四副 EEG 头戴设备的超扫描；用主振荡模式和平均 ERP 控制共振声场，与两位现场乐手形成闭环。
+- 注: 与 UCSD 的 Tim Mullen（计算神经科学）和 Alexander Khalil（民族音乐学与认知科学）合作完成。与“表演与共享的大脑”子领域有交叉。
+- 页面: https://davidrosenboom.com/ringing-minds-premier
+
+#### The Space Between Us — Joel Eaton, Weiwei Jin, Eduardo Miranda (2014)
+- 类型: 表演与音乐会 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 由歌手和一位听众的情绪状态现场写出来的乐谱。
+- 内容: 一部为人声、钢琴与现场电子而作的表演作品，歌手和一位观众都戴着 EEG 电极。系统从两人的 EEG 中估计效价与唤醒度，实时挑选并编排呈现给乐手的乐谱，形成一个意在引导表演者与听者之间情感联系的反馈回路，因此每场演出的编排都不一样。作品在 NIME 2014 上发表，并在柏林第九届跨学科音乐学会议（CIM14）上演出。
+- 方法: 两人 EEG（从前额电极的 α、β 频段估计效价与唤醒度）驱动实时选谱，构成情感反馈回路。
+- 注: 2015 年的评估论文（Eaton、Williams 与 Miranda，Brain-Computer Interfaces，doi:10.1080/2326263X.2015.1101922）发现，唤醒度指标比效价指标更容易被情绪化的音乐所影响。与“表演与共享的大脑”子领域有交叉。
+- 论文: https://zenodo.org/records/1178756 (NIME 2014 (Goldsmiths, London))
+- 视频: https://vimeo.com/116013316
+- 页面: https://joeleaton.co.uk/projects/the-space-between-us/
+
+#### Eunoia — Lisa Park (2013)
+- 类型: 表演与音乐会 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 让心静到水面不再起波纹。
+- 内容: 2013 年的表演：Lisa Park 戴着 NeuroSky EEG 头戴设备，定制软件把她的“专注”和“冥想”数值转成声音的音量、音高和声像，通过五只放在盛水铝盘下的扬声器播放，于是她的心理状态变成了看得见的水纹。她的目标是达到完全的静止：听不到声音，水面也不再波动。
+- 方法: 消费级 EEG 头戴（NeuroSky）→ Processing 程序 → 声音参数 → 五只扬声器震动铝盘中的水。
+- 注: 用的是头戴设备自带的“专注/冥想”指数，而不是原始 EEG 特征。编程与声音设计为 Tony Lim；2014 年有续作 Eunoia II。
+- 视频: https://vimeo.com/65175792
+- 页面: https://www.thelisapark.com/work/eunoia
+
+#### Brain Pulse Music — Masaki Batoh (2012)
+- 类型: 音乐与声音作品 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 一台自制的脑波机器，为 2011 年地震奏响安魂曲。
+- 内容: 日本乐队 Ghost 的 Masaki Batoh（马头将器）2012 年 2 月 28 日由 Drag City 发行的专辑（DC471），被描述为献给东日本大地震遇难者的祈祷与安魂曲。其中一部分是 Batoh 用自制 BPM（Brain Pulse Music）机器做的实验，这台机器只有效果器踏板大小，用来监测并与人的脑电输出互动；在“Eye Tracking Test”一曲中，两台机器同时运行，受试者是 Tomoko Hosoi。
+- 方法: 一台读取大脑生物电输出并转成声音的自制装置，与日本传统仪式旋律和乐器一起录制。
+- 注: 这台机器的信号链只见于唱片公司的介绍文字，没有技术文档。Drag City 也出售过 BPM 机器。
+- 页面: https://www.dragcity.com/products/brain-pulse-music
+
+#### Brain-Computer Music Interfacing (BCMI): From Basic Research to the Real World of Special Needs — Eduardo R. Miranda, Wendy L. Magee, John J. Wilson, Joel Eaton, Ramaswamy Palaniappan (2011)
+- 类型: 论文 · 状态: 同行评审 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 注视一个闪烁的目标，音乐就随之改变：为无法动弹的人提供的演奏方式。
+- 内容: 一套脑机音乐接口的概念验证系统，为伦敦 Royal Hospital for Neuro-disability 一位闭锁综合征患者设计并由她测试。屏幕上的目标以不同频率闪烁（SSVEP），用户注视其中一个就选中相应的音乐动作；她还能通过改变注视的强度来改变 EEG 幅度，从而改变音乐参数。她很快就掌握了这套系统，几乎不需要练习。
+- 方法: 基于 SSVEP 的 EEG 接口，闪烁目标对应不同音乐动作；由一位闭锁综合征患者实地测试。
+- 注: 只有一名受试者；作者也承认由治疗师放电极、做校准仍然太费时，不便临床使用。这条研究线后来发展为 Activating Memory（2015）。SSVEP 需要能控制注视，因此不适用于完全闭锁的人。
+- 论文: https://doi.org/10.1177/1943862111399290 (Music and Medicine 3(3):134–140) doi:10.1177/1943862111399290
+- 页面: https://www.plymouth.ac.uk/research/iccmr
+
+#### On Being Invisible — David Rosenboom (1977)
+- 类型: 音乐与声音作品 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 音乐倾听大脑如何倾听它，并据此重组自己。
+- 内容: 1976–77 年创作，作曲家称之为“为独奏者而作的自组织音乐形式”，配有能提取听觉事件相关电位（ERP）和频谱信息的计算机辅助脑信号分析，以及一套交互式电子音乐系统。表演者大脑对系统发出声音的反应，又反过来决定音乐的结构。1977 年在温哥华 Western Front 的现场录音于 2019 年收入双张黑胶 Brainwave Music（Black Truffle，BT048）。
+- 方法: 实时 EEG 分析，提取听觉 ERP 与频谱特征，驱动基于规则的感知模型与结构生成器。
+- 注: 配图是作曲家网页上的系统图（输入分析、感知模型、结构生成器）。乐谱收在 Leonardo 专著 Extended Musical Interface with the Human Nervous System 中。
+- 页面: https://davidrosenboom.com/compositions-19711980
+
+#### Portable Gold and Philosophers' Stones — David Rosenboom (1972)
+- 类型: 音乐与声音作品 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 当几颗大脑恰好同频共振时，音乐就从那里长出来。
+- 内容: 一部脑波作品，1972 年有两个版本：为一到两位脑波表演者而作的“(Music with Trills)”和为四人而作的“(Music from Brains in Fours)”，乐谱收在 Rosenboom 的 Biofeedback and the Arts 中。系统在表演者脑波之间检测共振的巧合，把它们送入定制的现场电子电路，由此生长出音乐形式。2015 年 Rosenboom 用 Muse 无线 EEG 头带、电脑音乐软件和键盘做了第三个版本“(Deviant Resonances)”，曾在 Centre Pompidou-Metz、旧金山 Gray Area 等地演出。
+- 方法: 提取一到四位表演者 EEG 的频谱成分，用它们之间的巧合控制现场电子电路（1972）或配合 Muse 头带的电脑音乐软件（2015）。
+- 注: 视频是作曲家本人上传的 2017 年 CalArts Digital Arts Expo 演出录像。
+- 视频: https://vimeo.com/239325478
+- 页面: https://davidrosenboom.com/compositions
+
+#### In Tune — Richard Teitelbaum (1968)
+- 类型: 表演与音乐会 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 把一个人的大脑接进合成器，再围绕它即兴。
+- 内容: 一部“为放大的脑电波、心跳、呼吸与 Moog 合成器”而作的作品，1968 年 12 月 4 日在罗马 St Paul's American Church 首演，1969 年 6 月 25 日在罗马美国学院再演，那一次两位受试者的信号还被用于 Musica Elettronica Viva 的集体即兴。表演者的 α 与 β 波被接入 Moog 合成器，直接改变声音参数，Teitelbaum 则即兴决定更高层的结构；大多数演出中的脑波表演者是 Barbara Mayfield。
+- 方法: 把放大后的 EEG（α 与 β 波）、心跳和呼吸作为 Moog 合成器内部的控制信号，作曲家在其上即兴。
+- 注: 首演年份各处说法不一：Wikipedia 说是 1967 年底，IRCAM 记为 1968 年创作并首演，本条依 IRCAM。电路图收在 Rosenboom 编的 Biofeedback and the Arts（1976）中。没有找到这部作品的开放许可图片。
+- 页面: https://brahms.ircam.fr/en/work/in-tune
+
+#### Music for Solo Performer — Alvin Lucier (1965)
+- 类型: 表演与音乐会 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 静坐闭眼，α 波就会去敲鼓。
+- 内容: 第一部用放大脑电波演奏的音乐会作品，1965 年 5 月 5 日在 Brandeis 大学 Rose Art Museum 首演，由 John Cage 负责把信号在各件乐器之间调度。电极从静坐的表演者头上拾取 α 波，经放大和 9–15 Hz 带通滤波后送进贴在定音鼓、大鼓、锣、镲等打击乐器上的扬声器，让 α 波的能量把这些乐器震响。
+- 方法: 头皮电极、两台 Tektronix 前置放大器和一台 9–15 Hz 带通滤波器（设备由物理学家 Edmond Dewan 提供），驱动放在打击乐器上的扬声器。
+- 注: 脑波音乐的开山之作；表演者要做的是“不用力”，因为 α 波在闭眼、放松注意时才出现。配图是 Lucier 2010 年在海牙排练这部作品。
+- 页面: https://daily.redbullmusicacademy.com/2017/05/alvin-lucier-music-for-solo-performer/
+
+### 脑数据视觉与装置
+
+由记录到的脑活动生成的图像、雕塑、光与空间。
+
+#### Resonance — Critical Matter Group (Behnaz Farahi), Ruipeng Wang, Yuxiang Cheng, Annie Xing et al. (2026)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 冥想中的心，化作光的涟漪。
+- 内容: 一件悬挂在 MIT Thomas Tull 音乐厅约 40 英尺高顶棚下的水装置：冥想者（现场表演中包括一位资深的藏传佛教僧人）的 EEG 由 α 与 θ 频段算出“冥想指数”，调制驱动换能器的声音，使水面起伏，把流动的光纹投到地面。作品获 ACM SIGGRAPH 2026 最佳艺术论文奖。
+- 方法: 原始 EEG 计算为归一化的 α/θ 冥想指数，经 OSC 送入 TouchDesigner，调制驱动水面换能器的音频；EEG 硬件合作方为 BrainCo。
+- 注: 项目页没有写装置的具体日期；年份依据其 2026 年的图片与 SIGGRAPH 2026 奖项。
+- 视频: https://www.youtube.com/watch?v=z7zeaNviG6U
+- 页面: https://www.media.mit.edu/projects/resonance_criticalmattergroup/overview/
+
+#### Brainstorms: A Great Gig in the Sky — Pollen Music Group (JJ Wiesler), Gala Wright; Imogen Heap (2024)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 125 个人的大脑所听到的一张专辑。
+- 内容: 2024 年在伦敦 Frameless 推出的沉浸式展览，素材是 125 位志愿者戴 Emotiv 头戴设备聆听 Pink Floyd《The Great Gig in the Sky》时记录的 EEG；这些脑活动在四个展厅中驱动 Unreal 引擎生成的极光、太阳耀斑和一座“个人云朵”画廊，观众还可以付费，事后拿到自己的脑波摘要。
+- 方法: 预先录制、与音轨同步的消费级 EEG，映射为实时游戏引擎画面。
+- 注: 商业沉浸式展览；数字来自媒体报道（TechCrunch），并非论文。
+- 页面: https://www.brainstorms.uk/
+
+#### Melting Memories — Refik Anadol Studio; scientific support Adam Gazzaley / UCSF Neuroscape (2018)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 一段记忆在被回想时的样子。
+- 内容: 一组数据绘画、增强数据雕塑与光投影，素材是参与者专注回忆特定长期记忆时、用 32 通道 Enobio 头戴设备记录的 EEG；选取十二个电极的 θ（3–7 Hz）与 β（13–17 Hz）频段，生成为 5 × 6 米 LED 墙与 4K 屏上的程序化形态。2018 年 2 月 7 日至 3 月 17 日在伊斯坦布尔 Pilevneli 画廊展出，科学支持来自 UCSF Adam Gazzaley 的 Neuroscape 实验室。
+- 方法: 12 个通道去伪迹后的 EEG，取 θ 与 β 频段，驱动实时图形中的程序噪声场。
+- 注: Anadol 基于脑数据的作品；他纯 AI 的作品（如 Unsupervised）收在“作为大脑的神经网络”子领域。
+- 视频: https://vimeo.com/264369157
+- 页面: https://refikanadol.com/works/melting-memories/
+
+#### Mind in the Machine: Psyche in the Age of Mechanical Production — Ani Liu (2017)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 一块布，记下了织它的人的压力。
+- 内容: Ani Liu 在中国一家工厂工作了一个月，记录下一位制衣工人一整个工作日的 EEG；定制的编织软件把数据转成织物的张力——越平静针脚越松，越焦虑针脚越紧，布面随工人的压力起伏。作品于 2017 年 6–8 月在 MIT Media Lab 完成，曾在皇后美术馆、深圳设计互联等地展出。
+- 方法: 一整天的 EEG 记录经定制编织软件映射为针织张力。
+- 页面: https://ani-liu.com/mind-in-machine
+
+#### Brain Factory Prototype — Maurice Benayoun, Tobias Klein (2016)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 一座工厂：思考是劳动，念头被做成物件。
+- 内容: 观众戴上 EEG 头戴设备，去想一个抽象概念，比如“爱”或“自由”，脑活动随即塑造出一个三维形体，再被 3D 打印成实物，艺术家称之为“物化”（reification）。Maurice Benayoun 与 Tobias Klein 的这一原型在 2016 年法国昂吉安莱班的 Bains Numériques 展出，此后在香港（Microwave 2018）及后续作品中延续。
+- 方法: EEG 脑机交互驱动粒子系统生成形体，再输出到 3D 打印。
+- 页面: https://benayoun.com/moben/?p=15648
+
+#### The Octave of Visible Light: A Meditation Nightclub — Lia Chavez (2015)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 一家夜店，灯光秀就是你的冥想。
+- 内容: 2015 年 1 月 7 日至 2 月 8 日，Lia Chavez 与 Art Production Fund 在拉斯维加斯 The Cosmopolitan 酒店的 P3Studio 推出此作：每次最多十位来宾戴上 EEG 头戴设备，由艺术家带领做一段短冥想；设备通过蓝牙发出随佩戴者脑波变化的信号，决定房间的色彩与声音——冥想越深，越能穿越整段光谱。
+- 方法: EEG 头戴设备把定制编码的信号传给声光系统；神经科学顾问为 Joydeep Bhattacharya 与 Caroline Di Bernardi Luft。
+- 页面: https://artproductionfund.org/projects/lia-chavez-p3studio
+
+#### Brainlight — Laura Jade, Peter Simpson-Young, Sam Gentle, Sami Sabik (2015)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 看着自己的念头点亮一颗玻璃大脑。
+- 内容: 一件用激光切割、雕刻的亚克力制成的大脑形雕塑，内部光线随戴着无线 Emotiv EPOC 头戴设备的观众的实时 EEG 而变化，把放松、专注、兴奋等状态显示为流动的光。Laura Jade 将其作为悉尼科技大学照明设计硕士项目，与神经科学家 Peter Simpson-Young 合作，于 2015 年在 Culture at Work 艺术与科学驻留项目中首展。
+- 方法: 无线 EEG 头戴设备的信号实时映射到雕刻亚克力大脑内部的 LED 灯光。
+- 视频: https://www.youtube.com/watch?v=ZQmA5X47ewU
+- 页面: https://laurajade.com.au/interactive-brain-light-research-project/
+
+#### Mind Art — Jody Xiong (2014)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 不用手，只用意念，泼出一幅画。
+- 内容: 上海艺术家 Jody Xiong（熊超）请 16 位残障人士各自选一种颜料装进气球，并戴上 NeuroSky EEG 头戴设备；当脑信号越过阈值，处理单元便引爆微型雷管，气球炸开，颜料溅到四周的画布上。作品于 2014 年与 Winsor & Newton 合作完成，画作拍卖所得捐给残障公益。
+- 方法: 单通道消费级 EEG 设定阈值，触发装满颜料的气球上的雷管。
+- 注: 这是一个品牌委托项目（Winsor & Newton）；各来源报道的募款金额不一，这里不写。
+- 视频: https://www.youtube.com/watch?v=SVKr8CpBGcg
+- 页面: https://www.vice.com/en/article/this-art-project-lets-anyone-paint-with-brainwaves
+
+#### NeuroKnitting — Varvara Guljajeva, Mar Canet, Sebastian Mealla (2013)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 把一段音乐如何打动你，织成一件可以穿的记录。
+- 内容: 用脑活动织成的围巾：佩戴者戴着 14 通道 EEG 头戴设备，聆听约十分钟的巴赫《哥德堡变奏曲》（咏叹调与前七个变奏）；每秒采样一次的放松、兴奋与认知负荷被转成双色图案，再由艺术家自制的开源编织机 Knitic 一针一针织出来。
+- 方法: 从 EEG 导出的情绪指标降采样为每秒一个值，映射到开源硬件编织机的针脚上。
+- 注: 2023 年的后续作品 Interactive NeuroKnitting 直接用 EEG 驱动圆形编织机。
+- 视频: https://vimeo.com/67714066
+- 页面: https://var-mar.info/neuroknitting/
+
+#### The Ascent — Yehuda Duenyas (xxxy), Michael Todd (2011)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 心静下来，人就会升起来。
+- 内容: 2011 年 5 月 12 日在伦斯勒理工学院 EMPAC 展出的装置兼“乘坐体验”：参与者吊在剧场飞行吊索上并戴着 EEG 头戴设备，当测得的 α/θ 活动降到阈值以下（闭眼、缓慢呼吸）时，吊索把人升上空中，周围的灯光、声音与影像随之变化。
+- 方法: 消费级 EEG 头戴设备通过自写的 C 程序连接剧场飞行吊索与舞台控制系统。
+- 视频: https://vimeo.com/21252134
+- 页面: https://news.rpi.edu/luwakkey/2866
+
+#### Wave UFO — Mariko Mori (2003)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 三个心智同处一舱，只有彼此合拍时那一圈光才会出现。
+- 内容: 一个水滴形的舱体，每次容纳三位观众：每人戴上脑波传感器，他们的 α、β、θ 波驱动投在穹顶上的彩色光球；当三人进入同一节律时，会亮起一圈“相干球”。Public Art Fund 于 2003 年 5 月 10 日至 7 月 31 日在纽约麦迪逊大道 590 号的玻璃中庭展出此作。
+- 方法: 脑波接口驱动玻璃钢“视觉穹顶”内的实时计算机图形。
+- 注: 各来源对各频段对应的颜色说法不一，这里不写。
+- 页面: https://www.publicartfund.org/exhibitions/view/wave-ufo/
+
+#### BrainWave Drawings — Nina Sobell, with Mike Trivich (1973)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 两个人用脑波共同画出一幅图，并亲眼看着它出现。
+- 内容: Nina Sobell 从 1973 年开始创作《BrainWave Drawings》：两位参与者同时接上 EEG，在显示自己面孔的闭路电视画面上观看彼此的脑波图形是否趋于一致，同时尝试不用语言交流。作品与系统工程师 Mike Trivich 合作完成，延续了十年；1978 年的录像《Electro Encephalographic Interactive Video Brainwave Drawings》收藏于 ZKM，后来的版本搬到了互联网上（2004 年，伦敦 ICA）。
+- 方法: 双人 EEG 与参与者的闭路电视画面实时叠合，形成即兴的反馈回路。
+- 注: 今天各种“双脑同步”装置（如 Mutual Wave Machine）的早期先声。不同来源对最初实验室装置的细节说法不一，这里只写共同确认的事实。
+- 页面: https://leonardo.info/led/22339
+
+### 被解码的心智与梦境图像
+
+建立在 fMRI 或 EEG 对所见、所想、所梦之重建上的作品。
+
+#### Annlee – UUmwelt — Pierre Huyghe, with Kamitani Lab (Kyoto University / ATR) (2024)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类, 视觉模型
+- 核心想法: 一个空洞的角色，从别人被解码的想象中得到一张脸。
+- 内容: 当一个人想象 Annlee（Huyghe 自 2000 年《No Ghost Just a Shell》起使用的虚构动漫角色）时，经脑解码得到的心像。作品年代标为 2018–2024，材料列为实时生成的深度图像重建、人脸识别、传感器与脑波声音；曾在威尼斯 Punta della Dogana 的《Liminal》（2024 年 3 月 17 日至 11 月 24 日）和纽约 Marian Goodman 画廊的《In Imaginal》（2025 年 5 月 6 日至 6 月 21 日）展出。
+- 方法: 对一个人想象 Annlee 时的脑活动做深度图像重建，并实时再生成，受传感器和观众在场情况的调制。
+- 注: 画廊文字把来源称为脑机接口；Pinault Collection 的图注把深度图像重建归功于 Kamitani Lab。
+- 页面: https://www.mariangoodman.com/exhibitions/606-pierre-huyghe-in-imaginal/
+
+#### IMAGINE — Obvious (Hugo Caselles-Dupré et al.), with Alizée Lopez-Persem, Paris Brain Institute (2024)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类, 视觉模型
+- 核心想法: 神经超现实主义：用想象解码器取代自动书写。
+- 内容: 一组超现实主义版画，来自 Obvious 成员想象画作时的 fMRI 记录。每位成员在巴黎脑研究所的扫描仪里待了 8–10 小时：先观看 1000 多幅超现实肖像和风景，再回忆短暂呈现的图像，最后根据自动书写得到的诗句完全凭想象构思一幅画；他们的 Mind-to-Image 模型把想象阶段的脑数据转成图像，用深黑油墨印在纹理纸上，2024 年秋在巴黎 Galerie Danysz 展出。
+- 方法: 对每位艺术家分阶段采集 fMRI（观看、回忆）学习脑到图像的映射，再用团队的 Mind-to-Image 流程应用到纯想象上。
+- 注: Obvious 称模型使用了六小时的扫描数据；重建效果没有经过独立评估。
+- 页面: https://www.obvious-art.com/serie/physical/imagine-
+
+#### Mind's Eye — Pierre Huyghe, with Kamitani Lab (Kyoto University / ATR) (2021)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类, 视觉模型
+- 核心想法: 被解码的心像变成一件实物，再由微生物不断改写。
+- 内容: 一组三件雕塑，把深度图像重建“物质化”：来自《UUmwelt》（2018）和《Annlee – UUmwelt》（2018–24）、从一个人脑中提取的心像，被做成合成物与生物物质的聚合体。Kamitani Lab 列出的材料为糖、树脂、不锈钢及微生物；该系列曾在 Hauser & Wirth 香港（2022）和纽约 Marian Goodman 画廊（2025）展出。
+- 方法: 由 fMRI 深度图像重建得到的三维形体，用糖、树脂和钢制成，并植入微生物。
+- 页面: https://kamitani-lab.ist.i.kyoto-u.ac.jp/art/2022-huyghe-minds-eye/
+
+#### Bright Green Field — Squid; artwork with Kamitani Lab (2021)
+- 类型: 音乐与声音作品 · 方式: 非侵入式 · 系统: 人类, 视觉模型
+- 核心想法: 专辑封面取自听众大脑在听这张专辑时“看到”的东西。
+- 内容: Brighton 乐队 Squid 的首张专辑（Warp Records，2021 年 5 月 7 日），封面和内页使用了 Kamitani Lab 用深度图像重建生成的脑扫描图像。乐队把与专辑中某些段落相关的图片（高楼、燃烧的汽车、Louis Theroux 的照片）寄给 Yukiyasu Kamitani，他在给受试者看这些图片的同时播放音乐片段；返回的重建图像成了封面元素，比如封面上的草地。
+- 方法: 受试者在 fMRI 中观看乐队挑选的图片并同时听音乐，从其脑活动得到的深度图像重建被用在专辑设计里。
+- 注: 制作过程的细节来自乐队访谈（DIY Magazine）和实验室自己的页面。
+- 视频: https://www.youtube.com/watch?v=NKqlwUOwF88
+- 页面: https://kamitani-lab.ist.i.kyoto-u.ac.jp/art/2021-squid-bright-green-field/
+
+#### morphecore — Daito Manabe, with Kamitani Lab (2020)
+- 类型: 表演与音乐会 · 方式: 非侵入式 · 系统: 人类, 视觉模型
+- 核心想法: 围绕从大脑解码出的图像而构成的讲座、舞蹈与音乐会。
+- 内容: 2020 年 10 月 29 日在巴塞罗那 Sónar+D CCCB 演出的视听表演。Kamitani Lab 形容它介于视听表演、舞蹈与讲座之间，并融入了脑解码图像；实验室把它列为自己的艺术合作之一。
+- 方法: 现场视听演出，把 Manabe 的音乐与影像和 Kamitani Lab 的脑解码图像结合。
+- 注: 目前只有实验室的简短说明，具体用了哪种解码流程没有公开。
+- 视频: https://www.youtube.com/watch?v=AN3CM7WBmBA
+- 页面: https://kamitani-lab.ist.i.kyoto-u.ac.jp/art/2020-manabe-morphecore/
+
+#### Of Ideal — Pierre Huyghe, with Kamitani Lab (Kyoto University / ATR) (2019)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类, 视觉模型
+- 核心想法: 把解码出的心像当作原材料：由无人挑选的图像拼成的嵌合体。
+- 内容: 属于 Huyghe 用 AI 呈现人类想象的系列：受试者在 fMRI 扫描中想象生物、史前工具、机器代码和艺术品等事物，深度神经网络再尝试重建这些“心像”。这件持续进行中（2019 年至今）的装置展示一串不断变化、只能部分辨认的深度图像重建与实时生成的重建图像，并结合人脸识别、屏幕、传感器和声音。
+- 方法: 从想象内容的 fMRI 数据做深度图像重建，再加上由人脸识别与传感器驱动的实时生成重建。
+- 页面: https://www.estherschipper.com/artists/41-pierre-huyghe/works/25655/
+
+#### UUmwelt — Pierre Huyghe, with Kamitani Lab (Kyoto University / ATR) (2018)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类, 视觉模型
+- 核心想法: 机器为看见一个人的念头所做的数千次失败尝试，被放进一个活的生态系统里展示。
+- 内容: Huyghe 先挑选了一组图像和文字描述交给一个人；此人在脑中重现这些画面时，fMRI 扫描仪记录其脑活动，再由深度神经网络尝试重建这些图像，并从自己的图库中拼贴元素。数千次重建尝试在 Serpentine Gallery（2018 年 10 月 3 日至 2019 年 2 月 10 日）的大型 LED 屏上连续播放，节奏受光线、温度、湿度、昆虫和观众等传感器调制；中央展厅里还生活着一群苍蝇。
+- 方法: 记录一个人想象指定图像时的 fMRI 数据，经 Kamitani Lab 的深度图像重建解码后，在受传感器驱动的 LED 屏上播放。
+- 注: 这些重建图像是实验室研究方法用在想象图像上的结果，因此粗糙、只能部分辨认；MoMA 把这件作品标注为 2018 年至今持续进行。
+- 视频: https://www.youtube.com/watch?v=enx-vyWn7UU
+- 页面: https://www.serpentinegalleries.org/whats-on/pierre-huyghe-uumwelt/
+
+#### dissonant imaginary — Daito Manabe + Kamitani Lab, Kyoto University and ATR (2018)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类, 视觉模型
+- 核心想法: 看大脑在只听声音时“看见”了什么。
+- 内容: 一件视听装置（16 段、每段一分钟），把人们听声音时视觉皮层和联合皮层脑活动的变化，以图像重建的过程可视化。作品源自 Manabe 自 2014 年起与 Kamitani 的脑解码合作，2018 年 11 月 16 日至 2019 年 1 月 14 日在霧島アートの森首展，之后巡展至 Sónar Barcelona、MUTEK、蓬皮杜中心的《Neurons: Simulated Intelligence》（2020）和东京都现代美术馆（2021）。
+- 方法: 记录受试者听声音时的 fMRI，用 Kamitani Lab 的深度网络重建解码成图像，再配上 Manabe 的视听编排。
+- 页面: https://rhizomatiks.com/work/dissonant-imaginary/
+
+#### 夢 (Yume) — Maison book girl; dir. suzzken; tech. dir. 浦川通 (Qosmo / Dentsu Lab Tokyo); with Kamitani Lab (2018)
+- 类型: 影片与影像 · 方式: 非侵入式 · 系统: 人类, 视觉模型
+- 核心想法: 一支关于梦的流行音乐 MV，画面由从大脑解码出的图像构成。
+- 内容: Maison book girl 第二张专辑《yume》中歌曲《夢》的 MV，画面是用 Kamitani Lab（京都大学与 ATR）的神经解码数据生成的梦境可视化图像。作曲サクライケンタ，导演 suzzken，技术指导为 Qosmo / Dentsu Lab Tokyo 的浦川通。
+- 方法: 把 Kamitani Lab 神经解码数据生成的图像序列剪辑成 MV。
+- 视频: https://www.youtube.com/watch?v=DwcKed26KQ8
+- 页面: https://kamitani-lab.ist.i.kyoto-u.ac.jp/art/2018-maison-book-girl-yume/
+
+### 表演与共享的大脑
+
+表演者与观众接上设备的现场作品，从相互凝视到脑歌剧与同步的人群。
+
+#### Delta-band audience brain synchrony tracks engagement with live and recorded dance — Laura A. Rai, Haeeun Lee, Emma Becke, Carlos Trenado et al. (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: “现场感”是社会性的：一起在场观看时，观众的大脑最同步。
+- 内容: NEUROLIVE 项目在舞蹈双人作品《Detective Work》（编舞 Seke Chimutengwende，与 Stephanie McMann 合作）的三场现场演出中，每场给最多 23 位观众戴上移动式湿电极 EEG，共 59 人。观众之间的 δ 频段（1–4 Hz）脑间同步在舞者与观众直接互动时最高；在影院里一起看录像时仍然存在，独自在实验室看时则减弱。
+- 方法: 在剧场里对观众做移动 EEG 超扫描，分析动态脑间同步，并与影院和实验室放映对比。
+- 论文: https://doi.org/10.1016/j.isci.2025.112922 (iScience 28(7):112922) doi:10.1016/j.isci.2025.112922
+- 页面: https://www.gold.ac.uk/news/2025/neurolive-study/
+
+#### Meeting of the Minds — Musiqa, NobleMotion Dance, Jose Luis Contreras-Vidal (UH BRAIN Center) (2024)
+- 类型: 表演与音乐会 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 在舞台上看舞者们的大脑踩上同一个节拍。
+- 内容: 2024 年 1 月 19–20 日在休斯敦 MATCH 首演的舞蹈与音乐作品：NobleMotion 的舞者戴着 EEG 帽，演绎 Musiqa 作曲家的新作，休斯敦大学 BRAIN 中心把他们的脑活动（包括脑间同步）投影到屏幕上给观众看。此前该团队 2022 年的 LiveWire 也曾在 Wolf Trap 重演。
+- 方法: 舞者佩戴移动 EEG 帽，数据传到投影界面，显示脑间同步。
+- 页面: https://www.uh.edu/news-events/stories/2024/january/01172024-contreras-vidal-meeting-minds-dance-match.php
+
+#### The Bloom (绽放) — Jody Xiong (creative director), Zhang Yimou (chief director); brainwave technology: Shiyou Technology (2022)
+- 类型: 表演与音乐会 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 把用意念触发的绘画，搬上体育场和全球直播。
+- 内容: 2022 年 3 月 4 日北京冬残奥会开幕式（鸟巢）上的一段表演：12 位残障人士戴着脑电设备，围站在直径 8 米的圆形画布旁，他们的信号引爆装满颜料的气球，溅出的颜色拼成一张笑脸。Jody Xiong（熊超）与张艺谋团队一起，把他 2014 年的《Mind Art》改编为开幕式节目。
+- 方法: 可穿戴脑电设备设定阈值，触发围绕同一画布的颜料气球雷管。
+- 注: 视频由 YouTube 频道“xiongchao7312”上传，应为艺术家本人（熊超）；来源中没有说明所用设备与信号处理方式。
+- 视频: https://www.youtube.com/watch?v=6YyTBTF8fXM
+- 页面: https://www.designboom.com/art/jody-xiong-the-bloom-installation-05-29-2022/
+
+#### Dreamachine — Collective Act (Jennifer Crook), Assemble, Jon Hopkins; science lead Anil Seth (University of Sussex) (2022)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 以闪光为笔，在每位观众自己的视觉皮层里作画。
+- 内容: 一场集体体验：观众闭眼躺下，在闪烁的白光与 Jon Hopkins 的 360 度声音中，看到由自己大脑生成的鲜艳图案与色彩。作品源自 Brion Gysin 1959 年的闪光装置，2022 年作为 UNBOXED 项目在伦敦、卡迪夫、贝尔法斯特与爱丁堡巡演；萨塞克斯大学的神经科学家借此研究闪光是否给脑活动强加节律，并由此发起了 Perception Census。
+- 方法: 透过闭合眼睑的节律性频闪刺激加空间声音；通过问卷、绘画与软件收集观众报告。
+- 注: 这是刺激而非记录：演出中并不测量大脑。闪光可能诱发光敏性癫痫。
+- 页面: https://dreamachine.world/
+
+#### AIBO: An Emotionally Intelligent Artificial Intelligence Brainwave Opera — Ellen Pearlman, Aleksander Väljamäe, Taavet Jansen, Hans-Gunther Lock, Sniedze Strauta et al. (2020)
+- 类型: 表演与音乐会 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 一位接上脑电的歌者与一个带偏见的 AI 之间的爱情故事。
+- 内容: 一部人类角色 Eva 与 AI 角色 AIBO 之间的脑波歌剧，2020 年 2 月 21 日在塔林爱沙尼亚音乐学院的黑匣子剧场首演：表演者 Sniedze Strauta 戴着 Emotiv EPOC+ 头戴设备，连着一件“光之身”紧身衣，把她的情绪显示为颜色，她的脑波还触发带有情绪主题的影像与声音。作品通过欧盟 VERTIGO STARTS 驻留项目，与塔林大学 HCI 团队合作完成。
+- 方法: EEG 情绪指标驱动可穿戴光衣与媒体库，并与云端对话式 AI 角色同台。
+- 视频: https://www.youtube.com/watch?v=18tqDS0VelM
+- 页面: https://www.aiartonline.com/art-2020/ellen-pearlman/
+
+#### Noor: A Brain Opera — Ellen Pearlman (2016)
+- 类型: 表演与音乐会 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 一部由演员情绪指挥的歌剧，关于监控的边界。
+- 内容: 一部 360 度沉浸式“脑歌剧”，在 2016 年香港 ISEA（邵逸夫创意媒体中心）首演：戴着无线 Emotiv EEG 头戴设备的表演者在观众中走动，她的放松、投入、兴趣与压力四种状态分别在四块屏幕上调出影像、声音与念白库，第五块屏幕实时显示她的脑波。故事取材于二战无线电报务员 Noor Inayat Khan，追问意识中是否存在监控无法抵达之处。
+- 方法: 消费级 EEG 情绪指标经 Max/MSP 触发五块屏幕上的媒体库。
+- 注: 情绪标签来自头戴设备厂商的专有指标，并非经过验证的测量。
+- 页面: https://www.isea-symposium-archives.org/art-events/noor-a-brain-opera-by-ellen-pearlman/
+
+#### Enheduanna – A Manifesto of Falling — Polina Zioga, Anastasia Katsinavaki, Minas Borboudakis (GSA Digital Design Studio) (2015)
+- 类型: 表演与音乐会 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 观众的大脑参与剪辑舞台上的影像。
+- 内容: 号称首部“现场脑机电影”表演，2015 年 7 月 30–31 日在格拉斯哥 CCA 首演：一位演员与两位观众的实时脑活动经 MyndPlay 干电极头戴设备读入被动式多脑 BCI，控制现场影像投影与舞台氛围。作品取材于阿卡德女祭司兼诗人 Enheduanna；2018 年发表于 Frontiers in Neuroscience 的研究记录了三场演出中的七位参与者。
+- 方法: 被动式多脑 EEG BCI（前额双传感器头戴设备、OpenViBE、Max/MSP/Jitter）驱动现场声画投影。
+- 论文: https://doi.org/10.3389/fnins.2018.00191 (Frontiers in Neuroscience 12:191 (2018)) doi:10.3389/fnins.2018.00191
+- 视频: https://vimeo.com/134936018
+- 页面: https://vimeo.com/134936018
+
+#### Mutual Wave Machine — Suzanne Dikker, Matthias Oostrik, Peter Burr, Diederik Schoorl et al. (2013)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 一台告诉两个人何时“频率对上了”的机器。
+- 内容: 两位观众戴着 EEG 头戴设备，面对面坐进一个贝壳形的舱体，在约十分钟里看到、听到两人脑信号相关性的声光呈现：越同步，光越亮。作品从 2013 年海牙 TodaysArt 一路巡展到 2019 年马德里 Espacio Telefónica，共 14 个场地、近 5,000 名参与者，数据同时作为一项众包式超扫描实验来分析。
+- 方法: 两台 14 通道 Emotiv EPOC 头戴设备；以实时 EEG 相关作为神经反馈；离线用 MATLAB/FieldTrip 分析。
+- 注: 艺术家强调，EEG 相关只是“同步”的近似指标，并不说明涉及哪些脑区。
+- 视频: https://www.youtube.com/watch?v=nmMy42SuBns
+- 页面: https://www.suzannedikker.net/mutualwavemachine
+
+#### My Virtual Dream — Baycrest / Rotman Research Institute and University of Toronto; paper: Natasha Kovacevic, Petra Ritter, William Tays, Sylvain Moreno, Anthony Randal McIntosh (2013)
+- 类型: 表演与音乐会 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 一场通宵艺术派对，同时也是一项 500 人的脑科学实验。
+- 内容: 2013 年 10 月 5 日多伦多“不眠夜”（Nuit Blanche）上的一座 18 米网格穹顶：在观众面前，每批 20 人戴上 Muse EEG 头戴设备，玩一个集体神经反馈游戏，通过放松与专注来操控影像动画和声景，现场还有乐手伴奏。一夜之间有 577 人参与；PLOS ONE 论文分析了其中 523 人的数据，报告 α 与 β 功率在约一分钟内就出现与学习相关的变化。
+- 方法: 20 台 Muse 原型头戴设备（分析两个前额通道），群体 α/β 神经反馈驱动穹顶投影。
+- 论文: https://doi.org/10.1371/journal.pone.0130129 (PLOS ONE (2015)) doi:10.1371/journal.pone.0130129
+- 页面: https://pmc.ncbi.nlm.nih.gov/articles/PMC4496007/
+
+#### Measuring the Magic of Mutual Gaze — Marina Abramović, Suzanne Dikker, Matthias Oostrik, and participants of the Watermill Art & Science workshop (2011)
+- 类型: 表演与音乐会 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 四目相对，会让两颗大脑一起律动吗？
+- 内容: 把 Abramović 的《The Artist is Present》改编成一场艺术与科学实验：两位志愿者面对面静坐，同时戴着 EEG 头戴设备，两人脑波之间的同步程度以光的动画实时显示在他们上方。作品源于 2011 年 Watermill Art & Science 工作坊，同年在莫斯科 Garage 当代文化中心展出。
+- 方法: 双人消费级 EEG，实时计算脑间相关并渲染成光。
+- 注: Dikker 与 Oostrik 系列作品（Mutual Wave Machine、Compatibility Racer、课堂超扫描）的起点。
+- 视频: https://www.youtube.com/watch?v=Ut9oPo8sLJw
+- 页面: https://www.sciencefriday.com/segments/marina-abramovic-experimenting-on-consciousness-through-art
+
+### 作为艺术家的活体神经元
+
+半活体艺术：会画画、演奏或聆听的培养神经元与类器官。
+
+#### Revivification — Guy Ben-Ary, Nathan Thompson, Stuart Hodgetts, Matt Gingold, in collaboration with Alvin Lucier (2025)
+- 类型: 艺术作品与装置 · 方式: 离体 · 系统: 类器官, 人类
+- 核心想法: 一位作曲家在去世后，借由用他自己细胞长出的脑组织继续作曲。
+- 内容: 已故作曲家 Alvin Lucier（1931–2021）的血细胞在哈佛医学院被重编程为干细胞，再培育成大脑类器官，养在展厅中央的培养箱里，驱动墙上 20 块弧形黄铜板，在整个展期内实时作曲。麦克风采集展厅里的声音并反馈给类器官；作品 2025 年在西澳大利亚美术馆首展，2026 年 8 月巡展到墨尔本 Now or Never 艺术节。
+- 方法: iPSC 来源的大脑类器官生长在 64 电极悬浮网状 MEA 上，自研的实时电生理软件驱动换能器并读取麦克风信号。
+- 注: 创作者和美术馆称之为“历史性的第一次”；所谓类器官的创造力是艺术上的表述，而非测量结果。
+- 视频: https://www.youtube.com/watch?v=ysGUO5vsRJE
+- 页面: https://guybenary.com/projects/revivification.html
+
+#### Cellular Ears — Daito Manabe, SoftBank Research Institute of Advanced Technology, Ikeuchi Lab (University of Tokyo) (2025)
+- 类型: 艺术作品与装置 · 方式: 离体 · 系统: 类器官, 人类
+- 核心想法: 给一盘迷你大脑放音乐，听它们怎样回应。
+- 内容: 展览《Brain Processing Unit》（东京惠比寿 fil，2025 年 2 月 1–9 日）的三件作品之一，由真鍋大度与软银先端技术研究所、东京大学池内与志穂研究室自 2022 年起合作完成。作品把音乐作为刺激输入 iPS 细胞来源的大脑类器官，分析其反应，以探索音乐识别的基本机制；同展的其他作品用类器官回路控制机器人，并探索节奏。
+- 方法: 用由音乐转换来的刺激模式刺激大脑类器官，分析记录到的活动，并以装置形式呈现。
+- 注: 这是企业研发项目（软银“Brain Processing Unit”）的一部分；具体刺激方法只有简短说明。
+- 视频: https://www.youtube.com/watch?v=FTxXHvZRLHM
+- 页面: https://www.softbank.jp/en/corp/technology/research/bpu/
+
+#### Simulacra Naturae: Generative Ecosystem driven by Agent-Based Simulations and Brain Organoid Collective Intelligence — Nefeli Manoudaki, Mert Toka, Iason Paterakis, Diarmid Flatley (2025)
+- 类型: 艺术作品与装置 · 方式: 离体 · 系统: 类器官
+- 核心想法: 把类器官活动当作生态系统的共同创作者，而不是操纵杆。
+- 内容: 来自 UC Santa Barbara 的数据驱动装置，把预先录制的大脑类器官神经活动转化为由生成影像、空间声音、活体植物和嵌有电磁铁的陶土构件组成的多感官环境。作品并不把生物信号当作直接控制输入，而是让类器官活动调节仿照白蚁群和黏菌的智能体行为；它延续了作者此前的《Organoid Protonoesis》，入选 IEEE VISAP 2025。
+- 方法: 录制的类器官放电活动调节基于智能体的模拟，再驱动影像、声音和陶土电磁铁构件。
+- 注: 出于伦理与实际操作原因，使用的是预先录制的类器官数据；实时连接留待以后。
+- 论文: https://arxiv.org/abs/2509.02924 (arXiv preprint (to be published in IEEE VISAP 2025))
+- 页面: https://arxiv.org/abs/2509.02924
+
+#### Music for Surrogate Performer — Guy Ben-Ary, Nathan Thompson, Darren Moore, Andrew Fitch, Stuart Hodgetts (2023)
+- 类型: 表演与音乐会 · 方式: 离体 · 系统: 培养神经元, 人类
+- 核心想法: Lucier 1965 年的脑波作品，在他身后由他自己的神经元来演奏。
+- 内容: 受 2023 年威尼斯双年展音乐单元委托：用 Alvin Lucier 于 2020 年捐献的血液培育出的活体神经网络去敲击打击乐器，致敬他 1965 年的《Music for Solo Performer》（当年由他被放大的 α 波驱动共鸣打击乐器）。Lucier 在 2021 年 12 月去世前认可了这个项目；之后在里斯本 Ectopia（2024）和萨格勒布 KONTEJNER（2025）展演。
+- 方法: 由 Lucier 血细胞来源的神经网络培养在电极培养皿上，其非周期性活动像原作装置那样触发打击乐器。
+- 视频: https://www.youtube.com/watch?v=O2sWa23PyTU
+- 页面: https://guybenary.com/projects/music-for-surrogate-performer.html
+
+#### cellF — Guy Ben-Ary, Nathan Thompson, Darren Moore, Andrew Fitch, Stuart Hodgetts, Michael Edel, Douglas Bakkum (2015)
+- 类型: 表演与音乐会 · 方式: 离体 · 系统: 培养神经元, 人类
+- 核心想法: 一幅自画像：培养皿里的摇滚明星。
+- 内容: 被称为世界上第一台“神经合成器”：用艺术家本人皮肤细胞（经 iPS 细胞）培育出的神经网络在培养皿中生长，不经过电脑，实时控制一组定制的模拟模块合成器。2015 年 10 月 4 日在珀斯首演时，鼓手 Darren Moore 的声音被转成电刺激输入神经元，神经元再通过合成器回应；之后在 MONA、柏林 CTM/HKW 和 Ars Electronica（2017 年荣誉提名）等地演出，巡演持续到 2025 年。
+- 方法: 艺术家本人的 iPS 来源神经元培养在 MEA 上，经全模拟神经接口连接模块合成器；现场乐手的声音转为刺激信号。
+- 视频: https://www.youtube.com/watch?v=8yGsmU4hryg
+- 页面: https://guybenary.com/projects/cellf.html
+
+#### In Potēntia — Guy Ben-Ary, Kirsten Hudson, Stuart Hodgetts, Mark Lawson (2012)
+- 类型: 艺术作品与装置 · 方式: 离体 · 系统: 培养神经元, 人类
+- 核心想法: 用包皮长出的大脑：不算死，也不算完全活着。
+- 内容: 把网上购买的人类包皮细胞用 iPS 技术重编程为干细胞，再分化为神经元，在一个特制的雕塑式培养箱中长成能工作的神经网络；箱内有自制生物反应器和多电极阵列，把神经网络的电活动转成声景。作品曾在马里博尔 Kibla（2012）、悉尼 Powerhouse 博物馆的 ISEA、哥本哈根 PB43（2014）和格但斯克 Łaźnia（2015）展出，质疑以意识作为“人格”的标准。
+- 方法: 把皮肤细胞经 iPS 重编程为神经元，培养在 MEA 上，在展厅的培养箱里把信号转成声音。
+- 视频: https://www.youtube.com/watch?v=99S6TEDT0w8
+- 页面: https://guybenary.com/projects/in-potentia.html
+
+#### Silent Barrage — Guy Ben-Ary, Phil Gamblen, Peter Gee, Riley Zeller-Townson, Steve Potter (2009)
+- 类型: 艺术作品与装置 · 方式: 离体 · 系统: 培养神经元, 机器人与身体
+- 核心想法: 走进一盘神经元被放大成的房间，并试着让它安静下来。
+- 内容: 一件建筑尺度的装置：一排会发出噪音的杆状机器人，每根杆代表培养皿中的一块区域，随那里的神经活动强弱上下移动，并在杆上留下痕迹。观众在空间中的移动被反馈为对神经元的刺激，试图让其类似癫痫的爆发（“barrage”）平静下来。作品获 2009 年 Ars Electronica 荣誉提名和 2010 年 VIDA 12.0 一等奖，曾在纽约 Exit Art（2009）、都柏林 Science Gallery（2010）和中国美术馆（2011）展出。
+- 方法: MEA 记录培养神经元的活动来驱动杆状机器人；追踪到的观众移动再以电刺激形式返回给神经元。
+- 注: 艺术家网站把作品年代标为 2007 年至今；首次展出在 2009 年。
+- 视频: https://www.youtube.com/watch?v=aaIJoXlXHZM
+- 页面: https://guybenary.com/projects/silent-barrage.html
+
+#### MEART – The Semi-Living Artist — Guy Ben-Ary, Phil Gamblen, Ian Sweatman, Douglas Bakkum, Steve Potter (SymbioticA / Potter Lab) (2001)
+- 类型: 艺术作品与装置 · 方式: 离体 · 系统: 培养神经元, 大鼠, 机器人与身体
+- 核心想法: 大脑在亚特兰大，画画的手在珀斯：谁才算艺术家？
+- 内容: 一个地理上分离的“半活体艺术家”：它的“大脑”是在亚特兰大 Georgia Tech 的 Steve Potter 实验室里、生长在多电极阵列上的胚胎大鼠皮层神经元，它的“身体”是展厅里的机械绘图臂，两者通过互联网实时通信。摄像头观察画面，再把信息反馈为对培养神经元的刺激；作品曾在纽约 Eyebeam（2003）、墨尔本 ACMI（2004）、第一届莫斯科双年展（2005）和上海证大现代艺术馆（2006）展出。
+- 方法: 60 电极 MEA 上的培养神经元与气动绘图臂组成闭环，摄像头输入决定刺激模式。
+- 注: 艺术家把项目年代标为 2001–2007，Potter 实验室则说合作始于 2002 年。Bakkum 等人（Frontiers in Neurorobotics 2007）报告：神经网络出现了可塑性，但没有学会画出指定形状。
+- 论文: https://doi.org/10.3389/neuro.12.005.2007 (Frontiers in Neurorobotics 1:5 (2007)) doi:10.3389/neuro.12.005.2007
+- 视频: https://www.youtube.com/watch?v=PM5Ui5KwmXQ
+- 页面: https://guybenary.com/projects/meart.html
+
+### 作为大脑的神经网络
+
+像神经科学观察大脑那样观察人工网络而做出的艺术：梦境、特征与潜空间。
+
+#### LeNet-1 — Nick Oh, Alex Park (socius labs) (2026)
+- 类型: 艺术作品与装置 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 不是“像神经网络的雕塑”，而是“恰好是一件雕塑的神经网络”。
+- 内容: 把 1989 年的卷积网络 LeNet-1 逐层重建为一件雕塑：透明电路板加上可单独寻址的 LED。它循环识别手写数字，每个数字以缓慢的光穿过整个结构，激活以亮度起伏呈现；网络结构、各层尺寸与运算顺序都依照原论文。入围 CVPR 2026 艺术展。
+- 方法: 在嵌入式硬件上运行原始 LeNet-1 结构（28×28 输入、四个隐藏层、十个输出），以 LED 亮度显示激活。
+- 视频: https://vimeo.com/1195133272
+- 页面: https://thecvf-art.com/project.php?year=2026&artist=nick-oh&id=992
+
+#### Paint with Ember (Painting with concepts using diffusion model latents) — Nick Cammarata, Mark Bissell, Nam Nguyen, Max Loeffler, … Daniel Balsam (Goodfire) (2025)
+- 类型: 工具与方法 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 直接用模型的特征作画，而不是用文字去描述。
+- 内容: 一个公开的图像工具，用一块连接到图像模型内部特征的画布取代提示词输入框：用户可以在 16×16 网格上的任意位置绘制、拖动和擦除“概念”。它用 BatchTopK 稀疏自编码器（10,240 个特征，k=10）读取 SDXL-Turbo 的 down.2.1 模块，再用非负矩阵分解把特征归并为每张图 3–8 个“概念”。
+- 方法: 在 SDXL-Turbo 激活上训练稀疏自编码器（基于 Surkov 等人的工作），以 NMF 归并因子，并在生成过程中按空间位置编辑特征激活。
+- 注: 它是工具而非艺术品，却是迄今把稀疏自编码器特征用作艺术媒介的最清楚的例子。本批次未能核实任何以 SAE 特征或 steering 向量为媒介的展出作品。
+- 页面: https://www.goodfire.com/blog/painting-with-concepts
+- 演示: https://paint.goodfire.ai/
+- 代码: https://github.com/goodfire-ai/sdxl-turbo-interpretability
+
+#### Unsupervised — Machine Hallucinations — MoMA — Refik Anadol Studio (2022)
+- 类型: 艺术作品与装置 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 把一座博物馆的藏品变成一片可以看着它做梦的潜空间。
+- 内容: 现代艺术博物馆（MoMA）大厅里的大型装置（2022 年 11 月 19 日至 2023 年 10 月 29 日），追问一台机器看过 MoMA 的藏品后会梦见什么。工作室用 StyleGAN2-ADA 在 138,151 件跨越两百多年的藏品数据上训练模型，16 分钟的主作品在其潜空间中持续穿行，按邻近潜坐标的密度为连接着色。
+- 方法: 在 MoMA 藏品图像上训练 StyleGAN2-ADA，用工作室的 Latent Space Browser 探索；《Data Universe》部分使用 UMAP。
+- 注: 它更重视觉奇观而非分析；收录是因为作品明确以模型的潜空间本身为对象。
+- 视频: https://vimeo.com/778348607
+- 页面: https://refikanadol.com/works/unsupervised/
+
+#### Activation Atlas — Shan Carter, Zan Armstrong, Ludwig Schubert, Ian Johnson, Chris Olah (2019)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 一张可以像卫星图一样放大的网络视觉世界地图。
+- 内容: 一张可缩放的 InceptionV1 “学习地图”：把来自 ImageNet 图像的约一百万个激活用 UMAP 铺到二维平面，在网格上取平均，再对每个格子做特征可视化。浏览它可以看到“消防船”如何由窗户、吊车和水拼成，也能看到识别棒球缝线的特征同样会对鲨鱼牙齿起反应；用这些特征手工拼出的贴片可以改变分类结果。
+- 方法: 对约一百万个空间激活做 UMAP，按网格平均后用特征可视化渲染，并以归因结果标注。
+- 注: 文字与图表为 CC BY 4.0。它在语言模型上的延续，是“可解释性”领域中列出的特征研究。
+- 论文: https://distill.pub/2019/activation-atlas/ (Distill) doi:10.23915/distill.00015
+- 页面: https://distill.pub/2019/activation-atlas/
+- 演示: https://distill.pub/2019/activation-atlas/app.html
+- 代码: https://github.com/distillpub/post--activation-atlas
+
+#### Deep Meditations — Memo Akten (2018)
+- 类型: 影片与影像 · 方式: 计算机内 · 系统: 视觉模型, 语音与音频模型
+- 核心想法: 潜空间是用来编排旅程的地方，而不是随机抽样的地方。
+- 内容: 一组抽象影片与装置，把生成模型的潜空间当作讲故事的媒介：Akten 不做随机游走，而是在其中精心铺设路径。图像模型（ProGAN）在数十万张以 love、pain、faith、grief、joy 等词标注的 CC0 Flickr 图片上训练；声音模型则用世界各地的颂歌与祈祷录音训练。
+- 方法: 在 ProGAN 潜空间中设计有方向的轨迹，配合自研声音模型 GranNMA；技术在 NeurIPS 2018 创造力研讨会上发表。
+- 注: 艺术家写道，模型学到的是“我们以为它们长什么样”：也就是网上被拍下来的内心状态的图像。
+- 视频: https://vimeo.com/486087661
+- 页面: https://memo.tv/projects/2018/deep-meditations/
+
+#### Memories of Passersby I — Mario Klingemann (2018)
+- 类型: 艺术作品与装置 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 一台只能靠梦见新面孔来记住面孔的机器。
+- 内容: 一件装置：放在手工栗木控制台里的“AI 大脑”驱动两块 4K 屏幕，实时、逐像素地生成源源不断的新肖像。它不含任何图像数据库，只有在数千幅 17–19 世纪肖像上训练的 GAN；有时人脸会融化成抽象图案。苏富比在 2019 年当代艺术日间拍卖中推出此作（估价 3–4 万英镑）。
+- 方法: 在专用硬件上实时运行的串联 GAN，不保存任何图像。
+- 注: 它偏向生成而非分析；收录是因为作品被呈现为一个自足的人工大脑。据苏富比，拍品为 3 版中的第 2 版。
+- 视频: https://vimeo.com/298000366
+- 页面: https://www.sothebys.com/en/auctions/ecatalogue/2019/contemporary-art-day-auction-l19021/lot.109.html
+
+#### Neural Glitch / Mistaken Identity — Mario Klingemann (2018)
+- 类型: 艺术作品与装置 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 损伤一个训练好的网络，看它如何误认世界。
+- 内容: Klingemann 自 2018 年 4 月开始的一种技法：拿已训练好的 GAN，随机修改、删除或交换它学到的权重，相当于对人工大脑做“损毁研究”。受损的模型会在纹理和语义两个层面误读输入；串联的模型还能“治愈”前面的故障，形成他所说的“神经超现实主义”（Neurealism）。由此衍生的《Mistaken Identity》是三段各近两小时的影像，2018 年 10 月在 ZKM 卡尔斯鲁厄的 Beyond Festival 展出。
+- 方法: 对串联的图像到图像 GAN 的已训练权重做随机编辑，以人脸标记点作为输入。
+- 页面: https://quasimondo.com/2018/10/28/neural-glitch/
+
+#### Neural Zoo — Sofia Crespo (2018)
+- 类型: 艺术作品与装置 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 一部关于“网络以为自然长什么样”的博物志。
+- 内容: 一个持续的系列（2018–2022）：画中的生物和植物看起来像自然，却并不存在。卷积神经网络把从真实物种图像中学到的纹理与形态重新组合成推测性的标本。Crespo 把它看作对创造力的研究，即“把已知元素重组为新事物”。曾在德国卫生博物馆（2021–22）、蔚山美术馆（2024）等地展出。
+- 方法: 基于物种图像数据集的 CNN 纹理与图像合成。
+- 注: 比起网络分析，它更接近生成艺术；收录是因为它是基于网络习得特征创作、展出很广的代表作。
+- 页面: https://sofiacrespo.com/neural-zoo/
+
+#### Perception Engines — Tom White (dribnet) (2018)
+- 类型: 艺术作品与装置 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 机器和人都会读成同一样东西的抽象画。
+- 内容: 十张 A3 孔版印刷作品，“由神经网络绘制”：一个绘图系统让图像分类器摆放抽象的墨水笔触，使它对某一个 ImageNet 类别的响应最大（大提琴、卷心菜、双髻鲨、熨斗、蜱虫、海星、双筒望远镜、量杯、吹风机、南瓜灯）。White 随后的论文显示，这些图在不同网络结构之间都能被识别，参与测试的学生也全部把每张画对上了正确类别。
+- 方法: 针对一组 ImageNet 分类器优化受限的笔触绘图，再以双色孔版印刷输出。
+- 注: 论文《Shared Visual Abstractions》（arXiv:1912.04217，SVRHM 2019 研讨会，CC0）介绍了该系统与人类测试。
+- 论文: https://arxiv.org/abs/1912.04217 (arXiv preprint (SVRHM workshop 2019))
+- 页面: https://drib.net/perception-engines
+
+#### Differentiable Image Parameterizations — Alexander Mordvintsev, Nicola Pezzotti, Ludwig Schubert, Chris Olah (2018)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 换一块画布，同样的神经元就能用光、透明层和砂岩作画。
+- 内容: 一篇 Distill 文章，通过改变图像的参数化方式，把特征可视化变成了一套艺术工具。文中展示了神经元可视化之间的对齐插值、在 VGG 以外网络上的风格迁移、任意分辨率的 CPPN“光绘”、半透明图案，以及透过 3D 模型渲染来优化的纹理；其中一只经过 3D 风格迁移的 Stanford Bunny 被用全彩砂岩打印了出来。
+- 方法: 通过不同的参数化（傅里叶、CPPN、透明通道、可微渲染下的 3D 纹理）来优化神经元或风格目标。
+- 注: 文字与图表为 CC BY 4.0。
+- 论文: https://distill.pub/2018/differentiable-parameterizations/ (Distill) doi:10.23915/distill.00012
+- 页面: https://distill.pub/2018/differentiable-parameterizations/
+
+#### Adversarially Evolved Hallucinations — Trevor Paglen (2017)
+- 类型: 艺术作品与装置 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 用象征和预兆训练一台机器，再问它这些东西长什么样。
+- 内容: Paglen 用一批“非理性”的语料训练分类器（弗洛伊德的梦境象征、凶兆与预兆、美国的掠食者、资本主义的怪物等），再让生成网络不断作画，直到分类器把画面认作该类的样本。得到的“幻觉”，如《Vampire》《Comet》，在现实中没有对应物，展示的是训练后的网络以为这些类别长什么样。2017 年在纽约 Metro Pictures 的“A Study of Invisible Images”中展出。
+- 方法: 生成器与定制训练的判别器博弈数千到数百万轮，直到生成器稳定骗过判别器；结果以热升华打印输出。
+- 页面: https://paglen.studio/2020/04/09/hallucinations/
+
+#### Closed Loop — Jake Elwes (2017)
+- 类型: 影片与影像 · 方式: 计算机内 · 系统: 视觉模型, 多模态模型
+- 核心想法: 两种机器感知，永无止境地互相描述。
+- 内容: 一部双屏、200 分钟的影像，记录两个网络的对话：一个图像描述网络（DenseCap，在 410 万张带描述的图像上训练）描述另一个生成网络（在 ImageNet 1420 万张照片上训练）根据上一句描述生成的图像。艺术家不提供任何文字或图像输入，对话从合乎逻辑一路漂向不可理解。
+- 方法: 密集描述 RNN 与 Plug & Play 生成网络之间的反馈循环。
+- 视频: https://vimeo.com/206500912
+- 页面: https://www.jakeelwes.com/project-closedLoop.html
+
+#### Latent Space — Jake Elwes (2017)
+- 类型: 影片与影像 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 在网络的类别之间游荡。
+- 内容: 一段循环影像（2017 年版 45 分钟；2021 年版 6 小时，配有声音），它不在可辨认的类别之间移动，而是穿行于网络从 1420 万张 ImageNet 照片中学到的“中间地带”，不断生成新图像。曾在 Ars Electronica 2017 与伦敦 Sculpture in the City（2021）展出。
+- 方法: 用 Plug & Play Generative Networks（Nguyen 等 2016）沿新的路径穿越潜空间。
+- 视频: https://vimeo.com/219526743
+- 页面: https://www.jakeelwes.com/project-latentSpace.html
+
+#### Learning to See — Memo Akten (2017)
+- 类型: 艺术作品与装置 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 网络只能看见它见过的东西，我们也一样。
+- 内容: 一个系列作品：定制的神经网络注视着摄像头拍下的桌面日常物件，并根据各自从训练数据中学到的东西，尝试实时重建这一场景。Akten 借此呈现既往经验如何塑造我们“看见”的东西。曾在 Ars Electronica（2017）、Barbican“AI: More than Human”（2019）和北京泰康美术馆（2024–25）展出。
+- 方法: 在单一图像领域上训练的图像到图像网络（webcam-pix2pix），实时输入经预处理的摄像头画面。
+- 注: 据艺术家网站，其论文发表于 SIGGRAPH 2019。视频为《Learning to see: Gloomy Sunday》（2017）。
+- 视频: https://vimeo.com/260612034
+- 页面: https://memo.tv/projects/2017/learning-to-see/
+- 代码: https://github.com/memo/webcam-pix2pix-tensorflow
+
+#### What Neural Networks See — Gene Kogan (2017)
+- 类型: 演示 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 一扇通过摄像头看进网络各层的窗户。
+- 内容: Google AI Experiments 系列中的开源应用：打开摄像头，就能实时看到卷积网络每一层如何响应镜头里的画面。它属于 Kogan 为艺术家编写的 openFrameworks 工具集（ml4a-ofx）。
+- 方法: 摄像头画面实时输入预训练 CNN，并即时显示各层激活（openFrameworks）。
+- 视频: https://www.youtube.com/watch?v=Gu0MkmynWkw
+- 页面: https://experiments.withgoogle.com/what-neural-nets-see
+- 代码: https://github.com/ml4a/ml4a-ofx
+
+#### Feature Visualization — Chris Olah, Alexander Mordvintsev, Ludwig Schubert (2017)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 一本视觉网络内部“视觉词汇”的野外图鉴。
+- 内容: 一篇 Distill 交互式文章，讲如何生成图像来显示 GoogLeNet 中某个神经元、通道或层在响应什么。文章梳理了优化目标（神经元、通道、DeepDream 式的整层、类别 logit），用于展示同一特征多个侧面的多样性项，以及把对抗噪声变成可读图像的正则化手段（频率惩罚、变换鲁棒性、学习先验、去相关的傅里叶参数化）。附录把网络中每一个通道都可视化了。
+- 方法: 带多样性与正则化的激活最大化，在开源库 Lucid 中实现。
+- 注: 它本身不是艺术品，却是这一子领域许多作品背后的技术与图像语言。文字与图表为 CC BY 4.0。
+- 论文: https://distill.pub/2017/feature-visualization/ (Distill) doi:10.23915/distill.00007
+- 页面: https://distill.pub/2017/feature-visualization/
+- 代码: https://github.com/tensorflow/lucid
+
+#### Neural synthesis — Gene Kogan (2017)
+- 类型: 影片与影像 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 把几个神经元各自的“愿望”逐帧混合在同一块画布上。
+- 内容: 为 NIPS 2017 机器学习与创造力展览制作的影片。它在 DeepDream 基础上延伸：每一帧都从上一帧开始，用遮罩图案把 Google Inceptionism 网络中多个通道的像素梯度混合起来，同时不断扭曲画布，生成一片片流动的神经元图像。
+- 方法: 带通道梯度遮罩与画布扭曲的反馈式 DeepDream；方法以 ml4a 笔记本公开。
+- 注: Kogan 表示其出发点是 Mike Tyka 早期的反馈与缩放实验。
+- 视频: https://vimeo.com/246047871
+- 页面: https://genekogan.com/works/neural-synth/
+- 代码: https://github.com/ml4a/ml4a-guides/blob/master/notebooks/neural-synth.ipynb
+
+#### Machine Learning Porn — Jake Elwes (2016)
+- 类型: 影片与影像 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 去问审查者它在找什么，它就把自己的幻想给你看。
+- 内容: 一部 12 分钟的循环影片，呈现一个审查网络“想象”出来的东西。Elwes 拿来 Yahoo 开源的 NSFW 分类器（被训练来标记色情图像），用生成网络反向工程，合成最能激活它的图像。画面在阴性与阳性形态之间流转，不再是二元性别的。
+- 方法: 用深度生成网络（Nguyen 等 2016）对 Yahoo NSFW 卷积网络做激活最大化，此组合最初由 Gabriel Goh 提出。
+- 视频: https://vimeo.com/213923669
+- 页面: https://www.jakeelwes.com/project-MLPorn.html
+
+#### DeepDream: The Art of Neural Networks — Gray Area Foundation for the Arts, Research at Google (curated by Joshua To) (2016)
+- 类型: 项目与计划 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 网络可视化第一次走进艺术市场的时刻。
+- 内容: 2016 年 2 月 26–27 日在旧金山 Gray Area 举办的 DeepDream 艺术慈善拍卖与展览，由 Gray Area 与 Research at Google 共同呈现，并附带一场艺术与机器学习研讨会。参展者包括 Mike Tyka、Memo Akten、Mario Klingemann、JT Nimoy、Samim Winiger、Jessica Brillhart、Alexander Mordvintsev 和 Ross Goodwin 等。Gray Area 称拍卖为基金会筹得近 98,000 美元。
+- 方法: 以 DeepDream 及相关神经网络可视化代码制作的版画群展与现场拍卖。
+- 注: 常被称为第一场神经网络艺术展。配图为 Mike Tyka 的作品，取自 Gray Area 的活动页面。
+- 页面: https://grayarea.org/event/deepdream-the-art-of-neural-networks/
+
+#### All watched over by machines of loving grace: Deepdream edition — Memo Akten (2015)
+- 类型: 艺术作品与装置 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 从“云端”俯瞰一座监控机构——看它的是一台会产生幻觉的机器。
+- 内容: 一幅 1800 × 1000 毫米的版画：把 Google 地图上英国切尔滕纳姆 GCHQ（政府通信总部）的卫星图交给 Google 的 DeepDream 代码，直到网络的幻觉爬满这座监控机构的总部。Akten 为 2016 年 Gray Area 的 DeepDream 拍卖创作此作，据艺术家网站，它以 8,000 美元成交，是当晚的最高价。
+- 方法: 对卫星图像应用 DeepDream（GoogLeNet，文件名指向 inception_4b 层），再大尺幅打印。
+- 页面: https://memo.tv/projects/2015/all-watched-over-by-machines-of-loving-grace-deepdream-edition/
+
+#### Just before DeepDream: 1000 classes; Sunset; Father Cat (early DeepDream images) — Alexander Mordvintsev (2015)
+- 类型: 艺术作品与装置 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 最早的 DeepDream，是一位研究者在深夜拨弄网络的中间层。
+- 内容: Mordvintsev 本人在 DeepDream 诞生前后几个月里做出的最早一批图像，Kate Vass Galerie 在 DeepDream 十周年之际展出。2015 年 1 月起他用 AlexNet 做实验（《Just before DeepDream: 1000 classes》）；2015 年 5 月 18 日夜里，他让网络在中途停下，直接操纵中间层，得到了《Sunset》《Father Cat》等作品（2015 年 5 月）。
+- 方法: 让图像分类网络（AlexNet）只运行到一半，把中间层激活放大回图像。
+- 注: 日期与标题以画廊列出的为准；画廊页面未给出媒介与版数。
+- 页面: https://www.katevassgalerie.com/blog/deepdream-by-alexander-mordvintsev
+
+#### Inceptionism: Going Deeper into Neural Networks — Alexander Mordvintsev, Christopher Olah, Mike Tyka (2015)
+- 类型: 项目与计划 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 让网络把它“看到”的东西再放大一点，它就开始做梦了。
+- 内容: Google Research 的这篇博文首次发布了后来被称为 DeepDream 的图像。把一张照片输入图像分类网络（GoogLeNet），选定某一层，再修改图像，放大这一层所“看到”的东西。反复迭代后，隐约的相似会长成鸟、宝塔和动物；低层产生笔触与纹饰，高层产生完整的物体。如果从噪声开始，网络就会生成自己的“梦”。
+- 方法: 对输入图像做梯度上升，放大 GoogLeNet 某一层的激活，并在反馈循环中边缩放边迭代。
+- 注: 这个子领域的源头图像。文中还展示了可视化如何暴露训练缺陷：网络画出的“哑铃”总带着一只手臂。文中图像由 Google 以 CC BY 4.0 授权，基于 MIT Places 的图像除外。
+- 页面: https://research.google/blog/inceptionism-going-deeper-into-neural-networks/
+
+### 作为艺术的连接组与神经影像
+
+把接线图、细胞标记与脑扫描转化为图像、版画与影片。
+
+#### Living Connectome — Refik Anadol, with the Allen Institute (MICrONS) (2026)
+- 类型: 艺术作品与装置 · 系统: 小鼠
+- 核心想法: 科学家每修正一个神经元，这幅画就随之改变。
+- 内容: Refik Anadol 在 Allen Institute 驻留期间的第一件作品，2026 年 12 月 8 日在西雅图首次预览。作品取材于 MICrONS——一立方毫米小鼠视觉皮层的图谱，追踪了约 20 万个细胞和 5 亿多个突触；由于研究人员仍在校对这张由 AI 初步追踪的图谱，每次图谱被修正，作品都会重新绘制自己，“图谱完成之时，作品才完成”。
+- 方法: 直接由持续校对中的 MICrONS 连接组数据实时驱动的生成式可视化。
+- 注: 目前只做了预览；据 GeekWire 报道，计划在 Anadol 的 DATALAND 展出一个版本，Allen Institute 也计划在 2027 年中举办艺术与科学活动。
+- 视频: https://www.youtube.com/watch?v=GCdpUTbLHsM
+- 页面: https://www.geekwire.com/2026/ai-artist-refik-anadol-turns-allen-institute-brain-map-into-a-living-painting-that-grows-with-research/
+
+#### Self Reflected — Greg Dunn, Brian Edwards (with John Pyles, Carnegie Mellon University) (2016)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类, 脑模型
+- 核心想法: 大脑看着自己的画像，而画像像大脑放电那样亮起来。
+- 内容: 一件黄金反射微蚀刻作品，完整尺寸 122 × 88 英寸：移动的光让人脑斜矢状切面中 50 万个神经元的回路动态活起来，相当于模拟“脑时间”中的 500 微秒。作品于 2014–2016 年在美国国家科学基金会资助下完成，结合手绘、逐区整理自文献的数据、神经回路的算法模拟，以及卡内基梅隆大学科学家 John Pyles 本人大脑的扩散谱成像白质纤维追踪；原型在费城 Franklin Institute 永久展出。
+- 方法: 用光刻制作的黄金微蚀刻，数百万个微镜编码了模拟的神经活动，依据扩散谱成像纤维追踪与各脑区的神经科学文献。
+- 注: 神经活动是为作品模拟和风格化的，并非真实记录；为了清晰，部分结构被移入或移出了切面。
+- 视频: https://vimeo.com/210205037
+- 页面: https://www.gregadunn.com/self-reflected/
+
+#### Brainbow Hippocampus — Greg Dunn, Brian Edwards (2014)
+- 类型: 艺术作品与装置 · 系统: 小鼠
+- 核心想法: 不用荧光蛋白，而用光的角度做出 Brainbow。
+- 内容: 一件 22K 金微蚀刻（24 × 32 英寸，限量 10 版），描绘啮齿类海马体，呈现从穿通通路经齿状回到 CA3、再到 CA1 的三突触回路。作品把 Brainbow 标记技术转译成光：每个神经元只从特定角度反光，在彩色灯光下各自呈现不同颜色，而颜色随观者位置改变，正如 Brainbow 的颜色在每只小鼠身上都各不相同。
+- 方法: 手工设计的反射微蚀刻，每个神经元的微槽朝向不同，配以可独立调光的白光和彩色灯。
+- 页面: https://www.gregadunn.com/microetchings/brainbow-hippocampus/
+
+#### Transgenic strategies for combinatorial expression of fluorescent proteins in the nervous system — Jean Livet, Tamily A. Weissman, Hyuno Kang, Ryan W. Draft, … Jeff W. Lichtman (2007)
+- 类型: 论文 · 状态: 同行评审 · 系统: 小鼠
+- 核心想法: 给每个神经元一种颜色，连接组就成了一幅画。
+- 内容: Brainbow 论文：在转基因小鼠中，Cre 重组让红、黄、青三种荧光蛋白随机组合，使单个神经元呈现许多不同的颜色，从而能在致密组织中追踪它们。这些图像成了神经科学中最知名的画面之一；共同作者 Tamily Weissman 拍摄的海马体与皮层 Brainbow 图像在 2006 年获得一项国际比赛第一名，并被巴塞罗那科学博物馆收入永久艺术收藏。
+- 方法: 在转基因小鼠中基于 Cre/lox 随机表达多种荧光蛋白，再用共聚焦显微镜成像。
+- 注: 这是一篇科学论文，因其图像而收在这里；论文本身不是开放获取，卡片图用的是 Lichtman 与 Sanes（2008）的开放许可 Brainbow 图像。
+- 论文: https://doi.org/10.1038/nature06293 (Nature 450 (2007)) doi:10.1038/nature06293
+- 页面: https://www.lclark.edu/live/news/20162-tamily-weissmanunni-and-the-amazing-technicolor
+
+### 脑机接口使用者的创作
+
+通过脑机接口进行创作的人所完成的绘画、音乐与文字。
+
+#### Audrey Crews: art made with Neuralink Telepathy — Audrey Crews (2026)
+- 类型: 艺术作品与装置 · 方式: 侵入式 · 系统: 人类
+- 核心想法: “我的心思自由了一点”：植入物不只用来完成任务，也用来创作。
+- 内容: Audrey Crews 是 Neuralink 试验中的第一位女性受试者，脊髓损伤后近二十年无法直接操作电脑；植入 Telepathy 后，她学会用意念移动光标，创作细密的抽象数字艺术。Neuralink 在 2026 年 1 月 28 日的“Two Years of Telepathy”更新中介绍了她的作品和开设实体画廊的打算，她也通过自己的 NeuraArt Studio 出售版画。
+- 方法: Neuralink 植入物（Telepathy）解码意图中的光标移动，在家用数字绘画软件创作。
+- 注: 信息来自公司和艺术家本人，没有经同行评审的记录。视频为 Neuralink 发布的“Neuralnauts | Audrey”。
+- 视频: https://www.youtube.com/watch?v=R03-DWvWmAY
+- 页面: https://neuralink.com/updates/two-years-of-telepathy/
+
+#### Wirehead — Siggy (with Galen Buckwalter); BCI software by Sean Darcy (2026)
+- 类型: 音乐与声音作品 · 方式: 侵入式 · 系统: 人类
+- 核心想法: 单个神经元变成朋克歌里的音符。
+- 内容: 洛杉矶朋克乐队 Siggy 2026 年同名专辑的主打曲，用到了乐队成员 Galen Buckwalter 通过脑内植入物生成的声音。Buckwalter 69 岁，是研究心理学家，四肢瘫痪，参加了加州理工学院的一项脑机接口研究。他植入了六个 Blackrock Neurotech 阵列（每个 64 通道，共 384 通道）；加州理工研究生 Sean Darcy 编写的软件给单个神经元分配一个音，他激活这个神经元时音高上升，抑制时音高下降。
+- 方法: 六个皮层内阵列记录的单个神经元放电率映射到音高；超过阈值才发声，Darcy 现场调节参数。
+- 注: 由 VICE（2026 年 4 月 3 日）等媒体根据 Wired 采访报道，不是同行评审的成果。目前 Buckwalter 能同时发出两个音；通道会漂移，所以每次都要重新校准。
+- 视频: https://www.youtube.com/watch?v=T6E5hAdhgUQ
+- 页面: https://www.vice.com/en/article/a-quadriplegic-punk-rocker-got-brain-implants-that-let-him-make-music-well-have-a-complete-dj-booth-coming-out-of-my-head/
+
+#### The BCI Exhibit — AAAS and Blackrock Neurotech; artists Nathan Copeland, James Johnson and others (2023)
+- 类型: 艺术作品与装置 · 方式: 侵入式 · 系统: 人类
+- 核心想法: 一面展墙，上面每幅画都出自植入者的运动皮层。
+- 内容: 号称首个专门展示脑机接口创作的艺术展，2023 年 4 月 14 日至 11 月 15 日在华盛顿特区 AAAS 总部展出（4 月 13 日预展）。使用 Blackrock 植入式“意念控光标”脑机接口的瘫痪者，包括 Nathan Copeland 和 James Johnson，用 Photoshop、MS Paint 等软件创作数字作品；展览同时陈列了植入装置和神经技术简史，并展出神经科学家兼艺术家 Greg Dunn 的微蚀刻作品。
+- 方法: 植入式皮层内脑机接口解码光标控制，配合普通绘图软件；展览同时陈列装置与科普展板。
+- 注: 由脑机接口公司参与主办；“首个”是主办方的说法。视频是 Blackrock 拍摄的 James Johnson 用 Photoshop 作画的短片。
+- 视频: https://www.youtube.com/watch?v=eW0jn7jAe1w
+- 页面: https://www.aaas.org/news/creating-art-thought-alone-first-bci-generated-art-exhibit-opens-washington-dc
+
+#### Using BCI to Draw a Cat! — Nathan Copeland (2021)
+- 类型: 艺术作品与装置 · 方式: 侵入式 · 系统: 人类
+- 核心想法: 一个科研植入物，在实验之外被用来画猫、卖画。
+- 内容: Nathan Copeland 于 2021 年 3 月 23 日发布的视频，记录他用脑内植入物画一只猫；他称这是第一只用脑机接口画出的猫，并打算把它作为 NFT 出售。Copeland 在 2004 年一次车祸后胸部以下瘫痪，当时已参加匹兹堡大学的皮层内脑机接口研究六年；Blackrock Neurotech 介绍说，他用神经活动创作并出售过 NFT，其中就包括这只完全靠意念画出的猫。
+- 方法: 皮层内电极阵列（Blackrock）解码意图中的光标移动，在绘图软件里作画。
+- 注: 由艺术家本人发布；“第一只”是他自己的说法。他的作品后来在 AAAS 与 Blackrock 的 BCI 艺术展（2023）中展出。
+- 视频: https://www.youtube.com/watch?v=7Ktu1Yfxp0U
+- 页面: https://blackrockneurotech.com/insights/nathan-copeland-bci-pioneer/
+
+#### Music of Today: Performing with the Brain — Thomas Deuel, Juan Pampin, Richard Karpen (directors); Jeremy Best, Jonathan Sari (Encephalophone); Allan Loucks (composer) (2019)
+- 类型: 表演与音乐会 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 瘫痪的演奏者用脑乐器加入爵士乐队。
+- 内容: 2019 年 4 月 19 日在华盛顿大学 Meany Hall Studio Theatre 举行的音乐会：Encephalophone 临床试验的两位四肢瘫痪参与者 Jeremy Best 和 Jonathan Sari 用 EEG 免手演奏，与一支爵士四重奏一起即兴。Allan Loucks 为这套编制写了作品，包括改编自 Mingus“Sue's Changes”的“Jeremy's Changes”、“Motor Neuron”，以及两位 Encephalophone 演奏者的 Disklavier 二重奏“Epilogue”；晚会最后以“So What”上的自由即兴收尾。
+- 方法: Encephalophone（用 EEG 的 α/μ 节律控制音符）与职业乐队现场合奏；并为它新写作品。
+- 注: 由 DXARTS 的 Art + Brain Lab 与 Swedish Neuroscience Institute 主办，获美国国家艺术基金会 Creativity Connects 资助。乐器本身见 deuel-2017-encephalophone。
+- 页面: https://music.washington.edu/events/2019-04-20/music-today-performing-brain
+
+#### Brain Paintings by Heide Pfützner — Heide Pfützner (2012)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: “脑绘画就像灵魂的周日早餐。”
+- 内容: Heide Pfützner 生于 1939 年，退休教师，也是画家，2007 年被诊断为 ALS。2012 年 1 月她开始与维尔茨堡大学合作画第一批脑绘画，此后用 P300 Brain Painting 系统在家独立创作。她的作品先后展于维尔茨堡“Psychologie und Gehirn”大会（2013 年 5–6 月）、苏格兰 Easdale 的个展（2013 年 7 月），以及维尔茨堡 FORUM 举办的德国首个脑绘画展（2014 年 7 月 3 日至 12 月 31 日）。
+- 方法: BackHome 项目装在家中的 P300 脑绘画系统（EEG 帽、放大器、两块屏幕），每周在没有研究人员在场的情况下使用。
+- 注: 信息来自维尔茨堡教席网站上的艺术家简历与展览通告。配图是 2014 年 FORUM 展的海报，本身就是一幅脑绘画。
+- 页面: https://www.psychologie.uni-wuerzburg.de/int/seite-2
+
+#### Pingo ergo sum — Adi Hösle (2012)
+- 类型: 艺术作品与装置 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 我画故我在：把脑绘画当作艺术来展出，而不是治疗。
+- 内容: 一个脑绘画展览（副题“图像从大脑中浮现”），2012 年 4 月 6 日至 5 月 27 日在林茨 Ars Electronica Center 的 Deep Space 展出。开幕时，一位闭锁综合征患者从罗斯托克美术馆远程现场作画，Hösle 本人也在现场完成一幅脑绘画；展览还放映了画家 Erwin Wurm、Franz West 和 Christian Stock 的延时录像，观众也可以亲自试用这套脑机接口。
+- 方法: P300 EEG 脑绘画系统；从罗斯托克直播现场作画，配延时录像和观众体验站。
+- 注: Hösle 先受训为重症监护护士，后来学艺术，他从为闭锁患者开发的脑机接口软件出发，与 Andrea Kübler 课题组一起发展出脑绘画（见 kubler-2010-brain-painting）。
+- 视频: https://www.youtube.com/watch?v=D61ewavGWL8
+- 页面: https://ars.electronica.art/mediaservice/en/2012/04/03/exhibition-opening-pingo-ergo-sum/
+
+#### Brain Painting — Andrea Kübler, Adi Hösle, Jana I. Münßinger et al. (2010)
+- 类型: 项目与计划 · 方式: 非侵入式 · 系统: 人类
+- 核心想法: 把拼写用的脑机接口改造成调色盒，留给再也无法动手的画家。
+- 内容: 一套用于绘画的 P300 脑机接口，由 Andrea Kübler 课题组与艺术家 Adi Hösle 于 2000 年代中期开始开发：颜色、形状和笔刷在矩阵中按行列闪烁，大脑对所选项目产生的 P300 反应会把它“印”到第二块数字画布上。首次评估中有三位 ALS 患者和 20 位健康志愿者参与，其中两位患者的准确率超过 89%。自 2012 年起，欧盟 BackHome 项目把它改造成可在家独立使用的版本，两位患 ALS 的闭锁艺术家每周在家用它作画。
+- 方法: 非侵入式 EEG 帽；对闪烁的绘画工具矩阵产生的 P300 怪球反应；由 ALS 患者（3 人）和健康受试者（20 人）评估。
+- 注: 关键论文：Münßinger 等 2010（Frontiers in Neuroscience，首次评估），Zickler 等 2013（可用性），Holz、Botrel 与 Kübler 2013（长期居家使用）。配图是维尔茨堡项目页上的 P300 绘画矩阵；2010 年论文的图片不是开放许可。
+- 论文: https://doi.org/10.3389/fnins.2010.00182 (Frontiers in Neuroscience 4:182) doi:10.3389/fnins.2010.00182
+- 页面: https://www.psychologie.uni-wuerzburg.de/int/projekte/brain-painting/
+
 ## 研究团队与人物
 
 ### 研究者
@@ -5047,6 +5794,7 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - **AIML Lab, University of St. Gallen · Damian Borth** (圣加仑，瑞士) — 圣加仑大学计算机科学研究所的人工智能与机器学习教席，研究表征学习、遥感，以及大约自 2019 年起的“从已训练网络群体中学习”（权重空间学习）。 策展人注: Weight Space Labs 背后这条权重空间研究脉络的学术根据地。先读 Hyper-Representations、Model Zoos 数据集，再读 SANE。 https://hsg-aiml.github.io/
 - **ATR Brain Information Communication Research Laboratory · Mitsuo Kawato** (京都，日本) — 计算神经科学实验室，提出解码神经反馈（DecNef）：用 fMRI 解码器给出奖励反馈，让人在不知道目标内容的情况下学会产生特定脑活动模式。 策展人注: 这是向表征「写入」最清楚的非侵入例子。读 Shibata 等 2011 年 Science：在从未呈现刺激的情况下产生知觉学习。 https://bicr.atr.jp/
 - **Bau Lab (Northeastern University) · David Bau** (波士顿，美国) — 在神经网络内部定位并编辑知识，并主持美国国家深度推理设施 NDIF，让研究者远程访问大型开放权重模型的内部。 策展人注: 先读 ROME《Locating and Editing Factual Associations in GPT》（NeurIPS 2022）；如果想在没有自己 GPU 的情况下对大模型做实验，再读 NNsight/NDIF 论文。 https://baulab.info/
+- **Critical Matter Group (MIT Media Lab, Behnaz Farahi)** (剑桥（马萨诸塞州），美国) — MIT Media Lab 的研究组，由 Behnaz Farahi 领导，创作由身体与大脑驱动的响应式材料与装置。 https://www.media.mit.edu/groups/critical-matter/overview/
 - **DiCarlo Lab (MIT) · James DiCarlo** (剑桥（马萨诸塞），美国) — 逆向工程灵长类的物体识别：记录猴子腹侧视觉皮层，检验深度网络能否作为其模型，并用模型合成能驱动指定神经元的图像。 策展人注: 先读 Yamins 等 2014 年 PNAS（任务优化的网络能预测 IT 皮层反应），再读 Bashivan、Kar 与 DiCarlo 2019 年 Science（用合成图像控制神经元）。该实验室参与创建了 Brain-Score。 https://dicarlolab.mit.edu/
 - **E11 Bio** (阿拉米达，美国) — 非营利的聚焦型研究机构，借助蛋白质条形码、膨胀显微和机器学习（PRISM），目标是把全脑连接组学的成本降到足以做整只小鼠脑。 策展人注: 读 PRISM 技术页和 2025 年预印本：用光学显微镜而不是电镜来追踪神经元。2024 年的路线图对小鼠全脑连接组的成本给出了冷静的估算。 https://e11.bio/
 - **Eleos AI Research** (美国（非营利）) — 一家非营利机构，致力于理解并应对 AI 系统可能具有的道德地位：研究 AI 意识与福利，评估前沿模型，并为 AI 公司和政策制定者提供建议。 策展人注: 这一领域中关于模型福利的一面。先读本站收录的《Taking AI Welfare Seriously》（Long 等，2024）和《Consciousness in Artificial Intelligence》（Butlin 等，2023）。 https://eleosai.org/
@@ -5056,13 +5804,18 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - **Hebart Lab (Justus Liebig University Giessen / MPI CBS) · Martin Hebart** (吉森 / 莱比锡，德国) — 大规模研究物体在心智和大脑中的表征，主持 THINGS 计划：一套共享的物体概念与图像，配有 fMRI、MEG 和数以百万计的行为判断。 策展人注: 读 THINGS-data（eLife 2023）。许多脑与模型比较的论文都用同一套刺激，因此结果可以互相对照。 https://hebartlab.com/
 - **Insight + Interaction Lab (Harvard) · Fernanda Viégas & Martin Wattenberg** (剑桥（马萨诸塞），美国) — 面向 AI 内部机制的可视化与 HCI：在序列模型中探测世界模型（Othello-GPT），以及一个展示并让用户调节聊天机器人「对用户的内部画像」的仪表盘（TalkTuner）。 策展人注: 是 Pat 组 Neural Transparency 最直接的前作。读《Designing a Dashboard for Transparency and Control of Conversational AI》（arXiv 2406.07882）。实验室网站现注明已不再活跃，作为档案保留。 https://insight.seas.harvard.edu/
 - **Intelligent Biomedical Systems Lab (Indiana University) · Feng Guo** (布卢明顿，美国) — 生物工程实验室，打造了 Brainoware：把多电极阵列上的脑类器官当作自适应储备池计算机，用于语音识别和时间序列预测。 策展人注: 读 Cai 等 2023 年 Nature Electronics（在 Amber 的清单上）。任务规模很小，类器官充当的是储备池，并不像网络那样被训练。 https://luddy.iu.edu/people/guo-feng.html
+- **Interdisciplinary Centre for Computer Music Research (ICCMR), University of Plymouth** (英国普利茅斯) — Eduardo Miranda 领导的计算机音乐研究中心，为重度残障者开发脑机音乐接口（BCMI），并由此组建 Paramusical Ensemble。 策展人注: 先读 2011 年 Music and Medicine 的论文，再看 Activating Memory 的演出片段；Miranda 编的 Guide to Brain-Computer Music Interfacing（2014）是这个领域的手册。 https://www.plymouth.ac.uk/research/iccmr
 - **Kanwisher Lab (MIT) · Nancy Kanwisher** (剑桥（马萨诸塞），美国) — 用 fMRI 绘制人脑的功能组织，从梭状回面孔区（FFA）开始；如今借助深度网络追问大脑为何会形成专门化脑区。 策展人注: 经典是 1997 年 J Neurosci 的 FFA 论文；近期工作用面孔和物体训练网络，看专门化是否会自发出现。 https://web.mit.edu/bcs/nklab/
+- **Kübler group, Interventionspsychologie, University of Würzburg** (德国维尔茨堡) — Andrea Kübler 的教席，为 ALS 与闭锁综合征患者开发脑机接口，其中包括被 ALS 艺术家在家使用的 P300 脑绘画。 https://www.psychologie.uni-wuerzburg.de/int/projekte/brain-painting/
 - **Lichtman Lab (Harvard) · Jeff Lichtman** (剑桥（马萨诸塞），美国) — 电镜连接组学；与 Google 合作，在突触分辨率下重建了一立方毫米的人类颞叶皮层（H01，约 1.4 PB）。 策展人注: 读 Shapson-Coe 等 2024 年 Science《A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution》。实验室网站屏蔽脚本访问，因此链接指向他在哈佛 MCB 的主页。 https://www.mcb.harvard.edu/directory/jeff-lichtman/
 - **MedARC · Paul Scotti** (线上开放协作) — 开放的社区研究组，做出了 MindEye 和 MindEye2：用对比学习和扩散先验从 fMRI 重建看到的图像；MindEye2 对新被试只需约 1 小时数据。 策展人注: 读 MindEye2（arXiv 2403.11207；ICML 2024）。研究在 Discord 上公开进行，是外部人员参与脑解码的一个范例。 https://www.medarc.ai/
 - **NerDS Lab (University of Pennsylvania) · Eva Dyer** (费城，美国) — 面向神经数据的机器学习；打造了 POYO：把单个放电事件当作 token 的 Transformer，使同一个模型能跨动物、跨记录批次和跨设备训练。 策展人注: 读《A Unified, Scalable Framework for Neural Population Decoding》（NeurIPS 2023），这是放电层面基础模型的奠基论文之一。 https://nerdslab.github.io/
+- **NEUROLIVE** (伦敦，英国) — 欧洲研究理事会资助的项目（Goldsmiths、UCL、马普经验美学研究所、Siobhan Davies Studios），在现场舞蹈演出中记录观众的大脑与身体。 https://neurolive.info/
 - **Organoid Intelligence group (Johns Hopkins) · Thomas Hartung & Lena Smirnova** (巴尔的摩，美国) — 提出「类器官智能」（OI）概念，为用脑类器官做生物计算制定了研究纲领，并从一开始就让伦理学者和公众参与（《巴尔的摩宣言》）。 策展人注: 读 Frontiers in Science 的主文章（2023）。Hartung 本人估计，达到小鼠水平的 OI 系统可能还需要几十年。 https://www.frontiersin.org/journals/science/article-hubs/organoid-intelligence-a-new-biocomputing-frontier
 - **Pașca Lab (Stanford) · Sergiu Pașca** (斯坦福，美国) — 构建人脑类器官与组装体（assembloid）研究发育和疾病，并把人类皮层类器官移植进大鼠脑中，使其融入神经回路。 策展人注: 读 Revah 等 2022 年 Nature（类器官移植），这是移植方向及相关伦理讨论的参照点。 https://med.stanford.edu/pascalab.html
 - **Stanford NeuroAI Lab · Daniel Yamins** (斯坦福，美国) — 构建任务优化和自监督的神经网络，作为感觉皮层以及儿童和动物学习方式的模型。 策展人注: 「目标驱动」建模思路由此开始：先读 Yamins 等 2014 年 PNAS，再读 Zhuang 等 2021 年 PNAS——自监督模型与腹侧视觉通路的匹配度与监督模型相当。 https://neuroailab.stanford.edu/
+- **Steve M. Potter Lab (Georgia Tech)** (亚特兰大，美国) — 神经工程实验室，在多电极阵列上培养神经元，并把它们接入“animat”和机器人；MEART 与 Silent Barrage 的活体“大脑”就养在这里。 https://potterlab.org/
+- **SymbioticA (University of Western Australia)** (珀斯，澳大利亚) — 西澳大学的艺术实验室，致力于生命科学的研究、学习和动手实践；MEART、cellF 和 Revivification 都出自这里。 https://www.symbiotica.uwa.edu.au/
 - **Tolias Lab (Stanford) · Andreas Tolias** (斯坦福，美国) — 大规模记录小鼠视觉皮层，并构建神经活动的「数字孪生」基础模型；是 MICrONS 和 Enigma 计划的核心团队之一。 策展人注: 读 Wang 等 2025 年 Nature：一个能泛化到新刺激类型的小鼠视觉皮层基础模型；再关注 Enigma 计划的规模化版本。实验室已从 Baylor 搬到斯坦福。 https://toliaslab.org/
 - **Transluce** (旧金山，美国) — 非营利研究机构，开发理解 AI 系统的开放工具，包括为大语言模型每个神经元自动生成描述，以及用于探查模型内部的观测界面 Monitor。 策展人注: 除 Pat 组之外，另一个把可解释性当作界面问题来做的团队。先试用 Monitor 界面，再读《Scaling Automatic Neuron Description》。 https://transluce.org/
 - **Tsao Lab (UC Berkeley) · Doris Tsao** (伯克利，美国) — 研究灵长类大脑如何表征面孔、物体和三维场景；发现面孔细胞编码低维面孔空间的坐标轴，因此可以从约 200 个神经元重建面孔。 策展人注: 读 Chang 与 Tsao 2017 年 Cell《The Code for Facial Identity in the Primate Brain》，是神经编码看起来像深度网络潜空间的清晰例子。 https://tsaolab.berkeley.edu/
@@ -5113,6 +5866,41 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - **The Algonauts Project** (国际合作) — 开放挑战赛：参赛队伍构建能预测大脑对图像、视频和电影反应的模型；近几届使用 NSD 和自然电影 fMRI。 策展人注: 读 2023 年挑战赛论文（arXiv 2301.03198）。Meta 的 TRIBE 赢得了 2025 届。 https://algonautsproject.com/
 - **THINGS initiative** (国际合作) — 一套共享的 1854 个物体概念及其图像，并在同一批刺激上采集了 fMRI、MEG、EEG、猴子电生理和行为相似性判断。 策展人注: 想在不同物种、方法和模型之间使用同一套刺激时就用它。读 THINGS-data（eLife 2023）。 https://things-initiative.org/
 
+### 艺术家与工作室
+
+- **Adi Hösle** (德国) — 艺术家，曾为重症监护护士（1959 年生），从为闭锁患者开发的脑机接口软件出发共同发展出脑绘画，并于 2012 年在 Ars Electronica 展出。 https://ars.electronica.art/mediaservice/en/2012/04/03/exhibition-opening-pingo-ergo-sum/
+- **Alexander Mordvintsev** — Google 研究者，2015 年 5 月创造了 DeepDream，并合著了 Distill 上关于特征可视化与可微图像参数化的文章；他的个人网站目前以人工生命研究为主。 https://znah.net/
+- **Alvin Lucier** (美国) — 美国作曲家，1965 年的 Music for Solo Performer 是第一部用放大脑电波演奏的作品；他后来的许多作品探讨声音的物理行为。 策展人注: 先看 Music for Solo Performer，它是整条“脑波音乐”脉络的起点。 https://brahms.ircam.fr/en/composer/alvin-lucier
+- **Ani Liu** (纽约，美国) — 以研究为基础的艺术家，游走于艺术、科学与性别议题之间；多件作品使用 EEG，包括《Mind in the Machine》（2017）。 https://ani-liu.com/
+- **Audrey Crews (NeuraArt Studio)** (美国) — Neuralink 试验参与者，用植入物控制光标创作抽象数字艺术，并通过自己的 NeuraArt Studio 出售版画。 https://neuraartstudio.com/
+- **Collective Act (Dreamachine)** (伦敦，英国) — 由 Jennifer Crook 领导的制作机构，与 Assemble、Jon Hopkins 及萨塞克斯大学的意识科学家共同创作了 Dreamachine。 https://dreamachine.world/
+- **Daito Manabe (Rhizomatiks / Studio Daito Manabe)** (东京，日本) — 1976 年生于东京的艺术家、程序员和 DJ，2006 年创立 Rhizomatiks；自 2014 年起与 Kamitani 合作研究脑解码，自 2022 年起与软银和东京大学合作研究大脑类器官。 策展人注: 同时跨越解码图像（dissonant imaginary）与活体组织（Brain Processing Unit）两条线。 https://www.daito.ws
+- **David Rosenboom** (美国) — 作曲家、演奏家，自 1970 年代初起创作脑波音乐，从 Portable Gold and Philosophers' Stones、On Being Invisible 到 2014 年的四人超扫描作品 Ringing Minds；编有 Biofeedback and the Arts 一书。 策展人注: 持续时间最长、最成体系的 EEG 音乐创作；可以先听 2019 年 Black Truffle 再版的 Brainwave Music。 https://davidrosenboom.com
+- **Dikker + Oostrik (Suzanne Dikker & Matthias Oostrik)** (纽约，美国 / 阿姆斯特丹，荷兰) — 认知神经科学家 Suzanne Dikker 与互动媒体艺术家 Matthias Oostrik 合作的装置与表演聚焦脑与脑之间的同步，同时也是众包式 EEG 实验。 策展人注: 先看与 Marina Abramović 合作的 Measuring the Magic of Mutual Gaze（2011），再看 Mutual Wave Machine；Dikker 的课堂超扫描论文收在解码领域。 https://www.suzannedikker.net/
+- **Gene Kogan** — 艺术家兼工程师，通过 ml4a 让艺术家接触机器学习，并制作了早期的特征合成影片与逐层观察网络的应用。 https://genekogan.com/
+- **Greg Dunn (Greg A. Dunn Design)** (费城，美国 / 索非亚，保加利亚) — 由神经科学家转为艺术家，其水墨画、金箔作品以及与物理学家 Brian Edwards 共同发明的反射微蚀刻，以科学上准确的方式描绘神经元与脑回路。 https://www.gregadunn.com
+- **Guy Ben-Ary** (珀斯，澳大利亚) — 常驻珀斯的艺术家与研究者，任职于西澳大学 SymbioticA；二十多年来用培养神经元和类器官创作半活体艺术，从 MEART 到 Revivification。 策展人注: “作为艺术家的活体神经元”这条线的核心人物；他的网站为每个项目都提供了视频记录。 https://guybenary.com
+- **Jake Elwes** — 早期作品对分类器做反向工程、在潜空间中穿行的艺术家；后来以 Zizi 项目闻名。 https://www.jakeelwes.com/
+- **Laura Jade** (悉尼，澳大利亚) — 澳大利亚灯光艺术家，其 Brainlight 系列雕塑把实时 EEG 转化为光。 https://laurajade.com.au/
+- **Lia Chavez** (纽约，美国) — 以光、冥想与 EEG 创作的艺术家，作品有《The Octave of Visible Light: A Meditation Nightclub》（2015）。 https://www.liachavez.com/
+- **Lisa Park** (美国) — 用生物反馈传感器（EEG、心率）把自己和参与者的内在状态转化为声音、水与光的艺术家。 https://www.thelisapark.com
+- **Mario Klingemann (Quasimondo)** — 从 DeepDream 时代起就用神经网络创作的艺术家，以修改训练好网络的权重（Neural Glitch）和自主运行的 GAN 装置著称。 https://quasimondo.com/
+- **Masaki Batoh** (日本) — 日本迷幻乐队 Ghost 的主创；自制 BPM（Brain Pulse Music）机器，并用于 2012 年专辑 Brain Pulse Music。 https://www.dragcity.com/artists/masaki-batoh
+- **Maurice Benayoun** (巴黎，法国 / 香港) — 新媒体艺术家与理论家；其 Brain Factory 系列把观众的 EEG 变成 3D 打印的物件。 https://benayoun.com/
+- **Memo Akten** — 以机器学习、感知与意义为主题的艺术家与研究者；作品从 2015 年 GCHQ 的 DeepDream 版画，到实时的《Learning to See》与潜空间影片。 https://memo.tv/
+- **Nathan Copeland** (美国) — 匹兹堡大学皮层内脑机接口研究的长期参与者（2014 年植入），用植入物画画，出售过用脑机接口画的 NFT，并参加了 2023 年的 BCI 艺术展。 https://blackrockneurotech.com/insights/nathan-copeland-bci-pioneer/
+- **Nina Sobell** (纽约，美国) — 录像与网络艺术家，1973 年开始创作基于 EEG 的《BrainWave Drawings》，是最早的双人互动脑波艺术之一。 http://www.ninasobell.com/
+- **Obvious** (巴黎，法国) — 使用 AI 创作的法国艺术团体，因 2018 年在佳士得拍出 AI 生成作品而知名；其《IMAGINE》系列（2024）用 Mind-to-Image 模型从 fMRI 重建成员想象中的画作。 https://www.obvious-art.com
+- **Pierre Huyghe** (巴黎 / 纽约) — 艺术家，营造由生命与非生命主体共同演化的、开放而不确定的环境；自《UUmwelt》（2018）起，与 Kamitani Lab 合作，使用基于 fMRI 的心像深度图像重建。 策展人注: 先看《UUmwelt》（Serpentine 2018），再看《Of Ideal》以及《Liminal》（2024）中的《Annlee – UUmwelt》。 https://www.estherschipper.com/artists/41-pierre-huyghe/
+- **Refik Anadol Studio** — 把大型数据集与生成模型潜空间转化为沉浸式装置的媒体艺术工作室。 https://refikanadol.com/
+- **Richard Teitelbaum** (美国) — 作曲家、合成器演奏家（1939–2020），罗马 Musica Elettronica Viva 的创始成员之一，自 1960 年代末起把表演者的脑电波、心跳和呼吸接入 Moog 合成器。 策展人注: 代表性的脑波作品是 In Tune（1968），电路图收在 Rosenboom 编的 Biofeedback and the Arts 中。 https://brahms.ircam.fr/en/composer/richard-teitelbaum
+- **socius labs (Nick Oh, Alex Park)** — 一个“实验智能”实验室，其 artefact(s) 系列把历史上的神经网络重建为实体物件。 https://socius.org/
+- **Sofia Crespo** (里斯本，葡萄牙) — 阿根廷艺术家，用神经网络想象推测性的生命形态；也以二人组合 Entangled Others 的身份创作。 https://sofiacrespo.com/
+- **Thomas Deuel (DXARTS Art + Brain Lab)** (美国西雅图) — 华盛顿大学 DXARTS 与 Swedish Neuroscience Institute 的神经科医生、神经科学家兼声音艺术家，开发了为运动障碍者设计的 EEG 乐器 Encephalophone。 https://dxarts.washington.edu/people/thomas-deuel
+- **Tom White (dribnet)** — 让图像分类器自己“画”抽象版画的艺术家，这些画会被机器认成特定物体。 https://drib.net/
+- **Trevor Paglen** — 研究监控与机器视觉的艺术家，关注训练集如何塑造网络“看见”的东西。 https://paglen.studio/
+- **Varvara & Mar (Varvara Guljajeva & Mar Canet)** (塔林，爱沙尼亚 / 巴塞罗那，西班牙) — 艺术家二人组，用机器、数据与纺织品创作，代表作有开源编织机 Knitic 与 EEG 驱动的 NeuroKnitting。 https://var-mar.info/
+
 ### 发表在哪里
 
 - **arXiv (cs.LG, q-bio.NC)** (预印本服务器) — AI 方向的工作首先出现的预印本服务器；q-bio.NC（神经元与认知）和 cs.LG 承载了大部分 NeuroAI、脑解码和表征论文。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。未经同行评审。许多 arXiv 论文采用 CC BY 许可，本站因此可以展示其图片。 https://arxiv.org/
@@ -5121,6 +5909,7 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - **CCN (Cognitive Computational Neuroscience)** (每年) — 专为大脑、AI 与认知交叉而设的会议，有经同行评审的短论文、教程以及「生成式对抗合作」（GAC）形式。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。对 NeuroAI 研究者来说最合适的单一会议；论文篇幅短，完整版通常之后发在期刊或 NeurIPS。 https://www.ccneuro.org/
 - **Cosyne (Computational and Systems Neuroscience)** (每年 3 月) — 计算与系统神经科学的主要会议，以摘要形式投稿做海报和报告；神经群体模型和放电基础模型常在这里首次亮相。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。这里是摘要而不是全文：可以借此提前一年看到即将发表的工作。 https://www.cosyne.org/
 - **eLife** (持续出版) — 开放获取、公开评审的生命科学期刊；发表 THINGS-data、OpenNeuro 和果蝇半脑等数据集与方法论文。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。图片采用 CC BY 许可，注明出处即可复用。 https://elifesciences.org/
+- **Gray Area Foundation for the Arts** (旧金山，美国) — 旧金山的艺术与科技非营利机构，2016 年与 Research at Google 合作举办了第一场 DeepDream 展览与拍卖。 https://grayarea.org/
 - **ICLR (International Conference on Learning Representations)** (每年春季) — 以表征学习为核心、评审公开的机器学习会议；表征相似性、潜空间迁移和可解释性论文常发在这里，Re-Align 研讨会也在此举办。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。评审意见在 OpenReview 上公开，便于判断一篇论文的反响。 https://iclr.cc/
 - **ICLR 2025 Workshop on Weight Space Learning** (新加坡，2025 年 4 月 27 日) — 第一个把神经网络权重当作一种新数据模态的研讨会：权重空间对称性、模型动物园、从权重推断模型属性、生成权重、合并与剪枝。 策展人注: Weight Space Labs 的创始人参与组织。第二届即 NeurIPS 2026 的 Neural Artifacts 研讨会。 https://weight-space-learning.github.io/
 - **ICML (International Conference on Machine Learning)** (每年夏季) — 三大机器学习会议之一；发表过《柏拉图表征假说》这类立场论文，以及 MindEye2 等 fMRI 到图像的工作。 策展人注: 回应 Amber 的问题「这个领域一般发在哪里」。同行评审；对 AI 方向的贡献而言与 NeurIPS 同级。 https://icml.cc/

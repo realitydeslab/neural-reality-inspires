@@ -31,6 +31,202 @@
  ],
  "research_dropped": [
   {
+   "title": "Pierre Huyghe, Liminal (Punta della Dogana 2024 / Leeum 2025) as a separate entry",
+   "url": "https://www.pinaultcollection.com/palazzograssi/en/pierre-huyghe-liminal",
+   "why_dropped": "duplicate of huyghe-2024-annlee-uumwelt (the brain-decoding work in the show); the exhibition pages do not describe other brain-decoding components",
+   "from": "search",
+   "batch": "art-decoded-living"
+  },
+  {
+   "title": "Pierre Huyghe, Mind's Eye page at Esther Schipper (works/27014)",
+   "url": "https://www.estherschipper.com/artists/41-pierre-huyghe/works/27014/",
+   "why_dropped": "broken link (404); entry uses the Kamitani Lab and Marian Goodman pages instead",
+   "from": "search",
+   "batch": "art-decoded-living"
+  },
+  {
+   "title": "Squid Bright Green Field site (brightgreenfield.squidband.uk)",
+   "url": "https://brightgreenfield.squidband.uk",
+   "why_dropped": "broken link (domain does not resolve); entry uses the Kamitani Lab page and DIY interview",
+   "from": "search",
+   "batch": "art-decoded-living"
+  },
+  {
+   "title": "Greg Dunn & Brian Edwards, Brain Machine Interface microetching (2019)",
+   "url": "https://www.gregadunn.com/microetchings/brain-machine-interface-microetching/",
+   "why_dropped": "off-topic: an artwork about BCIs, not made with neural data",
+   "from": "search",
+   "batch": "art-decoded-living"
+  },
+  {
+   "title": "Greg Dunn & Brian Edwards, Chaotic Connectome (2013)",
+   "url": "https://www.gregadunn.com/microetchings/chaotic-connectome/",
+   "why_dropped": "off-topic: an abstract neural landscape not based on connectome data",
+   "from": "search",
+   "batch": "art-decoded-living"
+  },
+  {
+   "title": "Fibertract Kaleidoscope (Digital Art Archive work 4260)",
+   "url": "https://digitalartarchive.at/database/work/4260",
+   "why_dropped": "could not verify (page behind a bot challenge; artist not identified)",
+   "from": "search",
+   "batch": "art-decoded-living"
+  },
+  {
+   "title": "Laura Jacobson, Position (Stanford CNI)",
+   "url": "https://arts.stanford.edu/artwork-inspired-by-mri-brain-scans-installed-at-stanford-imaging-center",
+   "why_dropped": "could not verify (403) and only 'inspired by' scans",
+   "from": "search",
+   "batch": "art-decoded-living"
+  },
+  {
+   "title": "Golden Gate Claude (Anthropic 2024)",
+   "url": "https://www.anthropic.com/news/golden-gate-claude",
+   "why_dropped": "duplicate of anthropic-2024-golden-gate-claude (interp/steering)",
+   "from": "search",
+   "batch": "art-machine"
+  },
+  {
+   "title": "Neuronpedia feature steering",
+   "url": "https://www.neuronpedia.org/",
+   "why_dropped": "duplicate of neuronpedia-2026-platform (interp/features)",
+   "from": "search",
+   "batch": "art-machine"
+  },
+  {
+   "title": "Anna Ridler, Myriad (Tulips) (2018)",
+   "url": "https://annaridler.com/works/myriad-tulips",
+   "why_dropped": "off-topic: about dataset making and labour, not looking inside a network",
+   "from": "search",
+   "batch": "art-machine"
+  },
+  {
+   "title": "Memo Akten, Deep Minds (2026)",
+   "url": "https://memo.tv/projects/2026/deep-minds/",
+   "why_dropped": "off-topic: uses latent diffusion as a tool; the page says nothing about network internals",
+   "from": "search",
+   "batch": "art-machine"
+  },
+  {
+   "title": "Holly Herndon (Spawn / PROTO / Holly+)",
+   "url": "https://www.hollyherndon.com/",
+   "why_dropped": "off-topic for 'network as brain': voice models and training data, not internal features; not researched further",
+   "from": "search",
+   "batch": "art-machine"
+  },
+  {
+   "title": "MoMA exhibition page for Refik Anadol: Unsupervised",
+   "url": "https://www.moma.org/calendar/exhibitions/5535",
+   "why_dropped": "403 to scripts; the artist's own page and MoMA's Vimeo-hosted video were used instead",
+   "from": "search",
+   "batch": "art-machine"
+  },
+  {
+   "title": "Interpretability art 2023-2026 using SAE features or steering vectors",
+   "url": "",
+   "why_dropped": "could not verify: several searches found only research papers (e.g. LouvreSAE, ICCC 2026 steering), no exhibited artwork; Goodfire's Paint with Ember included as the nearest verified case",
+   "from": "search",
+   "batch": "art-machine"
+  },
+  {
+   "title": "Medium post 'Perception Engines' (Tom White)",
+   "url": "https://medium.com/artists-and-machine-intelligence/perception-engines-8a46bc598d57",
+   "why_dropped": "403 to scripts; used drib.net and arXiv:1912.04217 instead",
+   "from": "search",
+   "batch": "art-machine"
+  },
+  {
+   "title": "Lucier, Music for Solo Performer — YouTube upload by 'Tischgesellschaft'",
+   "url": "https://www.youtube.com/watch?v=Q73ZbDhQsb4",
+   "why_dropped": "video loads but is a third-party upload, not by the artist or a venue; used a Commons photo instead",
+   "from": "search",
+   "batch": "art-sound-bci"
+  },
+  {
+   "title": "Encephalophone talk video (Studio99, Microsoft Research)",
+   "url": "https://youtu.be/KxaIAivi4FI",
+   "why_dropped": "broken link (404)",
+   "from": "search",
+   "batch": "art-sound-bci"
+  },
+  {
+   "title": "Brain Painting website brainpainting.net",
+   "url": "http://www.brainpainting.net",
+   "why_dropped": "broken link (domain no longer resolves)",
+   "from": "search",
+   "batch": "art-sound-bci"
+  },
+  {
+   "title": "Pingo ergo sum live site ping-ergo-sum.de",
+   "url": "http://www.pingo-ergo-sum.de",
+   "why_dropped": "broken link (domain no longer resolves); the Ars Electronica release is used instead",
+   "from": "search",
+   "batch": "art-sound-bci"
+  },
+  {
+   "title": "SuperRare editorial 'A Cybernetic Revolution: Nathan Copeland's BCI Artwork' (sale price 2.5 ETH)",
+   "url": "https://editorial.superrare.com/?p=14234",
+   "why_dropped": "could not load (domain does not resolve, magazine URL 404); NFT sale details left out",
+   "from": "search",
+   "batch": "art-sound-bci"
+  },
+  {
+   "title": "Richard Teitelbaum portrait on Wikimedia Commons (still from 'music is (Speaking Portraits)')",
+   "url": "https://commons.wikimedia.org/wiki/File:Richard_Teitelbaum_in_music_is_(Speaking_Portraits)_(Vol._I).jpg",
+   "why_dropped": "licence (CC BY 3.0) flagged on Commons as not yet reviewed; left In Tune without an image",
+   "from": "search",
+   "batch": "art-sound-bci"
+  },
+  {
+   "title": "Activating Memory premiere at Peninsula Arts Contemporary Music Festival, February 2014",
+   "url": "https://sciforum.net/paper/view/2924",
+   "why_dropped": "could not verify; the University of Plymouth gives the first performance as July 2015 at the RHN",
+   "from": "search",
+   "batch": "art-sound-bci"
+  },
+  {
+   "title": "Masaki Batoh BPM machine price and 2013 North American tour",
+   "url": "https://dragcity.com/products/brain-pulse-music-machine",
+   "why_dropped": "secondary reports disagree on details; not needed for the entry",
+   "from": "search",
+   "batch": "art-sound-bci"
+  },
+  {
+   "title": "Ondas (Residente with Dikker et al., 2019)",
+   "url": "https://www.suzannedikker.net/",
+   "why_dropped": "off-topic for this batch (EEG-to-music, belongs to the sound sub-field)",
+   "from": "search",
+   "batch": "art-visual-performance"
+  },
+  {
+   "title": "Interactive NeuroKnitting (Guljajeva & Canet, ACM VINCI 2023)",
+   "url": "https://cudan.tlu.ee/pub/2023_ACM-VINCI_Var-&-Mar_Interactive-NeuroKnitting.pdf",
+   "why_dropped": "mentioned in the note of guljajeva-2013-neuroknitting instead of a separate entry; PDF not verified",
+   "from": "search",
+   "batch": "art-visual-performance"
+  },
+  {
+   "title": "Ani Liu, Mind Controlled Spermatozoa",
+   "url": "https://ani-liu.com/",
+   "why_dropped": "could not verify (no primary project page loaded; only press coverage)",
+   "from": "search",
+   "batch": "art-visual-performance"
+  },
+  {
+   "title": "Wave UFO debut at Kunsthaus Bregenz (2003)",
+   "url": "https://www.domusweb.it/en/art/2003/03/03/the-art-of-the-alien.html",
+   "why_dropped": "detail left out of mori-2003-wave-ufo: Domus returns 403 to the reader and the NYT source was not loaded",
+   "from": "search",
+   "batch": "art-visual-performance"
+  },
+  {
+   "title": "Coids (EEG-driven AI art in full-dome, Plymouth 2025)",
+   "url": "https://pearl.plymouth.ac.uk/ada-research/682",
+   "why_dropped": "could not verify (repository page not read; academic prototype)",
+   "from": "search",
+   "batch": "art-visual-performance"
+  },
+  {
    "title": "BrainNet: A Multi-Person Brain-to-Brain Interface for Direct Collaboration Between Brains",
    "url": "https://doi.org/10.1038/s41598-019-41895-7",
    "why_dropped": "duplicate of jiang-2019-brainnet (foundation-transfer batch); verified here too (PubMed 30992474)",

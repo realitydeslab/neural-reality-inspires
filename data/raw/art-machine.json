@@ -1,0 +1,1244 @@
+{
+ "batch": "art-machine",
+ "works": [
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [
+    "interp"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://3.bp.blogspot.com/-R15_fyB-ZpE/VYIV-Uu9iwI/AAAAAAAAAl4/o3heQNGpVRU/s640/Funny-Animals.png",
+     "kind": "figure",
+     "credit": "Mordvintsev, Olah & Tyka 2015, Google Research blog",
+     "licence": "CC BY 4.0",
+     "source": "https://research.google/blog/inceptionism-going-deeper-into-neural-networks/"
+    }
+   ],
+   "id": "mordvintsev-2015-inceptionism",
+   "title": "Inceptionism: Going Deeper into Neural Networks",
+   "year": 2015,
+   "date": "2015-06-18",
+   "authors": "Alexander Mordvintsev, Christopher Olah, Mike Tyka",
+   "groups": [
+    "alexander-mordvintsev"
+   ],
+   "kind": "project",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "The Google Research post that introduced the images later called DeepDream. A photo is fed into an image classifier (GoogLeNet), a layer is chosen, and the image is changed to amplify whatever that layer detects. Repeated in a feedback loop, faint resemblances grow into birds, pagodas and animals. Lower layers give strokes and ornaments; higher layers give whole objects. Starting from noise, the network produces its own 'dreams'.",
+   "description_zh": "Google Research 的这篇博文首次发布了后来被称为 DeepDream 的图像。把一张照片输入图像分类网络（GoogLeNet），选定某一层，再修改图像，放大这一层所“看到”的东西。反复迭代后，隐约的相似会长成鸟、宝塔和动物；低层产生笔触与纹饰，高层产生完整的物体。如果从噪声开始，网络就会生成自己的“梦”。",
+   "idea_en": "Ask a network to show you more of what it already sees, and it starts to dream.",
+   "idea_zh": "让网络把它“看到”的东西再放大一点，它就开始做梦了。",
+   "method": "Gradient ascent on the input image to amplify a chosen GoogLeNet layer, iterated with zoom in a feedback loop.",
+   "method_zh": "对输入图像做梯度上升，放大 GoogLeNet 某一层的激活，并在反馈循环中边缩放边迭代。",
+   "note": "The founding image of this sub-field. The post also shows how visualisation reveals training flaws: the network's 'dumbbells' come with arms attached. Images in the post are CC BY 4.0 (Google), except those based on MIT Places.",
+   "note_zh": "这个子领域的源头图像。文中还展示了可视化如何暴露训练缺陷：网络画出的“哑铃”总带着一只手臂。文中图像由 Google 以 CC BY 4.0 授权，基于 MIT Places 的图像除外。",
+   "keywords": [
+    "DeepDream",
+    "Inceptionism",
+    "GoogLeNet",
+    "feature amplification"
+   ],
+   "source_url": "https://research.google/blog/inceptionism-going-deeper-into-neural-networks/",
+   "verified": "page (Google Research blog) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/63a2ce0664014f2264b055d4/86cbdcaa-5934-4198-9276-276dc86b21b3/4.jpeg",
+     "kind": "og",
+     "credit": "Alexander Mordvintsev, Sunset (2015/05), via Kate Vass Galerie",
+     "licence": "© Alexander Mordvintsev / Kate Vass Galerie, from the project page",
+     "source": "https://www.katevassgalerie.com/blog/deepdream-by-alexander-mordvintsev"
+    }
+   ],
+   "id": "mordvintsev-2015-just-before-deepdream",
+   "title": "Just before DeepDream: 1000 classes; Sunset; Father Cat (early DeepDream images)",
+   "year": 2015,
+   "date": "2015-01",
+   "authors": "Alexander Mordvintsev",
+   "groups": [
+    "alexander-mordvintsev"
+   ],
+   "kind": "artwork",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Mordvintsev's own first images from the months that led to DeepDream, shown by Kate Vass Galerie for the method's 10th anniversary. From January 2015 he experimented with AlexNet ('Just before DeepDream: 1000 classes'); on the night of 18 May 2015 he stopped the network partway and manipulated its middle layers, producing works such as 'Sunset' and 'Father Cat' (May 2015).",
+   "description_zh": "Mordvintsev 本人在 DeepDream 诞生前后几个月里做出的最早一批图像，Kate Vass Galerie 在 DeepDream 十周年之际展出。2015 年 1 月起他用 AlexNet 做实验（《Just before DeepDream: 1000 classes》）；2015 年 5 月 18 日夜里，他让网络在中途停下，直接操纵中间层，得到了《Sunset》《Father Cat》等作品（2015 年 5 月）。",
+   "idea_en": "The first DeepDreams were a researcher poking at a network's middle layers at night.",
+   "idea_zh": "最早的 DeepDream，是一位研究者在深夜拨弄网络的中间层。",
+   "method": "An image classifier (AlexNet) run partway, with mid-layer activations amplified back into the image.",
+   "method_zh": "让图像分类网络（AlexNet）只运行到一半，把中间层激活放大回图像。",
+   "note": "Dates and titles are as listed by the gallery; the gallery page does not give media or edition sizes.",
+   "note_zh": "日期与标题以画廊列出的为准；画廊页面未给出媒介与版数。",
+   "keywords": [
+    "DeepDream",
+    "AlexNet",
+    "Alexander Mordvintsev",
+    "Kate Vass Galerie"
+   ],
+   "source_url": "https://www.katevassgalerie.com/blog/deepdream-by-alexander-mordvintsev",
+   "verified": "page (Kate Vass Galerie) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://grayarea.org/wp-content/uploads/2016/01/3057368-slide-s-8-inside-the-first-deep-dream-art-show.jpg",
+     "kind": "og",
+     "credit": "Work by Mike Tyka, DeepDream: The Art of Neural Networks, Gray Area 2016",
+     "licence": "© Mike Tyka / Gray Area, from the project page",
+     "source": "https://grayarea.org/event/deepdream-the-art-of-neural-networks/"
+    }
+   ],
+   "id": "grayarea-2016-deepdream-art-of-neural-networks",
+   "title": "DeepDream: The Art of Neural Networks",
+   "year": 2016,
+   "date": "2016-02-26",
+   "authors": "Gray Area Foundation for the Arts, Research at Google (curated by Joshua To)",
+   "groups": [
+    "gray-area",
+    "alexander-mordvintsev",
+    "memo-akten",
+    "mario-klingemann"
+   ],
+   "kind": "project",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A benefit auction and exhibition of DeepDream art at Gray Area, San Francisco, on 26-27 February 2016, presented with Research at Google, with a symposium on art and machine learning. Artists included Mike Tyka, Memo Akten, Mario Klingemann, JT Nimoy, Samim Winiger, Jessica Brillhart, Alexander Mordvintsev and Ross Goodwin. Gray Area reported that the auction raised almost $98,000 for the foundation.",
+   "description_zh": "2016 年 2 月 26–27 日在旧金山 Gray Area 举办的 DeepDream 艺术慈善拍卖与展览，由 Gray Area 与 Research at Google 共同呈现，并附带一场艺术与机器学习研讨会。参展者包括 Mike Tyka、Memo Akten、Mario Klingemann、JT Nimoy、Samim Winiger、Jessica Brillhart、Alexander Mordvintsev 和 Ross Goodwin 等。Gray Area 称拍卖为基金会筹得近 98,000 美元。",
+   "idea_en": "The moment network visualisation became an art market.",
+   "idea_zh": "网络可视化第一次走进艺术市场的时刻。",
+   "method": "Group exhibition and live auction of prints made with DeepDream and related neural-network visualisation code.",
+   "method_zh": "以 DeepDream 及相关神经网络可视化代码制作的版画群展与现场拍卖。",
+   "note": "Often described as the first exhibition of neural-network art. Image: a work by Mike Tyka, from Gray Area's event page.",
+   "note_zh": "常被称为第一场神经网络艺术展。配图为 Mike Tyka 的作品，取自 Gray Area 的活动页面。",
+   "keywords": [
+    "DeepDream",
+    "Gray Area",
+    "exhibition",
+    "auction",
+    "Art and Machine Learning Symposium"
+   ],
+   "source_url": "https://grayarea.org/event/deepdream-the-art-of-neural-networks/",
+   "verified": "page (Gray Area event page + Gray Area post grayarea.org/?p=24506) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://media.superradiance.net/cdn-cgi/image/width=1200,fit=scale-down,format=auto,onerror=redirect/memotv/projects/2015/all-watched-over-by-machines-of-loving-grace-deepdream-edition/gallery/02_memo_akten_deepdream-gchq_inception_4b_c3_9_MASTER_1920x1080.jpg",
+     "kind": "og",
+     "credit": "Memo Akten, All watched over by machines of loving grace: Deepdream edition (2015)",
+     "licence": "© Memo Akten, from the project page",
+     "source": "https://memo.tv/projects/2015/all-watched-over-by-machines-of-loving-grace-deepdream-edition/"
+    }
+   ],
+   "id": "akten-2015-deepdream-edition",
+   "title": "All watched over by machines of loving grace: Deepdream edition",
+   "year": 2015,
+   "authors": "Memo Akten",
+   "groups": [
+    "memo-akten",
+    "gray-area"
+   ],
+   "kind": "artwork",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A 1800 x 1000 mm print: a Google Maps satellite view of GCHQ in Cheltenham run through Google's DeepDream code until the network's hallucinations cover the surveillance agency's headquarters. Akten made it for the 2016 Gray Area DeepDream auction, where it sold for $8,000, the highest price of the night (per the artist's page).",
+   "description_zh": "一幅 1800 × 1000 毫米的版画：把 Google 地图上英国切尔滕纳姆 GCHQ（政府通信总部）的卫星图交给 Google 的 DeepDream 代码，直到网络的幻觉爬满这座监控机构的总部。Akten 为 2016 年 Gray Area 的 DeepDream 拍卖创作此作，据艺术家网站，它以 8,000 美元成交，是当晚的最高价。",
+   "idea_en": "A surveillance building, seen from 'the cloud' by a machine that hallucinates.",
+   "idea_zh": "从“云端”俯瞰一座监控机构——看它的是一台会产生幻觉的机器。",
+   "method": "DeepDream (GoogLeNet, file names reference layer inception_4b) applied to a satellite image, printed at large scale.",
+   "method_zh": "对卫星图像应用 DeepDream（GoogLeNet，文件名指向 inception_4b 层），再大尺幅打印。",
+   "keywords": [
+    "DeepDream",
+    "GCHQ",
+    "surveillance",
+    "Memo Akten"
+   ],
+   "source_url": "https://memo.tv/projects/2015/all-watched-over-by-machines-of-loving-grace-deepdream-edition/",
+   "verified": "page (memo.tv) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "peer-reviewed",
+   "access": "in-silico",
+   "also": [
+    "interp"
+   ],
+   "code_url": "https://github.com/tensorflow/lucid",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://distill.pub/2017/feature-visualization/thumbnail.jpg",
+     "kind": "figure",
+     "credit": "Olah, Mordvintsev & Schubert 2017, Distill, thumbnail figure",
+     "licence": "CC BY 4.0",
+     "source": "https://distill.pub/2017/feature-visualization/"
+    }
+   ],
+   "id": "olah-2017-feature-visualization",
+   "title": "Feature Visualization",
+   "year": 2017,
+   "date": "2017-11-07",
+   "authors": "Chris Olah, Alexander Mordvintsev, Ludwig Schubert",
+   "groups": [
+    "alexander-mordvintsev"
+   ],
+   "kind": "paper",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "An interactive Distill article on how to make images that show what a neuron, channel or layer of GoogLeNet responds to. It explains the objectives (neuron, channel, layer as in DeepDream, class logits), diversity terms that reveal several facets of one feature, and regularisers (frequency penalties, transformation robustness, learned priors, decorrelated Fourier parameterisation) that turn adversarial noise into legible images. Its appendix visualises every channel of the network.",
+   "description_zh": "一篇 Distill 交互式文章，讲如何生成图像来显示 GoogLeNet 中某个神经元、通道或层在响应什么。文章梳理了优化目标（神经元、通道、DeepDream 式的整层、类别 logit），用于展示同一特征多个侧面的多样性项，以及把对抗噪声变成可读图像的正则化手段（频率惩罚、变换鲁棒性、学习先验、去相关的傅里叶参数化）。附录把网络中每一个通道都可视化了。",
+   "idea_en": "A field guide to the visual vocabulary inside a vision network.",
+   "idea_zh": "一本视觉网络内部“视觉词汇”的野外图鉴。",
+   "method": "Activation maximisation with diversity and regularisation, implemented in the open-source Lucid library.",
+   "method_zh": "带多样性与正则化的激活最大化，在开源库 Lucid 中实现。",
+   "note": "Not an artwork, but the technique and image language behind much of the art in this sub-field. Text and diagrams CC BY 4.0.",
+   "note_zh": "它本身不是艺术品，却是这一子领域许多作品背后的技术与图像语言。文字与图表为 CC BY 4.0。",
+   "keywords": [
+    "feature visualization",
+    "activation maximisation",
+    "Lucid",
+    "GoogLeNet",
+    "Distill"
+   ],
+   "paper": {
+    "url": "https://distill.pub/2017/feature-visualization/",
+    "arxiv": "",
+    "doi": "10.23915/distill.00007",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Distill",
+    "title": "Feature Visualization"
+   },
+   "source_url": "https://distill.pub/2017/feature-visualization/",
+   "verified": "crossref + distill page 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "peer-reviewed",
+   "access": "in-silico",
+   "also": [
+    "interp"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://distill.pub/2018/differentiable-parameterizations/images/printed_bunny_extended.jpg",
+     "kind": "figure",
+     "credit": "Mordvintsev, Pezzotti, Schubert & Olah 2018, Distill, printed bunny figure",
+     "licence": "CC BY 4.0",
+     "source": "https://distill.pub/2018/differentiable-parameterizations/"
+    }
+   ],
+   "id": "mordvintsev-2018-differentiable-image-parameterizations",
+   "title": "Differentiable Image Parameterizations",
+   "year": 2018,
+   "date": "2018-07-25",
+   "authors": "Alexander Mordvintsev, Nicola Pezzotti, Ludwig Schubert, Chris Olah",
+   "groups": [
+    "alexander-mordvintsev"
+   ],
+   "kind": "paper",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A Distill article that turns feature visualisation into an artistic toolkit by changing how the image is parameterised. It shows aligned interpolation between neuron visualisations, style transfer on networks other than VGG, CPPN 'light paintings' at any resolution, semi-transparent patterns, and textures optimised through renders of 3D models; one 3D style-transferred Stanford Bunny was printed in full-colour sandstone.",
+   "description_zh": "一篇 Distill 文章，通过改变图像的参数化方式，把特征可视化变成了一套艺术工具。文中展示了神经元可视化之间的对齐插值、在 VGG 以外网络上的风格迁移、任意分辨率的 CPPN“光绘”、半透明图案，以及透过 3D 模型渲染来优化的纹理；其中一只经过 3D 风格迁移的 Stanford Bunny 被用全彩砂岩打印了出来。",
+   "idea_en": "Change the canvas, and the same neurons paint in light, glass and sandstone.",
+   "idea_zh": "换一块画布，同样的神经元就能用光、透明层和砂岩作画。",
+   "method": "Optimising neuron or style objectives through alternative parameterisations: Fourier, CPPN, alpha channel and 3D texture via differentiable rendering.",
+   "method_zh": "通过不同的参数化（傅里叶、CPPN、透明通道、可微渲染下的 3D 纹理）来优化神经元或风格目标。",
+   "note": "Text and diagrams CC BY 4.0.",
+   "note_zh": "文字与图表为 CC BY 4.0。",
+   "keywords": [
+    "CPPN",
+    "style transfer",
+    "3D texture",
+    "feature visualization",
+    "Distill"
+   ],
+   "paper": {
+    "url": "https://distill.pub/2018/differentiable-parameterizations/",
+    "arxiv": "",
+    "doi": "10.23915/distill.00012",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Distill",
+    "title": "Differentiable Image Parameterizations"
+   },
+   "source_url": "https://distill.pub/2018/differentiable-parameterizations/",
+   "verified": "crossref + distill page 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "peer-reviewed",
+   "access": "in-silico",
+   "also": [
+    "interp"
+   ],
+   "code_url": "https://github.com/distillpub/post--activation-atlas",
+   "demo_url": "https://distill.pub/2019/activation-atlas/app.html",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://distill.pub/2019/activation-atlas/thumbnail.jpg",
+     "kind": "figure",
+     "credit": "Carter et al. 2019, Distill, thumbnail figure",
+     "licence": "CC BY 4.0",
+     "source": "https://distill.pub/2019/activation-atlas/"
+    }
+   ],
+   "id": "carter-2019-activation-atlas",
+   "title": "Activation Atlas",
+   "year": 2019,
+   "date": "2019-03-06",
+   "authors": "Shan Carter, Zan Armstrong, Ludwig Schubert, Ian Johnson, Chris Olah",
+   "kind": "paper",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A zoomable map of what InceptionV1 has learned: about one million activations from ImageNet images are laid out in 2D with UMAP, averaged on a grid, and each cell is drawn with feature visualisation. Browsing it shows how 'fireboat' is assembled from windows, cranes and water, and how a baseball-stitching detector also fires on shark teeth; hand-made patches built from such atlas features could flip the classifier's prediction.",
+   "description_zh": "一张可缩放的 InceptionV1 “学习地图”：把来自 ImageNet 图像的约一百万个激活用 UMAP 铺到二维平面，在网格上取平均，再对每个格子做特征可视化。浏览它可以看到“消防船”如何由窗户、吊车和水拼成，也能看到识别棒球缝线的特征同样会对鲨鱼牙齿起反应；用这些特征手工拼出的贴片可以改变分类结果。",
+   "idea_en": "A map of a network's visual world you can zoom into like a satellite image.",
+   "idea_zh": "一张可以像卫星图一样放大的网络视觉世界地图。",
+   "method": "UMAP of ~1M spatial activations, grid-averaged and rendered with feature visualisation, labelled by attribution.",
+   "method_zh": "对约一百万个空间激活做 UMAP，按网格平均后用特征可视化渲染，并以归因结果标注。",
+   "note": "Text and diagrams CC BY 4.0. Its sequel for language models is the feature work listed under Interpretability.",
+   "note_zh": "文字与图表为 CC BY 4.0。它在语言模型上的延续，是“可解释性”领域中列出的特征研究。",
+   "keywords": [
+    "activation atlas",
+    "UMAP",
+    "InceptionV1",
+    "adversarial patch",
+    "Distill"
+   ],
+   "paper": {
+    "url": "https://distill.pub/2019/activation-atlas/",
+    "arxiv": "",
+    "doi": "10.23915/distill.00015",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Distill",
+    "title": "Activation Atlas"
+   },
+   "source_url": "https://distill.pub/2019/activation-atlas/",
+   "verified": "crossref + distill page 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "https://github.com/ml4a/ml4a-guides/blob/master/notebooks/neural-synth.ipynb",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://genekogan.com/images/neural-synth/G2-42+H6-72_n15_o07_r1.33.jpg",
+     "kind": "og",
+     "credit": "Gene Kogan, Neural synthesis (2017)",
+     "licence": "© Gene Kogan, from the project page",
+     "source": "https://genekogan.com/works/neural-synth/"
+    }
+   ],
+   "id": "kogan-2017-neural-synthesis",
+   "title": "Neural synthesis",
+   "year": 2017,
+   "date": "2017-12",
+   "authors": "Gene Kogan",
+   "groups": [
+    "gene-kogan"
+   ],
+   "kind": "film",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A video made for the machine-learning-for-creativity exhibition at NIPS 2017. It extends DeepDream: each frame starts from the previous one, the pixel gradients of several channels of Google's Inceptionism network are masked and mixed by patterns, and the canvas is distorted as it goes, producing flowing fields of neuron imagery.",
+   "description_zh": "为 NIPS 2017 机器学习与创造力展览制作的影片。它在 DeepDream 基础上延伸：每一帧都从上一帧开始，用遮罩图案把 Google Inceptionism 网络中多个通道的像素梯度混合起来，同时不断扭曲画布，生成一片片流动的神经元图像。",
+   "idea_en": "Mixing several neurons' wishes on one canvas, frame by frame.",
+   "idea_zh": "把几个神经元各自的“愿望”逐帧混合在同一块画布上。",
+   "method": "Feedback DeepDream with per-channel gradient masks and canvas warping; notebook published in ml4a.",
+   "method_zh": "带通道梯度遮罩与画布扭曲的反馈式 DeepDream；方法以 ml4a 笔记本公开。",
+   "note": "Kogan credits Mike Tyka's early feedback and zoom experiments as the starting point.",
+   "note_zh": "Kogan 表示其出发点是 Mike Tyka 早期的反馈与缩放实验。",
+   "keywords": [
+    "DeepDream",
+    "channel synthesis",
+    "ml4a",
+    "NIPS 2017 creativity"
+   ],
+   "source_url": "https://genekogan.com/works/neural-synth/",
+   "video": {
+    "url": "https://vimeo.com/246047871",
+    "credit": "Gene Kogan"
+   },
+   "verified": "page (genekogan.com) + Vimeo description 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [
+    "interp"
+   ],
+   "code_url": "https://github.com/ml4a/ml4a-ofx",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "id": "kogan-2017-what-neural-networks-see",
+   "title": "What Neural Networks See",
+   "year": 2017,
+   "date": "2017-05",
+   "authors": "Gene Kogan",
+   "groups": [
+    "gene-kogan"
+   ],
+   "kind": "demo",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "An open-source app in Google's AI Experiments collection: turn on a webcam and watch, live, how each layer of a convolutional network responds to what the camera sees. It is part of Kogan's openFrameworks toolkit for artists (ml4a-ofx).",
+   "description_zh": "Google AI Experiments 系列中的开源应用：打开摄像头，就能实时看到卷积网络每一层如何响应镜头里的画面。它属于 Kogan 为艺术家编写的 openFrameworks 工具集（ml4a-ofx）。",
+   "idea_en": "A webcam window into a network's layers.",
+   "idea_zh": "一扇通过摄像头看进网络各层的窗户。",
+   "method": "Live webcam input through a pretrained CNN, with layer activations displayed in real time (openFrameworks).",
+   "method_zh": "摄像头画面实时输入预训练 CNN，并即时显示各层激活（openFrameworks）。",
+   "keywords": [
+    "activations",
+    "webcam",
+    "ml4a",
+    "AI Experiments"
+   ],
+   "source_url": "https://experiments.withgoogle.com/what-neural-nets-see",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Gu0MkmynWkw",
+    "credit": "Gene Kogan"
+   },
+   "verified": "page (Experiments with Google) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "id": "elwes-2016-machine-learning-porn",
+   "title": "Machine Learning Porn",
+   "year": 2016,
+   "authors": "Jake Elwes",
+   "groups": [
+    "jake-elwes"
+   ],
+   "kind": "film",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A 12-minute looped film of what a censorship network 'imagines'. Elwes took Yahoo's open NSFW classifier, trained to flag explicit images, and reverse-engineered it with a generator network to synthesise the images that most excite it. The results morph between the yonic and the phallic and are not gendered in a binary sense.",
+   "description_zh": "一部 12 分钟的循环影片，呈现一个审查网络“想象”出来的东西。Elwes 拿来 Yahoo 开源的 NSFW 分类器（被训练来标记色情图像），用生成网络反向工程，合成最能激活它的图像。画面在阴性与阳性形态之间流转，不再是二元性别的。",
+   "idea_en": "Ask a censor what it is looking for, and it shows you its fantasies.",
+   "idea_zh": "去问审查者它在找什么，它就把自己的幻想给你看。",
+   "method": "Activation maximisation of Yahoo's NSFW CNN through a deep generator network (Nguyen et al. 2016), technique first paired by Gabriel Goh.",
+   "method_zh": "用深度生成网络（Nguyen 等 2016）对 Yahoo NSFW 卷积网络做激活最大化，此组合最初由 Gabriel Goh 提出。",
+   "keywords": [
+    "NSFW classifier",
+    "activation maximisation",
+    "censorship",
+    "queer"
+   ],
+   "source_url": "https://www.jakeelwes.com/project-MLPorn.html",
+   "video": {
+    "url": "https://vimeo.com/213923669",
+    "credit": "Jake Elwes"
+   },
+   "verified": "page (jakeelwes.com) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://webarchive.ars.electronica.art/festival/2017/ai/files/2017/09/Latent-Space_JakeElwes_web.jpg",
+     "kind": "press",
+     "credit": "Jake Elwes, Latent Space, Ars Electronica 2017",
+     "licence": "© Ars Electronica, press image",
+     "source": "https://webarchive.ars.electronica.art/festival/2017/ai/en/latent-space/index.html"
+    }
+   ],
+   "id": "elwes-2017-latent-space",
+   "title": "Latent Space",
+   "year": 2017,
+   "authors": "Jake Elwes",
+   "groups": [
+    "jake-elwes"
+   ],
+   "kind": "film",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A looping video (45 minutes in 2017; a 6-hour iteration with sound in 2021) that travels not between recognisable categories but through the in-between regions of what a network learned from 14.2 million ImageNet photographs, continuously producing new images. Shown at Ars Electronica 2017 and Sculpture in the City, London (2021).",
+   "description_zh": "一段循环影像（2017 年版 45 分钟；2021 年版 6 小时，配有声音），它不在可辨认的类别之间移动，而是穿行于网络从 1420 万张 ImageNet 照片中学到的“中间地带”，不断生成新图像。曾在 Ars Electronica 2017 与伦敦 Sculpture in the City（2021）展出。",
+   "idea_en": "Wander the spaces between a network's categories.",
+   "idea_zh": "在网络的类别之间游荡。",
+   "method": "Plug & Play Generative Networks (Nguyen et al. 2016) driven along new paths through latent space.",
+   "method_zh": "用 Plug & Play Generative Networks（Nguyen 等 2016）沿新的路径穿越潜空间。",
+   "keywords": [
+    "latent space",
+    "ImageNet",
+    "PPGN",
+    "Ars Electronica"
+   ],
+   "source_url": "https://www.jakeelwes.com/project-latentSpace.html",
+   "video": {
+    "url": "https://vimeo.com/219526743",
+    "credit": "Jake Elwes"
+   },
+   "verified": "page (jakeelwes.com + Ars Electronica 2017 archive) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "id": "elwes-2017-closed-loop",
+   "title": "Closed Loop",
+   "year": 2017,
+   "authors": "Jake Elwes",
+   "groups": [
+    "jake-elwes"
+   ],
+   "kind": "film",
+   "systems": [
+    "vision-model",
+    "multimodal-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A two-channel, 200-minute video of two networks talking: a captioning network (DenseCap, trained on 4.1 million captioned images) describes images that a generator (trained on ImageNet's 14.2 million photographs) makes from the previous caption. The artist gives no textual or visual input; the loop drifts from the logical to the incomprehensible.",
+   "description_zh": "一部双屏、200 分钟的影像，记录两个网络的对话：一个图像描述网络（DenseCap，在 410 万张带描述的图像上训练）描述另一个生成网络（在 ImageNet 1420 万张照片上训练）根据上一句描述生成的图像。艺术家不提供任何文字或图像输入，对话从合乎逻辑一路漂向不可理解。",
+   "idea_en": "Two machine perceptions describing each other forever.",
+   "idea_zh": "两种机器感知，永无止境地互相描述。",
+   "method": "Feedback loop between a dense-captioning RNN and a Plug & Play generative network.",
+   "method_zh": "密集描述 RNN 与 Plug & Play 生成网络之间的反馈循环。",
+   "keywords": [
+    "DenseCap",
+    "PPGN",
+    "feedback loop",
+    "exquisite corpse"
+   ],
+   "source_url": "https://www.jakeelwes.com/project-closedLoop.html",
+   "video": {
+    "url": "https://vimeo.com/206500912",
+    "credit": "Jake Elwes"
+   },
+   "verified": "page (jakeelwes.com) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/1912.04217v1/paper/pengines.jpg",
+     "kind": "figure",
+     "credit": "White 2019, arXiv:1912.04217, Perception Engines figure",
+     "licence": "CC0 1.0",
+     "source": "https://arxiv.org/html/1912.04217"
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/5c3518f55cfd7963746dd576/1609721536034-7SU963UJO2QP104FXYBO/cello_16_095_240_thumbnail.jpg",
+     "kind": "og",
+     "credit": "Tom White, Perception Engines: Cello (2018)",
+     "licence": "© Tom White, from the project page",
+     "source": "https://drib.net/perception-engines"
+    }
+   ],
+   "id": "white-2018-perception-engines",
+   "title": "Perception Engines",
+   "year": 2018,
+   "authors": "Tom White (dribnet)",
+   "groups": [
+    "tom-white"
+   ],
+   "kind": "artwork",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Ten A3 risograph prints 'drawn by neural networks': a drawing system lets image classifiers place abstract ink strokes to maximise their response to one ImageNet category each (cello, cabbage, hammerhead shark, iron, tick, starfish, binoculars, measuring cup, blow dryer, jack-o'-lantern). In White's follow-up paper the drawings were recognised across different architectures, and all students tested matched every drawing to its category.",
+   "description_zh": "十张 A3 孔版印刷作品，“由神经网络绘制”：一个绘图系统让图像分类器摆放抽象的墨水笔触，使它对某一个 ImageNet 类别的响应最大（大提琴、卷心菜、双髻鲨、熨斗、蜱虫、海星、双筒望远镜、量杯、吹风机、南瓜灯）。White 随后的论文显示，这些图在不同网络结构之间都能被识别，参与测试的学生也全部把每张画对上了正确类别。",
+   "idea_en": "Abstract drawings that machines and people both read as the same thing.",
+   "idea_zh": "机器和人都会读成同一样东西的抽象画。",
+   "method": "Constrained stroke-based drawing optimised against an ensemble of ImageNet classifiers, printed as two-colour risographs.",
+   "method_zh": "针对一组 ImageNet 分类器优化受限的笔触绘图，再以双色孔版印刷输出。",
+   "note": "The paper 'Shared Visual Abstractions' (arXiv:1912.04217, SVRHM workshop 2019, CC0) describes the system and the human test.",
+   "note_zh": "论文《Shared Visual Abstractions》（arXiv:1912.04217，SVRHM 2019 研讨会，CC0）介绍了该系统与人类测试。",
+   "keywords": [
+    "Perception Engines",
+    "adversarial drawing",
+    "ImageNet classifiers",
+    "risograph"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/1912.04217",
+    "arxiv": "1912.04217",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint (SVRHM workshop 2019)",
+    "title": "Shared Visual Abstractions"
+   },
+   "source_url": "https://drib.net/perception-engines",
+   "verified": "page (drib.net) + arxiv 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "https://github.com/memo/webcam-pix2pix-tensorflow",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://media.superradiance.net/cdn-cgi/image/width=1200,fit=scale-down,format=auto,onerror=redirect/memotv/projects/2017/learning-to-see/images/learning-to-see.jpg",
+     "kind": "og",
+     "credit": "Memo Akten, Learning to See (2017)",
+     "licence": "© Memo Akten, from the project page",
+     "source": "https://memo.tv/projects/2017/learning-to-see/"
+    }
+   ],
+   "id": "akten-2017-learning-to-see",
+   "title": "Learning to See",
+   "year": 2017,
+   "authors": "Memo Akten",
+   "groups": [
+    "memo-akten"
+   ],
+   "kind": "artwork",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A series in which custom networks watch a live camera feed of everyday objects on a table and try to reconstruct the scene in real time from what they learned in training. Akten uses it to show how prior experience shapes what we 'see'. Shown at Ars Electronica (2017), the Barbican's 'AI: More than Human' (2019) and Taikang Art Museum, Beijing (2024-25).",
+   "description_zh": "一个系列作品：定制的神经网络注视着摄像头拍下的桌面日常物件，并根据各自从训练数据中学到的东西，尝试实时重建这一场景。Akten 借此呈现既往经验如何塑造我们“看见”的东西。曾在 Ars Electronica（2017）、Barbican“AI: More than Human”（2019）和北京泰康美术馆（2024–25）展出。",
+   "idea_en": "A network can only see what it has already seen; so can we.",
+   "idea_zh": "网络只能看见它见过的东西，我们也一样。",
+   "method": "Image-to-image networks (webcam-pix2pix) trained on one domain and fed live, preprocessed camera input.",
+   "method_zh": "在单一图像领域上训练的图像到图像网络（webcam-pix2pix），实时输入经预处理的摄像头画面。",
+   "note": "Foundation paper: SIGGRAPH 2019 (per the artist's page). Video: 'Learning to see: Gloomy Sunday' (2017).",
+   "note_zh": "据艺术家网站，其论文发表于 SIGGRAPH 2019。视频为《Learning to see: Gloomy Sunday》（2017）。",
+   "keywords": [
+    "pix2pix",
+    "perception",
+    "cognitive bias",
+    "Memo Akten"
+   ],
+   "source_url": "https://memo.tv/projects/2017/learning-to-see/",
+   "video": {
+    "url": "https://vimeo.com/260612034",
+    "credit": "Memo Akten"
+   },
+   "verified": "page (memo.tv) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://media.superradiance.net/cdn-cgi/image/width=1200,fit=scale-down,format=auto,onerror=redirect/memotv/projects/2018/deep-meditations/images/deep-meditations.jpg",
+     "kind": "og",
+     "credit": "Memo Akten, Deep Meditations (2018)",
+     "licence": "© Memo Akten, from the project page",
+     "source": "https://memo.tv/projects/2018/deep-meditations/"
+    }
+   ],
+   "id": "akten-2018-deep-meditations",
+   "title": "Deep Meditations",
+   "year": 2018,
+   "authors": "Memo Akten",
+   "groups": [
+    "memo-akten"
+   ],
+   "kind": "film",
+   "systems": [
+    "vision-model",
+    "audio-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A series of abstract films and installations that treat the latent space of a generative model as a medium for storytelling: instead of random walks, Akten builds precise paths through it. The image model (ProGAN) was trained on hundreds of thousands of CC0 Flickr images tagged with words such as love, pain, faith, grief and joy; the sound model on recordings of chants and prayers from around the world.",
+   "description_zh": "一组抽象影片与装置，把生成模型的潜空间当作讲故事的媒介：Akten 不做随机游走，而是在其中精心铺设路径。图像模型（ProGAN）在数十万张以 love、pain、faith、grief、joy 等词标注的 CC0 Flickr 图片上训练；声音模型则用世界各地的颂歌与祈祷录音训练。",
+   "idea_en": "Latent space as a place to compose a journey, not to sample at random.",
+   "idea_zh": "潜空间是用来编排旅程的地方，而不是随机抽样的地方。",
+   "method": "Directed trajectories through ProGAN latent space, with a custom audio model (GranNMA); presented at the NeurIPS 2018 creativity workshop.",
+   "method_zh": "在 ProGAN 潜空间中设计有方向的轨迹，配合自研声音模型 GranNMA；技术在 NeurIPS 2018 创造力研讨会上发表。",
+   "note": "The model 'learned what we think they look like', the artist writes: images of inner states as photographed online.",
+   "note_zh": "艺术家写道，模型学到的是“我们以为它们长什么样”：也就是网上被拍下来的内心状态的图像。",
+   "keywords": [
+    "latent space",
+    "ProGAN",
+    "storytelling",
+    "meditation"
+   ],
+   "source_url": "https://memo.tv/projects/2018/deep-meditations/",
+   "video": {
+    "url": "https://vimeo.com/486087661",
+    "credit": "Memo Akten"
+   },
+   "verified": "page (memo.tv) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://quasimondo.com/wordpress/wp-content/uploads/2018/10/1535527707.png",
+     "kind": "og",
+     "credit": "Mario Klingemann, Neural Glitch (2018)",
+     "licence": "© Mario Klingemann, from the project page",
+     "source": "https://quasimondo.com/2018/10/28/neural-glitch/"
+    }
+   ],
+   "id": "klingemann-2018-neural-glitch",
+   "title": "Neural Glitch / Mistaken Identity",
+   "year": 2018,
+   "authors": "Mario Klingemann",
+   "groups": [
+    "mario-klingemann"
+   ],
+   "kind": "artwork",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "description": "A technique Klingemann began in April 2018: he takes fully trained GANs and randomly alters, deletes or swaps their learned weights, a kind of lesion study on an artificial brain. The damaged models misread their inputs at both texture and meaning level; chained models can 'heal' earlier glitches into what he calls 'Neurealism'. 'Mistaken Identity', three videos of almost two hours each, was shown at the Beyond Festival, ZKM Karlsruhe, in October 2018.",
+   "description_zh": "Klingemann 自 2018 年 4 月开始的一种技法：拿已训练好的 GAN，随机修改、删除或交换它学到的权重，相当于对人工大脑做“损毁研究”。受损的模型会在纹理和语义两个层面误读输入；串联的模型还能“治愈”前面的故障，形成他所说的“神经超现实主义”（Neurealism）。由此衍生的《Mistaken Identity》是三段各近两小时的影像，2018 年 10 月在 ZKM 卡尔斯鲁厄的 Beyond Festival 展出。",
+   "idea_en": "Lesion a trained network and watch how it misperceives.",
+   "idea_zh": "损伤一个训练好的网络，看它如何误认世界。",
+   "method": "Random edits to the trained weights of chained image-to-image GANs, driven by face-marker input.",
+   "method_zh": "对串联的图像到图像 GAN 的已训练权重做随机编辑，以人脸标记点作为输入。",
+   "keywords": [
+    "weights",
+    "glitch",
+    "lesion",
+    "GAN",
+    "Neurealism"
+   ],
+   "source_url": "https://quasimondo.com/2018/10/28/neural-glitch/",
+   "verified": "page (quasimondo.com) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "id": "klingemann-2018-memories-of-passersby-i",
+   "title": "Memories of Passersby I",
+   "year": 2018,
+   "authors": "Mario Klingemann",
+   "groups": [
+    "mario-klingemann"
+   ],
+   "kind": "artwork",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "An installation in which an 'AI brain' housed in a handmade chestnut-wood console drives two 4K screens with an endless stream of new portraits, generated pixel by pixel in real time. It holds no database of images, only GANs trained on thousands of 17th-19th-century portraits; at times the faces melt into abstraction. Sotheby's offered it in its 2019 Contemporary Art Day Auction (estimate GBP 30,000-40,000).",
+   "description_zh": "一件装置：放在手工栗木控制台里的“AI 大脑”驱动两块 4K 屏幕，实时、逐像素地生成源源不断的新肖像。它不含任何图像数据库，只有在数千幅 17–19 世纪肖像上训练的 GAN；有时人脸会融化成抽象图案。苏富比在 2019 年当代艺术日间拍卖中推出此作（估价 3–4 万英镑）。",
+   "idea_en": "A machine that only remembers faces by dreaming new ones.",
+   "idea_zh": "一台只能靠梦见新面孔来记住面孔的机器。",
+   "method": "Chained GANs running live on dedicated hardware, with no stored images.",
+   "method_zh": "在专用硬件上实时运行的串联 GAN，不保存任何图像。",
+   "note": "Generative rather than analytic; included because the work is framed as a self-contained artificial brain. Edition 2 of 3 per Sotheby's.",
+   "note_zh": "它偏向生成而非分析；收录是因为作品被呈现为一个自足的人工大脑。据苏富比，拍品为 3 版中的第 2 版。",
+   "keywords": [
+    "GAN",
+    "portraits",
+    "autonomous",
+    "Sotheby's"
+   ],
+   "source_url": "https://www.sothebys.com/en/auctions/ecatalogue/2019/contemporary-art-day-auction-l19021/lot.109.html",
+   "video": {
+    "url": "https://vimeo.com/298000366",
+    "credit": "Onkaos"
+   },
+   "verified": "page (Sotheby's lot 109 + quasimondo.com) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://paglen.studio/wp-content/uploads/2020/06/Palgen-Vampire_2017-818x1024.jpg",
+     "kind": "og",
+     "credit": "Trevor Paglen, Vampire (Corpus: Monsters of Capitalism), 2017",
+     "licence": "© Trevor Paglen, from the project page",
+     "source": "https://paglen.studio/2020/04/09/hallucinations/"
+    }
+   ],
+   "id": "paglen-2017-adversarially-evolved-hallucinations",
+   "title": "Adversarially Evolved Hallucinations",
+   "year": 2017,
+   "authors": "Trevor Paglen",
+   "groups": [
+    "trevor-paglen"
+   ],
+   "kind": "artwork",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Paglen trained classifiers on corpora of 'irrational' things (Freudian dream symbols, omens and portents, American predators, monsters of capitalism) and then had a generator draw images until the classifier accepted them as examples. The resulting 'hallucinations', such as 'Vampire' and 'Comet', have no real-world referent; they show what the trained network takes its categories to look like. Shown in 'A Study of Invisible Images', Metro Pictures, New York, 2017.",
+   "description_zh": "Paglen 用一批“非理性”的语料训练分类器（弗洛伊德的梦境象征、凶兆与预兆、美国的掠食者、资本主义的怪物等），再让生成网络不断作画，直到分类器把画面认作该类的样本。得到的“幻觉”，如《Vampire》《Comet》，在现实中没有对应物，展示的是训练后的网络以为这些类别长什么样。2017 年在纽约 Metro Pictures 的“A Study of Invisible Images”中展出。",
+   "idea_en": "Train a machine on symbols and omens, then ask it what they look like.",
+   "idea_zh": "用象征和预兆训练一台机器，再问它这些东西长什么样。",
+   "method": "A generator and a custom-trained discriminator play thousands to millions of rounds until the generator reliably fools it; outputs printed as dye-sublimation prints.",
+   "method_zh": "生成器与定制训练的判别器博弈数千到数百万轮，直到生成器稳定骗过判别器；结果以热升华打印输出。",
+   "keywords": [
+    "hallucinations",
+    "training corpora",
+    "invisible images",
+    "GAN"
+   ],
+   "source_url": "https://paglen.studio/2020/04/09/hallucinations/",
+   "verified": "page (paglen.studio) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "id": "anadol-2022-unsupervised",
+   "title": "Unsupervised — Machine Hallucinations — MoMA",
+   "year": 2022,
+   "date": "2022-11-19",
+   "authors": "Refik Anadol Studio",
+   "groups": [
+    "refik-anadol"
+   ],
+   "kind": "artwork",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A large lobby installation at The Museum of Modern Art (19 November 2022 to 29 October 2023) that asks what a machine would dream after seeing MoMA's collection. A StyleGAN2-ADA model was trained on 138,151 items of collection data spanning more than 200 years, and the main 16-minute work moves continuously through its latent space, rendering connections coloured by the density of neighbouring latent coordinates.",
+   "description_zh": "现代艺术博物馆（MoMA）大厅里的大型装置（2022 年 11 月 19 日至 2023 年 10 月 29 日），追问一台机器看过 MoMA 的藏品后会梦见什么。工作室用 StyleGAN2-ADA 在 138,151 件跨越两百多年的藏品数据上训练模型，16 分钟的主作品在其潜空间中持续穿行，按邻近潜坐标的密度为连接着色。",
+   "idea_en": "A museum's collection, turned into a latent space you can watch dreaming.",
+   "idea_zh": "把一座博物馆的藏品变成一片可以看着它做梦的潜空间。",
+   "method": "StyleGAN2-ADA trained on MoMA collection images, explored with the studio's Latent Space Browser; UMAP for the 'Data Universe' work.",
+   "method_zh": "在 MoMA 藏品图像上训练 StyleGAN2-ADA，用工作室的 Latent Space Browser 探索；《Data Universe》部分使用 UMAP。",
+   "note": "Spectacular rather than analytic; included for its explicit use of a model's latent space as the work.",
+   "note_zh": "它更重视觉奇观而非分析；收录是因为作品明确以模型的潜空间本身为对象。",
+   "keywords": [
+    "latent space",
+    "StyleGAN2-ADA",
+    "MoMA",
+    "Machine Hallucinations"
+   ],
+   "source_url": "https://refikanadol.com/works/unsupervised/",
+   "video": {
+    "url": "https://vimeo.com/778348607",
+    "credit": "Refik Anadol"
+   },
+   "verified": "page (refikanadol.com) + Vimeo 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://sofiacrespo.com/wp-content/uploads/2024/08/SOFIA-CRESPO-2018-2022-neural-zoo-trinity_9542.jpg",
+     "kind": "og",
+     "credit": "Sofia Crespo, Neural Zoo (2018-2022)",
+     "licence": "© Sofia Crespo, from the project page",
+     "source": "https://sofiacrespo.com/neural-zoo/"
+    }
+   ],
+   "id": "crespo-2018-neural-zoo",
+   "title": "Neural Zoo",
+   "year": 2018,
+   "authors": "Sofia Crespo",
+   "groups": [
+    "sofia-crespo"
+   ],
+   "kind": "artwork",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "An ongoing series (2018-2022) of creatures and plants that look like nature but are not: convolutional networks recombine the textures and forms they have learned from images of real species into speculative specimens. Crespo frames it as a study of creativity as 'recombination of known elements into novel ones'. Shown at, among others, the Deutsches Hygiene-Museum (2021-22) and Ulsan Art Museum (2024).",
+   "description_zh": "一个持续的系列（2018–2022）：画中的生物和植物看起来像自然，却并不存在。卷积神经网络把从真实物种图像中学到的纹理与形态重新组合成推测性的标本。Crespo 把它看作对创造力的研究，即“把已知元素重组为新事物”。曾在德国卫生博物馆（2021–22）、蔚山美术馆（2024）等地展出。",
+   "idea_en": "A natural history of what a network learned nature looks like.",
+   "idea_zh": "一部关于“网络以为自然长什么样”的博物志。",
+   "method": "CNN-based texture and image synthesis from species image datasets.",
+   "method_zh": "基于物种图像数据集的 CNN 纹理与图像合成。",
+   "note": "Closer to generative art than to network analysis; included as a widely shown example of art built from a network's learned features.",
+   "note_zh": "比起网络分析，它更接近生成艺术；收录是因为它是基于网络习得特征创作、展出很广的代表作。",
+   "keywords": [
+    "speculative nature",
+    "CNN",
+    "texture synthesis",
+    "Entangled Others"
+   ],
+   "source_url": "https://sofiacrespo.com/neural-zoo/",
+   "verified": "page (sofiacrespo.com) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [
+    "interp"
+   ],
+   "code_url": "https://github.com/goodfire-ai/sdxl-turbo-interpretability",
+   "demo_url": "https://paint.goodfire.ai/",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://www.goodfire.com/_astro/paint-new-objects.Y0Tujip4.gif",
+     "kind": "og",
+     "credit": "Goodfire 2025, Painting with concepts: painting new objects (animation)",
+     "licence": "© Goodfire, from the project page",
+     "source": "https://www.goodfire.com/blog/painting-with-concepts"
+    }
+   ],
+   "id": "goodfire-2025-paint-with-ember",
+   "title": "Paint with Ember (Painting with concepts using diffusion model latents)",
+   "year": 2025,
+   "date": "2025-05-27",
+   "authors": "Nick Cammarata, Mark Bissell, Nam Nguyen, Max Loeffler, … Daniel Balsam (Goodfire)",
+   "groups": [
+    "goodfire"
+   ],
+   "kind": "tool",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A public image tool that replaces the prompt box with a canvas wired to the internal features of an image model: users paint, drag and erase concepts at locations on a 16x16 grid. It reads SDXL-Turbo's down.2.1 block with a BatchTopK sparse autoencoder (10,240 features, k=10) and groups features into 3-8 'concepts' per image with non-negative matrix factorisation.",
+   "description_zh": "一个公开的图像工具，用一块连接到图像模型内部特征的画布取代提示词输入框：用户可以在 16×16 网格上的任意位置绘制、拖动和擦除“概念”。它用 BatchTopK 稀疏自编码器（10,240 个特征，k=10）读取 SDXL-Turbo 的 down.2.1 模块，再用非负矩阵分解把特征归并为每张图 3–8 个“概念”。",
+   "idea_en": "Paint directly with a model's features instead of describing them in words.",
+   "idea_zh": "直接用模型的特征作画，而不是用文字去描述。",
+   "method": "SAE on SDXL-Turbo activations (building on Surkov et al.), NMF factors, spatial editing of feature activations during generation.",
+   "method_zh": "在 SDXL-Turbo 激活上训练稀疏自编码器（基于 Surkov 等人的工作），以 NMF 归并因子，并在生成过程中按空间位置编辑特征激活。",
+   "note": "A tool rather than an artwork, but the clearest case so far of sparse-autoencoder features used as an artistic medium. No exhibited artwork using SAE features or steering vectors could be verified for this batch.",
+   "note_zh": "它是工具而非艺术品，却是迄今把稀疏自编码器特征用作艺术媒介的最清楚的例子。本批次未能核实任何以 SAE 特征或 steering 向量为媒介的展出作品。",
+   "keywords": [
+    "sparse autoencoder",
+    "SDXL-Turbo",
+    "feature painting",
+    "Goodfire"
+   ],
+   "source_url": "https://www.goodfire.com/blog/painting-with-concepts",
+   "verified": "page (Goodfire blog) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "sub": "machine",
+   "status": "other",
+   "access": "in-silico",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://thecvf-art.com/images/2026/nick-oh/art_6a130d88b9f78.png",
+     "kind": "og",
+     "credit": "Nick Oh & Alex Park, LeNet-1 (2026), CVPR Art Gallery",
+     "licence": "© Nick Oh & Alex Park, from the project page",
+     "source": "https://thecvf-art.com/project.php?year=2026&artist=nick-oh&id=992"
+    }
+   ],
+   "id": "oh-2026-lenet-1",
+   "title": "LeNet-1",
+   "year": 2026,
+   "authors": "Nick Oh, Alex Park (socius labs)",
+   "groups": [
+    "socius-labs"
+   ],
+   "kind": "artwork",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A 1989 convolutional network, LeNet-1, rebuilt layer for layer as a sculpture of transparent circuit boards and individually addressable LEDs. As it loops through handwritten digits, each digit passes through the structure in slow light and the activations rise and fall as brightness; architecture, layer sizes and order of operations follow the original paper. Shortlisted in the CVPR 2026 Art Gallery.",
+   "description_zh": "把 1989 年的卷积网络 LeNet-1 逐层重建为一件雕塑：透明电路板加上可单独寻址的 LED。它循环识别手写数字，每个数字以缓慢的光穿过整个结构，激活以亮度起伏呈现；网络结构、各层尺寸与运算顺序都依照原论文。入围 CVPR 2026 艺术展。",
+   "idea_en": "Not a sculpture of a neural network: a neural network that happens to be a sculpture.",
+   "idea_zh": "不是“像神经网络的雕塑”，而是“恰好是一件雕塑的神经网络”。",
+   "method": "The original LeNet-1 architecture (28x28 input, four hidden layers, ten outputs) computed in embedded hardware with activations shown as LED brightness.",
+   "method_zh": "在嵌入式硬件上运行原始 LeNet-1 结构（28×28 输入、四个隐藏层、十个输出），以 LED 亮度显示激活。",
+   "keywords": [
+    "LeNet",
+    "physical computing",
+    "activation visualisation",
+    "CVPR Art Gallery"
+   ],
+   "source_url": "https://thecvf-art.com/project.php?year=2026&artist=nick-oh&id=992",
+   "video": {
+    "url": "https://vimeo.com/1195133272",
+    "credit": "Nick Oh / socius labs"
+   },
+   "verified": "page (CVPR Art Gallery 2026 + Le Random editorial 2026-06-01) 2026-12-21"
+  }
+ ],
+ "leads": [
+  {
+   "title": "Multimodal Neurons in Artificial Neural Networks (Distill 2021)",
+   "url": "https://distill.pub/2021/multimodal-neurons/",
+   "why": "Neuron-level feature visualisations of CLIP (e.g. a 'Spider-Man' neuron) widely used as images; not in the repo yet. Better placed in interp than art.",
+   "status": "open"
+  },
+  {
+   "title": "The Building Blocks of Interpretability (Distill 2018)",
+   "url": "https://distill.pub/2018/building-blocks/",
+   "why": "Interactive interfaces combining feature visualisation and attribution; companion to Feature Visualization. Interp rather than art.",
+   "status": "open"
+  },
+  {
+   "title": "Gene Kogan / Mike Tyka early DeepDream feedback videos (2015)",
+   "url": "https://grayarea.org/event/deepdream-the-art-of-neural-networks/",
+   "why": "Mike Tyka's DeepDream prints and zoom videos were central to the 2016 show; a dedicated Tyka entry needs his own page verified.",
+   "status": "open"
+  },
+  {
+   "title": "Daniel Ambrosi, Dreamscapes (2016-)",
+   "url": "https://www.danielambrosi.com/",
+   "why": "Large panoramic landscapes processed with a modified DeepDream; artist site returned a bot wall, so details could not be read from his own page.",
+   "status": "open"
+  },
+  {
+   "title": "Google Gradient Canvas (Dec 2025)",
+   "url": "https://blog.google/technology/ai/google-gradient-canvas-ai-art/",
+   "why": "DeepDream 10-year commission show; individual works are not described as looking inside networks. Check works by Paglen and Anadol there.",
+   "status": "open"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Golden Gate Claude (Anthropic 2024)",
+   "url": "https://www.anthropic.com/news/golden-gate-claude",
+   "why_dropped": "duplicate of anthropic-2024-golden-gate-claude (interp/steering)",
+   "from": "search"
+  },
+  {
+   "title": "Neuronpedia feature steering",
+   "url": "https://www.neuronpedia.org/",
+   "why_dropped": "duplicate of neuronpedia-2026-platform (interp/features)",
+   "from": "search"
+  },
+  {
+   "title": "Anna Ridler, Myriad (Tulips) (2018)",
+   "url": "https://annaridler.com/works/myriad-tulips",
+   "why_dropped": "off-topic: about dataset making and labour, not looking inside a network",
+   "from": "search"
+  },
+  {
+   "title": "Memo Akten, Deep Minds (2026)",
+   "url": "https://memo.tv/projects/2026/deep-minds/",
+   "why_dropped": "off-topic: uses latent diffusion as a tool; the page says nothing about network internals",
+   "from": "search"
+  },
+  {
+   "title": "Holly Herndon (Spawn / PROTO / Holly+)",
+   "url": "https://www.hollyherndon.com/",
+   "why_dropped": "off-topic for 'network as brain': voice models and training data, not internal features; not researched further",
+   "from": "search"
+  },
+  {
+   "title": "MoMA exhibition page for Refik Anadol: Unsupervised",
+   "url": "https://www.moma.org/calendar/exhibitions/5535",
+   "why_dropped": "403 to scripts; the artist's own page and MoMA's Vimeo-hosted video were used instead",
+   "from": "search"
+  },
+  {
+   "title": "Interpretability art 2023-2026 using SAE features or steering vectors",
+   "url": "",
+   "why_dropped": "could not verify: several searches found only research papers (e.g. LouvreSAE, ICCC 2026 steering), no exhibited artwork; Goodfire's Paint with Ember included as the nearest verified case",
+   "from": "search"
+  },
+  {
+   "title": "Medium post 'Perception Engines' (Tom White)",
+   "url": "https://medium.com/artists-and-machine-intelligence/perception-engines-8a46bc598d57",
+   "why_dropped": "403 to scripts; used drib.net and arXiv:1912.04217 instead",
+   "from": "search"
+  }
+ ]
+}

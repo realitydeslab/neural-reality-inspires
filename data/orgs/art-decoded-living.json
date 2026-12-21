@@ -1,0 +1,179 @@
+{
+ "batch": "art-decoded-living",
+ "orgs": [
+  {
+   "id": "pierre-huyghe",
+   "name": "Pierre Huyghe",
+   "type": "artist",
+   "fields": [
+    "art",
+    "decoding"
+   ],
+   "people": [
+    "Pierre Huyghe"
+   ],
+   "based": "Paris / New York",
+   "based_zh": "巴黎 / 纽约",
+   "description": "Artist who builds porous, contingent environments of living and non-living agents; since UUmwelt (2018) he has worked with the Kamitani Lab's deep image reconstruction of mental images from fMRI.",
+   "description_zh": "艺术家，营造由生命与非生命主体共同演化的、开放而不确定的环境；自《UUmwelt》（2018）起，与 Kamitani Lab 合作，使用基于 fMRI 的心像深度图像重建。",
+   "note": "Start with UUmwelt (Serpentine 2018), then Of Ideal and Annlee – UUmwelt from Liminal (2024).",
+   "note_zh": "先看《UUmwelt》（Serpentine 2018），再看《Of Ideal》以及《Liminal》（2024）中的《Annlee – UUmwelt》。",
+   "known_for": [
+    "UUmwelt (2018)",
+    "Of Ideal (2019–)",
+    "Mind's Eye (2021)",
+    "Liminal (2024)"
+   ],
+   "url": "https://www.estherschipper.com/artists/41-pierre-huyghe/"
+  },
+  {
+   "id": "guy-ben-ary",
+   "name": "Guy Ben-Ary",
+   "type": "artist",
+   "fields": [
+    "art",
+    "organoid"
+   ],
+   "people": [
+    "Guy Ben-Ary"
+   ],
+   "based": "Perth, AU",
+   "based_zh": "珀斯，澳大利亚",
+   "description": "Perth-based artist and researcher at SymbioticA (University of Western Australia) who has made semi-living artworks from cultured neurons and organoids for over two decades, from MEART to Revivification.",
+   "description_zh": "常驻珀斯的艺术家与研究者，任职于西澳大学 SymbioticA；二十多年来用培养神经元和类器官创作半活体艺术，从 MEART 到 Revivification。",
+   "note": "The central figure of the 'living neurons as artists' line; his site documents every project with video.",
+   "note_zh": "“作为艺术家的活体神经元”这条线的核心人物；他的网站为每个项目都提供了视频记录。",
+   "known_for": [
+    "MEART (2001–2007)",
+    "Silent Barrage (2009)",
+    "cellF (2015)",
+    "Revivification (2025)"
+   ],
+   "url": "https://guybenary.com",
+   "image": {
+    "url": "https://www.guybenary.com/images/bio-hero.jpg",
+    "kind": "lab",
+    "credit": "Guy Ben-Ary",
+    "licence": "© Guy Ben-Ary, from the artist's page",
+    "source": "https://guybenary.com"
+   }
+  },
+  {
+   "id": "symbiotica",
+   "name": "SymbioticA (University of Western Australia)",
+   "type": "lab",
+   "fields": [
+    "art",
+    "organoid"
+   ],
+   "people": [
+    "Guy Ben-Ary"
+   ],
+   "based": "Perth, AU",
+   "based_zh": "珀斯，澳大利亚",
+   "description": "An artistic laboratory at the University of Western Australia dedicated to research, learning and hands-on engagement with the life sciences; home of MEART, cellF and Revivification.",
+   "description_zh": "西澳大学的艺术实验室，致力于生命科学的研究、学习和动手实践；MEART、cellF 和 Revivification 都出自这里。",
+   "known_for": [
+    "MEART – The Semi-Living Artist",
+    "cellF"
+   ],
+   "url": "https://www.symbiotica.uwa.edu.au/"
+  },
+  {
+   "id": "potter-lab",
+   "name": "Steve M. Potter Lab (Georgia Tech)",
+   "type": "lab",
+   "fields": [
+    "art",
+    "organoid"
+   ],
+   "people": [
+    "Steve M. Potter"
+   ],
+   "based": "Atlanta, US",
+   "based_zh": "亚特兰大，美国",
+   "description": "Neuroengineering lab that grew neural cultures on multi-electrode arrays and embodied them in 'animats' and robots; it hosted the living 'brain' of MEART and Silent Barrage.",
+   "description_zh": "神经工程实验室，在多电极阵列上培养神经元，并把它们接入“animat”和机器人；MEART 与 Silent Barrage 的活体“大脑”就养在这里。",
+   "known_for": [
+    "MEART: The semi-living artist (Frontiers in Neurorobotics 2007)",
+    "Animats"
+   ],
+   "url": "https://potterlab.org/",
+   "image": {
+    "url": "https://i0.wp.com/potterlab.org/wp-content/uploads/2020/10/SteveholdingMEA.jpg?resize=273%2C399&ssl=1",
+    "kind": "lab",
+    "credit": "Steve Potter holding a multi-electrode array",
+    "licence": "© Steve M. Potter Lab, from the lab page",
+    "source": "https://potterlab.org/"
+   }
+  },
+  {
+   "id": "daito-manabe",
+   "name": "Daito Manabe (Rhizomatiks / Studio Daito Manabe)",
+   "type": "artist",
+   "fields": [
+    "art",
+    "decoding",
+    "organoid"
+   ],
+   "people": [
+    "Daito Manabe"
+   ],
+   "based": "Tokyo, JP",
+   "based_zh": "东京，日本",
+   "description": "Tokyo-born (1976) artist, programmer and DJ who founded Rhizomatiks in 2006; he has worked on brain decoding with Yukiyasu Kamitani since 2014 and on cerebral organoids with SoftBank and the University of Tokyo since 2022.",
+   "description_zh": "1976 年生于东京的艺术家、程序员和 DJ，2006 年创立 Rhizomatiks；自 2014 年起与 Kamitani 合作研究脑解码，自 2022 年起与软银和东京大学合作研究大脑类器官。",
+   "note": "Bridges both decoded images (dissonant imaginary) and living tissue (Brain Processing Unit).",
+   "note_zh": "同时跨越解码图像（dissonant imaginary）与活体组织（Brain Processing Unit）两条线。",
+   "known_for": [
+    "dissonant imaginary (2018)",
+    "morphecore (2020)",
+    "Brain Processing Unit (2025)"
+   ],
+   "url": "https://www.daito.ws"
+  },
+  {
+   "id": "obvious",
+   "name": "Obvious",
+   "type": "artist",
+   "fields": [
+    "art",
+    "decoding"
+   ],
+   "people": [
+    "Hugo Caselles-Dupré"
+   ],
+   "based": "Paris, FR",
+   "based_zh": "巴黎，法国",
+   "description": "French art collective working with AI, known for the AI-generated work it sold at Christie's in 2018; its IMAGINE series (2024) reconstructs the artists' imagined paintings from fMRI with a Mind-to-Image model.",
+   "description_zh": "使用 AI 创作的法国艺术团体，因 2018 年在佳士得拍出 AI 生成作品而知名；其《IMAGINE》系列（2024）用 Mind-to-Image 模型从 fMRI 重建成员想象中的画作。",
+   "known_for": [
+    "IMAGINE (2024)",
+    "Mind-to-Image (2024)"
+   ],
+   "url": "https://www.obvious-art.com"
+  },
+  {
+   "id": "greg-dunn",
+   "name": "Greg Dunn (Greg A. Dunn Design)",
+   "type": "artist",
+   "fields": [
+    "art",
+    "connectome"
+   ],
+   "people": [
+    "Greg Dunn",
+    "Brian Edwards"
+   ],
+   "based": "Philadelphia, US / Sofia, BG",
+   "based_zh": "费城，美国 / 索非亚，保加利亚",
+   "description": "Neuroscientist-turned-artist whose ink paintings, gold-leaf works and reflective microetchings (invented with physicist Brian Edwards) depict neurons and brain circuits with scientific accuracy.",
+   "description_zh": "由神经科学家转为艺术家，其水墨画、金箔作品以及与物理学家 Brian Edwards 共同发明的反射微蚀刻，以科学上准确的方式描绘神经元与脑回路。",
+   "known_for": [
+    "Self Reflected (2016)",
+    "Brainbow Hippocampus (2014)"
+   ],
+   "url": "https://www.gregadunn.com"
+  }
+ ]
+}

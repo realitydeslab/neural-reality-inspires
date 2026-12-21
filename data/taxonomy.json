@@ -676,6 +676,71 @@
      "desc_zh": "关于可被读取、复制或翻译的心智的小说与推想。"
     }
    ]
+  },
+  {
+   "id": "art",
+   "en": "Neural Art",
+   "zh": "神经艺术",
+   "desc_en": "Art made with these technologies, not only about them: brainwave music since Alvin Lucier's 1965 alpha-wave concert, installations and performances driven by EEG, artworks built on fMRI decoding of mental images, living neurons and organoids that draw and play, art read out of neural networks treated as brains, connectomes turned into images, and works made by people who use a brain–computer interface.",
+   "desc_zh": "用这些技术做出来的艺术，而不只是关于它们的艺术：从 Alvin Lucier 1965 年的 α 波音乐会开始的脑波音乐，由 EEG 驱动的装置与表演，建立在 fMRI 心像解码之上的作品，会画画、会演奏的活体神经元与类器官，把神经网络当作大脑来读取的艺术，被转化为图像的连接组，以及脑机接口使用者自己的创作。",
+   "subs": [
+    {
+     "id": "sound",
+     "en": "Brainwave music & sound",
+     "zh": "脑波音乐与声音",
+     "desc_en": "Concerts, compositions and instruments played with EEG and other brain signals, from Lucier and Rosenboom to brain–computer music interfaces.",
+     "desc_zh": "用 EEG 等脑信号演奏的音乐会、作品与乐器，从 Lucier、Rosenboom 到脑机音乐接口。"
+    },
+    {
+     "id": "visual",
+     "en": "Brain-data visuals & installations",
+     "zh": "脑数据视觉与装置",
+     "desc_en": "Images, sculptures, light and spaces generated from recorded brain activity.",
+     "desc_zh": "由记录到的脑活动生成的图像、雕塑、光与空间。"
+    },
+    {
+     "id": "decoded",
+     "en": "Decoded minds & dream images",
+     "zh": "被解码的心智与梦境图像",
+     "desc_en": "Artworks built on fMRI or EEG reconstructions of what someone sees, imagines or dreams.",
+     "desc_zh": "建立在 fMRI 或 EEG 对所见、所想、所梦之重建上的作品。"
+    },
+    {
+     "id": "performance",
+     "en": "Performance & shared brains",
+     "zh": "表演与共享的大脑",
+     "desc_en": "Live works in which performers and audiences are wired up, from mutual gaze to brain operas and synchronised crowds.",
+     "desc_zh": "表演者与观众接上设备的现场作品，从相互凝视到脑歌剧与同步的人群。"
+    },
+    {
+     "id": "living",
+     "en": "Living neurons as artists",
+     "zh": "作为艺术家的活体神经元",
+     "desc_en": "Semi-living artworks: cultured neurons and organoids that draw, play or listen.",
+     "desc_zh": "半活体艺术：会画画、演奏或聆听的培养神经元与类器官。"
+    },
+    {
+     "id": "machine",
+     "en": "Neural networks as brains",
+     "zh": "作为大脑的神经网络",
+     "desc_en": "Art made by looking inside artificial networks the way neuroscience looks inside brains: dreams, features and latent spaces.",
+     "desc_zh": "像神经科学观察大脑那样观察人工网络而做出的艺术：梦境、特征与潜空间。"
+    },
+    {
+     "id": "connectome",
+     "en": "Connectomes & neuroimaging as art",
+     "zh": "作为艺术的连接组与神经影像",
+     "desc_en": "Wiring diagrams, cell labelling and brain scans turned into images, prints and films.",
+     "desc_zh": "把接线图、细胞标记与脑扫描转化为图像、版画与影片。"
+    },
+    {
+     "id": "bci",
+     "en": "Art by BCI users",
+     "zh": "脑机接口使用者的创作",
+     "desc_en": "Paintings, music and writing made by people who create through a brain–computer interface.",
+     "desc_zh": "通过脑机接口进行创作的人所完成的绘画、音乐与文字。"
+    }
+   ]
   }
  ],
  "field_groups": [
@@ -718,6 +783,14 @@
     "weights",
     "organoid",
     "society"
+   ]
+  },
+  {
+   "id": "art",
+   "en": "Art made with it",
+   "zh": "用它创作的艺术",
+   "fields": [
+    "art"
    ]
   }
  ],
@@ -975,6 +1048,26 @@
    "book",
    "Book / fiction",
    "书籍与小说"
+  ],
+  [
+   "artwork",
+   "Artwork / installation",
+   "艺术作品与装置"
+  ],
+  [
+   "performance",
+   "Performance / concert",
+   "表演与音乐会"
+  ],
+  [
+   "music",
+   "Music / sound work",
+   "音乐与声音作品"
+  ],
+  [
+   "film",
+   "Film / moving image",
+   "影片与影像"
   ]
  ],
  "status": [
@@ -1029,6 +1122,13 @@
    "数据集与资源",
    "Shared data, benchmarks and tools.",
    "共享数据、基准与工具。"
+  ],
+  [
+   "artist",
+   "Artists & studios",
+   "艺术家与工作室",
+   "Artists, studios and art–science labs making work with brains and neural networks.",
+   "用大脑与神经网络创作的艺术家、工作室与艺术科学实验室。"
   ],
   [
    "venue",

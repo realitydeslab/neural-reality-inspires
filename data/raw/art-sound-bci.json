@@ -1,0 +1,1107 @@
+{
+ "batch": "art-sound-bci",
+ "works": [
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "alpha waves",
+    "brainwave music",
+    "biofeedback",
+    "percussion",
+    "Edmond Dewan",
+    "John Cage"
+   ],
+   "source_url": "https://daily.redbullmusicacademy.com/2017/05/alvin-lucier-music-for-solo-performer/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/AlvinLucier-MusicForSoloPerformer-DenHaag2010.jpg/1280px-AlvinLucier-MusicForSoloPerformer-DenHaag2010.jpg",
+     "kind": "photo",
+     "credit": "Pablo Sanz Almoguera (pablosanz), Wikimedia Commons: Alvin Lucier rehearsing Music for Solo Performer, Dag in de Branding, The Hague, 2010",
+     "licence": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:AlvinLucier-MusicForSoloPerformer-DenHaag2010.jpg"
+    }
+   ],
+   "collections": [],
+   "groups": [
+    "alvin-lucier"
+   ],
+   "id": "lucier-1965-music-for-solo-performer",
+   "title": "Music for Solo Performer",
+   "year": 1965,
+   "date": "1965-05-05",
+   "authors": "Alvin Lucier",
+   "sub": "sound",
+   "kind": "performance",
+   "systems": [
+    "human"
+   ],
+   "description": "The first concert piece made with amplified brainwaves, premiered on 5 May 1965 at the Rose Art Museum, Brandeis University, with John Cage moving the signal between instruments. Electrodes on the seated performer's head pick up alpha waves, which are amplified, band-pass filtered (9–15 Hz) and sent to loudspeakers coupled to timpani, bass drums, gongs, cymbals and other percussion, so that the alpha energy makes them sound.",
+   "description_zh": "第一部用放大脑电波演奏的音乐会作品，1965 年 5 月 5 日在 Brandeis 大学 Rose Art Museum 首演，由 John Cage 负责把信号在各件乐器之间调度。电极从静坐的表演者头上拾取 α 波，经放大和 9–15 Hz 带通滤波后送进贴在定音鼓、大鼓、锣、镲等打击乐器上的扬声器，让 α 波的能量把这些乐器震响。",
+   "idea_en": "Sit still, close your eyes, and your alpha waves play the drums.",
+   "idea_zh": "静坐闭眼，α 波就会去敲鼓。",
+   "method": "Scalp electrodes, two Tektronix preamplifiers and a 9–15 Hz band-pass filter (equipment lent by physicist Edmond Dewan) drive loudspeakers resting on percussion instruments.",
+   "method_zh": "头皮电极、两台 Tektronix 前置放大器和一台 9–15 Hz 带通滤波器（设备由物理学家 Edmond Dewan 提供），驱动放在打击乐器上的扬声器。",
+   "note": "The founding work of brainwave music; the performer's task is to stop trying, since alpha appears with eyes closed and attention released. The photo shows Lucier rehearsing the piece in The Hague in 2010.",
+   "note_zh": "脑波音乐的开山之作；表演者要做的是“不用力”，因为 α 波在闭眼、放松注意时才出现。配图是 Lucier 2010 年在海牙排练这部作品。",
+   "verified": "page (Red Bull Music Academy Daily article; IRCAM work page; Wikimedia Commons file page) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "Moog synthesizer",
+    "biofeedback",
+    "Musica Elettronica Viva",
+    "alpha waves",
+    "Barbara Mayfield"
+   ],
+   "source_url": "https://brahms.ircam.fr/en/work/in-tune",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "groups": [
+    "richard-teitelbaum"
+   ],
+   "id": "teitelbaum-1968-in-tune",
+   "title": "In Tune",
+   "year": 1968,
+   "date": "1968-12-04",
+   "authors": "Richard Teitelbaum",
+   "sub": "sound",
+   "kind": "performance",
+   "systems": [
+    "human"
+   ],
+   "description": "A piece 'for amplified brainwaves, heartbeats, breath and Moog synthesizer', premiered on 4 December 1968 at St Paul's American Church in Rome and played again on 25 June 1969 at the American Academy in Rome, where two subjects' signals also fed collective improvisations by Musica Elettronica Viva. The performer's alpha and beta waves were routed into the Moog so the EEG changed sound parameters directly, while Teitelbaum improvised the larger structure; Barbara Mayfield was the brainwave performer for most performances.",
+   "description_zh": "一部“为放大的脑电波、心跳、呼吸与 Moog 合成器”而作的作品，1968 年 12 月 4 日在罗马 St Paul's American Church 首演，1969 年 6 月 25 日在罗马美国学院再演，那一次两位受试者的信号还被用于 Musica Elettronica Viva 的集体即兴。表演者的 α 与 β 波被接入 Moog 合成器，直接改变声音参数，Teitelbaum 则即兴决定更高层的结构；大多数演出中的脑波表演者是 Barbara Mayfield。",
+   "idea_en": "Wire a listener's brain into a synthesizer and improvise around it.",
+   "idea_zh": "把一个人的大脑接进合成器，再围绕它即兴。",
+   "method": "Amplified EEG (alpha and beta), heartbeat and breath used as control signals inside a Moog synthesizer, with the composer improvising on top.",
+   "method_zh": "把放大后的 EEG（α 与 β 波）、心跳和呼吸作为 Moog 合成器内部的控制信号，作曲家在其上即兴。",
+   "note": "Sources differ on the first date: Wikipedia says late 1967, IRCAM lists composition and premiere in 1968; this entry follows IRCAM. The schematic was published in Rosenboom's Biofeedback and the Arts (1976). No openly licensed image of the piece was found.",
+   "note_zh": "首演年份各处说法不一：Wikipedia 说是 1967 年底，IRCAM 记为 1968 年创作并首演，本条依 IRCAM。电路图收在 Rosenboom 编的 Biofeedback and the Arts（1976）中。没有找到这部作品的开放许可图片。",
+   "verified": "page (IRCAM work page; Wikipedia) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "brainwave quartet",
+    "Muse",
+    "biofeedback",
+    "resonance",
+    "Deviant Resonances"
+   ],
+   "source_url": "https://davidrosenboom.com/compositions",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/5c11836af407b49fcf28218b/1544723152425-8GA2OM0MBTPV84JH49LT/JAMU-performance-close-shot-1.jpg",
+     "kind": "og",
+     "credit": "Photo: Mark Bobak; Portable Gold and Philosophers' Stones (Deviant Resonances) at JAMU, Brno, from davidrosenboom.com",
+     "licence": "© David Rosenboom, from the project page",
+     "source": "https://davidrosenboom.com/compositions"
+    }
+   ],
+   "collections": [],
+   "groups": [
+    "david-rosenboom"
+   ],
+   "id": "rosenboom-1972-portable-gold-and-philosophers-stones",
+   "title": "Portable Gold and Philosophers' Stones",
+   "year": 1972,
+   "authors": "David Rosenboom",
+   "sub": "sound",
+   "kind": "music",
+   "systems": [
+    "human"
+   ],
+   "description": "A brainwave work in two 1972 versions, '(Music with Trills)' for one or two brainwave performers and '(Music from Brains in Fours)' for four, whose scores appeared in Rosenboom's Biofeedback and the Arts. Resonant coincidences detected among the performers' brainwaves are fed into custom live-electronic circuits to grow musical form. Rosenboom made a third version, '(Deviant Resonances)', in 2015 with Muse wireless EEG headbands, computer music software and a keyboard, performed among others at the Centre Pompidou-Metz and Gray Area in San Francisco.",
+   "description_zh": "一部脑波作品，1972 年有两个版本：为一到两位脑波表演者而作的“(Music with Trills)”和为四人而作的“(Music from Brains in Fours)”，乐谱收在 Rosenboom 的 Biofeedback and the Arts 中。系统在表演者脑波之间检测共振的巧合，把它们送入定制的现场电子电路，由此生长出音乐形式。2015 年 Rosenboom 用 Muse 无线 EEG 头带、电脑音乐软件和键盘做了第三个版本“(Deviant Resonances)”，曾在 Centre Pompidou-Metz、旧金山 Gray Area 等地演出。",
+   "idea_en": "Music grows from moments when several brains happen to resonate together.",
+   "idea_zh": "当几颗大脑恰好同频共振时，音乐就从那里长出来。",
+   "method": "EEG spectral components from one to four performers; coincidences among them control live electronics (1972) or computer music software with Muse headbands (2015).",
+   "method_zh": "提取一到四位表演者 EEG 的频谱成分，用它们之间的巧合控制现场电子电路（1972）或配合 Muse 头带的电脑音乐软件（2015）。",
+   "note": "The video is the composer's own recording of a 2017 performance at the CalArts Digital Arts Expo.",
+   "note_zh": "视频是作曲家本人上传的 2017 年 CalArts Digital Arts Expo 演出录像。",
+   "video": {
+    "url": "https://vimeo.com/239325478",
+    "credit": "David Rosenboom"
+   },
+   "verified": "page (davidrosenboom.com compositions pages) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "event-related potentials",
+    "self-organizing form",
+    "brainwave music",
+    "Black Truffle",
+    "Western Front"
+   ],
+   "source_url": "https://davidrosenboom.com/compositions-19711980",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/5c11836af407b49fcf28218b/1544733262091-GDQHWN18IFZB669O1L8H/On-Being-Invis-Syst.jpg",
+     "kind": "og",
+     "credit": "David Rosenboom, system diagram for On Being Invisible, from davidrosenboom.com",
+     "licence": "© David Rosenboom, from the project page",
+     "source": "https://davidrosenboom.com/compositions-19711980"
+    }
+   ],
+   "collections": [],
+   "groups": [
+    "david-rosenboom"
+   ],
+   "id": "rosenboom-1977-on-being-invisible",
+   "title": "On Being Invisible",
+   "year": 1977,
+   "authors": "David Rosenboom",
+   "sub": "sound",
+   "kind": "music",
+   "systems": [
+    "human"
+   ],
+   "description": "Composed 1976–77, a 'self-organizing musical form for soloist with computer assisted brain signal analysis capable of extracting auditory event related potentials (ERPs) and spectral information' and an interactive electronic music system. The performer's brain responses to the sounds the system makes feed back into how the music is structured. A 1977 live performance at the Western Front, Vancouver, was released in 2019 on the 2LP Brainwave Music (Black Truffle, BT048).",
+   "description_zh": "1976–77 年创作，作曲家称之为“为独奏者而作的自组织音乐形式”，配有能提取听觉事件相关电位（ERP）和频谱信息的计算机辅助脑信号分析，以及一套交互式电子音乐系统。表演者大脑对系统发出声音的反应，又反过来决定音乐的结构。1977 年在温哥华 Western Front 的现场录音于 2019 年收入双张黑胶 Brainwave Music（Black Truffle，BT048）。",
+   "idea_en": "The music listens to how the brain listens to it, and reorganises itself.",
+   "idea_zh": "音乐倾听大脑如何倾听它，并据此重组自己。",
+   "method": "Real-time EEG analysis extracting auditory ERPs and spectral features, driving a rule-based model of perception and a structure generator.",
+   "method_zh": "实时 EEG 分析，提取听觉 ERP 与频谱特征，驱动基于规则的感知模型与结构生成器。",
+   "note": "The image is the system diagram from the composer's page (input analysis, model of perception, structure generator). The score is in the Leonardo monograph Extended Musical Interface with the Human Nervous System.",
+   "note_zh": "配图是作曲家网页上的系统图（输入分析、感知模型、结构生成器）。乐谱收在 Leonardo 专著 Extended Musical Interface with the Human Nervous System 中。",
+   "verified": "page (davidrosenboom.com Compositions 1971–1980) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "hyperscanning",
+    "hyper-brain",
+    "EEG headsets",
+    "event-related potentials",
+    "Mainly Mozart"
+   ],
+   "source_url": "https://davidrosenboom.com/ringing-minds-premier",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/5c11836af407b49fcf28218b/1544724621136-Z3RFY24MF35EOBGP7PII/IMG_0690.jpg",
+     "kind": "og",
+     "credit": "Photo: Paula Price; Ringing Minds, from davidrosenboom.com",
+     "licence": "© David Rosenboom, from the project page",
+     "source": "https://davidrosenboom.com/compositions"
+    }
+   ],
+   "collections": [],
+   "groups": [
+    "david-rosenboom"
+   ],
+   "id": "rosenboom-2014-ringing-minds",
+   "title": "Ringing Minds",
+   "year": 2014,
+   "date": "2014-05-31",
+   "authors": "David Rosenboom, Tim Mullen, Alexander Khalil",
+   "sub": "sound",
+   "kind": "performance",
+   "systems": [
+    "human"
+   ],
+   "description": "Premiered on 31 May 2014 at Mainly Mozart's 'Mozart and the Mind' festival in La Jolla, California, and billed as Rosenboom's first brainwave piece since 1995. Four 'active imaginative listeners' wear EEG headsets designed by Tim Mullen, and their signals are analysed as one 'hyper-brain': principal oscillation patterns and spatially averaged event-related potentials drive a sound-resonator field, while two musicians on lithophone and electric violin play into the loop.",
+   "description_zh": "2014 年 5 月 31 日在加州 La Jolla 的 Mainly Mozart“Mozart and the Mind”音乐节首演，被称为 Rosenboom 自 1995 年以来的第一部脑波作品。四位“主动想象的聆听者”戴着 Tim Mullen 设计的 EEG 头戴设备，他们的信号被当作一个“超脑”来分析：主振荡模式和空间平均的事件相关电位驱动一个声音共振场，另有两位乐手用石琴和电小提琴加入这个反馈回路。",
+   "idea_en": "Four listeners' brains are read as one, and that collective brain plays the room.",
+   "idea_zh": "四位聆听者的大脑被当作一个来读取，这个集体大脑演奏整个空间。",
+   "method": "Hyperscanning of four EEG headsets; principal oscillation patterns and averaged ERPs control a resonator field in closed loop with two live musicians.",
+   "method_zh": "四副 EEG 头戴设备的超扫描；用主振荡模式和平均 ERP 控制共振声场，与两位现场乐手形成闭环。",
+   "note": "Built with UCSD researchers Tim Mullen (computational neuroscience) and Alexander Khalil (ethnomusicology and cognitive science). Overlaps with the 'Performance & shared brains' sub-field.",
+   "note_zh": "与 UCSD 的 Tim Mullen（计算神经科学）和 Alexander Khalil（民族音乐学与认知科学）合作完成。与“表演与共享的大脑”子领域有交叉。",
+   "verified": "page (davidrosenboom.com Ringing Minds premiere page and Compositions page) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "NeuroSky",
+    "consumer EEG",
+    "water",
+    "cymatics",
+    "meditation"
+   ],
+   "source_url": "https://www.thelisapark.com/work/eunoia",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://static1.squarespace.com/static/5d80747c843cc1282b82d420/5d80769988353d1b2d069fb9/5d825f8b8637a727e65aabfc/1791197360049/eunoia.jpg?format=1500w",
+     "kind": "og",
+     "credit": "Lisa Park, Eunoia (2013), from thelisapark.com",
+     "licence": "© Lisa Park, from the project page",
+     "source": "https://www.thelisapark.com/work/eunoia"
+    }
+   ],
+   "collections": [],
+   "groups": [
+    "lisa-park"
+   ],
+   "id": "park-2013-eunoia",
+   "title": "Eunoia",
+   "year": 2013,
+   "authors": "Lisa Park",
+   "sub": "sound",
+   "kind": "performance",
+   "systems": [
+    "human"
+   ],
+   "description": "A 2013 performance in which Lisa Park wears a NeuroSky EEG headset and custom software turns her 'Attention' and 'Meditation' values into the volume, pitch and panning of sounds played through five speakers under aluminium plates of water, so her mental states become visible ripples. Her aim was to reach complete stillness, when no sound is heard and the water does not move.",
+   "description_zh": "2013 年的表演：Lisa Park 戴着 NeuroSky EEG 头戴设备，定制软件把她的“专注”和“冥想”数值转成声音的音量、音高和声像，通过五只放在盛水铝盘下的扬声器播放，于是她的心理状态变成了看得见的水纹。她的目标是达到完全的静止：听不到声音，水面也不再波动。",
+   "idea_en": "Calm the mind until the water stops moving.",
+   "idea_zh": "让心静到水面不再起波纹。",
+   "method": "Consumer EEG headset (NeuroSky) → Processing code → sound parameters → five speakers vibrating water in aluminium plates.",
+   "method_zh": "消费级 EEG 头戴（NeuroSky）→ Processing 程序 → 声音参数 → 五只扬声器震动铝盘中的水。",
+   "note": "Uses the headset's proprietary 'Attention'/'Meditation' indices, not raw EEG features. Programmed and sound-designed by Tony Lim; a sequel, Eunoia II, followed in 2014.",
+   "note_zh": "用的是头戴设备自带的“专注/冥想”指数，而不是原始 EEG 特征。编程与声音设计为 Tony Lim；2014 年有续作 Eunoia II。",
+   "video": {
+    "url": "https://vimeo.com/65175792",
+    "credit": "Lisa Park"
+   },
+   "verified": "page (artist's work page; Vimeo) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "BPM machine",
+    "Ghost",
+    "Drag City",
+    "Great East Japan Earthquake",
+    "requiem"
+   ],
+   "source_url": "https://www.dragcity.com/products/brain-pulse-music",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://dragcity.com/uploads/products/1940/images/782/large_DC471.jpg",
+     "kind": "og",
+     "credit": "Drag City, cover of Brain Pulse Music (DC471)",
+     "licence": "© Drag City, from the project page",
+     "source": "https://www.dragcity.com/products/brain-pulse-music"
+    }
+   ],
+   "collections": [],
+   "groups": [
+    "masaki-batoh"
+   ],
+   "id": "batoh-2012-brain-pulse-music",
+   "title": "Brain Pulse Music",
+   "year": 2012,
+   "date": "2012-02-28",
+   "authors": "Masaki Batoh",
+   "sub": "sound",
+   "kind": "music",
+   "systems": [
+    "human"
+   ],
+   "description": "An album released by Drag City on 28 February 2012 (DC471) by Masaki Batoh of the Japanese band Ghost, described as a prayer and requiem for the victims of the Great East Japan Earthquake. Part of it consists of Batoh's experiments with his BPM (Brain Pulse Music) machine, a pedal-sized box built to monitor and interact with a person's brain output; on the track 'Eye Tracking Test' two machines run at once with Tomoko Hosoi as the subject.",
+   "description_zh": "日本乐队 Ghost 的 Masaki Batoh（马头将器）2012 年 2 月 28 日由 Drag City 发行的专辑（DC471），被描述为献给东日本大地震遇难者的祈祷与安魂曲。其中一部分是 Batoh 用自制 BPM（Brain Pulse Music）机器做的实验，这台机器只有效果器踏板大小，用来监测并与人的脑电输出互动；在“Eye Tracking Test”一曲中，两台机器同时运行，受试者是 Tomoko Hosoi。",
+   "idea_en": "A home-built brain machine plays a requiem after the 2011 earthquake.",
+   "idea_zh": "一台自制的脑波机器，为 2011 年地震奏响安魂曲。",
+   "method": "A custom device reading the brain's bioelectric output and turning it into sound, recorded alongside traditional Japanese ritual melodies and instruments.",
+   "method_zh": "一台读取大脑生物电输出并转成声音的自制装置，与日本传统仪式旋律和乐器一起录制。",
+   "note": "The machine's signal chain is only described in label copy, not documented technically. Drag City also sold copies of the BPM machine.",
+   "note_zh": "这台机器的信号链只见于唱片公司的介绍文字，没有技术文档。Drag City 也出售过 BPM 机器。",
+   "verified": "page (Drag City product page) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "peer-reviewed",
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "Encephalophone",
+    "alpha rhythm",
+    "mu rhythm",
+    "music BCI",
+    "biofeedback",
+    "rehabilitation"
+   ],
+   "source_url": "https://dxarts.washington.edu/people/thomas-deuel",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b6a5/5405117/6816c6273eeb/fnhum-11-00213-g0001.jpg",
+     "kind": "figure",
+     "credit": "Deuel et al. 2017, Frontiers in Human Neuroscience, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5405117/"
+    }
+   ],
+   "collections": [],
+   "groups": [
+    "thomas-deuel"
+   ],
+   "id": "deuel-2017-encephalophone",
+   "title": "The Encephalophone: A Novel Musical Biofeedback Device using Conscious Control of Electroencephalogram (EEG)",
+   "year": 2017,
+   "date": "2017-04-26",
+   "authors": "Thomas A. Deuel, Juan Pampin, Jacob Sundstrom, Felix Darvas",
+   "sub": "sound",
+   "kind": "paper",
+   "systems": [
+    "human"
+   ],
+   "description": "A hands-free EEG instrument: alpha-band (8–12 Hz) power from the posterior dominant rhythm over visual cortex, or the mu rhythm over motor cortex, is mapped onto a musical scale that plays a synthesized piano. All 15 novice users hit target notes better than chance (19.03%): 67.1% accuracy with the visual-cortex signal and 57.1% with mu, and musical training correlated with visual-cortex accuracy.",
+   "description_zh": "一件不用动手的 EEG 乐器：把视觉皮层后部优势节律或运动皮层 μ 节律的 α 频段（8–12 Hz）功率映射到音阶上，驱动合成钢琴发声。15 位从未用过的受试者都比随机（19.03%）更准地弹中目标音：用视觉皮层信号准确率 67.1%，用 μ 节律 57.1%，且音乐训练年数与视觉皮层控制的准确率相关。",
+   "idea_en": "An instrument you play by tuning your own alpha rhythm.",
+   "idea_zh": "一件靠调节自己 α 节律来演奏的乐器。",
+   "method": "Real-time alpha power from PDR or mu rhythm, converted to a note scale; 15 healthy novices hit target notes in 5-minute trials.",
+   "method_zh": "实时计算 PDR 或 μ 节律的 α 功率并转换为音阶；15 位健康新手在 5 分钟试验中弹目标音。",
+   "note": "Built at the University of Washington's DXARTS with the Swedish Neuroscience Institute. A 2025 clinical pilot (Frontiers in Human Neuroscience, doi:10.3389/fnhum.2025.1592640) tested it with motor-imagery control in people with moderate to severe acquired motor disability: 11 enrolled, 10 completed, and pitch-matching accuracy rose by 15.6 percentage points over three sessions. See also the 2019 concert by two quadriplegic players.",
+   "note_zh": "由华盛顿大学 DXARTS 与 Swedish Neuroscience Institute 合作开发。2025 年的临床先导研究（Frontiers in Human Neuroscience，doi:10.3389/fnhum.2025.1592640）让中重度获得性运动障碍患者用运动想象控制它：入组 11 人、完成 10 人，三次训练后音高匹配准确率平均提高 15.6 个百分点。另见 2019 年两位四肢瘫痪演奏者参加的音乐会。",
+   "paper": {
+    "url": "https://doi.org/10.3389/fnhum.2017.00213",
+    "arxiv": "",
+    "doi": "10.3389/fnhum.2017.00213",
+    "pmid": "28491030",
+    "pmcid": "PMC5405117",
+    "venue": "Frontiers in Human Neuroscience 11:213",
+    "title": "The Encephalophone: A Novel Musical Biofeedback Device using Conscious Control of Electroencephalogram (EEG)"
+   },
+   "verified": "crossref + pubmed 2026-12-21; 2025 pilot via crossref + pubmed (PMID 40590025)"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "peer-reviewed",
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "BCMI",
+    "SSVEP",
+    "locked-in syndrome",
+    "music therapy",
+    "Royal Hospital for Neuro-disability"
+   ],
+   "source_url": "https://www.plymouth.ac.uk/research/iccmr",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Eduardo_Reck_Miranda_2011.jpg/1280px-Eduardo_Reck_Miranda_2011.jpg",
+     "kind": "photo",
+     "credit": "Andy Miah, Wikimedia Commons: Eduardo Reck Miranda, February 2011",
+     "licence": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Eduardo_Reck_Miranda_2011.jpg"
+    }
+   ],
+   "collections": [],
+   "groups": [
+    "iccmr-plymouth"
+   ],
+   "id": "miranda-2011-bcmi-special-needs",
+   "title": "Brain-Computer Music Interfacing (BCMI): From Basic Research to the Real World of Special Needs",
+   "year": 2011,
+   "date": "2011-03-07",
+   "authors": "Eduardo R. Miranda, Wendy L. Magee, John J. Wilson, Joel Eaton, Ramaswamy Palaniappan",
+   "sub": "sound",
+   "kind": "paper",
+   "systems": [
+    "human"
+   ],
+   "description": "A proof-of-concept brain-computer music interface built for, and tested with, a patient with locked-in syndrome at the Royal Hospital for Neuro-disability in London. Targets on a screen flicker at different frequencies (SSVEP); by gazing at one the user chooses a musical action, and by varying the intensity of her gaze she changed the amplitude of her EEG and with it the musical parameters. She grasped the system quickly with minimal practice.",
+   "description_zh": "一套脑机音乐接口的概念验证系统，为伦敦 Royal Hospital for Neuro-disability 一位闭锁综合征患者设计并由她测试。屏幕上的目标以不同频率闪烁（SSVEP），用户注视其中一个就选中相应的音乐动作；她还能通过改变注视的强度来改变 EEG 幅度，从而改变音乐参数。她很快就掌握了这套系统，几乎不需要练习。",
+   "idea_en": "Gaze at a flicker and the music changes: music-making for people who cannot move.",
+   "idea_zh": "注视一个闪烁的目标，音乐就随之改变：为无法动弹的人提供的演奏方式。",
+   "method": "SSVEP-based EEG interface with flickering targets mapped to musical actions; field test with one locked-in patient.",
+   "method_zh": "基于 SSVEP 的 EEG 接口，闪烁目标对应不同音乐动作；由一位闭锁综合征患者实地测试。",
+   "note": "One participant; the authors note that electrode placement and calibration by a therapist were still too slow for clinical use. This line of work led to Activating Memory (2015). SSVEP needs controlled gaze, so it does not serve fully locked-in users.",
+   "note_zh": "只有一名受试者；作者也承认由治疗师放电极、做校准仍然太费时，不便临床使用。这条研究线后来发展为 Activating Memory（2015）。SSVEP 需要能控制注视，因此不适用于完全闭锁的人。",
+   "paper": {
+    "url": "https://doi.org/10.1177/1943862111399290",
+    "arxiv": "",
+    "doi": "10.1177/1943862111399290",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Music and Medicine 3(3):134–140",
+    "title": "Brain-Computer Music Interfacing (BCMI): From Basic Research to the Real World of Special Needs"
+   },
+   "verified": "crossref + author PDF (abstract) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "Paramusical Ensemble",
+    "BCMI",
+    "locked-in syndrome",
+    "string quartet",
+    "SSVEP"
+   ],
+   "source_url": "https://www.plymouth.ac.uk/news/researcher-shortlisted-in-2016-british-composer-awards",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/51afb735-6d8b-41ad-a4af-125b14dc7460/Rendition/low-res/Content/Public",
+     "kind": "press",
+     "credit": "Eduardo Miranda / Plymouth University, Paramusical Ensemble (EurekAlert! release, 20 July 2015)",
+     "licence": "© University of Plymouth, press image",
+     "source": "https://www.eurekalert.org/news-releases/701212"
+    }
+   ],
+   "collections": [],
+   "groups": [
+    "iccmr-plymouth"
+   ],
+   "id": "miranda-2015-activating-memory",
+   "title": "Activating Memory",
+   "year": 2015,
+   "date": "2015-07-17",
+   "authors": "Eduardo Miranda, Joel Eaton; the Paramusical Ensemble",
+   "sub": "sound",
+   "kind": "performance",
+   "systems": [
+    "human"
+   ],
+   "description": "A piece for the Paramusical Ensemble: four patients at the Royal Hospital for Neuro-disability in London, some with locked-in syndrome, each wired to a brain-computer music interface, and a string quartet. Each patient sees four musical phrases, picks one by staring at a light flashing beside it, and the system reads the visual-cortex response and sends the phrase to one player of the quartet in real time; the performance on 17 July 2015 at the hospital lasted about 20 minutes.",
+   "description_zh": "为 Paramusical Ensemble 而作：伦敦 Royal Hospital for Neuro-disability 的四位患者（其中有闭锁综合征患者）各自接上脑机音乐接口，与一个弦乐四重奏合作。每位患者面前有四个乐句，注视其中一个旁边闪烁的灯就选中它，系统读取视觉皮层的反应，把这个乐句实时发给四重奏中的一位演奏者；2015 年 7 月 17 日在医院的演出持续约 20 分钟。",
+   "idea_en": "Four patients who cannot move each conduct one player of a string quartet with their eyes and brains.",
+   "idea_zh": "四位无法动弹的患者，各用双眼和大脑指挥弦乐四重奏中的一位演奏者。",
+   "method": "Scalp-EEG interface reading visual-cortex responses to flashing lights next to four phrase options per patient; selections become live parts for a string quartet.",
+   "method_zh": "头皮 EEG 接口读取视觉皮层对乐句选项旁闪光的反应；每人四个选项，选中的乐句成为弦乐四重奏的现场声部。",
+   "note": "Result of a four-year collaboration between Plymouth's ICCMR and the hospital (Julian O'Kelly, Sophie Duport). Shortlisted for the 2016 British Composer Awards (Community or Educational Project); a film of the performance premiered at the 2016 Peninsula Arts Contemporary Music Festival. The video is ICCMR's CMMR 2015 concert compilation, which includes an excerpt.",
+   "note_zh": "普利茅斯大学 ICCMR 与该医院（Julian O'Kelly、Sophie Duport）四年合作的成果。入围 2016 年英国作曲家奖（社区或教育项目类）；演出纪录片在 2016 年 Peninsula Arts 当代音乐节首映。视频是 ICCMR 发布的 CMMR 2015 音乐会合集，其中有这部作品的片段。",
+   "video": {
+    "url": "https://vimeo.com/134839600",
+    "credit": "ICCMR, University of Plymouth"
+   },
+   "verified": "page (University of Plymouth news 2015 and 2016; EurekAlert! release; Vimeo) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "affective BCMI",
+    "valence",
+    "arousal",
+    "audience EEG",
+    "NIME"
+   ],
+   "source_url": "https://joeleaton.co.uk/projects/the-space-between-us/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "groups": [
+    "iccmr-plymouth"
+   ],
+   "id": "eaton-2014-the-space-between-us",
+   "title": "The Space Between Us",
+   "year": 2014,
+   "date": "2014-06",
+   "authors": "Joel Eaton, Weiwei Jin, Eduardo Miranda",
+   "sub": "sound",
+   "kind": "performance",
+   "systems": [
+    "human"
+   ],
+   "description": "A performance piece for voice, piano and live electronics in which both the singer and one audience member wear EEG electrodes. Valence and arousal estimated from their EEG select and arrange the score shown to the musicians in real time, in a feedback loop meant to steer the emotional connection between performer and listener, so each performance is arranged differently. It was presented at NIME 2014 and performed at the 9th Conference on Interdisciplinary Musicology (CIM14) in Berlin.",
+   "description_zh": "一部为人声、钢琴与现场电子而作的表演作品，歌手和一位观众都戴着 EEG 电极。系统从两人的 EEG 中估计效价与唤醒度，实时挑选并编排呈现给乐手的乐谱，形成一个意在引导表演者与听者之间情感联系的反馈回路，因此每场演出的编排都不一样。作品在 NIME 2014 上发表，并在柏林第九届跨学科音乐学会议（CIM14）上演出。",
+   "idea_en": "A score written live by the emotional states of a singer and one listener.",
+   "idea_zh": "由歌手和一位听众的情绪状态现场写出来的乐谱。",
+   "method": "Two-person EEG (valence and arousal estimated from alpha and beta bands at frontal electrodes) driving real-time score selection in an affective feedback loop.",
+   "method_zh": "两人 EEG（从前额电极的 α、β 频段估计效价与唤醒度）驱动实时选谱，构成情感反馈回路。",
+   "note": "A 2015 evaluation (Eaton, Williams & Miranda, Brain-Computer Interfaces, doi:10.1080/2326263X.2015.1101922) reports that arousal measures responded to emotionally charged music more than valence measures. Overlaps with the 'Performance & shared brains' sub-field.",
+   "note_zh": "2015 年的评估论文（Eaton、Williams 与 Miranda，Brain-Computer Interfaces，doi:10.1080/2326263X.2015.1101922）发现，唤醒度指标比效价指标更容易被情绪化的音乐所影响。与“表演与共享的大脑”子领域有交叉。",
+   "paper": {
+    "url": "https://zenodo.org/records/1178756",
+    "arxiv": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NIME 2014 (Goldsmiths, London)",
+    "title": "The Space Between Us: A Live Performance with Musical Score Generated via Affective Correlates Measured in EEG of One Performer and an Audience Member"
+   },
+   "video": {
+    "url": "https://vimeo.com/116013316",
+    "credit": "Joel Eaton"
+   },
+   "verified": "page (NIME 2014 PDF on nime.org / Zenodo; artist page; Vimeo) + crossref for 2015 paper 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "P300",
+    "Brain Painting",
+    "ALS",
+    "locked-in syndrome",
+    "BackHome",
+    "home use"
+   ],
+   "source_url": "https://www.psychologie.uni-wuerzburg.de/int/projekte/brain-painting/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://www.psychologie.uni-wuerzburg.de/fileadmin/_processed_/8/8/csm_Matrix2_60004eadca.png",
+     "kind": "og",
+     "credit": "Lehrstuhl für Psychologie I, Universität Würzburg: the P300 Brain Painting matrix",
+     "licence": "© Universität Würzburg, from the project page",
+     "source": "https://www.psychologie.uni-wuerzburg.de/int/projekte/brain-painting/"
+    }
+   ],
+   "collections": [],
+   "groups": [
+    "kubler-wuerzburg",
+    "adi-hoesle"
+   ],
+   "id": "kubler-2010-brain-painting",
+   "title": "Brain Painting",
+   "year": 2010,
+   "date": "2010-12-01",
+   "authors": "Andrea Kübler, Adi Hösle, Jana I. Münßinger et al.",
+   "sub": "bci",
+   "kind": "project",
+   "systems": [
+    "human"
+   ],
+   "description": "A P300 brain–computer interface for painting, started in the mid-2000s by Andrea Kübler's group with artist Adi Hösle: colours, shapes and brushes flash in rows and columns of a matrix, and the brain's P300 response to the chosen item 'prints' it onto a second, digital canvas. In the first evaluation three ALS patients and 20 healthy volunteers tested it, two patients reaching above 89% accuracy. Since 2012 the EU project BackHome has adapted it for independent use at home, where two locked-in artists with ALS paint weekly.",
+   "description_zh": "一套用于绘画的 P300 脑机接口，由 Andrea Kübler 课题组与艺术家 Adi Hösle 于 2000 年代中期开始开发：颜色、形状和笔刷在矩阵中按行列闪烁，大脑对所选项目产生的 P300 反应会把它“印”到第二块数字画布上。首次评估中有三位 ALS 患者和 20 位健康志愿者参与，其中两位患者的准确率超过 89%。自 2012 年起，欧盟 BackHome 项目把它改造成可在家独立使用的版本，两位患 ALS 的闭锁艺术家每周在家用它作画。",
+   "idea_en": "A spelling BCI turned into a paintbox, for painters who can no longer move.",
+   "idea_zh": "把拼写用的脑机接口改造成调色盒，留给再也无法动手的画家。",
+   "method": "Non-invasive EEG cap; P300 oddball responses to a flashing matrix of painting tools; evaluated with ALS patients (n=3) and healthy participants (n=20).",
+   "method_zh": "非侵入式 EEG 帽；对闪烁的绘画工具矩阵产生的 P300 怪球反应；由 ALS 患者（3 人）和健康受试者（20 人）评估。",
+   "note": "Key papers: Münßinger et al. 2010 (Frontiers in Neuroscience, first evaluation), Zickler et al. 2013 (usability), Holz, Botrel & Kübler 2013 (long-term home use). The image is the P300 painting matrix from the Würzburg project page; the 2010 paper's figures are not openly licensed.",
+   "note_zh": "关键论文：Münßinger 等 2010（Frontiers in Neuroscience，首次评估），Zickler 等 2013（可用性），Holz、Botrel 与 Kübler 2013（长期居家使用）。配图是维尔茨堡项目页上的 P300 绘画矩阵；2010 年论文的图片不是开放许可。",
+   "paper": {
+    "url": "https://doi.org/10.3389/fnins.2010.00182",
+    "arxiv": "",
+    "doi": "10.3389/fnins.2010.00182",
+    "pmid": "21151375",
+    "pmcid": "PMC2996245",
+    "venue": "Frontiers in Neuroscience 4:182",
+    "title": "Brain Painting: First Evaluation of a New Brain-Computer Interface Application with ALS-Patients and Healthy Volunteers"
+   },
+   "verified": "pubmed + crossref; page (Würzburg project page) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "Brain Painting",
+    "Ars Electronica",
+    "Deep Space",
+    "locked-in syndrome",
+    "P300"
+   ],
+   "source_url": "https://ars.electronica.art/mediaservice/en/2012/04/03/exhibition-opening-pingo-ergo-sum/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "groups": [
+    "adi-hoesle"
+   ],
+   "id": "hoesle-2012-pingo-ergo-sum",
+   "title": "Pingo ergo sum",
+   "year": 2012,
+   "date": "2012-04-05",
+   "authors": "Adi Hösle",
+   "sub": "bci",
+   "kind": "artwork",
+   "systems": [
+    "human"
+   ],
+   "description": "An exhibition of brain paintings ('The Picture Emerges from the Brain') in Deep Space at the Ars Electronica Center, Linz, from 6 April to 27 May 2012. At the opening a woman with locked-in syndrome painted live from the Kunsthalle Rostock while Hösle made a brain painting on site; the show also presented time-lapse videos by painters Erwin Wurm, Franz West and Christian Stock, and visitors could try the BCI themselves.",
+   "description_zh": "一个脑绘画展览（副题“图像从大脑中浮现”），2012 年 4 月 6 日至 5 月 27 日在林茨 Ars Electronica Center 的 Deep Space 展出。开幕时，一位闭锁综合征患者从罗斯托克美术馆远程现场作画，Hösle 本人也在现场完成一幅脑绘画；展览还放映了画家 Erwin Wurm、Franz West 和 Christian Stock 的延时录像，观众也可以亲自试用这套脑机接口。",
+   "idea_en": "I paint, therefore I am: brain painting shown as art, not therapy.",
+   "idea_zh": "我画故我在：把脑绘画当作艺术来展出，而不是治疗。",
+   "method": "P300 EEG brain painting system; live painting streamed from Rostock, time-lapse videos and a visitor station.",
+   "method_zh": "P300 EEG 脑绘画系统；从罗斯托克直播现场作画，配延时录像和观众体验站。",
+   "note": "Hösle, trained as an intensive-care nurse and then as an artist, developed brain painting from BCI software for locked-in patients, together with Andrea Kübler's group (see kubler-2010-brain-painting).",
+   "note_zh": "Hösle 先受训为重症监护护士，后来学艺术，他从为闭锁患者开发的脑机接口软件出发，与 Andrea Kübler 课题组一起发展出脑绘画（见 kubler-2010-brain-painting）。",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=D61ewavGWL8",
+    "credit": "Ars Electronica"
+   },
+   "verified": "page (Ars Electronica press release, 3 April 2012) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "Heide Pfützner",
+    "ALS",
+    "Brain Painting",
+    "home BCI",
+    "exhibition"
+   ],
+   "source_url": "https://www.psychologie.uni-wuerzburg.de/int/seite-2",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://www.psychologie.uni-wuerzburg.de/fileadmin/_processed_/2/4/csm_Bild_Ein3_9edbff90bb.png",
+     "kind": "og",
+     "credit": "Lehrstuhl für Psychologie I, Universität Würzburg: poster of Heide Pfützner's Brain Painting exhibition 'Forum trifft Kunst'",
+     "licence": "© Universität Würzburg, from the project page",
+     "source": "https://www.psychologie.uni-wuerzburg.de/int/projekte/brain-painting/"
+    }
+   ],
+   "collections": [],
+   "groups": [
+    "kubler-wuerzburg"
+   ],
+   "id": "pfuetzner-2012-brain-paintings",
+   "title": "Brain Paintings by Heide Pfützner",
+   "year": 2012,
+   "date": "2012-01",
+   "authors": "Heide Pfützner",
+   "sub": "bci",
+   "kind": "artwork",
+   "systems": [
+    "human"
+   ],
+   "description": "Heide Pfützner, a retired teacher and painter born in 1939 and diagnosed with ALS in 2007, began making brain paintings with the University of Würzburg in January 2012 and went on painting independently at home with the P300 Brain Painting system. Her work was shown at the 'Psychologie und Gehirn' congress in Würzburg (May–June 2013), in a solo show in Easdale, Scotland (July 2013), and in Germany's first Brain Painting exhibition at the FORUM in Würzburg (3 July–31 December 2014).",
+   "description_zh": "Heide Pfützner 生于 1939 年，退休教师，也是画家，2007 年被诊断为 ALS。2012 年 1 月她开始与维尔茨堡大学合作画第一批脑绘画，此后用 P300 Brain Painting 系统在家独立创作。她的作品先后展于维尔茨堡“Psychologie und Gehirn”大会（2013 年 5–6 月）、苏格兰 Easdale 的个展（2013 年 7 月），以及维尔茨堡 FORUM 举办的德国首个脑绘画展（2014 年 7 月 3 日至 12 月 31 日）。",
+   "idea_en": "'Brain Painting is like Sunday breakfast for the soul.'",
+   "idea_zh": "“脑绘画就像灵魂的周日早餐。”",
+   "method": "Home-installed P300 Brain Painting (EEG cap, amplifier, two screens) from the BackHome project, used weekly without researchers present.",
+   "method_zh": "BackHome 项目装在家中的 P300 脑绘画系统（EEG 帽、放大器、两块屏幕），每周在没有研究人员在场的情况下使用。",
+   "note": "Facts from the artist's CV and the exhibition notice on the Würzburg chair's site. The image is the poster of the 2014 FORUM exhibition, itself a brain painting.",
+   "note_zh": "信息来自维尔茨堡教席网站上的艺术家简历与展览通告。配图是 2014 年 FORUM 展的海报，本身就是一幅脑绘画。",
+   "verified": "page (Würzburg project page, exhibition notice and artist CV PDF) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "keywords": [
+    "Nathan Copeland",
+    "intracortical BCI",
+    "NFT",
+    "digital drawing",
+    "University of Pittsburgh"
+   ],
+   "source_url": "https://blackrockneurotech.com/insights/nathan-copeland-bci-pioneer/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "groups": [
+    "nathan-copeland",
+    "blackrock-neurotech"
+   ],
+   "id": "copeland-2021-using-bci-to-draw-a-cat",
+   "title": "Using BCI to Draw a Cat!",
+   "year": 2021,
+   "date": "2021-03-23",
+   "authors": "Nathan Copeland",
+   "sub": "bci",
+   "kind": "artwork",
+   "systems": [
+    "human"
+   ],
+   "description": "A video posted by Nathan Copeland on 23 March 2021 showing him drawing a cat with his brain implants; he called it the first cat drawn with a BCI and planned to sell it as an NFT. Copeland, paralysed from the chest down after a 2004 car accident, had then been in a University of Pittsburgh intracortical BCI study for six years; Blackrock Neurotech describes him as having made and sold NFTs, including this cat drawn entirely by thought.",
+   "description_zh": "Nathan Copeland 于 2021 年 3 月 23 日发布的视频，记录他用脑内植入物画一只猫；他称这是第一只用脑机接口画出的猫，并打算把它作为 NFT 出售。Copeland 在 2004 年一次车祸后胸部以下瘫痪，当时已参加匹兹堡大学的皮层内脑机接口研究六年；Blackrock Neurotech 介绍说，他用神经活动创作并出售过 NFT，其中就包括这只完全靠意念画出的猫。",
+   "idea_en": "A research implant, used off-hours to draw a cat and sell it.",
+   "idea_zh": "一个科研植入物，在实验之外被用来画猫、卖画。",
+   "method": "Intracortical arrays (Blackrock) decoding intended cursor movement, used to draw in a painting program.",
+   "method_zh": "皮层内电极阵列（Blackrock）解码意图中的光标移动，在绘图软件里作画。",
+   "note": "Self-reported by the artist; the 'first' claim is his. His work was later shown in the AAAS/Blackrock BCI Exhibit (2023).",
+   "note_zh": "由艺术家本人发布；“第一只”是他自己的说法。他的作品后来在 AAAS 与 Blackrock 的 BCI 艺术展（2023）中展出。",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7Ktu1Yfxp0U",
+    "credit": "Nathan Copeland (BCI Can Do Better)"
+   },
+   "verified": "page (YouTube video and description by the artist; Blackrock Neurotech profile) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "keywords": [
+    "BCI art exhibition",
+    "AAAS",
+    "Blackrock Neurotech",
+    "Photoshop",
+    "BCI Pioneers"
+   ],
+   "source_url": "https://www.aaas.org/news/creating-art-thought-alone-first-bci-generated-art-exhibit-opens-washington-dc",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "groups": [
+    "blackrock-neurotech",
+    "nathan-copeland"
+   ],
+   "id": "aaas-2023-bci-exhibit",
+   "title": "The BCI Exhibit",
+   "year": 2023,
+   "date": "2023-04-13",
+   "authors": "AAAS and Blackrock Neurotech; artists Nathan Copeland, James Johnson and others",
+   "sub": "bci",
+   "kind": "artwork",
+   "systems": [
+    "human"
+   ],
+   "description": "Billed as the first art exhibition of works made with brain–computer interfaces, at AAAS headquarters in Washington, D.C., from 14 April to 15 November 2023 (preview 13 April). People with paralysis who use implanted Blackrock 'thought-to-cursor' BCIs, among them Nathan Copeland and James Johnson, made digital art in software such as Photoshop and MS Paint; the show also displayed the implants and a history of neurotechnology, alongside micro-etchings by neuroscientist-artist Greg Dunn.",
+   "description_zh": "号称首个专门展示脑机接口创作的艺术展，2023 年 4 月 14 日至 11 月 15 日在华盛顿特区 AAAS 总部展出（4 月 13 日预展）。使用 Blackrock 植入式“意念控光标”脑机接口的瘫痪者，包括 Nathan Copeland 和 James Johnson，用 Photoshop、MS Paint 等软件创作数字作品；展览同时陈列了植入装置和神经技术简史，并展出神经科学家兼艺术家 Greg Dunn 的微蚀刻作品。",
+   "idea_en": "A gallery wall where every picture was drawn by an implant user's motor cortex.",
+   "idea_zh": "一面展墙，上面每幅画都出自植入者的运动皮层。",
+   "method": "Implanted intracortical BCIs decoding cursor control, used with ordinary drawing software; exhibition with devices and educational panels.",
+   "method_zh": "植入式皮层内脑机接口解码光标控制，配合普通绘图软件；展览同时陈列装置与科普展板。",
+   "note": "Organised by a BCI company; 'first' is the organisers' claim. The video is Blackrock's film of James Johnson making a picture in Photoshop.",
+   "note_zh": "由脑机接口公司参与主办；“首个”是主办方的说法。视频是 Blackrock 拍摄的 James Johnson 用 Photoshop 作画的短片。",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=eW0jn7jAe1w",
+    "credit": "Blackrock Neurotech"
+   },
+   "verified": "page (AAAS news; Blackrock Neurotech press release) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "keywords": [
+    "Neuralink",
+    "Telepathy",
+    "Audrey Crews",
+    "digital art",
+    "NeuraArt Studio"
+   ],
+   "source_url": "https://neuralink.com/updates/two-years-of-telepathy/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "groups": [
+    "audrey-crews",
+    "neuralink"
+   ],
+   "id": "crews-2026-neuralink-art",
+   "title": "Audrey Crews: art made with Neuralink Telepathy",
+   "year": 2026,
+   "date": "2026-01-28",
+   "authors": "Audrey Crews",
+   "sub": "bci",
+   "kind": "artwork",
+   "systems": [
+    "human"
+   ],
+   "description": "Audrey Crews, the first woman in Neuralink's trials, had not directly controlled a computer for nearly two decades after a spinal cord injury; with the Telepathy implant she taught herself to make intricate abstract digital art by moving a cursor with her mind. Neuralink's 'Two Years of Telepathy' update (28 January 2026) presents her work and her plan to open a physical gallery, and she sells prints through her own NeuraArt Studio.",
+   "description_zh": "Audrey Crews 是 Neuralink 试验中的第一位女性受试者，脊髓损伤后近二十年无法直接操作电脑；植入 Telepathy 后，她学会用意念移动光标，创作细密的抽象数字艺术。Neuralink 在 2026 年 1 月 28 日的“Two Years of Telepathy”更新中介绍了她的作品和开设实体画廊的打算，她也通过自己的 NeuraArt Studio 出售版画。",
+   "idea_en": "'My mind feels a little free': an implant used for art, not only for tasks.",
+   "idea_zh": "“我的心思自由了一点”：植入物不只用来完成任务，也用来创作。",
+   "method": "Neuralink implant (Telepathy) decoding intended cursor movement, used in digital painting software at home.",
+   "method_zh": "Neuralink 植入物（Telepathy）解码意图中的光标移动，在家用数字绘画软件创作。",
+   "note": "Company-reported and artist-reported; no peer-reviewed description of her use. Video: Neuralink's 'Neuralnauts | Audrey'.",
+   "note_zh": "信息来自公司和艺术家本人，没有经同行评审的记录。视频为 Neuralink 发布的“Neuralnauts | Audrey”。",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=R03-DWvWmAY",
+    "credit": "Neuralink"
+   },
+   "verified": "page (Neuralink update 2026-01-28; NeuraArt Studio site) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "keywords": [
+    "Galen Buckwalter",
+    "Siggy",
+    "intracortical BCI",
+    "Caltech",
+    "neuron-to-pitch"
+   ],
+   "source_url": "https://www.vice.com/en/article/a-quadriplegic-punk-rocker-got-brain-implants-that-let-him-make-music-well-have-a-complete-dj-booth-coming-out-of-my-head/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "groups": [
+    "blackrock-neurotech"
+   ],
+   "id": "buckwalter-2026-wirehead",
+   "title": "Wirehead",
+   "year": 2026,
+   "date": "2026-03",
+   "authors": "Siggy (with Galen Buckwalter); BCI software by Sean Darcy",
+   "sub": "bci",
+   "kind": "music",
+   "systems": [
+    "human"
+   ],
+   "description": "The title track of the 2026 album by the Los Angeles punk band Siggy uses sound that band member Galen Buckwalter, a 69-year-old research psychologist who is quadriplegic, generated with brain implants in a Caltech BCI study. He has six Blackrock Neurotech arrays (64 channels each, 384 in total); software by Caltech graduate student Sean Darcy assigns a tone to individual neurons, whose pitch rises when Buckwalter activates the neuron and falls when he suppresses it.",
+   "description_zh": "洛杉矶朋克乐队 Siggy 2026 年同名专辑的主打曲，用到了乐队成员 Galen Buckwalter 通过脑内植入物生成的声音。Buckwalter 69 岁，是研究心理学家，四肢瘫痪，参加了加州理工学院的一项脑机接口研究。他植入了六个 Blackrock Neurotech 阵列（每个 64 通道，共 384 通道）；加州理工研究生 Sean Darcy 编写的软件给单个神经元分配一个音，他激活这个神经元时音高上升，抑制时音高下降。",
+   "idea_en": "Single neurons become notes in a punk song.",
+   "idea_zh": "单个神经元变成朋克歌里的音符。",
+   "method": "Firing rates of individual neurons from six intracortical arrays mapped to pitch; tones sound above a threshold, with Darcy adjusting parameters live.",
+   "method_zh": "六个皮层内阵列记录的单个神经元放电率映射到音高；超过阈值才发声，Darcy 现场调节参数。",
+   "note": "Reported by VICE (3 April 2026) and others from a Wired interview; not a peer-reviewed result. Buckwalter can currently produce two tones at once, and channels drift so the system is recalibrated each session.",
+   "note_zh": "由 VICE（2026 年 4 月 3 日）等媒体根据 Wired 采访报道，不是同行评审的成果。目前 Buckwalter 能同时发出两个音；通道会漂移，所以每次都要重新校准。",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=T6E5hAdhgUQ",
+    "credit": "Siggy"
+   },
+   "verified": "page (VICE 2026-04-03; ForkLog; Digital Music News; official Siggy video) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "keywords": [
+    "Encephalophone",
+    "quadriplegia",
+    "jazz",
+    "DXARTS",
+    "music BCI"
+   ],
+   "source_url": "https://music.washington.edu/events/2019-04-20/music-today-performing-brain",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://music.washington.edu/sites/music/files/styles/slideshow_content/public/images/dxarts_pampin_karpen.jpg?h=4be6e015&itok=z-j3wMyN",
+     "kind": "og",
+     "credit": "UW School of Music: Richard Karpen and Juan Pampin in rehearsal",
+     "licence": "© University of Washington School of Music, from the project page",
+     "source": "https://music.washington.edu/events/2019-04-20/music-today-performing-brain"
+    }
+   ],
+   "collections": [],
+   "groups": [
+    "thomas-deuel"
+   ],
+   "id": "deuel-2019-performing-with-the-brain",
+   "title": "Music of Today: Performing with the Brain",
+   "year": 2019,
+   "date": "2019-04-19",
+   "authors": "Thomas Deuel, Juan Pampin, Richard Karpen (directors); Jeremy Best, Jonathan Sari (Encephalophone); Allan Loucks (composer)",
+   "sub": "bci",
+   "kind": "performance",
+   "systems": [
+    "human"
+   ],
+   "description": "A concert on 19 April 2019 at Meany Hall Studio Theatre, University of Washington, in which Jeremy Best and Jonathan Sari, two quadriplegic participants in the Encephalophone clinical trial, improvised hands-free with EEG alongside a jazz quartet. Allan Loucks wrote pieces for the setup, including 'Jeremy's Changes' (after Mingus's 'Sue's Changes'), 'Motor Neuron' and 'Epilogue', a Disklavier duet for the two Encephalophone players, and the evening ended with an open improvisation on 'So What'.",
+   "description_zh": "2019 年 4 月 19 日在华盛顿大学 Meany Hall Studio Theatre 举行的音乐会：Encephalophone 临床试验的两位四肢瘫痪参与者 Jeremy Best 和 Jonathan Sari 用 EEG 免手演奏，与一支爵士四重奏一起即兴。Allan Loucks 为这套编制写了作品，包括改编自 Mingus“Sue's Changes”的“Jeremy's Changes”、“Motor Neuron”，以及两位 Encephalophone 演奏者的 Disklavier 二重奏“Epilogue”；晚会最后以“So What”上的自由即兴收尾。",
+   "idea_en": "Paralysed players join a jazz band on a brain instrument.",
+   "idea_zh": "瘫痪的演奏者用脑乐器加入爵士乐队。",
+   "method": "Encephalophone (EEG alpha/mu control of notes) played live with a professional ensemble; new compositions written for it.",
+   "method_zh": "Encephalophone（用 EEG 的 α/μ 节律控制音符）与职业乐队现场合奏；并为它新写作品。",
+   "note": "Hosted by DXARTS' Art + Brain Lab with the Swedish Neuroscience Institute, funded by an NEA Creativity Connects grant. See deuel-2017-encephalophone for the instrument.",
+   "note_zh": "由 DXARTS 的 Art + Brain Lab 与 Swedish Neuroscience Institute 主办，获美国国家艺术基金会 Creativity Connects 资助。乐器本身见 deuel-2017-encephalophone。",
+   "verified": "page (UW School of Music event page) 2026-12-21"
+  }
+ ],
+ "leads": [
+  {
+   "title": "Encephalophone clinical pilot (Deuel et al. 2025, Frontiers in Human Neuroscience)",
+   "url": "https://doi.org/10.3389/fnhum.2025.1592640",
+   "why": "Verified (CC BY, PMC12206841); folded into the note of deuel-2017-encephalophone. Could become its own entry in the bci field.",
+   "status": "open"
+  },
+  {
+   "title": "hyper_object (JHU, EEG-driven theatre with composer Matt McCorkle)",
+   "url": "https://advanced.jhu.edu/about/on-the-advance/thought-leadership/science-and-storytelling-redefined-in-hyper-object/",
+   "why": "Audience EEG shaping music and dialogue in a theatre piece; belongs to the 'performance' sub, not checked here.",
+   "status": "open"
+  },
+  {
+   "title": "Rosenboom, Hades (2015) in the opera Hopscotch, with four EEG-wearing audience members",
+   "url": "https://davidrosenboom.com/compositions",
+   "why": "Brainwave performers inside an opera chapter; could be a performance-sub entry.",
+   "status": "open"
+  },
+  {
+   "title": "Rodrigo Cádiz, Kara (ICMC 2014), BCI-driven real-time score",
+   "url": "http://www.icmc14-smc14.net/images/proceedings/PS1-B02-Kara.pdf",
+   "why": "Another BCMI composition series; not verified in detail.",
+   "status": "open"
+  },
+  {
+   "title": "Johnny Tomasiello, Deriving Synchrony (IRCAM Forum)",
+   "url": "https://forum.ircam.fr/article/deriving-synchrony-a-real-time-interactive-brainwave-to-music-translation-performance-system/",
+   "why": "Recent EEG-to-music performance system; date and performances not verified.",
+   "status": "open"
+  },
+  {
+   "title": "Noland Arbaugh drawing on a shared canvas with Neuralink",
+   "url": "https://en.wikipedia.org/wiki/Noland_Arbaugh",
+   "why": "Reported in news only; a single collaborative drawing, the participant calls himself 'not artistic'.",
+   "status": "open"
+  },
+  {
+   "title": "Miranda (ed.), Guide to Brain-Computer Music Interfacing (Springer 2014)",
+   "url": "https://doi.org/10.1007/978-1-4471-6584-2_1",
+   "why": "Standard reference book for BCMI; could be added as kind 'book'.",
+   "status": "open"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Lucier, Music for Solo Performer — YouTube upload by 'Tischgesellschaft'",
+   "url": "https://www.youtube.com/watch?v=Q73ZbDhQsb4",
+   "why_dropped": "video loads but is a third-party upload, not by the artist or a venue; used a Commons photo instead",
+   "from": "search"
+  },
+  {
+   "title": "Encephalophone talk video (Studio99, Microsoft Research)",
+   "url": "https://youtu.be/KxaIAivi4FI",
+   "why_dropped": "broken link (404)",
+   "from": "search"
+  },
+  {
+   "title": "Brain Painting website brainpainting.net",
+   "url": "http://www.brainpainting.net",
+   "why_dropped": "broken link (domain no longer resolves)",
+   "from": "search"
+  },
+  {
+   "title": "Pingo ergo sum live site ping-ergo-sum.de",
+   "url": "http://www.pingo-ergo-sum.de",
+   "why_dropped": "broken link (domain no longer resolves); the Ars Electronica release is used instead",
+   "from": "search"
+  },
+  {
+   "title": "SuperRare editorial 'A Cybernetic Revolution: Nathan Copeland's BCI Artwork' (sale price 2.5 ETH)",
+   "url": "https://editorial.superrare.com/?p=14234",
+   "why_dropped": "could not load (domain does not resolve, magazine URL 404); NFT sale details left out",
+   "from": "search"
+  },
+  {
+   "title": "Richard Teitelbaum portrait on Wikimedia Commons (still from 'music is (Speaking Portraits)')",
+   "url": "https://commons.wikimedia.org/wiki/File:Richard_Teitelbaum_in_music_is_(Speaking_Portraits)_(Vol._I).jpg",
+   "why_dropped": "licence (CC BY 3.0) flagged on Commons as not yet reviewed; left In Tune without an image",
+   "from": "search"
+  },
+  {
+   "title": "Activating Memory premiere at Peninsula Arts Contemporary Music Festival, February 2014",
+   "url": "https://sciforum.net/paper/view/2924",
+   "why_dropped": "could not verify; the University of Plymouth gives the first performance as July 2015 at the RHN",
+   "from": "search"
+  },
+  {
+   "title": "Masaki Batoh BPM machine price and 2013 North American tour",
+   "url": "https://dragcity.com/products/brain-pulse-music-machine",
+   "why_dropped": "secondary reports disagree on details; not needed for the entry",
+   "from": "search"
+  }
+ ]
+}

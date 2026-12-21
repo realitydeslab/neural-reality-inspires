@@ -1,0 +1,241 @@
+{
+ "batch": "art-visual-performance",
+ "orgs": [
+  {
+   "id": "nina-sobell",
+   "name": "Nina Sobell",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Nina Sobell"
+   ],
+   "based": "New York, US",
+   "based_zh": "纽约，美国",
+   "description": "Video and internet artist who began EEG-based BrainWave Drawings in 1973, one of the earliest interactive two-person brainwave artworks.",
+   "description_zh": "录像与网络艺术家，1973 年开始创作基于 EEG 的《BrainWave Drawings》，是最早的双人互动脑波艺术之一。",
+   "known_for": [
+    "BrainWave Drawings (1973–)"
+   ],
+   "url": "http://www.ninasobell.com/"
+  },
+  {
+   "id": "dikker-oostrik",
+   "name": "Dikker + Oostrik (Suzanne Dikker & Matthias Oostrik)",
+   "type": "artist",
+   "fields": [
+    "art",
+    "decoding"
+   ],
+   "people": [
+    "Suzanne Dikker",
+    "Matthias Oostrik"
+   ],
+   "based": "New York, US / Amsterdam, NL",
+   "based_zh": "纽约，美国 / 阿姆斯特丹，荷兰",
+   "description": "Cognitive neuroscientist Suzanne Dikker and interactive media artist Matthias Oostrik make installations and performances on brain-to-brain synchrony that double as crowd-sourced EEG experiments.",
+   "description_zh": "认知神经科学家 Suzanne Dikker 与互动媒体艺术家 Matthias Oostrik 合作的装置与表演聚焦脑与脑之间的同步，同时也是众包式 EEG 实验。",
+   "note": "Start with Measuring the Magic of Mutual Gaze (with Marina Abramović, 2011), then Mutual Wave Machine; Dikker's classroom hyperscanning paper sits in the decoding field.",
+   "note_zh": "先看与 Marina Abramović 合作的 Measuring the Magic of Mutual Gaze（2011），再看 Mutual Wave Machine；Dikker 的课堂超扫描论文收在解码领域。",
+   "known_for": [
+    "Measuring the Magic of Mutual Gaze (2011)",
+    "Mutual Wave Machine (2013)",
+    "Harmonic Dissonance (2018)"
+   ],
+   "url": "https://www.suzannedikker.net/"
+  },
+  {
+   "id": "varvara-mar",
+   "name": "Varvara & Mar (Varvara Guljajeva & Mar Canet)",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Varvara Guljajeva",
+    "Mar Canet"
+   ],
+   "based": "Tallinn, EE / Barcelona, ES",
+   "based_zh": "塔林，爱沙尼亚 / 巴塞罗那，西班牙",
+   "description": "Artist duo working with machines, data and textiles, including the open-source Knitic knitting machine and EEG-driven NeuroKnitting.",
+   "description_zh": "艺术家二人组，用机器、数据与纺织品创作，代表作有开源编织机 Knitic 与 EEG 驱动的 NeuroKnitting。",
+   "known_for": [
+    "NeuroKnitting (2013)",
+    "Knitic"
+   ],
+   "url": "https://var-mar.info/"
+  },
+  {
+   "id": "laura-jade",
+   "name": "Laura Jade",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Laura Jade"
+   ],
+   "based": "Sydney, AU",
+   "based_zh": "悉尼，澳大利亚",
+   "description": "Australian light artist whose Brainlight sculptures turn live EEG into light.",
+   "description_zh": "澳大利亚灯光艺术家，其 Brainlight 系列雕塑把实时 EEG 转化为光。",
+   "known_for": [
+    "Brainlight (2015)"
+   ],
+   "url": "https://laurajade.com.au/",
+   "image": {
+    "url": "https://laurajade.com.au/wp-content/uploads/Laurajade_sm.jpg",
+    "kind": "lab",
+    "credit": "Laura Jade",
+    "licence": "© Laura Jade, from the lab page",
+    "source": "https://laurajade.com.au/"
+   }
+  },
+  {
+   "id": "maurice-benayoun",
+   "name": "Maurice Benayoun",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Maurice Benayoun"
+   ],
+   "based": "Paris, FR / Hong Kong",
+   "based_zh": "巴黎，法国 / 香港",
+   "description": "New-media artist and theorist; his Brain Factory series turns visitors' EEG into 3D-printed objects.",
+   "description_zh": "新媒体艺术家与理论家；其 Brain Factory 系列把观众的 EEG 变成 3D 打印的物件。",
+   "known_for": [
+    "Brain Factory (2015–)",
+    "Value of Values"
+   ],
+   "url": "https://benayoun.com/",
+   "image": {
+    "url": "https://benayoun.com/wp-content/uploads/2017/03/shareFB.webp",
+    "kind": "lab",
+    "credit": "Maurice Benayoun",
+    "licence": "© Maurice Benayoun, from the lab page",
+    "source": "https://benayoun.com/"
+   }
+  },
+  {
+   "id": "ani-liu",
+   "name": "Ani Liu",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Ani Liu"
+   ],
+   "based": "New York, US",
+   "based_zh": "纽约，美国",
+   "description": "Research-based artist working between art, science and gender; several works use EEG, including Mind in the Machine (2017).",
+   "description_zh": "以研究为基础的艺术家，游走于艺术、科学与性别议题之间；多件作品使用 EEG，包括《Mind in the Machine》（2017）。",
+   "known_for": [
+    "Mind in the Machine (2017)"
+   ],
+   "url": "https://ani-liu.com/"
+  },
+  {
+   "id": "lia-chavez",
+   "name": "Lia Chavez",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Lia Chavez"
+   ],
+   "based": "New York, US",
+   "based_zh": "纽约，美国",
+   "description": "Artist working with light, meditation and EEG; made The Octave of Visible Light: A Meditation Nightclub (2015).",
+   "description_zh": "以光、冥想与 EEG 创作的艺术家，作品有《The Octave of Visible Light: A Meditation Nightclub》（2015）。",
+   "known_for": [
+    "The Octave of Visible Light (2015)"
+   ],
+   "url": "https://www.liachavez.com/"
+  },
+  {
+   "id": "critical-matter-group",
+   "name": "Critical Matter Group (MIT Media Lab, Behnaz Farahi)",
+   "type": "lab",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Behnaz Farahi"
+   ],
+   "based": "Cambridge, MA, US",
+   "based_zh": "剑桥（马萨诸塞州），美国",
+   "description": "MIT Media Lab group directed by Behnaz Farahi, making responsive materials and installations driven by bodies and brains.",
+   "description_zh": "MIT Media Lab 的研究组，由 Behnaz Farahi 领导，创作由身体与大脑驱动的响应式材料与装置。",
+   "known_for": [
+    "Resonance (SIGGRAPH 2026 Best Art Paper)"
+   ],
+   "url": "https://www.media.mit.edu/groups/critical-matter/overview/",
+   "image": {
+    "url": "https://dam-prod.media.mit.edu/thumb/2024/09/23/Copy%20of%20gaze.jpg.1400x1400.jpg",
+    "kind": "lab",
+    "credit": "Critical Matter Group, MIT Media Lab",
+    "licence": "© MIT Media Lab / Critical Matter Group, from the lab page",
+    "source": "https://www.media.mit.edu/groups/critical-matter/overview/"
+   }
+  },
+  {
+   "id": "neurolive",
+   "name": "NEUROLIVE",
+   "type": "lab",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Guido Orgs",
+    "Laura A. Rai"
+   ],
+   "based": "London, UK",
+   "based_zh": "伦敦，英国",
+   "description": "ERC-funded project (Goldsmiths, UCL, Max Planck Institute for Empirical Aesthetics, Siobhan Davies Studios) that records audiences' brains and bodies during live dance.",
+   "description_zh": "欧洲研究理事会资助的项目（Goldsmiths、UCL、马普经验美学研究所、Siobhan Davies Studios），在现场舞蹈演出中记录观众的大脑与身体。",
+   "known_for": [
+    "Delta-band audience brain synchrony (iScience 2025)"
+   ],
+   "url": "https://neurolive.info/",
+   "image": {
+    "url": "https://freight.cargo.site/t/original/i/28311d0994164c688012d24ad4f09114ae25ab77f48266b368efa52209d142bd/facebook_126724.png",
+    "kind": "lab",
+    "credit": "NEUROLIVE",
+    "licence": "© NEUROLIVE, from the lab page",
+    "source": "https://neurolive.info/"
+   }
+  },
+  {
+   "id": "collective-act",
+   "name": "Collective Act (Dreamachine)",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Jennifer Crook"
+   ],
+   "based": "London, UK",
+   "based_zh": "伦敦，英国",
+   "description": "Production company led by Jennifer Crook that created Dreamachine with Assemble, Jon Hopkins and Sussex consciousness scientists.",
+   "description_zh": "由 Jennifer Crook 领导的制作机构，与 Assemble、Jon Hopkins 及萨塞克斯大学的意识科学家共同创作了 Dreamachine。",
+   "known_for": [
+    "Dreamachine (2022)",
+    "Perception Census"
+   ],
+   "url": "https://dreamachine.world/",
+   "image": {
+    "url": "https://dreamachine.world/wp-content/uploads/2024/02/Untitled-design-21-1024x512.png",
+    "kind": "lab",
+    "credit": "Dreamachine / Collective Act",
+    "licence": "© Collective Act, from the lab page",
+    "source": "https://dreamachine.world/"
+   }
+  }
+ ]
+}

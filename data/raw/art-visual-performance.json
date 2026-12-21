@@ -1,0 +1,1191 @@
+{
+ "batch": "art-visual-performance",
+ "works": [
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://zkm.de/system/files/styles/img_node_media_detail/private/field_media_image/2023/09/22/004101/ZKM000170649.jpg?itok=qRl43xoG",
+     "kind": "press",
+     "credit": "Nina Sobell, Electro Encephalographic Interactive Video Brainwave Drawings (1978), ZKM collection",
+     "licence": "© Nina Sobell; photo © ZKM | Center for Art and Media Karlsruhe, press image",
+     "source": "https://zkm.de/en/artwork/electro-encephalographic-interactive-video-brainwave-drawings"
+    }
+   ],
+   "id": "sobell-1973-brainwave-drawings",
+   "title": "BrainWave Drawings",
+   "year": 1973,
+   "authors": "Nina Sobell, with Mike Trivich",
+   "groups": [
+    "nina-sobell"
+   ],
+   "sub": "visual",
+   "kind": "artwork",
+   "description": "Begun in 1973, Nina Sobell's BrainWave Drawings wired two participants to an EEG and let them watch, on closed-circuit video showing their own faces, whether their brainwave patterns came into alignment while they tried to communicate without words. Made with systems engineer Mike Trivich, the series ran for a decade; a 1978 video, Electro Encephalographic Interactive Video Brainwave Drawings, is in the ZKM collection, and later versions moved onto the internet (ICA London, 2004).",
+   "description_zh": "Nina Sobell 从 1973 年开始创作《BrainWave Drawings》：两位参与者同时接上 EEG，在显示自己面孔的闭路电视画面上观看彼此的脑波图形是否趋于一致，同时尝试不用语言交流。作品与系统工程师 Mike Trivich 合作完成，延续了十年；1978 年的录像《Electro Encephalographic Interactive Video Brainwave Drawings》收藏于 ZKM，后来的版本搬到了互联网上（2004 年，伦敦 ICA）。",
+   "idea_en": "Two people draw a single picture with their brainwaves, and watch it happen.",
+   "idea_zh": "两个人用脑波共同画出一幅图，并亲眼看着它出现。",
+   "method": "Two-person EEG mixed live with closed-circuit video of the participants, as an improvised feedback loop.",
+   "method_zh": "双人 EEG 与参与者的闭路电视画面实时叠合，形成即兴的反馈回路。",
+   "note": "An early ancestor of today's two-brain 'synchrony' installations (compare Mutual Wave Machine). Details of the original lab set-up vary between sources, so only the common facts are given.",
+   "note_zh": "今天各种“双脑同步”装置（如 Mutual Wave Machine）的早期先声。不同来源对最初实验室装置的细节说法不一，这里只写共同确认的事实。",
+   "keywords": [
+    "Nina Sobell",
+    "BrainWave Drawings",
+    "EEG",
+    "closed-circuit video",
+    "video art"
+   ],
+   "source_url": "https://leonardo.info/led/22339",
+   "verified": "leonardo.info + Wikipedia + ZKM collection page 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://www.publicartfund.org/wp-content/uploads/2019/06/MoriM_1235_horizontal.jpg",
+     "kind": "press",
+     "credit": "Mariko Mori, Wave UFO, 590 Madison Avenue, 2003 (Public Art Fund)",
+     "licence": "© Public Art Fund, press image",
+     "source": "https://www.publicartfund.org/exhibitions/view/wave-ufo/"
+    }
+   ],
+   "id": "mori-2003-wave-ufo",
+   "title": "Wave UFO",
+   "year": 2003,
+   "date": "2003-05-10",
+   "authors": "Mariko Mori",
+   "sub": "visual",
+   "kind": "artwork",
+   "description": "A droplet-shaped pod for three visitors at a time: each wears brainwave sensors, and their alpha, beta and theta activity drives coloured orbs projected on the ceiling; when the three fall into the same rhythm, a ring of 'coherence spheres' lights up. Public Art Fund showed it in the glass atrium of 590 Madison Avenue, New York, from 10 May to 31 July 2003.",
+   "description_zh": "一个水滴形的舱体，每次容纳三位观众：每人戴上脑波传感器，他们的 α、β、θ 波驱动投在穹顶上的彩色光球；当三人进入同一节律时，会亮起一圈“相干球”。Public Art Fund 于 2003 年 5 月 10 日至 7 月 31 日在纽约麦迪逊大道 590 号的玻璃中庭展出此作。",
+   "idea_en": "Three minds in one pod; the ring appears only when they are in tune.",
+   "idea_zh": "三个心智同处一舱，只有彼此合拍时那一圈光才会出现。",
+   "method": "Brainwave interface feeding real-time computer graphics inside a fibreglass 'vision dome'.",
+   "method_zh": "脑波接口驱动玻璃钢“视觉穹顶”内的实时计算机图形。",
+   "note": "Sources disagree on the exact colour mapping of each band, so it is not given here.",
+   "note_zh": "各来源对各频段对应的颜色说法不一，这里不写。",
+   "keywords": [
+    "Mariko Mori",
+    "Wave UFO",
+    "brainwave interface",
+    "coherence",
+    "Public Art Fund"
+   ],
+   "source_url": "https://www.publicartfund.org/exhibitions/view/wave-ufo/",
+   "verified": "Public Art Fund page + artbrain.org page 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [
+    "bci"
+   ],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "id": "duenyas-2011-the-ascent",
+   "title": "The Ascent",
+   "year": 2011,
+   "date": "2011-05-12",
+   "authors": "Yehuda Duenyas (xxxy), Michael Todd",
+   "sub": "visual",
+   "kind": "artwork",
+   "description": "An installation and ride at EMPAC, Rensselaer Polytechnic Institute (12 May 2011): a participant in a theatrical flying harness wears an EEG headset, and when their measured alpha/theta activity drops below a threshold (eyes closed, slow breathing) the rig lifts them into the air while lights, sound and video change around them.",
+   "description_zh": "2011 年 5 月 12 日在伦斯勒理工学院 EMPAC 展出的装置兼“乘坐体验”：参与者吊在剧场飞行吊索上并戴着 EEG 头戴设备，当测得的 α/θ 活动降到阈值以下（闭眼、缓慢呼吸）时，吊索把人升上空中，周围的灯光、声音与影像随之变化。",
+   "idea_en": "Calm your mind and you levitate.",
+   "idea_zh": "心静下来，人就会升起来。",
+   "method": "Consumer EEG headset linked by custom C programs to a theatrical flying rig and show control.",
+   "method_zh": "消费级 EEG 头戴设备通过自写的 C 程序连接剧场飞行吊索与舞台控制系统。",
+   "keywords": [
+    "Yehuda Duenyas",
+    "xxxy",
+    "EMPAC",
+    "EEG",
+    "levitation",
+    "meditation"
+   ],
+   "source_url": "https://news.rpi.edu/luwakkey/2866",
+   "video": {
+    "url": "https://vimeo.com/21252134",
+    "credit": "xxxy (Yehuda Duenyas), interface testing, 2011"
+   },
+   "verified": "RPI news page + ScienceDaily release + Vimeo oEmbed 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [
+    "bci"
+   ],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "id": "xiong-2014-mind-art",
+   "title": "Mind Art",
+   "year": 2014,
+   "authors": "Jody Xiong",
+   "sub": "visual",
+   "kind": "artwork",
+   "description": "Shanghai artist Jody Xiong had 16 people with disabilities each choose a paint colour, fill a balloon with it and wear a NeuroSky EEG headset; when their brain signal crossed a threshold a processing unit fired a small detonator and the balloon burst onto the surrounding canvases. Made with Winsor & Newton in 2014; the paintings were auctioned for disability charities.",
+   "description_zh": "上海艺术家 Jody Xiong（熊超）请 16 位残障人士各自选一种颜料装进气球，并戴上 NeuroSky EEG 头戴设备；当脑信号越过阈值，处理单元便引爆微型雷管，气球炸开，颜料溅到四周的画布上。作品于 2014 年与 Winsor & Newton 合作完成，画作拍卖所得捐给残障公益。",
+   "idea_en": "A paint splash that needs no hands, only a mind.",
+   "idea_zh": "不用手，只用意念，泼出一幅画。",
+   "method": "Single-channel consumer EEG thresholded to trigger detonators on paint-filled balloons.",
+   "method_zh": "单通道消费级 EEG 设定阈值，触发装满颜料的气球上的雷管。",
+   "note": "Commissioned as a brand campaign (Winsor & Newton); amounts raised differ between sources and are left out.",
+   "note_zh": "这是一个品牌委托项目（Winsor & Newton）；各来源报道的募款金额不一，这里不写。",
+   "keywords": [
+    "Jody Xiong",
+    "Mind Art",
+    "NeuroSky",
+    "disability",
+    "action painting"
+   ],
+   "source_url": "https://www.vice.com/en/article/this-art-project-lets-anyone-paint-with-brainwaves",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=SVKr8CpBGcg",
+    "credit": "Jody Xiong"
+   },
+   "verified": "Vice article + designboom page + YouTube (Jody Xiong channel) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://var-mar.info/static/artworks/neuroknitting/neuroKniting_thumbnail.jpg",
+     "kind": "og",
+     "credit": "Varvara & Mar, NeuroKnitting (2013)",
+     "licence": "© Varvara & Mar, from the project page",
+     "source": "https://var-mar.info/neuroknitting/"
+    }
+   ],
+   "id": "guljajeva-2013-neuroknitting",
+   "title": "NeuroKnitting",
+   "year": 2013,
+   "authors": "Varvara Guljajeva, Mar Canet, Sebastian Mealla",
+   "groups": [
+    "varvara-mar"
+   ],
+   "sub": "visual",
+   "kind": "artwork",
+   "description": "Scarves knitted from brain activity: a wearer listened to about ten minutes of Bach's Goldberg Variations (the aria and first seven variations) in a 14-channel EEG headset; relaxation, excitement and cognitive load, sampled once a second, became a two-colour pattern that the artists' open-source Knitic machine knitted stitch by stitch.",
+   "description_zh": "用脑活动织成的围巾：佩戴者戴着 14 通道 EEG 头戴设备，聆听约十分钟的巴赫《哥德堡变奏曲》（咏叹调与前七个变奏）；每秒采样一次的放松、兴奋与认知负荷被转成双色图案，再由艺术家自制的开源编织机 Knitic 一针一针织出来。",
+   "idea_en": "Wear the record of how a piece of music moved you.",
+   "idea_zh": "把一段音乐如何打动你，织成一件可以穿的记录。",
+   "method": "EEG-derived affect metrics downsampled to one value per second and mapped to stitches on an open-hardware knitting machine.",
+   "method_zh": "从 EEG 导出的情绪指标降采样为每秒一个值，映射到开源硬件编织机的针脚上。",
+   "note": "A 2023 follow-up, Interactive NeuroKnitting, drives a circular knitting machine directly from EEG.",
+   "note_zh": "2023 年的后续作品 Interactive NeuroKnitting 直接用 EEG 驱动圆形编织机。",
+   "keywords": [
+    "NeuroKnitting",
+    "Knitic",
+    "Varvara & Mar",
+    "EEG",
+    "textile",
+    "Goldberg Variations"
+   ],
+   "source_url": "https://var-mar.info/neuroknitting/",
+   "video": {
+    "url": "https://vimeo.com/67714066",
+    "credit": "Varvara & Mar"
+   },
+   "verified": "artists' project page + Vimeo oEmbed 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://laurajade.com.au/wp-content/uploads/RED-e1465135775510.jpg",
+     "kind": "og",
+     "credit": "Laura Jade, Brainlight (2015)",
+     "licence": "© Laura Jade, from the project page",
+     "source": "https://laurajade.com.au/interactive-brain-light-research-project/"
+    }
+   ],
+   "id": "jade-2015-brainlight",
+   "title": "Brainlight",
+   "year": 2015,
+   "date": "2015-06-10",
+   "authors": "Laura Jade, Peter Simpson-Young, Sam Gentle, Sami Sabik",
+   "groups": [
+    "laura-jade"
+   ],
+   "sub": "visual",
+   "kind": "artwork",
+   "description": "A brain-shaped sculpture of laser-cut, engraved perspex that lights up from inside according to the live EEG of a visitor wearing a wireless Emotiv EPOC headset, showing states such as relaxation, focus and excitement as changing light. Laura Jade made it for her Master of Illumination Design at UTS Sydney and launched it at the Culture at Work art + science residency in 2015, with neuroscientist Peter Simpson-Young.",
+   "description_zh": "一件用激光切割、雕刻的亚克力制成的大脑形雕塑，内部光线随戴着无线 Emotiv EPOC 头戴设备的观众的实时 EEG 而变化，把放松、专注、兴奋等状态显示为流动的光。Laura Jade 将其作为悉尼科技大学照明设计硕士项目，与神经科学家 Peter Simpson-Young 合作，于 2015 年在 Culture at Work 艺术与科学驻留项目中首展。",
+   "idea_en": "See your own thoughts light up a glass brain.",
+   "idea_zh": "看着自己的念头点亮一颗玻璃大脑。",
+   "method": "Wireless 14-channel EEG headset mapped in real time to LED lighting inside an engraved perspex brain.",
+   "method_zh": "无线 EEG 头戴设备的信号实时映射到雕刻亚克力大脑内部的 LED 灯光。",
+   "keywords": [
+    "Laura Jade",
+    "Brainlight",
+    "Emotiv EPOC",
+    "light sculpture",
+    "neurofeedback"
+   ],
+   "source_url": "https://laurajade.com.au/interactive-brain-light-research-project/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ZQmA5X47ewU",
+    "credit": "Laura Jade"
+   },
+   "verified": "artist's project page + YouTube (Laura Jade channel) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/646b6fcf5b9b063357774859/1687894750211-FVK4UYNPX3M78NB1TX68/Ann_Lrg_LiaChavez7.png",
+     "kind": "press",
+     "credit": "Lia Chavez, The Octave of Visible Light, P3Studio, 2015. Photo courtesy of Lia Chavez",
+     "licence": "© Lia Chavez, courtesy Art Production Fund, press image",
+     "source": "https://artproductionfund.org/projects/lia-chavez-p3studio"
+    }
+   ],
+   "id": "chavez-2015-octave-of-visible-light",
+   "title": "The Octave of Visible Light: A Meditation Nightclub",
+   "year": 2015,
+   "date": "2015-01-07",
+   "authors": "Lia Chavez",
+   "groups": [
+    "lia-chavez"
+   ],
+   "sub": "visual",
+   "kind": "artwork",
+   "description": "At P3Studio in The Cosmopolitan of Las Vegas (7 January – 8 February 2015, with Art Production Fund), up to ten guests at a time wore an EEG headset while Lia Chavez led a short meditation; the headset sent a signal over Bluetooth whose frequency and strength followed each wearer's brainwaves and set the colour and sound of the room, so the deeper the meditation, the further the guest travelled across the spectrum.",
+   "description_zh": "2015 年 1 月 7 日至 2 月 8 日，Lia Chavez 与 Art Production Fund 在拉斯维加斯 The Cosmopolitan 酒店的 P3Studio 推出此作：每次最多十位来宾戴上 EEG 头戴设备，由艺术家带领做一段短冥想；设备通过蓝牙发出随佩戴者脑波变化的信号，决定房间的色彩与声音——冥想越深，越能穿越整段光谱。",
+   "idea_en": "A nightclub whose light show is your meditation.",
+   "idea_zh": "一家夜店，灯光秀就是你的冥想。",
+   "method": "EEG headset streaming a custom-coded signal to an audiovisual system; neuroscience advice from Joydeep Bhattacharya and Caroline Di Bernardi Luft.",
+   "method_zh": "EEG 头戴设备把定制编码的信号传给声光系统；神经科学顾问为 Joydeep Bhattacharya 与 Caroline Di Bernardi Luft。",
+   "keywords": [
+    "Lia Chavez",
+    "meditation",
+    "EEG",
+    "light",
+    "Art Production Fund",
+    "rehabstudio"
+   ],
+   "source_url": "https://artproductionfund.org/projects/lia-chavez-p3studio",
+   "verified": "Art Production Fund project page 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://benayoun.com/wp-content/uploads/2017/01/Brain-Factory01-e1484552032254.webp",
+     "kind": "og",
+     "credit": "Maurice Benayoun & Tobias Klein, Brain Factory Prototype (2016)",
+     "licence": "© Maurice Benayoun, from the project page",
+     "source": "https://benayoun.com/moben/?p=15648"
+    }
+   ],
+   "id": "benayoun-2016-brain-factory",
+   "title": "Brain Factory Prototype",
+   "year": 2016,
+   "authors": "Maurice Benayoun, Tobias Klein",
+   "groups": [
+    "maurice-benayoun"
+   ],
+   "sub": "visual",
+   "kind": "artwork",
+   "description": "Visitors wearing an EEG headset think about an abstract concept such as LOVE or FREEDOM, and their brain activity shapes a 3D form that can then be printed as an object, a process the artists call 'reification'. The prototype by Maurice Benayoun and Tobias Klein was shown at Bains Numériques 2016, Enghien-les-Bains, France, and the series continued in Hong Kong (Microwave 2018) and later works.",
+   "description_zh": "观众戴上 EEG 头戴设备，去想一个抽象概念，比如“爱”或“自由”，脑活动随即塑造出一个三维形体，再被 3D 打印成实物，艺术家称之为“物化”（reification）。Maurice Benayoun 与 Tobias Klein 的这一原型在 2016 年法国昂吉安莱班的 Bains Numériques 展出，此后在香港（Microwave 2018）及后续作品中延续。",
+   "idea_en": "A factory where thinking is the labour and thoughts become things.",
+   "idea_zh": "一座工厂：思考是劳动，念头被做成物件。",
+   "method": "EEG brain-computer interaction steering a particle-system form generator, output to 3D printing.",
+   "method_zh": "EEG 脑机交互驱动粒子系统生成形体，再输出到 3D 打印。",
+   "keywords": [
+    "Maurice Benayoun",
+    "Tobias Klein",
+    "Brain Factory",
+    "EEG",
+    "3D printing",
+    "reification"
+   ],
+   "source_url": "https://benayoun.com/moben/?p=15648",
+   "verified": "artist's project page + CityU SCM project page 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/52cd9799e4b00ae3ac706ed4/1504379010658-6K9DJPYRQANH6X2TOC3M/factoryworker_in_row.jpg",
+     "kind": "og",
+     "credit": "Ani Liu, Mind in the Machine (2017)",
+     "licence": "© Ani Liu, from the project page",
+     "source": "https://ani-liu.com/mind-in-machine"
+    }
+   ],
+   "id": "liu-2017-mind-in-the-machine",
+   "title": "Mind in the Machine: Psyche in the Age of Mechanical Production",
+   "year": 2017,
+   "authors": "Ani Liu",
+   "groups": [
+    "ani-liu"
+   ],
+   "sub": "visual",
+   "kind": "artwork",
+   "description": "Ani Liu spent a month working in a factory in China and recorded a garment worker's EEG over a working day; custom knitting software turned the data into the tension of the knit, so calmer states make looser stitches and anxious ones tighter, and the cloth ripples with the worker's stress. Developed at the MIT Media Lab (June–August 2017) and shown at the Queens Museum, Design Society Shenzhen and elsewhere.",
+   "description_zh": "Ani Liu 在中国一家工厂工作了一个月，记录下一位制衣工人一整个工作日的 EEG；定制的编织软件把数据转成织物的张力——越平静针脚越松，越焦虑针脚越紧，布面随工人的压力起伏。作品于 2017 年 6–8 月在 MIT Media Lab 完成，曾在皇后美术馆、深圳设计互联等地展出。",
+   "idea_en": "Cloth that carries the stress of the person who made it.",
+   "idea_zh": "一块布，记下了织它的人的压力。",
+   "method": "Day-long EEG recording mapped to knit tension through custom knitting software.",
+   "method_zh": "一整天的 EEG 记录经定制编织软件映射为针织张力。",
+   "keywords": [
+    "Ani Liu",
+    "EEG",
+    "labour",
+    "knitting",
+    "MIT Media Lab"
+   ],
+   "source_url": "https://ani-liu.com/mind-in-machine",
+   "verified": "artist's project page + MIT Media Lab project page 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://refikanadol.com/wp-content/uploads/2018/04/Data-Collection-EEG-Channels-2400x1350.jpg",
+     "kind": "og",
+     "credit": "Refik Anadol Studio, Melting Memories (2018), EEG channel data",
+     "licence": "© Refik Anadol Studio, from the project page",
+     "source": "https://refikanadol.com/works/melting-memories/"
+    }
+   ],
+   "id": "anadol-2018-melting-memories",
+   "title": "Melting Memories",
+   "year": 2018,
+   "date": "2018-02-07",
+   "authors": "Refik Anadol Studio; scientific support Adam Gazzaley / UCSF Neuroscape",
+   "groups": [
+    "refik-anadol"
+   ],
+   "sub": "visual",
+   "kind": "artwork",
+   "description": "Data paintings, augmented data sculptures and light projections made from EEG recorded with a 32-channel Enobio headset while participants concentrated on specific long-term memories; twelve electrodes and the theta (3–7 Hz) and beta (13–17 Hz) bands were turned into procedural forms on a 5 × 6 m LED wall and 4K screens. Shown at Pilevneli Gallery, Istanbul, from 7 February to 17 March 2018, with scientific support from Adam Gazzaley's Neuroscape lab at UCSF.",
+   "description_zh": "一组数据绘画、增强数据雕塑与光投影，素材是参与者专注回忆特定长期记忆时、用 32 通道 Enobio 头戴设备记录的 EEG；选取十二个电极的 θ（3–7 Hz）与 β（13–17 Hz）频段，生成为 5 × 6 米 LED 墙与 4K 屏上的程序化形态。2018 年 2 月 7 日至 3 月 17 日在伊斯坦布尔 Pilevneli 画廊展出，科学支持来自 UCSF Adam Gazzaley 的 Neuroscape 实验室。",
+   "idea_en": "What a memory looks like while it is being remembered.",
+   "idea_zh": "一段记忆在被回想时的样子。",
+   "method": "Artifact-filtered EEG from 12 channels, theta and beta bands, driving procedural noise fields in real-time graphics.",
+   "method_zh": "12 个通道去伪迹后的 EEG，取 θ 与 β 频段，驱动实时图形中的程序噪声场。",
+   "note": "Anadol's brain-data work; his AI-only works (e.g. Unsupervised) are in the 'Neural networks as brains' sub-field.",
+   "note_zh": "Anadol 基于脑数据的作品；他纯 AI 的作品（如 Unsupervised）收在“作为大脑的神经网络”子领域。",
+   "keywords": [
+    "Refik Anadol",
+    "Melting Memories",
+    "Enobio",
+    "Neuroscape",
+    "data sculpture",
+    "memory"
+   ],
+   "source_url": "https://refikanadol.com/works/melting-memories/",
+   "video": {
+    "url": "https://vimeo.com/264369157",
+    "credit": "Refik Anadol"
+   },
+   "verified": "artist's project page + Vimeo oEmbed 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/65c15750b4373d4d47ed59fe/2088f6be-684e-444d-b5f3-2087b3e44470/moon-home-page-eclipse-final.png?format=1500w",
+     "kind": "og",
+     "credit": "Brainstorms, Eclipse room",
+     "licence": "© Brainstorms, from the project page",
+     "source": "https://www.brainstorms.uk/"
+    }
+   ],
+   "id": "pollen-2024-brainstorms",
+   "title": "Brainstorms: A Great Gig in the Sky",
+   "year": 2024,
+   "authors": "Pollen Music Group (JJ Wiesler), Gala Wright; Imogen Heap",
+   "sub": "visual",
+   "kind": "artwork",
+   "description": "An immersive exhibition at Frameless, London (2024) built on EEG recorded from 125 volunteers, with Emotiv headsets, while they listened to Pink Floyd's 'The Great Gig in the Sky'; their brain activity drives Unreal-engine auroras, solar flares and a gallery of personal clouds across four rooms, and visitors can pay to have their own EEG summarised afterwards.",
+   "description_zh": "2024 年在伦敦 Frameless 推出的沉浸式展览，素材是 125 位志愿者戴 Emotiv 头戴设备聆听 Pink Floyd《The Great Gig in the Sky》时记录的 EEG；这些脑活动在四个展厅中驱动 Unreal 引擎生成的极光、太阳耀斑和一座“个人云朵”画廊，观众还可以付费，事后拿到自己的脑波摘要。",
+   "idea_en": "An album as 125 people's brains heard it.",
+   "idea_zh": "125 个人的大脑所听到的一张专辑。",
+   "method": "Pre-recorded consumer EEG synced to the track and mapped to real-time game-engine visuals.",
+   "method_zh": "预先录制、与音轨同步的消费级 EEG，映射为实时游戏引擎画面。",
+   "note": "Commercial immersive show; numbers are from press coverage (TechCrunch), not a paper.",
+   "note_zh": "商业沉浸式展览；数字来自媒体报道（TechCrunch），并非论文。",
+   "keywords": [
+    "Brainstorms",
+    "Pink Floyd",
+    "Frameless",
+    "Emotiv",
+    "immersive exhibition"
+   ],
+   "source_url": "https://www.brainstorms.uk/",
+   "verified": "project page + TechCrunch 2024-06-22 article 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://dam-prod.media.mit.edu/thumb/2026/02/09/Figure%201%28Hero%20Image%29.jpg.1400x1400.jpg",
+     "kind": "og",
+     "credit": "Critical Matter Group, Resonance, MIT",
+     "licence": "© MIT Media Lab / Critical Matter Group, from the project page",
+     "source": "https://www.media.mit.edu/projects/resonance_criticalmattergroup/overview/"
+    }
+   ],
+   "id": "farahi-2026-resonance",
+   "title": "Resonance",
+   "year": 2026,
+   "authors": "Critical Matter Group (Behnaz Farahi), Ruipeng Wang, Yuxiang Cheng, Annie Xing et al.",
+   "groups": [
+    "critical-matter-group"
+   ],
+   "sub": "visual",
+   "kind": "artwork",
+   "description": "A water installation suspended from the roughly 40-foot ceiling of MIT's Thomas Tull Concert Hall: the EEG of a meditator, including a practising Buddhist monk in live performances, is turned into a meditation index from the alpha and theta bands, which modulates the sound driving a transducer that ripples the water and throws moving light patterns onto the floor. It received the Best Art Paper Award at ACM SIGGRAPH 2026.",
+   "description_zh": "一件悬挂在 MIT Thomas Tull 音乐厅约 40 英尺高顶棚下的水装置：冥想者（现场表演中包括一位资深的藏传佛教僧人）的 EEG 由 α 与 θ 频段算出“冥想指数”，调制驱动换能器的声音，使水面起伏，把流动的光纹投到地面。作品获 ACM SIGGRAPH 2026 最佳艺术论文奖。",
+   "idea_en": "A meditating mind, made visible as ripples of light.",
+   "idea_zh": "冥想中的心，化作光的涟漪。",
+   "method": "Raw EEG to normalised alpha/theta meditation index, sent over OSC to TouchDesigner to modulate audio driving a water transducer; EEG hardware partner BrainCo.",
+   "method_zh": "原始 EEG 计算为归一化的 α/θ 冥想指数，经 OSC 送入 TouchDesigner，调制驱动水面换能器的音频；EEG 硬件合作方为 BrainCo。",
+   "note": "The project page gives no installation date; the year follows its 2026 images and SIGGRAPH 2026 award.",
+   "note_zh": "项目页没有写装置的具体日期；年份依据其 2026 年的图片与 SIGGRAPH 2026 奖项。",
+   "keywords": [
+    "Behnaz Farahi",
+    "Critical Matter",
+    "meditation",
+    "EEG",
+    "water",
+    "SIGGRAPH 2026"
+   ],
+   "source_url": "https://www.media.mit.edu/projects/resonance_criticalmattergroup/overview/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=z7zeaNviG6U",
+    "credit": "MIT Media Lab"
+   },
+   "verified": "MIT Media Lab project page + YouTube 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "id": "abramovic-2011-measuring-the-magic-of-mutual-gaze",
+   "title": "Measuring the Magic of Mutual Gaze",
+   "year": 2011,
+   "authors": "Marina Abramović, Suzanne Dikker, Matthias Oostrik, and participants of the Watermill Art & Science workshop",
+   "groups": [
+    "dikker-oostrik"
+   ],
+   "sub": "performance",
+   "kind": "performance",
+   "description": "A restaging of Abramović's The Artist is Present as an art-science experiment: two volunteers sit facing each other in silence while both wear EEG headsets, and the synchrony between their brainwaves is shown live as light animations above them. It grew out of the 2011 Watermill Art & Science workshop and was shown at the Garage Center for Contemporary Culture, Moscow, in 2011.",
+   "description_zh": "把 Abramović 的《The Artist is Present》改编成一场艺术与科学实验：两位志愿者面对面静坐，同时戴着 EEG 头戴设备，两人脑波之间的同步程度以光的动画实时显示在他们上方。作品源于 2011 年 Watermill Art & Science 工作坊，同年在莫斯科 Garage 当代文化中心展出。",
+   "idea_en": "Does looking into each other's eyes make two brains move together?",
+   "idea_zh": "四目相对，会让两颗大脑一起律动吗？",
+   "method": "Dual consumer EEG with real-time inter-brain correlation rendered as light.",
+   "method_zh": "双人消费级 EEG，实时计算脑间相关并渲染成光。",
+   "note": "Starting point of the Dikker–Oostrik series (Mutual Wave Machine, Compatibility Racer, classroom hyperscanning).",
+   "note_zh": "Dikker 与 Oostrik 系列作品（Mutual Wave Machine、Compatibility Racer、课堂超扫描）的起点。",
+   "keywords": [
+    "Marina Abramović",
+    "Suzanne Dikker",
+    "mutual gaze",
+    "hyperscanning",
+    "brain-to-brain synchrony"
+   ],
+   "source_url": "https://www.sciencefriday.com/segments/marina-abramovic-experimenting-on-consciousness-through-art",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Ut9oPo8sLJw",
+    "credit": "Suzanne Dikker"
+   },
+   "verified": "Science Friday page + Watermill Center 2011 workshop page + Dikker's site 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "id": "dikker-2013-mutual-wave-machine",
+   "title": "Mutual Wave Machine",
+   "year": 2013,
+   "authors": "Suzanne Dikker, Matthias Oostrik, Peter Burr, Diederik Schoorl et al.",
+   "groups": [
+    "dikker-oostrik"
+   ],
+   "sub": "performance",
+   "kind": "artwork",
+   "description": "Two visitors sit face to face inside a shell-shaped capsule wearing EEG headsets, and for about ten minutes see and hear an audiovisual rendering of the correlation between their brain signals: more synchrony, more light. From TodaysArt The Hague (2013) to Espacio Telefónica Madrid (2019) it travelled to 14 venues with nearly 5,000 participants, and the data were analysed as a crowd-sourced hyperscanning experiment.",
+   "description_zh": "两位观众戴着 EEG 头戴设备，面对面坐进一个贝壳形的舱体，在约十分钟里看到、听到两人脑信号相关性的声光呈现：越同步，光越亮。作品从 2013 年海牙 TodaysArt 一路巡展到 2019 年马德里 Espacio Telefónica，共 14 个场地、近 5,000 名参与者，数据同时作为一项众包式超扫描实验来分析。",
+   "idea_en": "A machine that shows two people when they are on the same wavelength.",
+   "idea_zh": "一台告诉两个人何时“频率对上了”的机器。",
+   "method": "Two 14-channel Emotiv EPOC headsets; real-time EEG correlation as neurofeedback; offline analysis in MATLAB/FieldTrip.",
+   "method_zh": "两台 14 通道 Emotiv EPOC 头戴设备；以实时 EEG 相关作为神经反馈；离线用 MATLAB/FieldTrip 分析。",
+   "note": "The artists stress that EEG correlation is a proxy for 'synchrony' and say nothing about which brain regions are involved.",
+   "note_zh": "艺术家强调，EEG 相关只是“同步”的近似指标，并不说明涉及哪些脑区。",
+   "keywords": [
+    "Mutual Wave Machine",
+    "Suzanne Dikker",
+    "Matthias Oostrik",
+    "hyperscanning",
+    "neurofeedback",
+    "Emotiv"
+   ],
+   "source_url": "https://www.suzannedikker.net/mutualwavemachine",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nmMy42SuBns",
+    "credit": "Suzanne Dikker (EYE Amsterdam, 2013)"
+   },
+   "verified": "artist's project page + YouTube (Suzanne Dikker channel) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [
+    "bci"
+   ],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d712/4496007/1a157459faee/pone.0130129.g001.jpg",
+     "kind": "figure",
+     "credit": "Kovacevic et al. 2015, PLOS ONE, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4496007/"
+    }
+   ],
+   "id": "baycrest-2013-my-virtual-dream",
+   "title": "My Virtual Dream",
+   "year": 2013,
+   "date": "2013-10-05",
+   "authors": "Baycrest / Rotman Research Institute and University of Toronto; paper: Natasha Kovacevic, Petra Ritter, William Tays, Sylvain Moreno, Anthony Randal McIntosh",
+   "sub": "performance",
+   "kind": "performance",
+   "description": "An 18-metre geodesic dome at Toronto's Nuit Blanche (5 October 2013) where, in front of an audience, groups of 20 people wore Muse EEG headsets and played a collective neurofeedback game, relaxing and concentrating to steer video animations and soundscapes accompanied by live musicians. Over one night 577 people took part; the PLOS ONE paper analysed 523 and reports learning-related changes in alpha and beta power within about a minute.",
+   "description_zh": "2013 年 10 月 5 日多伦多“不眠夜”（Nuit Blanche）上的一座 18 米网格穹顶：在观众面前，每批 20 人戴上 Muse EEG 头戴设备，玩一个集体神经反馈游戏，通过放松与专注来操控影像动画和声景，现场还有乐手伴奏。一夜之间有 577 人参与；PLOS ONE 论文分析了其中 523 人的数据，报告 α 与 β 功率在约一分钟内就出现与学习相关的变化。",
+   "idea_en": "An all-night art party that doubled as a 500-person brain experiment.",
+   "idea_zh": "一场通宵艺术派对，同时也是一项 500 人的脑科学实验。",
+   "method": "20 prototype Muse headsets (two frontal channels analysed), group alpha/beta neurofeedback driving dome projections.",
+   "method_zh": "20 台 Muse 原型头戴设备（分析两个前额通道），群体 α/β 神经反馈驱动穹顶投影。",
+   "keywords": [
+    "My Virtual Dream",
+    "Nuit Blanche",
+    "Baycrest",
+    "Muse",
+    "collective neurofeedback"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1371/journal.pone.0130129",
+    "arxiv": "",
+    "doi": "10.1371/journal.pone.0130129",
+    "pmid": "",
+    "pmcid": "PMC4496007",
+    "venue": "PLOS ONE (2015)",
+    "title": "‘My Virtual Dream’: Collective Neurofeedback in an Immersive Art Environment"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4496007/",
+   "verified": "crossref + PMC full text 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "id": "zioga-2015-enheduanna",
+   "title": "Enheduanna – A Manifesto of Falling",
+   "year": 2015,
+   "date": "2015-07-30",
+   "authors": "Polina Zioga, Anastasia Katsinavaki, Minas Borboudakis (GSA Digital Design Studio)",
+   "sub": "performance",
+   "kind": "performance",
+   "description": "Billed as the first live brain-computer cinema performance, premiered at CCA Glasgow on 30–31 July 2015: the real-time brain activity of one performer and two audience members, read by MyndPlay dry-electrode headsets in a passive multi-brain BCI, controls the live video projections and atmosphere of the stage. The piece draws on the Akkadian poet-priestess Enheduanna; a 2018 Frontiers in Neuroscience study recorded seven participants across three performances.",
+   "description_zh": "号称首部“现场脑机电影”表演，2015 年 7 月 30–31 日在格拉斯哥 CCA 首演：一位演员与两位观众的实时脑活动经 MyndPlay 干电极头戴设备读入被动式多脑 BCI，控制现场影像投影与舞台氛围。作品取材于阿卡德女祭司兼诗人 Enheduanna；2018 年发表于 Frontiers in Neuroscience 的研究记录了三场演出中的七位参与者。",
+   "idea_en": "Theatre where the audience's brains help edit the film on stage.",
+   "idea_zh": "观众的大脑参与剪辑舞台上的影像。",
+   "method": "Passive multi-brain EEG BCI (two-sensor prefrontal headsets, OpenViBE, Max/MSP/Jitter) driving live audiovisual projection.",
+   "method_zh": "被动式多脑 EEG BCI（前额双传感器头戴设备、OpenViBE、Max/MSP/Jitter）驱动现场声画投影。",
+   "keywords": [
+    "Polina Zioga",
+    "brain-computer cinema",
+    "multi-brain BCI",
+    "CCA Glasgow",
+    "theatre"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/fnins.2018.00191",
+    "arxiv": "",
+    "doi": "10.3389/fnins.2018.00191",
+    "pmid": "",
+    "pmcid": "PMC5891608",
+    "venue": "Frontiers in Neuroscience 12:191 (2018)",
+    "title": "“Enheduanna—A Manifesto of Falling” Live Brain-Computer Cinema Performance: Performer and Audience Participation, Cognition and Emotional Engagement Using Multi-Brain BCI Interaction"
+   },
+   "source_url": "https://vimeo.com/134936018",
+   "video": {
+    "url": "https://vimeo.com/134936018",
+    "credit": "Polina Zioga"
+   },
+   "verified": "crossref + PMC full text + Vimeo oEmbed (artist's trailer) 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://www.isea-symposium-archives.org/wp-content/uploads/2019/06/2016_Pearlman_Noor_A_Brain_Opera.jpg",
+     "kind": "press",
+     "credit": "Ellen Pearlman, Noor: A Brain Opera, ISEA2016 Hong Kong",
+     "licence": "© Ellen Pearlman / ISEA Symposium Archives, press image",
+     "source": "https://www.isea-symposium-archives.org/art-events/noor-a-brain-opera-by-ellen-pearlman/"
+    }
+   ],
+   "id": "pearlman-2016-noor",
+   "title": "Noor: A Brain Opera",
+   "year": 2016,
+   "date": "2016-05-18",
+   "authors": "Ellen Pearlman",
+   "sub": "performance",
+   "kind": "performance",
+   "description": "An immersive 360-degree 'brain opera' premiered at ISEA2016 Hong Kong (Run Run Shaw Creative Media Centre): a performer in a wireless Emotiv EEG headset moves among the audience, and her states of relaxation, engagement, interest and stress launch databanks of video, sound and a spoken libretto on four screens while a fifth shows her live brainwaves. The story follows WWII wireless operator Noor Inayat Khan and asks whether there is a place in consciousness that surveillance cannot reach.",
+   "description_zh": "一部 360 度沉浸式“脑歌剧”，在 2016 年香港 ISEA（邵逸夫创意媒体中心）首演：戴着无线 Emotiv EEG 头戴设备的表演者在观众中走动，她的放松、投入、兴趣与压力四种状态分别在四块屏幕上调出影像、声音与念白库，第五块屏幕实时显示她的脑波。故事取材于二战无线电报务员 Noor Inayat Khan，追问意识中是否存在监控无法抵达之处。",
+   "idea_en": "An opera conducted by the singer's emotions, about the limits of surveillance.",
+   "idea_zh": "一部由演员情绪指挥的歌剧，关于监控的边界。",
+   "method": "Consumer EEG emotion metrics routed through Max/MSP to trigger media banks on five screens.",
+   "method_zh": "消费级 EEG 情绪指标经 Max/MSP 触发五块屏幕上的媒体库。",
+   "note": "Emotion labels come from the headset vendor's proprietary metrics, not validated measures.",
+   "note_zh": "情绪标签来自头戴设备厂商的专有指标，并非经过验证的测量。",
+   "keywords": [
+    "Ellen Pearlman",
+    "brain opera",
+    "Emotiv",
+    "ISEA2016",
+    "surveillance",
+    "Noor Inayat Khan"
+   ],
+   "source_url": "https://www.isea-symposium-archives.org/art-events/noor-a-brain-opera-by-ellen-pearlman/",
+   "verified": "ISEA Symposium Archives page 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "id": "pearlman-2020-aibo",
+   "title": "AIBO: An Emotionally Intelligent Artificial Intelligence Brainwave Opera",
+   "year": 2020,
+   "date": "2020-02-21",
+   "authors": "Ellen Pearlman, Aleksander Väljamäe, Taavet Jansen, Hans-Gunther Lock, Sniedze Strauta et al.",
+   "sub": "performance",
+   "kind": "performance",
+   "description": "A brainwave opera between a human character, Eva, and an AI character, AIBO, premiered on 21 February 2020 in the black box theatre of the Estonian Academy of Music, Tallinn: performer Sniedze Strauta wears an Emotiv EPOC+ headset linked to a bodysuit of light that shows her emotions as colours, and her brainwaves also trigger emotionally themed video and sound. Developed with Tallinn University's HCI group through an EU VERTIGO STARTS residency.",
+   "description_zh": "一部人类角色 Eva 与 AI 角色 AIBO 之间的脑波歌剧，2020 年 2 月 21 日在塔林爱沙尼亚音乐学院的黑匣子剧场首演：表演者 Sniedze Strauta 戴着 Emotiv EPOC+ 头戴设备，连着一件“光之身”紧身衣，把她的情绪显示为颜色，她的脑波还触发带有情绪主题的影像与声音。作品通过欧盟 VERTIGO STARTS 驻留项目，与塔林大学 HCI 团队合作完成。",
+   "idea_en": "A love story between a brain-wired singer and a biased AI.",
+   "idea_zh": "一位接上脑电的歌者与一个带偏见的 AI 之间的爱情故事。",
+   "method": "EEG emotion metrics driving a wearable light suit and media banks, alongside a cloud-based conversational AI character.",
+   "method_zh": "EEG 情绪指标驱动可穿戴光衣与媒体库，并与云端对话式 AI 角色同台。",
+   "keywords": [
+    "Ellen Pearlman",
+    "AIBO",
+    "brainwave opera",
+    "Emotiv EPOC+",
+    "VERTIGO STARTS",
+    "Tallinn"
+   ],
+   "source_url": "https://www.aiartonline.com/art-2020/ellen-pearlman/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=18tqDS0VelM",
+    "credit": "Ellen Pearlman (ellenluminescense)"
+   },
+   "verified": "NeurIPS AI Art Gallery page + Tallinn University HCI page + The Theatre Times interview 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [
+    "writing"
+   ],
+   "status": "other",
+   "signals": [
+    "stimulation"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://www.sussex.ac.uk/broadcast/images/uploads/2022/06/15096.item.jpg",
+     "kind": "press",
+     "credit": "Dreamachine live experience, 2022. Photo: David Levene",
+     "licence": "© University of Sussex, press image",
+     "source": "https://www.sussex.ac.uk/broadcast/read/57380"
+    }
+   ],
+   "id": "collective-act-2022-dreamachine",
+   "title": "Dreamachine",
+   "year": 2022,
+   "date": "2022-05-10",
+   "authors": "Collective Act (Jennifer Crook), Assemble, Jon Hopkins; science lead Anil Seth (University of Sussex)",
+   "groups": [
+    "collective-act"
+   ],
+   "sub": "performance",
+   "kind": "artwork",
+   "description": "A collective experience in which audiences lie back with eyes closed under flickering white light and 360-degree sound by Jon Hopkins, and see vivid patterns and colours that their own brains generate. Based on Brion Gysin's 1959 flicker device, it toured London, Cardiff, Belfast and Edinburgh in 2022 for UNBOXED, with Sussex neuroscientists studying whether flicker imposes a rhythm on brain activity and launching the Perception Census from it.",
+   "description_zh": "一场集体体验：观众闭眼躺下，在闪烁的白光与 Jon Hopkins 的 360 度声音中，看到由自己大脑生成的鲜艳图案与色彩。作品源自 Brion Gysin 1959 年的闪光装置，2022 年作为 UNBOXED 项目在伦敦、卡迪夫、贝尔法斯特与爱丁堡巡演；萨塞克斯大学的神经科学家借此研究闪光是否给脑活动强加节律，并由此发起了 Perception Census。",
+   "idea_en": "Light flicker as a brush that paints inside each viewer's own visual cortex.",
+   "idea_zh": "以闪光为笔，在每位观众自己的视觉皮层里作画。",
+   "method": "Rhythmic stroboscopic stimulation through closed eyelids plus spatial sound; audience reports collected by questionnaire, drawing and software.",
+   "method_zh": "透过闭合眼睑的节律性频闪刺激加空间声音；通过问卷、绘画与软件收集观众报告。",
+   "note": "Stimulation, not recording: nothing is measured from the brain during the show. Flicker can trigger seizures in photosensitive people.",
+   "note_zh": "这是刺激而非记录：演出中并不测量大脑。闪光可能诱发光敏性癫痫。",
+   "keywords": [
+    "Dreamachine",
+    "flicker",
+    "Brion Gysin",
+    "Anil Seth",
+    "Perception Census",
+    "Jon Hopkins"
+   ],
+   "source_url": "https://dreamachine.world/",
+   "verified": "University of Sussex news page + project site 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://www.uh.edu/news-events/stories/2024/january/_images/watchscienceinmotionasdancersdonbraincapsinoriginalperformance_opengraph.jpg",
+     "kind": "press",
+     "credit": "University of Houston newsroom; LiveWire performance photo by Lynn Lane",
+     "licence": "© University of Houston, press image",
+     "source": "https://www.uh.edu/news-events/stories/2024/january/01172024-contreras-vidal-meeting-minds-dance-match.php"
+    }
+   ],
+   "id": "musiqa-2024-meeting-of-the-minds",
+   "title": "Meeting of the Minds",
+   "year": 2024,
+   "date": "2024-01-19",
+   "authors": "Musiqa, NobleMotion Dance, Jose Luis Contreras-Vidal (UH BRAIN Center)",
+   "sub": "performance",
+   "kind": "performance",
+   "description": "A dance and music premiere at MATCH, Houston (19–20 January 2024) in which NobleMotion dancers wear EEG caps while performing new scores by Musiqa composers, and the University of Houston BRAIN Center projects their brain activity, including inter-brain synchrony, on screen for the audience. It follows the team's 2022 LiveWire, which was also restaged at Wolf Trap.",
+   "description_zh": "2024 年 1 月 19–20 日在休斯敦 MATCH 首演的舞蹈与音乐作品：NobleMotion 的舞者戴着 EEG 帽，演绎 Musiqa 作曲家的新作，休斯敦大学 BRAIN 中心把他们的脑活动（包括脑间同步）投影到屏幕上给观众看。此前该团队 2022 年的 LiveWire 也曾在 Wolf Trap 重演。",
+   "idea_en": "Watch dancers' brains fall into step on stage.",
+   "idea_zh": "在舞台上看舞者们的大脑踩上同一个节拍。",
+   "method": "Mobile EEG caps on dancers streamed to a projection interface showing inter-brain synchrony.",
+   "method_zh": "舞者佩戴移动 EEG 帽，数据传到投影界面，显示脑间同步。",
+   "keywords": [
+    "Meeting of the Minds",
+    "Contreras-Vidal",
+    "mobile EEG",
+    "dance",
+    "inter-brain synchrony",
+    "Houston"
+   ],
+   "source_url": "https://www.uh.edu/news-events/stories/2024/january/01172024-contreras-vidal-meeting-minds-dance-match.php",
+   "verified": "University of Houston news page 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [],
+   "status": "peer-reviewed",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7c0c/12432844/72c8f23a5cf8/fx1.jpg",
+     "kind": "figure",
+     "credit": "Rai et al. 2025, iScience, graphical abstract",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12432844/"
+    }
+   ],
+   "id": "rai-2025-delta-band-audience-synchrony",
+   "title": "Delta-band audience brain synchrony tracks engagement with live and recorded dance",
+   "year": 2025,
+   "date": "2025-07-07",
+   "authors": "Laura A. Rai, Haeeun Lee, Emma Becke, Carlos Trenado et al.",
+   "groups": [
+    "neurolive"
+   ],
+   "sub": "performance",
+   "kind": "paper",
+   "description": "NEUROLIVE wired up to 23 audience members at a time with mobile wet-electrode EEG during three live performances of the dance duet Detective Work (choreographer Seke Chimutengwende with Stephanie McMann), N = 59. Delta-band (1–4 Hz) inter-brain synchrony was highest when the dancers interacted directly with spectators; it persisted when the recording was watched together in a cinema but weakened when watched alone in a lab.",
+   "description_zh": "NEUROLIVE 项目在舞蹈双人作品《Detective Work》（编舞 Seke Chimutengwende，与 Stephanie McMann 合作）的三场现场演出中，每场给最多 23 位观众戴上移动式湿电极 EEG，共 59 人。观众之间的 δ 频段（1–4 Hz）脑间同步在舞者与观众直接互动时最高；在影院里一起看录像时仍然存在，独自在实验室看时则减弱。",
+   "idea_en": "Liveness is social: audiences' brains sync most when they watch together, in the room.",
+   "idea_zh": "“现场感”是社会性的：一起在场观看时，观众的大脑最同步。",
+   "method": "Mobile EEG hyperscanning of theatre audiences with dynamic inter-brain synchrony analysis, compared with cinema and lab screenings.",
+   "method_zh": "在剧场里对观众做移动 EEG 超扫描，分析动态脑间同步，并与影院和实验室放映对比。",
+   "keywords": [
+    "NEUROLIVE",
+    "audience synchrony",
+    "hyperscanning",
+    "delta band",
+    "live performance",
+    "dance"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.isci.2025.112922",
+    "arxiv": "",
+    "doi": "10.1016/j.isci.2025.112922",
+    "pmid": "40950718",
+    "pmcid": "PMC12432844",
+    "venue": "iScience 28(7):112922",
+    "title": "Delta-band audience brain synchrony tracks engagement with live and recorded dance"
+   },
+   "source_url": "https://www.gold.ac.uk/news/2025/neurolive-study/",
+   "verified": "crossref + PMC full text + Goldsmiths news page 2026-12-21"
+  },
+  {
+   "field": "art",
+   "also": [
+    "bci"
+   ],
+   "status": "other",
+   "signals": [
+    "eeg"
+   ],
+   "systems": [
+    "human"
+   ],
+   "access": "non-invasive",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "id": "xiong-2022-the-bloom",
+   "title": "The Bloom (绽放)",
+   "year": 2022,
+   "date": "2022-03-04",
+   "authors": "Jody Xiong (creative director), Zhang Yimou (chief director); brainwave technology: Shiyou Technology",
+   "sub": "performance",
+   "kind": "performance",
+   "description": "Part of the opening ceremony of the Beijing 2022 Winter Paralympics at the Bird's Nest (4 March 2022): 12 people with disabilities stood around an 8-metre circular canvas wearing brainwave devices, and their signals fired detonators on paint-filled balloons whose splashes formed a smiling face. Jody Xiong reworked his 2014 Mind Art for the ceremony with Zhang Yimou's team.",
+   "description_zh": "2022 年 3 月 4 日北京冬残奥会开幕式（鸟巢）上的一段表演：12 位残障人士戴着脑电设备，围站在直径 8 米的圆形画布旁，他们的信号引爆装满颜料的气球，溅出的颜色拼成一张笑脸。Jody Xiong（熊超）与张艺谋团队一起，把他 2014 年的《Mind Art》改编为开幕式节目。",
+   "idea_en": "Mind-triggered painting, staged for a stadium and a global TV audience.",
+   "idea_zh": "把用意念触发的绘画，搬上体育场和全球直播。",
+   "method": "Wearable EEG devices thresholded to fire paint-balloon detonators around a shared canvas.",
+   "method_zh": "可穿戴脑电设备设定阈值，触发围绕同一画布的颜料气球雷管。",
+   "note": "Video uploaded by the channel 'xiongchao7312', apparently the artist (Xiong Chao); the device and signal processing are not described in the sources.",
+   "note_zh": "视频由 YouTube 频道“xiongchao7312”上传，应为艺术家本人（熊超）；来源中没有说明所用设备与信号处理方式。",
+   "keywords": [
+    "Jody Xiong",
+    "The Bloom",
+    "Beijing 2022 Paralympics",
+    "EEG",
+    "Zhang Yimou"
+   ],
+   "source_url": "https://www.designboom.com/art/jody-xiong-the-bloom-installation-05-29-2022/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6YyTBTF8fXM",
+    "credit": "xiongchao7312 (Jody Xiong)"
+   },
+   "verified": "designboom article + YouTube 2026-12-21"
+  }
+ ],
+ "leads": [
+  {
+   "title": "Harmonic Dissonance (Dikker + Oostrik with ICK Amsterdam, 2018–2022)",
+   "url": "https://www.suzannedikker.net/",
+   "why": "Dance performances on brain and motion synchrony; project pages did not render, and no source confirmed EEG use in the ICK dance version.",
+   "status": "open"
+  },
+  {
+   "title": "Neuroaesthetics: At the Threshold of Consciousness (Harvard CAMLab, March 2026)",
+   "url": "https://haa.fas.harvard.edu/event/neuroaesthetics-threshold-consciousness",
+   "why": "2026 cave installation with live brainwave sensing and visualisation; page returned 403.",
+   "status": "open"
+  },
+  {
+   "title": "Compatibility Racer (Dikker, Silbert, Oostrik et al.)",
+   "url": "https://www.suzannedikker.net/",
+   "why": "Cart whose speed follows two riders' brainwave synchrony; no dated primary page loaded.",
+   "status": "open"
+  },
+  {
+   "title": "LiveWire (Musiqa / NobleMotion / UH BRAIN Center, 2022)",
+   "url": "https://news.rice.edu/news/2022/rice-composers-livewire-combines-music-dance-and-brain-research-first-its-kind",
+   "why": "Predecessor of Meeting of the Minds; Rice page returns 406 to scripts.",
+   "status": "open"
+  },
+  {
+   "title": "Lisa Park, Eunoia / Eunoia II",
+   "url": "https://en.wikipedia.org/wiki/Lisa_Park_(artist)",
+   "why": "EEG-driven water installation; left to the sound batch as instructed.",
+   "status": "open"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Ondas (Residente with Dikker et al., 2019)",
+   "url": "https://www.suzannedikker.net/",
+   "why_dropped": "off-topic for this batch (EEG-to-music, belongs to the sound sub-field)",
+   "from": "search"
+  },
+  {
+   "title": "Interactive NeuroKnitting (Guljajeva & Canet, ACM VINCI 2023)",
+   "url": "https://cudan.tlu.ee/pub/2023_ACM-VINCI_Var-&-Mar_Interactive-NeuroKnitting.pdf",
+   "why_dropped": "mentioned in the note of guljajeva-2013-neuroknitting instead of a separate entry; PDF not verified",
+   "from": "search"
+  },
+  {
+   "title": "Ani Liu, Mind Controlled Spermatozoa",
+   "url": "https://ani-liu.com/",
+   "why_dropped": "could not verify (no primary project page loaded; only press coverage)",
+   "from": "search"
+  },
+  {
+   "title": "Wave UFO debut at Kunsthaus Bregenz (2003)",
+   "url": "https://www.domusweb.it/en/art/2003/03/03/the-art-of-the-alien.html",
+   "why_dropped": "detail left out of mori-2003-wave-ufo: Domus returns 403 to the reader and the NYT source was not loaded",
+   "from": "search"
+  },
+  {
+   "title": "Coids (EEG-driven AI art in full-dome, Plymouth 2025)",
+   "url": "https://pearl.plymouth.ac.uk/ada-research/682",
+   "why_dropped": "could not verify (repository page not read; academic prototype)",
+   "from": "search"
+  }
+ ]
+}

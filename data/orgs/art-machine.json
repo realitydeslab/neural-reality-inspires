@@ -1,0 +1,227 @@
+{
+ "batch": "art-machine",
+ "orgs": [
+  {
+   "id": "alexander-mordvintsev",
+   "name": "Alexander Mordvintsev",
+   "type": "artist",
+   "fields": [
+    "art",
+    "interp"
+   ],
+   "people": [
+    "Alexander Mordvintsev"
+   ],
+   "based": "",
+   "based_zh": "",
+   "description": "Google researcher who created DeepDream in May 2015 and co-authored the Distill articles on feature visualisation and differentiable image parameterisations; his site now presents his artificial-life research.",
+   "description_zh": "Google 研究者，2015 年 5 月创造了 DeepDream，并合著了 Distill 上关于特征可视化与可微图像参数化的文章；他的个人网站目前以人工生命研究为主。",
+   "known_for": [
+    "DeepDream / Inceptionism (2015)",
+    "Feature Visualization (Distill 2017)",
+    "Differentiable Image Parameterizations (Distill 2018)"
+   ],
+   "url": "https://znah.net/"
+  },
+  {
+   "id": "memo-akten",
+   "name": "Memo Akten",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Memo Akten"
+   ],
+   "based": "",
+   "based_zh": "",
+   "description": "Artist and researcher working with machine learning, perception and meaning; his works range from a DeepDream print of GCHQ (2015) to real-time 'Learning to See' and latent-space films.",
+   "description_zh": "以机器学习、感知与意义为主题的艺术家与研究者；作品从 2015 年 GCHQ 的 DeepDream 版画，到实时的《Learning to See》与潜空间影片。",
+   "known_for": [
+    "Learning to See (2017)",
+    "Deep Meditations (2018)",
+    "All watched over by machines of loving grace: Deepdream edition (2015)"
+   ],
+   "url": "https://memo.tv/"
+  },
+  {
+   "id": "tom-white",
+   "name": "Tom White (dribnet)",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Tom White"
+   ],
+   "based": "",
+   "based_zh": "",
+   "description": "Artist who makes abstract prints drawn by image classifiers so that machines recognise them as specific objects.",
+   "description_zh": "让图像分类器自己“画”抽象版画的艺术家，这些画会被机器认成特定物体。",
+   "known_for": [
+    "Perception Engines (2018)",
+    "Shared Visual Abstractions (2019)"
+   ],
+   "url": "https://drib.net/"
+  },
+  {
+   "id": "mario-klingemann",
+   "name": "Mario Klingemann (Quasimondo)",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Mario Klingemann"
+   ],
+   "based": "",
+   "based_zh": "",
+   "description": "Artist working with neural networks since the DeepDream era; known for altering trained networks' weights (Neural Glitch) and for autonomous GAN installations.",
+   "description_zh": "从 DeepDream 时代起就用神经网络创作的艺术家，以修改训练好网络的权重（Neural Glitch）和自主运行的 GAN 装置著称。",
+   "known_for": [
+    "Neural Glitch / Mistaken Identity (2018)",
+    "Memories of Passersby I (2018)"
+   ],
+   "url": "https://quasimondo.com/"
+  },
+  {
+   "id": "trevor-paglen",
+   "name": "Trevor Paglen",
+   "type": "artist",
+   "fields": [
+    "art",
+    "society"
+   ],
+   "people": [
+    "Trevor Paglen"
+   ],
+   "based": "",
+   "based_zh": "",
+   "description": "Artist investigating surveillance and machine vision, including how training sets shape what networks 'see'.",
+   "description_zh": "研究监控与机器视觉的艺术家，关注训练集如何塑造网络“看见”的东西。",
+   "known_for": [
+    "Adversarially Evolved Hallucinations (2017)",
+    "A Study of Invisible Images (2017)"
+   ],
+   "url": "https://paglen.studio/"
+  },
+  {
+   "id": "refik-anadol",
+   "name": "Refik Anadol Studio",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Refik Anadol"
+   ],
+   "based": "",
+   "based_zh": "",
+   "description": "Media-art studio that turns large datasets and the latent spaces of generative models into immersive installations.",
+   "description_zh": "把大型数据集与生成模型潜空间转化为沉浸式装置的媒体艺术工作室。",
+   "known_for": [
+    "Unsupervised — Machine Hallucinations — MoMA (2022)",
+    "Machine Hallucinations (2016-)"
+   ],
+   "url": "https://refikanadol.com/"
+  },
+  {
+   "id": "jake-elwes",
+   "name": "Jake Elwes",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Jake Elwes"
+   ],
+   "based": "",
+   "based_zh": "",
+   "description": "Artist whose early works reverse-engineer classifiers and travel through latent spaces; later known for the Zizi project.",
+   "description_zh": "早期作品对分类器做反向工程、在潜空间中穿行的艺术家；后来以 Zizi 项目闻名。",
+   "known_for": [
+    "Machine Learning Porn (2016)",
+    "Latent Space (2017)",
+    "Closed Loop (2017)"
+   ],
+   "url": "https://www.jakeelwes.com/"
+  },
+  {
+   "id": "sofia-crespo",
+   "name": "Sofia Crespo",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Sofia Crespo"
+   ],
+   "based": "Lisbon, PT",
+   "based_zh": "里斯本，葡萄牙",
+   "description": "Argentine artist who uses neural networks to imagine speculative forms of life; also works as part of the duo Entangled Others.",
+   "description_zh": "阿根廷艺术家，用神经网络想象推测性的生命形态；也以二人组合 Entangled Others 的身份创作。",
+   "known_for": [
+    "Neural Zoo (2018-2022)"
+   ],
+   "url": "https://sofiacrespo.com/"
+  },
+  {
+   "id": "gene-kogan",
+   "name": "Gene Kogan",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Gene Kogan"
+   ],
+   "based": "",
+   "based_zh": "",
+   "description": "Artist and engineer who made machine learning accessible to artists (ml4a) and made early feature-synthesis videos and layer-viewing apps.",
+   "description_zh": "艺术家兼工程师，通过 ml4a 让艺术家接触机器学习，并制作了早期的特征合成影片与逐层观察网络的应用。",
+   "known_for": [
+    "Neural synthesis (2017)",
+    "What Neural Networks See (2017)",
+    "ml4a"
+   ],
+   "url": "https://genekogan.com/"
+  },
+  {
+   "id": "socius-labs",
+   "name": "socius labs (Nick Oh, Alex Park)",
+   "type": "artist",
+   "fields": [
+    "art"
+   ],
+   "people": [
+    "Nick Oh",
+    "Alex Park"
+   ],
+   "based": "",
+   "based_zh": "",
+   "description": "An experimental intelligence lab whose 'artefact(s)' series rebuilds historical neural networks as physical objects.",
+   "description_zh": "一个“实验智能”实验室，其 artefact(s) 系列把历史上的神经网络重建为实体物件。",
+   "known_for": [
+    "LeNet-1 (CVPR Art Gallery 2026)"
+   ],
+   "url": "https://socius.org/"
+  },
+  {
+   "id": "gray-area",
+   "name": "Gray Area Foundation for the Arts",
+   "type": "venue",
+   "fields": [
+    "art"
+   ],
+   "people": [],
+   "based": "San Francisco, US",
+   "based_zh": "旧金山，美国",
+   "description": "San Francisco non-profit for art and technology that hosted the first DeepDream exhibition and auction with Research at Google in 2016.",
+   "description_zh": "旧金山的艺术与科技非营利机构，2016 年与 Research at Google 合作举办了第一场 DeepDream 展览与拍卖。",
+   "known_for": [
+    "DeepDream: The Art of Neural Networks (2016)"
+   ],
+   "url": "https://grayarea.org/"
+  }
+ ]
+}

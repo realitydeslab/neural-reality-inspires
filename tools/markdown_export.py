@@ -12,7 +12,7 @@ T = {
                   "connectomes and whole-brain emulation, neural codes, brain–model alignment, representational convergence (the Platonic "
                   "hypothesis), brain foundation models, representation transfer between models and brains, brain decoding, brain–computer "
                   "interfaces, brain stimulation and writing, interpretability as the neuroscience of models, neural organoids and biological "
-                  "computing, and neurorights. Every entry was checked against its source (arXiv, Crossref, PubMed or the work's own page)."),
+                  "computing, neurorights, and Neural Art: artworks, performances and music made with these technologies. Every entry was checked against its source (arXiv, Crossref, PubMed or the work's own page)."),
         "how": "How an AI assistant should use this file",
         "how_items": [
             "Ground answers in the specific works below and name the work and its authors.",

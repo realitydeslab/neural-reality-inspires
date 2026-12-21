@@ -1,5 +1,187 @@
 [
  {
+  "title": "Aya Kawato, Oriai / 織合い (2017), painting with silk-screened Kamitani Lab visual image reconstructions",
+  "url": "https://kamitani-lab.ist.i.kyoto-u.ac.jp/art/2017-kawato-oriai/",
+  "why": "Listed by the Kamitani Lab (2500 x 2000 mm acrylic on wood); the artist's page has no text and its image could not be confirmed as the painting.",
+  "status": "open",
+  "batch": "art-decoded-living"
+ },
+ {
+  "title": "Guy Ben-Ary, Boryana Rossa, Oleg Mavromatti, Snowflake (2017–)",
+  "url": "https://guybenary.com/projects/snowflake.html",
+  "why": "Neural networks stimulated with a snowflake image and frozen; the page gives both 2004 and 2006 for the original Potter-lab experiment, so the dates need checking.",
+  "status": "open",
+  "batch": "art-decoded-living"
+ },
+ {
+  "title": "Daito Manabe + Kamitani Lab, dissonant imaginary at 清春芸術村 光の美術館 (2023)",
+  "url": "https://bijutsutecho.com/magazine/news/report/26996",
+  "why": "Later showing of dissonant imaginary; could extend the existing entry.",
+  "status": "open",
+  "batch": "art-decoded-living"
+ },
+ {
+  "title": "Mogens Jacobsen, Restruktion — omsorg og maskiner (Ringsted Galleriet, 2024)",
+  "url": "https://www.ringstedgalleriet.dk/udstilling-x-restruktion/",
+  "why": "Listed on the Kamitani Lab art page as using lab material; not yet read.",
+  "status": "open",
+  "batch": "art-decoded-living"
+ },
+ {
+  "title": "Quantum Global Organoid Orchestra (q.GOO), q.GOO_PhiladelphiaNeuroMusicAI/42026",
+  "url": "https://www.bowerbird.org/event/experiments-in-neuroaesthetics/",
+  "why": "Organoid music performed in Philadelphia on 23 April 2026; no primary page for the ensemble found.",
+  "status": "open",
+  "batch": "art-decoded-living"
+ },
+ {
+  "title": "Nefeli Manoudaki & Iason Paterakis, Organoid Protonoesis",
+  "url": "https://www.iasonpaterakis.com/",
+  "why": "Earlier organoid sonification installation (ISEA 2025 according to search); project page returned 404.",
+  "status": "open",
+  "batch": "art-decoded-living"
+ },
+ {
+  "title": "Zurich University of the Arts student project 'Soma' (organoid + artificial skin)",
+  "url": "https://www.dezeen.com/2025/06/15/emotions-installation-zurich-university-of-the-arts-schoolshows/",
+  "why": "Visitors send impulses to an organoid; student work, needs a primary page.",
+  "status": "open",
+  "batch": "art-decoded-living"
+ },
+ {
+  "title": "OHBM Brain Art SIG annual BrainArt competition",
+  "url": "https://ohbm-brainart.github.io/competition.html",
+  "why": "Long-running neuroimaging art competition (2022 theme 'The Connected Brain'); could become a project entry if an allowed image of a winning work is found.",
+  "status": "open",
+  "batch": "art-decoded-living"
+ },
+ {
+  "title": "Daito Manabe, SSNN (Sound Synthesis Neural Network), ACT Festival 2025",
+  "url": "https://www.e-flux.com/announcements/6783964/act-festival-2025",
+  "why": "Audiovisual live set premiered 5 September 2025 in Gwangju; unclear whether it uses brain data.",
+  "status": "open",
+  "batch": "art-decoded-living"
+ },
+ {
+  "title": "Multimodal Neurons in Artificial Neural Networks (Distill 2021)",
+  "url": "https://distill.pub/2021/multimodal-neurons/",
+  "why": "Neuron-level feature visualisations of CLIP (e.g. a 'Spider-Man' neuron) widely used as images; not in the repo yet. Better placed in interp than art.",
+  "status": "open",
+  "batch": "art-machine"
+ },
+ {
+  "title": "The Building Blocks of Interpretability (Distill 2018)",
+  "url": "https://distill.pub/2018/building-blocks/",
+  "why": "Interactive interfaces combining feature visualisation and attribution; companion to Feature Visualization. Interp rather than art.",
+  "status": "open",
+  "batch": "art-machine"
+ },
+ {
+  "title": "Gene Kogan / Mike Tyka early DeepDream feedback videos (2015)",
+  "url": "https://grayarea.org/event/deepdream-the-art-of-neural-networks/",
+  "why": "Mike Tyka's DeepDream prints and zoom videos were central to the 2016 show; a dedicated Tyka entry needs his own page verified.",
+  "status": "open",
+  "batch": "art-machine"
+ },
+ {
+  "title": "Daniel Ambrosi, Dreamscapes (2016-)",
+  "url": "https://www.danielambrosi.com/",
+  "why": "Large panoramic landscapes processed with a modified DeepDream; artist site returned a bot wall, so details could not be read from his own page.",
+  "status": "open",
+  "batch": "art-machine"
+ },
+ {
+  "title": "Google Gradient Canvas (Dec 2025)",
+  "url": "https://blog.google/technology/ai/google-gradient-canvas-ai-art/",
+  "why": "DeepDream 10-year commission show; individual works are not described as looking inside networks. Check works by Paglen and Anadol there.",
+  "status": "open",
+  "batch": "art-machine"
+ },
+ {
+  "title": "Encephalophone clinical pilot (Deuel et al. 2025, Frontiers in Human Neuroscience)",
+  "url": "https://doi.org/10.3389/fnhum.2025.1592640",
+  "why": "Verified (CC BY, PMC12206841); folded into the note of deuel-2017-encephalophone. Could become its own entry in the bci field.",
+  "status": "open",
+  "batch": "art-sound-bci"
+ },
+ {
+  "title": "hyper_object (JHU, EEG-driven theatre with composer Matt McCorkle)",
+  "url": "https://advanced.jhu.edu/about/on-the-advance/thought-leadership/science-and-storytelling-redefined-in-hyper-object/",
+  "why": "Audience EEG shaping music and dialogue in a theatre piece; belongs to the 'performance' sub, not checked here.",
+  "status": "open",
+  "batch": "art-sound-bci"
+ },
+ {
+  "title": "Rosenboom, Hades (2015) in the opera Hopscotch, with four EEG-wearing audience members",
+  "url": "https://davidrosenboom.com/compositions",
+  "why": "Brainwave performers inside an opera chapter; could be a performance-sub entry.",
+  "status": "open",
+  "batch": "art-sound-bci"
+ },
+ {
+  "title": "Rodrigo Cádiz, Kara (ICMC 2014), BCI-driven real-time score",
+  "url": "http://www.icmc14-smc14.net/images/proceedings/PS1-B02-Kara.pdf",
+  "why": "Another BCMI composition series; not verified in detail.",
+  "status": "open",
+  "batch": "art-sound-bci"
+ },
+ {
+  "title": "Johnny Tomasiello, Deriving Synchrony (IRCAM Forum)",
+  "url": "https://forum.ircam.fr/article/deriving-synchrony-a-real-time-interactive-brainwave-to-music-translation-performance-system/",
+  "why": "Recent EEG-to-music performance system; date and performances not verified.",
+  "status": "open",
+  "batch": "art-sound-bci"
+ },
+ {
+  "title": "Noland Arbaugh drawing on a shared canvas with Neuralink",
+  "url": "https://en.wikipedia.org/wiki/Noland_Arbaugh",
+  "why": "Reported in news only; a single collaborative drawing, the participant calls himself 'not artistic'.",
+  "status": "open",
+  "batch": "art-sound-bci"
+ },
+ {
+  "title": "Miranda (ed.), Guide to Brain-Computer Music Interfacing (Springer 2014)",
+  "url": "https://doi.org/10.1007/978-1-4471-6584-2_1",
+  "why": "Standard reference book for BCMI; could be added as kind 'book'.",
+  "status": "open",
+  "batch": "art-sound-bci"
+ },
+ {
+  "title": "Harmonic Dissonance (Dikker + Oostrik with ICK Amsterdam, 2018–2022)",
+  "url": "https://www.suzannedikker.net/",
+  "why": "Dance performances on brain and motion synchrony; project pages did not render, and no source confirmed EEG use in the ICK dance version.",
+  "status": "open",
+  "batch": "art-visual-performance"
+ },
+ {
+  "title": "Neuroaesthetics: At the Threshold of Consciousness (Harvard CAMLab, March 2026)",
+  "url": "https://haa.fas.harvard.edu/event/neuroaesthetics-threshold-consciousness",
+  "why": "2026 cave installation with live brainwave sensing and visualisation; page returned 403.",
+  "status": "open",
+  "batch": "art-visual-performance"
+ },
+ {
+  "title": "Compatibility Racer (Dikker, Silbert, Oostrik et al.)",
+  "url": "https://www.suzannedikker.net/",
+  "why": "Cart whose speed follows two riders' brainwave synchrony; no dated primary page loaded.",
+  "status": "open",
+  "batch": "art-visual-performance"
+ },
+ {
+  "title": "LiveWire (Musiqa / NobleMotion / UH BRAIN Center, 2022)",
+  "url": "https://news.rice.edu/news/2022/rice-composers-livewire-combines-music-dance-and-brain-research-first-its-kind",
+  "why": "Predecessor of Meeting of the Minds; Rice page returns 406 to scripts.",
+  "status": "open",
+  "batch": "art-visual-performance"
+ },
+ {
+  "title": "Lisa Park, Eunoia / Eunoia II",
+  "url": "https://en.wikipedia.org/wiki/Lisa_Park_(artist)",
+  "why": "EEG-driven water installation; left to the sound batch as instructed.",
+  "status": "open",
+  "batch": "art-visual-performance"
+ },
+ {
   "title": "A Brain-to-Brain Interface with a Flexible Neural Probe for Mouse Turning Control by Human Mind (2024)",
   "url": "https://doi.org/10.1002/tee.23987",
   "why": "DNT citekey ye2024turning: human EEG intent written into a mouse brain to steer turning; brain-to-brain writing.",
