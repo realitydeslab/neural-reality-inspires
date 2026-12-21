@@ -33,6 +33,7 @@ ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
 RAW, ORGS = D / "raw", D / "orgs"
 CACHE, ADDED, UPDATES, OVERRIDES = D / "media_cache.json", D / "added.json", D / "updates.json", D / "overrides.json"
+HIGHLIGHTS = D / "highlights.json"
 IMG = ROOT / "assets" / "img"
 MAX_W = 800
 
@@ -314,7 +315,7 @@ def write_split(data: dict) -> None:
         det[w["id"]] = {k: w[k] for k in ("description", "description_zh", "method", "method_zh", "note", "note_zh", "images", "paper",
                                           "video", "source_url", "code_url", "demo_url", "data_url", "date") if w.get(k)}
     orgs_core = [{**{k: o[k] for k in ("id", "name", "type", "fields", "amber") if o.get(k)}, **({"image": {"src": o["image"]["src"]}} if o.get("image") else {})} for o in data["orgs"]]
-    core = {"generated": data["generated"], "taxonomy": data["taxonomy"], "updates": data["updates"], "works": core_w,
+    core = {"generated": data["generated"], "taxonomy": data["taxonomy"], "updates": data["updates"], "highlights": data.get("highlights", []), "works": core_w,
             "orgs": orgs_core, "details": f"data/details.json?v={stamp}"}
     (D / "entries.js").write_text("window.NRI = " + json.dumps(core, ensure_ascii=False, separators=(",", ":")) + ";\n")
     (D / "details.json").write_text(json.dumps({"works": det, "orgs": data["orgs"]}, ensure_ascii=False, separators=(",", ":")))
@@ -368,7 +369,13 @@ def main() -> None:
     kept.sort(key=lambda w: (-(w.get("featured") is True), -(w.get("year") or 0), w.get("date", ""), w["title"]))
     updates = stamp_added(kept, date.today().isoformat())
     orgs.sort(key=lambda o: (not o.get("amber"), o["name"].lower()))
-    data = {"generated": date.today().isoformat(), "taxonomy": tax, "updates": updates, "works": kept, "orgs": orgs}
+    ids = {w["id"] for w in kept}
+    hl = json.loads(HIGHLIGHTS.read_text())["items"] if HIGHLIGHTS.exists() else []
+    for h in hl:
+        if h["id"] not in ids:
+            log.warning("highlight %s is not a built work: skipped", h["id"])
+    highlights = [h for h in hl if h["id"] in ids]
+    data = {"generated": date.today().isoformat(), "taxonomy": tax, "updates": updates, "highlights": highlights, "works": kept, "orgs": orgs}
     prev = {w["id"] for w in json.loads((D / "entries.json").read_text())["works"]} if (D / "entries.json").exists() else set()
     removed = sorted(prev - {w["id"] for w in kept})
     if removed:

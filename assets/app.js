@@ -10,9 +10,12 @@
   const GROUPS = TAX.field_groups || [{ id: "all", en: "", zh: "", fields: FIELDS.map((f) => f.id) }];
   const COLS = TAX.collections || [];
   const UPDATES = DATA.updates || [];
+  const HIGHLIGHTS = DATA.highlights || [];
+  const HL = Object.fromEntries(HIGHLIGHTS.map((h) => [h.id, h]));
+  const HL_THEMES = ["fun", "discovery", "new"];
   let ORGS = DATA.orgs || [];
   const ART = FIELDS.filter((f) => f.id === "art").map((f) => f.id);  // the art column sits up front, next to What's New
-  const VIEWS = ["atlas", ...(UPDATES.length ? ["new"] : []), ...ART, ...FIELDS.map((f) => f.id).filter((id) => !ART.includes(id)), "orgs", "works", "papers", "starred"];
+  const VIEWS = ["atlas", ...(HIGHLIGHTS.length ? ["highlights"] : []), ...(UPDATES.length ? ["new"] : []), ...ART, ...FIELDS.map((f) => f.id).filter((id) => !ART.includes(id)), "orgs", "works", "papers", "starred"];
   const FILTERED = ["works", "papers"];
   const ERAS = [["2009", 0, 2009, "≤2009"], ["2010", 2010, 2019, "2010–19"], ["2020", 2020, 2023, "2020–23"], ["2024", 2024, 2025, "2024–25"], ["2026", 2026, 2030, "2026"]];
 
@@ -127,7 +130,8 @@
     w.status === "preprint" ? `<span class="tag tag--pre">${esc(statName("preprint"))}</span>` : "",
     w.access ? `<span class="tag tag--acc tag--${esc(w.access)}">${esc(accName(w.access))}</span>` : "",
     ...(w.systems || []).slice(0, 3).map((s) => `<span class="tag">${esc(sysName(s))}</span>`)].join("");
-  function card(w) {
+  function card(w, why) {
+    const hl = typeof why === "string" ? why : "";
     const marks = `${w.video?.url ? "▶" : ""}${w.paper?.url ? " ¶" : ""}`.trim();
     return `<div class="cardwrap">
       <button class="card" data-id="${esc(w.id)}" aria-label="${esc(w.title)}">
@@ -139,7 +143,7 @@
         <div class="card__field mono">${esc(nm(fieldById[w.field]))}${subOf(w) ? ` / ${esc(nm(subOf(w)))}` : ""}</div>
         <div class="card__title">${esc(w.title)}</div>
         ${w.authors ? `<div class="card__meta">${esc(w.authors)}</div>` : ""}
-        <div class="card__idea">${esc(idea(w))}</div>
+        ${hl ? `<div class="card__why">${esc(hl)}</div>` : `<div class="card__idea">${esc(idea(w))}</div>`}
         <div class="tags">${badges(w)}</div>
       </button>${starBtn(w.id)}
     </div>`;
@@ -249,6 +253,29 @@
     return `<section class="path"><div class="path__head"><h2 class="scat__title">${esc(S().path_title)}</h2><span class="scat__n mono">${ws.length}</span></div>
       <p class="scat__desc">${esc(S().path_lede)}</p><div class="strip">${ws.map(card).join("")}</div></section>`;
   }
+  const hlWhy = (h) => (zh() ? h.why_zh : h.why_en) || "";
+  const hlWorks = (theme) => HIGHLIGHTS.filter((h) => !theme || h.theme === theme).map((h) => [worksById[h.id], h]).filter(([w]) => w);
+  function highlightsBlock() {
+    if (!HIGHLIGHTS.length) return "";
+    // a mixed strip on the Atlas: take the themes in turn so fun, discoveries and new work all show
+    const lists = HL_THEMES.map((t) => hlWorks(t)), picks = [];
+    for (let i = 0; picks.length < 12 && lists.some((l) => l[i]); i++) lists.forEach((l) => l[i] && picks.length < 12 && picks.push(l[i]));
+    return `<section class="path hl"><div class="path__head"><h2 class="scat__title">${esc(S().tab_highlights)}</h2><span class="scat__n mono">${HIGHLIGHTS.length}</span>
+        <button class="module__all mono" data-go="highlights">${esc(S().hl_all(HIGHLIGHTS.length))}</button></div>
+      <p class="scat__desc">${esc(S().hl_lede)}</p><div class="strip">${picks.map(([w, h]) => card(w, hlWhy(h))).join("")}</div></section>`;
+  }
+  function renderHighlights() {
+    if (state.sub && !HL_THEMES.includes(state.sub)) state.sub = "";
+    const chip = (id, label, n) => `<button class="chip" data-sub="${esc(id)}" aria-pressed="${state.sub === id}">${esc(label)}<small>${n}</small></button>`;
+    $("#hlHead").innerHTML = `<div class="starred__head"><h2 class="starred__title">${esc(S().tab_highlights)}</h2>
+        <p class="starred__lede">${esc(S().hl_lede)}</p><p class="count mono">${esc(S().hl_count(HIGHLIGHTS.length))}</p></div>
+      <div class="chips scat-chips">${chip("", S().all_cats, HIGHLIGHTS.length)}${HL_THEMES.map((t) => { const n = hlWorks(t).length; return n ? chip(t, S()["hl_" + t], n) : ""; }).join("")}</div>`;
+    const shown = state.sub ? [state.sub] : HL_THEMES;
+    $("#hlGrid").innerHTML = shown.map((t) => { const n = hlWorks(t).length; return n ? `<section class="scat"><div class="scat__head"><h3 class="scat__title">${esc(S()["hl_" + t])}</h3><span class="scat__n mono">${n}</span></div>
+        <p class="scat__desc">${esc(S()["hl_" + t + "_desc"])}</p><div class="grid">${hlWorks(t).map(([w, h]) => card(w, hlWhy(h))).join("")}</div></section>` : ""; }).join("");
+    currentList = shown.flatMap((t) => hlWorks(t).map(([w]) => w));
+    return currentList.length;
+  }
   function groupsTeaser() {
     const picks = ORGS.filter((o) => o.amber && o.image?.src).slice(0, 8);
     if (!picks.length) return "";
@@ -276,7 +303,7 @@
           <ul class="sublist">${subs}</ul>
           <button class="tour__start mono" data-go="${f.id}">${esc(S().atlas_open(ws.length))}</button></div></section>`;
     };
-    $("#atlas").innerHTML = featureBlock() + pathBlock() + `<p class="keys__lede atlas__lede">${esc(S().atlas_lede)}</p>` +
+    $("#atlas").innerHTML = featureBlock() + highlightsBlock() + pathBlock() + `<p class="keys__lede atlas__lede">${esc(S().atlas_lede)}</p>` +
       GROUPS.map((g) => `<h2 class="atlas__group mono">${esc(nm(g))}</h2><div class="atlas">${g.fields.map((id) => fieldById[id]).filter(Boolean).map(fcard).join("")}</div>`).join("") +
       groupsTeaser() +
       `<section class="cols"><h2 class="scat__title">${esc(S().collections)}</h2><p class="scat__desc">${esc(S().collections_lede)}</p>
@@ -417,7 +444,7 @@
     $("#hasPaper").setAttribute("aria-pressed", state.paper);
     $("#starCount").textContent = stars.size ? stars.size : "";
     renderChips();
-    const n = f ? renderField(f) : { atlas: renderAtlas, new: renderNew, orgs: renderOrgs, works: renderWorks, papers: renderPapers, starred: renderStarred }[state.view]();
+    const n = f ? renderField(f) : { atlas: renderAtlas, highlights: renderHighlights, new: renderNew, orgs: renderOrgs, works: renderWorks, papers: renderPapers, starred: renderStarred }[state.view]();
     $("#empty").hidden = n > 0;
     writeHash();
   }

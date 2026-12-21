@@ -1193,6 +1193,224 @@
    "n": 520
   }
  ],
+ "highlights": [
+  {
+   "id": "corticallabs-2026-cl1-doom",
+   "theme": "fun",
+   "why_en": "Living neurons in a dish playing DOOM: the demo that made biocomputing go viral.",
+   "why_zh": "培养皿里的活神经元在玩 DOOM：让生物计算一夜出圈的演示。"
+  },
+  {
+   "id": "kagan-2022-dishbrain",
+   "theme": "fun",
+   "why_en": "Before DOOM there was Pong: cultured neurons showing apparent learning within five minutes of play.",
+   "why_zh": "DOOM 之前是 Pong：培养神经元在开玩五分钟内就表现出了学习的迹象。"
+  },
+  {
+   "id": "anthropic-2024-golden-gate-claude",
+   "theme": "fun",
+   "why_en": "Turn up one feature and a language model believes it is the Golden Gate Bridge.",
+   "why_zh": "调高一个特征，语言模型就相信自己是金门大桥。"
+  },
+  {
+   "id": "lucier-1965-music-for-solo-performer",
+   "theme": "fun",
+   "why_en": "1965: a composer closes his eyes and his alpha waves play the drums.",
+   "why_zh": "1965 年：作曲家闭上眼，他的 α 波敲响了鼓。"
+  },
+  {
+   "id": "abramovic-2011-measuring-the-magic-of-mutual-gaze",
+   "theme": "fun",
+   "why_en": "Two strangers stare at each other while a gallery watches their brainwaves sync.",
+   "why_zh": "两个陌生人对视，观众看着他们的脑波同步。"
+  },
+  {
+   "id": "huyghe-2018-uumwelt",
+   "theme": "fun",
+   "why_en": "Images a person recreated in their mind, reconstructed from fMRI by a neural network and shown at the Serpentine.",
+   "why_zh": "一个人在脑中重现的图像，由神经网络从 fMRI 中重建出来，在蛇形画廊展出。"
+  },
+  {
+   "id": "ben-ary-2025-revivification",
+   "theme": "fun",
+   "why_en": "A composer who keeps composing after death, through mini-brains grown from his own cells.",
+   "why_zh": "一位作曲家去世后仍在作曲：通过用他自己的细胞培育的类脑。"
+  },
+  {
+   "id": "mordvintsev-2015-inceptionism",
+   "theme": "fun",
+   "why_en": "Ask a network to show what it sees, and it dreams dogs into the clouds.",
+   "why_zh": "让网络把它“看到”的东西画出来，它就在云里梦见了狗。"
+  },
+  {
+   "id": "copeland-2021-using-bci-to-draw-a-cat",
+   "theme": "fun",
+   "why_en": "A man with an implant in his motor cortex draws a cat, and posts it online.",
+   "why_zh": "运动皮层里有植入物的人画了一只猫，并发到了网上。"
+  },
+  {
+   "id": "buckwalter-2026-wirehead",
+   "theme": "fun",
+   "why_en": "Single neurons on an implanted array become notes in a punk song.",
+   "why_zh": "植入阵列上的单个神经元，变成了一首朋克歌里的音符。"
+  },
+  {
+   "id": "konkoly-2021-two-way-dream-communication",
+   "theme": "fun",
+   "why_en": "Researchers put questions to lucid dreamers in REM sleep, and the dreamers answer with their eyes.",
+   "why_zh": "研究者向处于 REM 睡眠的清醒梦者提问，做梦的人用眼动作答。"
+  },
+  {
+   "id": "jiang-2019-brainnet",
+   "theme": "fun",
+   "why_en": "Three people play a Tetris-like game together, brain to brain, through EEG and magnetic stimulation.",
+   "why_zh": "三个人通过 EEG 与磁刺激，以脑对脑的方式一起玩一个类似俄罗斯方块的游戏。"
+  },
+  {
+   "id": "huh-2024-platonic-representation",
+   "theme": "discovery",
+   "why_en": "As models grow, they seem to converge on one shared picture of reality.",
+   "why_zh": "模型越大，似乎越会收敛到同一幅现实图景。"
+  },
+  {
+   "id": "marcos-manchon-2026-platonic-human-brain",
+   "theme": "discovery",
+   "why_en": "Two people's visual brains can be lined up by rotation alone.",
+   "why_zh": "两个人的视觉大脑，只靠旋转就能对齐。"
+  },
+  {
+   "id": "dorkenwald-2024-flywire-whole-brain",
+   "theme": "discovery",
+   "why_en": "The first complete wiring diagram of an adult fly brain.",
+   "why_zh": "第一张完整的成年果蝇大脑接线图。"
+  },
+  {
+   "id": "huth-2016-semantic-maps",
+   "theme": "discovery",
+   "why_en": "Meaning is spread across the whole cortex as a map you can look at.",
+   "why_zh": "意义以一张可以看见的地图的形式，铺满整个皮层。"
+  },
+  {
+   "id": "tang-2023-semantic-decoder",
+   "theme": "discovery",
+   "why_en": "Continuous language decoded from fMRI, without surgery: the gist, not the words.",
+   "why_zh": "不开颅，从 fMRI 解码出连续的语言：读出大意，而非逐字。"
+  },
+  {
+   "id": "horikawa-2025-mind-captioning",
+   "theme": "discovery",
+   "why_en": "Evolve a sentence until it matches what the visual brain holds: words from pictures in the head.",
+   "why_zh": "不断改写一句话，直到它与视觉脑里的内容吻合：从脑中画面得到文字。"
+  },
+  {
+   "id": "ponce-2019-xdream-evolving-images",
+   "theme": "discovery",
+   "why_en": "Let a single neuron choose its favourite image, and a generator paints it.",
+   "why_zh": "让单个神经元挑选它最喜欢的图像，由生成器画出来。"
+  },
+  {
+   "id": "gurnee-2025-manipulating-manifolds",
+   "theme": "discovery",
+   "why_en": "Something like place cells and boundary cells, found inside a language model.",
+   "why_zh": "在语言模型内部发现了类似位置细胞与边界细胞的东西。"
+  },
+  {
+   "id": "lindsey-2025-introspective-awareness",
+   "theme": "discovery",
+   "why_en": "Plant a thought in a model and ask whether it notices.",
+   "why_zh": "往模型里“植入”一个念头，再问它有没有察觉。"
+  },
+  {
+   "id": "khajehnejad-2025-sample-efficiency",
+   "theme": "discovery",
+   "why_en": "On a simplified Pong with real-time limits, neurons in a dish beat deep RL agents on several measures.",
+   "why_zh": "在受真实时间限制的简化版 Pong 上，培养皿里的神经元在多项指标上胜过深度强化学习智能体。"
+  },
+  {
+   "id": "codol-2026-conserved-dynamics-species",
+   "theme": "discovery",
+   "why_en": "Mouse, monkey and human motor cortex share the same dynamics.",
+   "why_zh": "小鼠、猴子和人的运动皮层共享同一种动力学。"
+  },
+  {
+   "id": "shirakawa-2025-spurious-reconstruction",
+   "theme": "discovery",
+   "why_en": "The cautionary one: a beautiful reconstruction may be a good guess plus a confident generator.",
+   "why_zh": "一则警示：漂亮的重建可能只是好的猜测加上自信的生成器。"
+  },
+  {
+   "id": "eon-2026-embodied-fly",
+   "theme": "new",
+   "why_en": "A whole-brain fly model built from the connectome drives a simulated fly body in a closed loop.",
+   "why_zh": "一个由连接组构建的果蝇全脑模型，在闭环中驱动一个模拟的果蝇身体。"
+  },
+  {
+   "id": "anadol-2026-living-connectome",
+   "theme": "new",
+   "why_en": "December 2026: a painting that changes every time scientists fix a neuron in the mouse connectome.",
+   "why_zh": "2026 年 12 月：科学家每修正一个小鼠连接组里的神经元，这幅画就随之改变。"
+  },
+  {
+   "id": "kaganovsky-2026-xenocortical-mice",
+   "theme": "new",
+   "why_en": "A mouse whose cortex is mostly human organoid tissue.",
+   "why_zh": "一只皮层大部分由人类类器官组织构成的小鼠。"
+  },
+  {
+   "id": "dascoli-2026-tribe-v2",
+   "theme": "new",
+   "why_en": "A brain you can run experiments on before you scan anyone.",
+   "why_zh": "一个在扫描任何人之前就能先做实验的“大脑”。"
+  },
+  {
+   "id": "gurnee-2026-global-workspace",
+   "theme": "new",
+   "why_en": "A small, reportable workspace inside a model, echoing the global workspace theory of consciousness.",
+   "why_zh": "模型内部一个小而可报告的工作区，呼应意识的全局工作空间理论。"
+  },
+  {
+   "id": "fraser-taliente-2026-natural-language-autoencoders",
+   "theme": "new",
+   "why_en": "Compress a model's thought into a sentence, and check it by decompressing.",
+   "why_zh": "把模型的一个“念头”压缩成一句话，再解压回去加以检验。"
+  },
+  {
+   "id": "waehner-2026-platonic-brain",
+   "theme": "new",
+   "why_en": "Brain foundation models that read the brain better start to agree with each other.",
+   "why_zh": "读脑能力越强的脑基础模型，彼此越趋于一致。"
+  },
+  {
+   "id": "neuralink-2026-pretraining-50000-hours",
+   "theme": "new",
+   "why_en": "More than 50,000 hours of everyday implant recordings, used to pretrain brain encoders.",
+   "why_zh": "超过五万小时的日常植入记录，被用来预训练脑编码器。"
+  },
+  {
+   "id": "merge-labs-2026-ultrasound-bci",
+   "theme": "new",
+   "why_en": "A bet that the next high-bandwidth BCI is molecular and acoustic, not electrodes.",
+   "why_zh": "押注下一代高带宽脑机接口是分子与声学的，而非电极。"
+  },
+  {
+   "id": "nobel-2026-optogenetics",
+   "theme": "new",
+   "why_en": "Writing into chosen neurons with light is now Nobel-recognised science.",
+   "why_zh": "用光写入指定神经元，已成为获得诺贝尔奖认可的科学。"
+  },
+  {
+   "id": "crews-2026-neuralink-art",
+   "theme": "new",
+   "why_en": "An implant used for art, not only for typing.",
+   "why_zh": "植入物被用来创作艺术，而不只是打字。"
+  },
+  {
+   "id": "oh-2026-lenet-1",
+   "theme": "new",
+   "why_en": "Not a sculpture of a neural network: a neural network that happens to be a sculpture.",
+   "why_zh": "不是神经网络的雕塑，而是一个恰好是雕塑的神经网络。"
+  }
+ ],
  "works": [
   {
    "id": "waehner-2026-platonic-brain",

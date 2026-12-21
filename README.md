@@ -12,6 +12,7 @@ Representations, in neurons and in weights. A bilingual (English / 中文), illu
   - Reading and writing brains: **Brain Decoding** (images and video, imagery and dreams, language, music, emotion and pain, memory and space, attention and consciousness, body and social) · **Brain–Computer Interfaces** (movement, speech and handwriting, brain–spine, non-invasive, devices and trials) · **Brain Stimulation & Writing** (visual and auditory prostheses, touch, adaptive DBS, decoded neurofeedback, memory and dreams, TMS and ultrasound, optogenetic writing).
   - Machines and living tissue as brains: **Interpretability as Model Neuroscience** (features, circuits, probing, steering, internal states, neuroscience ↔ interpretability) · **Neural Organoids & Biological Computing** (organoid intelligence, learning in a dish, reservoir computing, models of living networks, grafts, wetware platforms, ethics) · **Neurorights & Society**.
   - Art made with it: **Neural Art** (brainwave music and sound, brain-data visuals and installations, decoded minds and dream images, performance and shared brains, living neurons as artists, neural networks as brains, connectomes and neuroimaging as art, art by BCI users).
+- **Highlights**: a curated tab (also a strip on the Atlas) of works that are fun, discoveries that change the picture, and the newest things worth knowing, each with one line on why. Edit `data/highlights.json`.
 - **What's New**: what the latest update added.
 - **Groups & People**: researchers, labs, companies, consortia, datasets and the venues where the work is published, each with a curator note on why to follow them and what to read first; Amber's list of groups is marked.
 - **All works** with search and filters (field, invasive / non-invasive / in vitro / in silico, system, signal, type, peer-reviewed / preprint, list, era), **Papers**, **Starred** (export as `SKILL.md`, `README.md` or a reading list).
@@ -57,6 +58,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `data/raw/*.json` | Research batches: works, leads, dropped |
 | `data/orgs/*.json` | Groups & People records |
 | `data/updates.json` | What's New notes |
+| `data/highlights.json` | Highlights: work ids with a theme (fun / discovery / new) and a one-line why in both languages |
 | `data/entries.json`, `data/entries.js`, `data/details.json` | Built dataset used by the site |
 | `data/media_cache.json`, `data/dropped.json`, `data/leads.json` | Verification cache; dropped works and dead media; leads not yet added |
 | `assets/img/` | Compressed local copies of every image and video poster |

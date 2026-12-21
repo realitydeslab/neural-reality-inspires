@@ -512,3 +512,6 @@ html, body { overflow-x: clip; }
 /* inner views: compact masthead so the content starts on the first screen */
 body.is-sub .lede, body.is-sub .stats { display: none; }
 body.is-sub .title { font-size: clamp(30px, 4.2vw, 56px); margin-bottom: 8px; }
+
+/* Highlights: the curator's one line on why, in place of the idea */
+.card__why { font-size: 13px; color: var(--text, inherit); margin-top: 6px; padding-left: 9px; border-left: 2px solid var(--accent); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
