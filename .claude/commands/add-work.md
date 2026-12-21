@@ -7,7 +7,7 @@ argument-hint: <arXiv id / DOI / PubMed id / project URL / lab or person> [, ano
 
 Input: `$ARGUMENTS` — one or more works (arXiv / DOI / PMID / URL), labs or people, comma-separated. `--no-push` = build and preview locally, do not commit or publish.
 
-Read `data/RESEARCH_BRIEF.md`, `data/SCHEMA.md` and `data/taxonomy.json` first. The map has thirteen research fields in four groups plus the Neural Art column (artworks, performances and music made with these technologies; kinds artwork / performance / music / film, org type artist):
+Read `data/RESEARCH_BRIEF.md`, `data/SCHEMA.md` and `data/taxonomy.json` first. The map has thirteen research fields in four groups plus the group Art and machine aesthetics: Machine Neuroaesthetics (using models' neural representations to find new works) and the Neural Art column (artworks, performances and music made with these technologies; kinds artwork / performance / music / film, org type artist):
 Connectomes & Whole-Brain Emulation, Neural Codes in Brains (biological brains); Brain–Model Alignment, Representational Convergence,
 Brain Foundation Models, Representation Transfer (where brains and models meet); Brain Decoding, Brain–Computer Interfaces,
 Brain Stimulation & Writing (reading and writing brains); Interpretability as Model Neuroscience, Neural Organoids & Biological

@@ -1,0 +1,49 @@
+{
+ "batch": "neuroaes-concepts-steering",
+ "orgs": [
+  {
+   "id": "nikhil-singh",
+   "name": "Nikhil Singh (Dartmouth College; formerly MIT Media Lab)",
+   "type": "researcher",
+   "fields": [
+    "neuroaesthetics"
+   ],
+   "people": [
+    "Nikhil Singh"
+   ],
+   "based": "Hanover, US",
+   "based_zh": "汉诺威，美国",
+   "description": "Works on human–AI interaction, music and audio, and multimodal machine learning; first author of the Music Discovery paper on sparse-autoencoder concepts in MusicGen, with Manuel Cherep and Pattie Maes.",
+   "description_zh": "研究人机交互、音乐与音频以及多模态机器学习；与 Manuel Cherep、Pattie Maes 合作的 Music Discovery 论文（在 MusicGen 中用稀疏自编码器发现概念）的第一作者。",
+   "note": "Start with singh-2025-music-discovery and its dashboard; code is published under the Papaya Research GitHub organisation.",
+   "note_zh": "先读 singh-2025-music-discovery 并打开它的仪表板；代码发布在 Papaya Research 的 GitHub 组织下。",
+   "known_for": [
+    "Discovering and Steering Interpretable Concepts in Large Generative Music Models (ICLR 2026)"
+   ],
+   "url": "https://www.media.mit.edu/people/nsingh1/overview/",
+   "amber": true
+  },
+  {
+   "id": "gem-lab-vt",
+   "name": "GEM Lab (Generative Modeling Lab, Virginia Tech) · Pinar Yanardag",
+   "type": "lab",
+   "fields": [
+    "neuroaesthetics"
+   ],
+   "people": [
+    "Pinar Yanardag"
+   ],
+   "based": "Blacksburg, US",
+   "based_zh": "布莱克斯堡，美国",
+   "description": "Studies how generative image models represent concepts and how to find and use their latent directions without prompts or labels.",
+   "description_zh": "研究图像生成模型如何表征概念，以及如何在无需提示词或标注的情况下找到并利用其潜在方向。",
+   "note": "Read NoiseCLR (CVPR 2024) for unsupervised direction discovery, then ConceptAttention (ICML 2025) for where concepts sit inside diffusion transformers.",
+   "note_zh": "先读 NoiseCLR（CVPR 2024）了解无监督方向发现，再读 ConceptAttention（ICML 2025）看概念在扩散 Transformer 中的位置。",
+   "known_for": [
+    "NoiseCLR (CVPR 2024)",
+    "ConceptAttention (ICML 2025)"
+   ],
+   "url": "https://gemlab-vt.github.io/"
+  }
+ ]
+}

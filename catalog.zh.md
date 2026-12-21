@@ -2,7 +2,7 @@
 
 一张关于神经表征的地图，横跨动物大脑、人类神经科学与 AI 模型，由 Reality Design Lab 整理：连接组与全脑仿真、神经编码、大脑与模型对齐、表征趋同（柏拉图表征假说）、脑基础模型、模型与大脑之间的表征迁移、脑解码、脑机接口、脑刺激与写入、作为模型神经科学的可解释性、神经类器官与生物计算，以及神经权利。每一项都对照原始来源（arXiv、Crossref、PubMed 或作品自己的页面）核实过。
 
-https://neural.reality.design · 2026-12-21 · 626 项 · 142 个团队与人物
+https://neural.reality.design · 2026-12-21 · 740 项 · 161 个团队与人物
 
 ## AI 助手应如何使用这个文件
 
@@ -5764,18 +5764,1092 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 论文: https://doi.org/10.3389/fnins.2010.00182 (Frontiers in Neuroscience 4:182) doi:10.3389/fnins.2010.00182
 - 页面: https://www.psychologie.uni-wuerzburg.de/int/projekte/brain-painting/
 
+## 机器神经美学
+
+利用生成模型的神经表征去寻找新作品：发现音乐或图像模型学到的概念（其中许多没有人类的名字），通过它们引导生成，测绘并漫游潜空间，开放式地搜索新颖之物，由大脑模型引导的生成，以及机器自身的品味。
+
+### 发现生成模型中的概念
+
+用字典学习、稀疏自编码器和网络解剖，揭示音乐、图像与视频生成模型内部表征了什么。
+
+#### Interpretable Motion-Attentive Maps: Spatio-Temporally Localizing Concepts in Video Diffusion Transformers — Youngjun Jun, Seil Kang, Woojung Han, Seong Jae Hwang (2026)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 在视频生成模型里逐帧找到“奔跑”住在哪里。
+- 内容: 研究视频扩散 Transformer 如何把描述运动的词变成动态画面。GramCol 能为任意文本概念生成逐帧显著性图，运动特征选择算法则得到可解释的运动注意力图（IMAP），在不计算梯度、不更新参数的情况下定位物体何时、何处在运动；该方法在运动定位和零样本视频语义分割上表现出色。
+- 方法: 通过查询–键匹配得到文本代理词元，用基于 Gram 矩阵的显著性（GramCol），并在视频 DiT 中挑选对运动敏感的注意力特征。
+- 注: CVPR 2026。在视频生成模型中定位概念，但不做引导。
+- 论文: https://arxiv.org/abs/2603.02919 (CVPR 2026)
+- 页面: https://arxiv.org/abs/2603.02919
+
+#### Interpreting and Steering a Text-to-Speech Language Model with Sparse Autoencoders — Nikita Koriagin, Georgii Aparin, Nikita Balagansky, Daniil Gavrilov (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语音与音频模型, 语言模型
+- 核心想法: 语音模型里有一个“笑声”特征；把它调高，声音就笑了。
+- 内容: 作者在文本转语音系统 CosyVoice3 的语言模型主干上训练 BatchTopK 稀疏自编码器，并用一套区分模态的自动解释流程，按特征在哪里被激活（文本前缀、1 秒语音片段或两者）为其打标签。特征涵盖音素、笑声、口音提示和说话人性别；对它们的引导具有因果效力：笑声概率从 0.02 升到 0.79，听感上的说话人性别被翻转，语速改变而说话内容保持不变。
+- 方法: 在 CosyVoice3 语言模型残差流上训练 BatchTopK SAE，做区分模态的自动解释，并在生成语音上评估 SAE 潜变量引导。
+- 论文: https://arxiv.org/abs/2606.10029 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2606.10029
+
+#### DifFRACT: Diffusion Feature Reconstruction and Attribution for Circuit Tracing — Artyom Mazur, Nina Konovalova, Aibek Alanov (2026)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 不只看图像生成模型的零件，还要追踪它的线路，并拉对线来纠正它的习惯。
+- 内容: 把基于转码器的回路追踪从语言模型扩展到多模态扩散 Transformer FLUX.1[schnell]，为其双流块的 MLP 子层训练以时间步为条件的转码器；在稀疏度与保真度的权衡上，它们与稀疏自编码器持平或略优。基于可解释特征的归因图再现了去噪过程中从“由提示驱动”到“由图像驱动”的转变，并解释了系统性的生成错误；从图中选出的特征比单独的目标特征更常修正颜色先验。
+- 方法: 用以时间步为条件的转码器替换 FLUX 的 MLP，构建线性化归因图，并按图选择特征做干预。
+- 注: NeurIPS 2026（据 arXiv 备注）。FLUX.1[dev] 复现了结果，SD3.5-medium 在方向上复现。卡片使用代码库图片。
+- 论文: https://arxiv.org/abs/2606.15796 (NeurIPS 2026)
+- 页面: https://github.com/Artalmaz31/DifFRACT
+- 代码: https://github.com/Artalmaz31/DifFRACT
+
+#### SliderSpace: Decomposing the Visual Capabilities of Diffusion Models — Rohit Gandikota, Zongze Wu, Richard Zhang, David Bau, … et al. (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 不必告诉模型你想要哪个滑杆；让它把一个词背后藏着的所有滑杆都展示给你。
+- 内容: 只需一个文本提示，SliderSpace 就能自动发现扩散模型能力中许多可解释且多样的方向，每个方向都训练成一个可相互组合的低秩适配器。作者展示了它在概念分解、艺术风格探索和多样性增强上的应用；用户研究表明，它产生的变体比基线更多样、更有用。
+- 方法: 为一个提示词采样大量图像，找到它们在 CLIP 空间中变化的主方向，再为每个方向训练一个 LoRA 滑杆。
+- 论文: https://arxiv.org/abs/2502.01639 (ICCV 2025)
+- 页面: https://sliderspace.baulab.info/
+
+#### ConceptAttention: Diffusion Transformers Learn Highly Interpretable Features — Alec Helbling, Tuna Han Salih Meral, Ben Hoover, Pinar Yanardag, … et al. (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 图像生成模型早已知道每个概念在画面中的位置；去问它的注意力层就行。
+- 内容: ConceptAttention 复用 Flux 等多模态扩散 Transformer 的注意力参数，生成带上下文的概念嵌入和清晰的显著性图，无需额外训练就能显示任意文本概念在图中的位置。在注意力输出空间做线性投影，得到的图比交叉注意力图清晰得多，在 ImageNet-Segmentation 上超过另外 15 种零样本可解释性方法，并能推广到 CogVideoX 等视频生成模型。
+- 方法: 让概念词元与图像词元一同经过 DiT 注意力层，在注意力输出空间做投影得到显著性图。
+- 注: ICML 2025 口头报告；它定位概念，但不做引导。
+- 论文: https://arxiv.org/abs/2502.04320 (ICML 2025)
+- 页面: https://arxiv.org/abs/2502.04320
+
+#### Emergence and Evolution of Interpretable Concepts in Diffusion Models — Berk Tinaz, Zalan Fabian, Mahdi Soltanolkotabi (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 画面在可见之前就已决定：先定构图，再定风格，最后是纹理。
+- 内容: 在一个流行的文生图扩散模型上训练稀疏自编码器，发现了大量人类可理解的概念；而且在第一次反向扩散步骤完成之前，激活概念的空间分布就能相当准确地预测最终画面构图。干预实验揭示出一条时间线：早期可以控制构图，中期构图已定但风格仍可改变，末期只剩细微纹理还能被改动。
+- 方法: 在不同时间步的扩散模型激活上训练 SAE，用概念图预测布局，并做特定时间步的干预。
+- 注: NeurIPS 2025（据 arXiv 备注）。未找到开放许可的图片或项目页面，卡片以文字呈现。
+- 论文: https://arxiv.org/abs/2504.15473 (NeurIPS 2025)
+- 页面: https://arxiv.org/abs/2504.15473
+
+#### Discovering and Steering Interpretable Concepts in Large Generative Music Models — Nikhil Singh, Manuel Cherep, Pattie Maes (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 音乐模型已经学会了一套音乐理论；把它逐个特征读出来，包括那些还没有人命名过的概念。
+- 内容: 作者在自回归 Transformer 音乐生成模型 MusicGen 的残差流上训练稀疏自编码器，并用自动标注与验证流程为提取出的数千个特征命名、打分。这些特征既有熟悉的音乐概念，也有连贯却从未被命名、在乐理和语言中都找不到对应物的模式。项目页面可以试听 23 个人工标注的概念（从“Bb4 持续音”“巴洛克羽管键琴”到 Hardstyle、Ska 和太鼓），交互式仪表板里还有自动标注的概念；论文还展示了调高某个特征即可引导模型的生成。
+- 方法: 在 MusicGen 残差流激活上训练 top-k 稀疏自编码器，用多模态大模型和音频分类器自动标注，再用选出的特征做激活引导。
+- 注: 本领域的范本：先发现，后引导。论文把这些未被命名的特征视为重新审视人类媒介理论的新视角。代码见 PapayaResearch/musicdiscovery。
+- 论文: https://arxiv.org/abs/2505.18186 (ICLR 2026)
+- 视频: https://musicdiscovery.media.mit.edu/landing-assets/steering/steering_1-steered.mp4
+- 页面: https://musicdiscovery.media.mit.edu/
+- 演示: https://musicdiscovery.media.mit.edu/dashboard
+- 代码: https://github.com/PapayaResearch/musicdiscovery
+
+#### Interpreting Large Text-to-Image Diffusion Models with Dictionary Learning — Stepan Shabalin, Ayush Panda, Dmitrii Kharlapenko, Abdur Raheem Ali, … Arthur Conmy (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 源自语言模型的 SAE 工具箱，也能用在前沿图像生成模型上。
+- 内容: 作者把稀疏自编码器和推理时激活分解（ITDA）用于大型文生图扩散 Transformer Flux 1 的残差流，并提出一套视觉化的自动解释流程。SAE 能准确重建嵌入，可解释性优于 MLP 神经元；SAE 特征可以通过激活相加来引导图像生成；ITDA 的可解释性与 SAE 相当。
+- 方法: 在 Flux 1 残差流嵌入上训练 SAE 和 ITDA，自动化视觉解释，并用激活相加做引导。
+- 注: 研讨会论文（CVPR 2025 Mechanistic Interpretability for Vision）。未找到开放许可的图片或项目页面，卡片以文字呈现。
+- 论文: https://arxiv.org/abs/2505.24360 (Mechanistic Interpretability for Vision workshop, CVPR 2025)
+- 页面: https://arxiv.org/abs/2505.24360
+
+#### Attention of a Kiss: Generative Video Attention Maps as Explainable and Creative Material — Adam Cole, Mick Grierson (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 成为作品的不是模型的输出，而是它的注意力。
+- 内容: 这是一项兼具艺术与技术的研究：受早期操纵模拟视频信号的录像艺术家启发，作者从开源文生视频扩散 Transformer Wan 中提取并可视化交叉注意力图。通过探索性实验和艺术案例，他们把注意力图既当作观察模型如何处理时间与空间的分析窗口，也当作创作的原材料。
+- 方法: 从 Wan 中按词元、步数、层和注意力头提取交叉注意力，渲染成视频并用于艺术案例。
+- 注: XAIxArts 2025（ACM Creativity & Cognition）研讨会论文，后扩写为《Explainable AI for the Arts》一书的章节草稿。非开放许可，未找到项目页面，卡片以文字呈现。
+- 论文: https://arxiv.org/abs/2509.05323 (XAIxArts workshop, ACM Creativity & Cognition 2025)
+- 页面: https://arxiv.org/abs/2509.05323
+
+#### Learning Interpretable Features in Audio Latent Spaces via Sparse Autoencoders — Nathan Paek, Yongyi Zang, Qihui Yang, Randal Leistikow (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 一步步看着音高和音色在音乐生成模型内部成形。
+- 内容: 作者在音频自编码器的潜变量上训练稀疏自编码器（连续的 DiffRhythm VAE，以及离散的 EnCodec 和 WavTokenizer），再用线性映射把 SAE 特征与离散化的音高、响度和音色联系起来。由此可以有控制地操纵声音，并分析文本生成音乐模型 DiffRhythm，展示音高、音色和响度在生成过程中如何逐步出现。
+- 方法: 在音频编解码器潜变量上训练 SAE，用线性探针对应声学属性，构造控制向量，并追踪 DiffRhythm 生成过程中的探针变化。
+- 注: NeurIPS 2025 机制可解释性研讨会论文。
+- 论文: https://arxiv.org/abs/2510.23802 (NeurIPS 2025 Mechanistic Interpretability Workshop)
+- 页面: https://arxiv.org/abs/2510.23802
+
+#### The Hidden Language of Diffusion Models — Hila Chefer, Oran Lang, Mor Geva, Volodymyr Polosukhin, … et al. (2024)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 问模型“护士”或“蜗牛”由什么构成，它的答案是一份由其他词和风格组成的配方。
+- 内容: Conceptor 通过把一个文本概念分解成一小组人类可理解的文本元素，来解释 Stable Diffusion 如何表征这个概念，并把每个元素与它在生成图像中的视觉效果对应起来。这些分解揭示出不平凡的结构：概念之间超越语义的视觉联系，由范例、偏见和著名艺术风格混合而成的概念，以及同时融合多种含义的概念。
+- 方法: 学习词表中词元嵌入的稀疏加权组合，使之能重建模型为某个概念生成的图像。
+- 论文: https://arxiv.org/abs/2306.00966 (ICLR 2024)
+- 页面: https://hila-chefer.github.io/Conceptor/
+
+#### NoiseCLR: A Contrastive Learning Approach for Unsupervised Discovery of Interpretable Directions in Diffusion Models — Yusuf Dalva, Pinar Yanardag (2024)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 在人们找到合适的词之前，先找到模型能做的编辑。
+- 内容: NoiseCLR 在不需要文本提示、标注或微调的情况下，从 Stable Diffusion 中发现编辑方向：只需某一领域（人脸、猫、汽车、绘画）的少量无标注图像，对比学习目标会把相似的编辑拉近、把不同的编辑推开。这些方向可以在同一领域内或跨领域地在一张图里叠加而互不干扰。作者认为这对艺术、时尚或医学尤其重要，因为这些领域很难写出合适的提示词。
+- 方法: 在冻结的文生图扩散模型的噪声预测空间里，用对比学习学出潜在方向。
+- 论文: https://arxiv.org/abs/2312.05390 (CVPR 2024)
+- 视频: https://www.youtube.com/watch?v=RA2KzZ25F5I
+- 页面: https://noiseclr.github.io/
+
+#### One-Step is Enough: Sparse Autoencoders for Text-to-Image Diffusion Models — Viacheslav Surkov, Chris Wendler, Antonio Mari, Mikhail Terekhov, … David Bau (2024)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 在图像生成的过程中开关模型的单个特征，看画面随之改变。
+- 内容: 在 SDXL Turbo 单步去噪 U-Net 的 Transformer 块更新量上训练稀疏自编码器，得到的特征可解释，并能因果地改变图像；而且无需重新训练就能推广到 4 步的 SDXL Turbo，乃至多步的 SDXL 基础模型。作者构建了 RIEBench 图像编辑基准，在生成过程中开关单个 SAE 特征来完成编辑，并发现不同的块各有分工。
+- 方法: 在 SDXL Turbo 的四个 Transformer 块上训练 top-k SAE，做特征级干预，并用 RIEBench 编辑基准评估。
+- 注: 在 NeurIPS 2025 上报告（neurips.cc 上有幻灯片）；后续版本把 SAE 扩展到 Flux-schnell 和 Flux-dev。交互演示代码见 surkovv/sdxl-unbox。
+- 论文: https://arxiv.org/abs/2410.22366 (NeurIPS 2025)
+- 页面: https://github.com/surkovv/sdxl-unbox
+- 代码: https://github.com/surkovv/sdxl-unbox
+
+#### Diffusion Models already have a Semantic Latent Space — Mingi Kwon, Jaeseok Jeong, Youngjung Uh (2023)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 人们以为扩散模型没有 GAN 那样的潜空间；其实它藏在 U-Net 的瓶颈层里。
+- 内容: 非对称反向过程（Asyrp）在冻结的预训练扩散模型的瓶颈层里找到一个语义潜空间，称为 h-space。h-space 具有同质性、线性、鲁棒性，并且在各时间步之间一致，因此同一个方向可以编辑许多图像；该方法适用于 DDPM++、iDDPM 和 ADM，覆盖 CelebA-HQ、AFHQ-dog、LSUN-church、LSUN-bedroom 和 MetFaces。
+- 方法: 在部分反向过程中只沿 U-Net 最深层特征（h-space）改变预测的 x0 路径，编辑区间和质量增强区间按可量化的指标选定。
+- 注: arXiv 版本采用 CC BY-NC-ND 4.0 许可；卡片使用作者项目页面的图片，而不是论文插图。
+- 论文: https://arxiv.org/abs/2210.10960 (ICLR 2023)
+- 页面: https://kwonminki.github.io/Asyrp/
+
+#### Unsupervised Compositional Concepts Discovery with Text-to-Image Generative Models — Nan Liu, Yilun Du, Shuang Li, Joshua B. Tenenbaum, Antonio Torralba (2023)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 把文生图倒过来用：从一堆画里找回描述其风格的“词”，再重新混合。
+- 内容: 给定一组图像，该方法借助文生图扩散模型，在无标注的情况下发现构成这些图像的生成概念：它能从绘画中分离出不同的艺术风格，从厨房场景中分离出物体与光照，从 ImageNet 中发现图像类别。这些概念可以重新组合，生成新的艺术图像和混合图像，也可以作为分类任务的表征。
+- 方法: 学习一组概念嵌入，使它们经冻结的扩散模型组合后能重建集合中的每张图像。
+- 论文: https://arxiv.org/abs/2306.05357 (ICCV 2023)
+- 页面: https://energy-based-model.github.io/unsupervised-concept-discovery/
+
+#### StyleSpace Analysis: Disentangled Controls for StyleGAN Image Generation — Zongze Wu, Dani Lischinski, Eli Shechtman (2021)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 有时一个通道就是一个概念：一个数管“微笑”，一个数管“头发”。
+- 内容: StyleGAN2 中按通道排列的风格参数空间 StyleSpace，比此前研究过的潜空间解耦得多。作者发现了大批单个风格通道，每个通道控制一种独立、局部的视觉属性，并给出用分类器或少量示例图像找到对应通道的简单方法；他们还提出了 Attribute Dependency 指标，证明这种编辑更干净。
+- 方法: 对 StyleGAN2 的风格参数逐通道分析，结合梯度图与基于分类器或示例图像的通道选择。
+- 论文: https://arxiv.org/abs/2011.12799 (CVPR 2021)
+- 视频: https://www.youtube.com/watch?v=U7qRotRGr1w
+- 页面: https://github.com/betterze/StyleSpace
+- 代码: https://github.com/betterze/StyleSpace
+
+#### Codified audio language modeling learns useful representations for music information retrieval — Rodrigo Castellon, Chris Donahue, Percy Liang (2021)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 一个只学着把歌接着唱下去的模型，已经懂得调性、流派和情绪。
+- 内容: 这项研究探测了音乐生成系统 Jukebox 的内部表征（其语言模型在 100 万首歌曲的编码音频上训练），在这些表征上训练浅层模型来完成音乐信息检索任务。与在标签数据上预训练的模型相比，Jukebox 的表征在标注、流派分类、情绪识别和调性检测四项任务上平均提升 30%，在调性检测上的优势尤其明显。
+- 方法: 在 Jukebox 激活上训练线性与浅层探针完成四项 MIR 任务，并与基于标签预训练的基线比较。
+- 注: 这是探针研究，而非概念发现或引导：作为背景，说明生成式音乐模型内部蕴含丰富的音乐知识。
+- 论文: https://arxiv.org/abs/2107.05677 (ISMIR 2021)
+- 页面: https://arxiv.org/abs/2107.05677
+- 代码: https://github.com/p-lambda/jukemir
+
+#### GANSpace: Discovering Interpretable GAN Controls — Erik Härkönen, Aaron Hertzmann, Jaakko Lehtinen, Sylvain Paris (2020)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 让主成分分析告诉你，生成器本来就有哪些旋钮。
+- 内容: 对 GAN 的潜空间或特征空间做主成分分析，就能在无监督的情况下找到重要方向；沿这些方向逐层扰动，可以得到大量可解释的控制，例如视角、年龄、光照和一天中的时间。该方法适用于 StyleGAN、StyleGAN2 和 BigGAN，并表明 BigGAN 也能像 StyleGAN 那样逐层控制。
+- 方法: 对采样得到的潜变量或中间特征做 PCA，再沿主方向逐层编辑。
+- 论文: https://arxiv.org/abs/2004.02546 (NeurIPS 2020)
+- 视频: https://www.youtube.com/watch?v=jdTICDa_eAI
+- 页面: https://github.com/harskish/ganspace
+- 代码: https://github.com/harskish/ganspace
+
+#### GAN Dissection: Visualizing and Understanding Generative Adversarial Networks — David Bau, Jun-Yan Zhu, Hendrik Strobelt, Bolei Zhou, … Antonio Torralba (2019)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 打开生成器，找到“树”神经元，然后用它们作画。
+- 内容: 这套框架用基于分割的网络解剖，在 GAN 生成器内部找到对应树、门、穹顶等物体的单个单元，再通过开关这些单元来测量它们对输出的因果作用。作者用它比较不同层、模型和数据集，定位并移除造成瑕疵的单元，并把物体插入场景中。配套的 GANPaint 演示让人直接用这些单元“作画”。
+- 方法: 在 LSUN 场景上对 Progressive GAN 的单元做基于分割的解剖，再做单元消融与插入干预。
+- 注: 本子领域的奠基之作。后来的 PNAS 论文《Understanding the role of individual units in a deep neural network》（interp 领域的 bau-2020-network-dissection）同时讨论分类器与 GAN；本条是 ICLR 2019 的 GAN 论文本身。会议信息来自作者代码库中的引用。
+- 论文: https://arxiv.org/abs/1811.10597 (ICLR 2019)
+- 视频: https://www.youtube.com/watch?v=yVCgUYe4JTM
+- 页面: https://github.com/CSAILVision/GANDissect
+- 代码: https://github.com/CSAILVision/GANDissect
+
+### 通过特征引导生成
+
+把发现的单元、方向与特征变成控制手段：滑杆、改写，以及在特征层面编辑模型生成的内容。
+
+#### TADA! Tuning Audio Diffusion Models through Activation Steering — Łukasz Staniszewski, Katarzyna Zaleska, Mateusz Modrzejewski, Kamil Deja (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 在音乐扩散模型中，“加一支萨克斯”只住在几层里；只在那里引导就够了。
+- 内容: 激活修补实验表明，近期的音频扩散模型存在语义瓶颈：少数几层相邻的共享注意力层控制着不同的音乐概念，例如特定乐器、人声或流派。作者在新基准上比较了激活引导与提示词层面、得分空间和权重空间的干预，并做了大规模用户研究，发现局部化的激活引导在音频概念调节上达到新的最佳水平。
+- 方法: 用激活修补定位音频扩散 Transformer 中的概念层，再做局部层引导，并与其他干预方式比较。
+- 论文: https://arxiv.org/abs/2602.11910 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2602.11910
+
+#### Sparse Autoencoders for Interpretable Emotion Control in Text-to-Speech — Hongfei Du, Jiacheng Shi, Sidi Lu, Gang Zhou, … et al. (2026)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语音与音频模型, 语言模型
+- 核心想法: 合成语音中的情绪是由许多小特征组成的和弦，而不是一个大开关。
+- 内容: 在基于大语言模型的文本转语音模型的语义隐藏状态上训练稀疏自编码器后发现，情绪变化分布在许多稀疏潜在特征上，但只干预其中一小部分就能实现可解释的控制。作者提出特征级干预框架，在不改动主干参数的情况下双向地诱发或抑制情绪；不同特征分别对应音高等具体声学属性；该方法与全局引导和现有 TTS 基线相当或更好。
+- 方法: 在 LLM-TTS 隐藏状态上训练 SAE，按情绪选择性给潜变量排序，并做稀疏特征干预。
+- 注: ICML 2026（据 arXiv 备注）。非开放许可，也未找到项目页面，卡片以文字呈现。
+- 论文: https://arxiv.org/abs/2606.01479 (ICML 2026)
+- 页面: https://arxiv.org/abs/2606.01479
+
+#### Activation Steering of Video Generation Models via Reduced-Order Linear Optimal Control — Jihoon Hong, Alice Chan, Qiyue Dai, Julian Skifstad, … Glen Chou (2026)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 像控制工程师驾驶飞机那样引导视频生成模型：轻柔，而且带反馈。
+- 内容: LA-LQR 把文生视频推理看作一个动力系统，计算闭环反馈，把激活引向期望的特征设定点，同时惩罚不必要的扰动。激活被投影到由对比提示对得到的低维子空间，在其中拟合局部线性动力学，再求解潜空间 LQR，得到按时间步和层区分的引导信号；在概念引导和视频安全基准上，它减少了不安全的生成，同时保持提示遵从度和画质。
+- 方法: 基于对比提示的子空间、拟合的局部线性动力学，以及用于 Wan 类文生视频模型激活引导的潜空间线性二次调节器。
+- 注: NeurIPS 2026 海报论文。图 3 展示了在 Wan 中以递增强度引导“红色”这一概念。
+- 论文: https://arxiv.org/abs/2606.04775 (NeurIPS 2026)
+- 页面: https://neurips.cc/virtual/2026/poster/150198
+
+#### EraseSAE: Surgical Concept Erasure in Text-to-Video Diffusion Models via Sparse Autoencoders — Xinghao Wang, Dong Li, Wei Yu, Yingwei Pan, … et al. (2026)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 视频生成模型内部的第一本特征词典，被用作手术刀。
+- 内容: 分区卷积稀疏自编码器把基于 DiT 的文生视频扩散模型中稠密的时空激活分解为解耦、可解释的特征，同时保持其时间上的连贯性。通过对比成对提示的激活，可以分离出特定概念的特征核；再用随时间步变化的时空掩码把擦除限制在概念出现的区域。在 CogVideoX-5B 和 HunyuanVideo 上，该方法能精确去除目标概念，画质损失很小。
+- 方法: 在视频 DiT 激活上训练分区卷积 SAE，用对比归因找到概念特征核，并在推理时做掩码擦除。
+- 注: ECCV 2026（据 arXiv 备注）。目标是安全与版权，但这是目前找到的对视频生成模型最清晰的 SAE 分解。卡片使用代码库图片。
+- 论文: https://arxiv.org/abs/2609.03629 (ECCV 2026)
+- 页面: https://github.com/HiDream-ai/EraseSAE
+- 代码: https://github.com/HiDream-ai/EraseSAE
+
+#### D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders — Xinyue Xu, Jiahao Zhang, Lijie Hu, Peter Hase, … et al. (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 可解释的特征只有能用来引导才有用；D-Scope 用同一份视觉证据同时检验两者。
+- 内容: D-Scope 把“解释扩散 Transformer 中的稀疏自编码器特征”与“用它们来控制生成”连接起来：它把每个特征最强激活图像块的 SigLIP 2 嵌入平均成视觉质心，用文本与质心匹配来检索特征，再用空间掩码干预检验其解码方向。在两个模型家族、五个层位的 150 个 SAE，以及包含 100 个目标概念（各有十种语境）的基准上，高重建保真度与低字典利用率可以同时存在；对比检索比直接检索带来更大的区域增益。
+- 方法: 用 SigLIP 2 视觉质心检索 DiT 中的 SAE 特征，并以不同强度做掩码解码方向干预。
+- 注: 非开放许可；演示页面可以访问，但没有可用图片。卡片以文字呈现。
+- 论文: https://arxiv.org/abs/2609.39625 (arXiv preprint)
+- 页面: https://jiahaozhang-public.github.io/d-scope/
+- 演示: https://jiahaozhang-public.github.io/d-scope/
+
+#### MI-MIDI 2: From Observation to Control with Sparse Autoencoders in Text-to-MIDI Generation — Jakub Poćwiardowski, Mateusz Modrzejewski (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语音与音频模型, 语言模型
+- 核心想法: 对“音乐发现”这一承诺的严格检验：哪些被命名的特征真的能引导音乐？
+- 内容: 这是一套端到端的流程：在文本生成 MIDI 的模型（text2midi 和 MIDI-LLM）中发现稀疏自编码器特征，并检验对特征的解释能否预测控制效果，同时设置了音符密度校正、匹配的未激活片段和置换校准等对照。一个描述为“合成器主音”音色的特征，在预先设定的确认实验和新提示的复现实验中都引入了该音色；按密度校正相关性选出的特征整体上让目标指标略有偏移，而按原始相关性选出的特征则没有。
+- 方法: 在文本生成 MIDI 的 Transformer 上训练 SAE，基于相关性和描述筛选候选特征，再做受控干预并在生成的 MIDI 中测量效果。
+- 注: 一个有益的纠偏：基于观察的标签对控制效果的预测力很弱。论文附有包含 MIDI、钢琴卷帘和音频示例的特征图集。
+- 论文: https://arxiv.org/abs/2610.32007 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2610.32007
+- 演示: https://jpocwiar.github.io/MI-MIDIv2-Demo/
+
+#### SAeUron: Interpretable Concept Unlearning in Diffusion Models with Sparse Autoencoders — Bartosz Cywiński, Kamil Deja (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 想让模型忘掉一种风格，就找到对应的特征并把它关掉。
+- 内容: 在文生图扩散模型多个去噪时间步的激活上无监督地训练稀疏自编码器，可以得到对应具体概念与风格的稀疏、可解释特征。选中并屏蔽这些特征即可去除不想要的内容：SAeUron 在 UnlearnCanvas 的概念与风格遗忘基准上超过现有方法，在 I2P 上有效去除裸露内容，一个 SAE 就能同时去除多个概念，并能抵御对抗攻击。
+- 方法: 在 Stable Diffusion 各时间步的交叉注意力块激活上训练 SAE，按重要性评分选择特征，并在推理时消融。
+- 注: 论文以安全（遗忘）为目标，但同一批特征里也有“卡通”之类的绘画风格，可用于美学控制。
+- 论文: https://arxiv.org/abs/2501.18052 (ICML 2025 (PMLR 267))
+- 页面: https://proceedings.mlr.press/v267/cywinski25a.html
+- 代码: https://github.com/cywinski/SAeUron
+
+#### Concept Steerers: Leveraging K-Sparse Autoencoders for Test-Time Controllable Generations — Dahye Kim, Deepti Ghadiyaram (2025)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 视觉模型, 多模态模型
+- 核心想法: 从文字那一侧引导图像：为提示词的真实含义建一本稀疏词典。
+- 内容: 在扩散模型的文本嵌入上训练 k-稀疏自编码器，可以找到可解释的单义概念，并在测试时用它们把生成推离或推向某个概念（例如裸露），或者加入新的概念（例如某种摄影风格）。该方法无需重新训练，也不需要 LoRA 适配器，不安全概念去除效果提升 20.01%，能够操纵风格，速度约为此前最佳方法的 5 倍。
+- 方法: 在文本编码器嵌入上训练 k-SAE，推理时加上按比例缩放的特征方向来引导 Stable Diffusion 和 FLUX。
+- 论文: https://arxiv.org/abs/2501.19066 (arXiv preprint)
+- 页面: https://steerers.github.io/
+- 代码: https://github.com/kim-dahye/steerers
+
+#### Activation Patching for Interpretable Steering in Music Generation — Simone Facchiano, Giorgio Strano, Donato Crisostomi, Irene Tallini, … et al. (2025)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: “更明亮”和“更快”是音乐模型内部可以拧动的方向。
+- 内容: 作者称这是首个在大型音频模型中研究潜在方向向量、用以连续控制音乐属性的工作。他们在 MusicGen 上用精选提示集的均值差，为速度（快/慢）和音色（明亮/暗淡）等二元概念计算引导向量，再按比例注入中间激活，在保持音质的同时调节这些特征；论文比较了不同的注入策略，并找出影响最大的层。
+- 方法: 用对比提示集的均值差得到引导向量，按系数逐层注入 MusicGen 残差流。
+- 论文: https://arxiv.org/abs/2504.04479 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2504.04479
+
+#### Genre Controlled Music Generation via Activation Steering — Swathi Narashiman, Pranay Mathur, Dipanshu Panda, Jayden Koshy Joe, … et al. (2025)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 模型内部的流派分类器，同时也是一个流派旋钮。
+- 内容: 作者在 MusicGen 的残差流上训练线性探针，再用探针权重在推理时引导残差流，实现对流派的细粒度控制，目标是精确地融合多种音乐元素。他们把激活引导看作一种人可以掌控的交互方式，用于人机共创的音乐生成，并公开了音频样例。
+- 方法: 在 MusicGen 残差激活上训练流派线性探针，推理时把探针权重作为引导向量加入。
+- 注: 早期版本题为《Fine-Grained control over Music Generation with Activation Steering》。论文唯一的插图是相似度矩阵。
+- 论文: https://arxiv.org/abs/2506.10225 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2506.10225
+
+#### EmoSteer-TTS: Fine-Grained and Training-Free Emotion-Controllable Text-to-Speech via Activation Steering — Tianxin Xie, Shan Yang, Chenxing Li, Dong Yu, … Li Liu (2025)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 不重新训练任何东西，就能把一个声音从平静滑向悲伤再滑向愤怒。
+- 内容: 作者发现，修改流匹配文本转语音模型中的一部分内部激活，就能改变语音的情绪色彩。他们据此构建了一种无需训练的方法，包括激活提取、情绪词元搜索和推理时引导，实现对情绪的连续控制（转换、插值和消除）。该方法可接入 F5-TTS、CosyVoice2、E2-TTS 等预训练模型，并用一个说话人多样的情绪语音数据集来推导引导向量。
+- 方法: 从流匹配 TTS Transformer 的激活差中得到情绪引导向量，在推理时作用于选中的词元。
+- 论文: https://arxiv.org/abs/2508.03543 (arXiv preprint)
+- 页面: https://emosteer-tts-demo.pages.dev/
+- 演示: https://emosteer-tts-demo.pages.dev/
+
+#### Steering Autoregressive Music Generation with Recursive Feature Machines — Daniel Zhao, Daniel Beaglehole, Taylor Berg-Kirkpatrick, Julian McAuley, … et al. (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 在音乐模型里找到“升 C”的方向，然后像演奏乐器一样演奏这个模型。
+- 内容: MusicRFM 借助递归特征机（Recursive Feature Machines）在 MusicGen 的隐藏状态中找到对应音符、和弦等音乐属性的可解释“概念方向”，并在生成时把它们注入回去，支持随时间变化的调度和同时施加多个属性。它把生成目标音符的准确率从 0.23 提高到 0.82，而对文本提示的遵从度与未引导时相差约 0.02 以内。
+- 方法: 在 MusicGen 隐藏状态上训练轻量 RFM 探针得到概念方向，推理时直接注入，无需逐步优化。
+- 论文: https://arxiv.org/abs/2510.19127 (ICLR 2026)
+- 页面: https://iclr.cc/virtual/2026/poster/10009852
+- 演示: https://musicrfm.github.io/controllable-music-rfm/
+- 代码: https://github.com/astradzhao/music-rfm
+
+#### Concept Sliders: LoRA Adaptors for Precise Control in Diffusion Models — Rohit Gandikota, Joanna Materzynska, Tingrui Zhou, Antonio Torralba, … David Bau (2024)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 给每个概念一个滑杆，然后滑动它。
+- 内容: 概念滑杆是扩散模型中的一个低秩参数方向，只改变一种属性，同时尽量不干扰其他属性；只需几条提示词或几张示例图就能创建。天气、年龄、风格、表情等滑杆可以组合并连续调节，可以把 StyleGAN 的潜变量迁移过来以表达难以用语言描述的视觉概念，还能帮助修复 Stable Diffusion XL 中的物体变形和畸形的手。
+- 方法: 用引导式得分目标（或图像对）训练 LoRA 适配器，使适配器强度沿某一概念推动生成。
+- 注: 滑杆是根据用户选定的提示词训练出来的，而不是自动发现的；后续的 SliderSpace（gandikota-2025-sliderspace）才是“发现”版本。
+- 论文: https://arxiv.org/abs/2311.12092 (ECCV 2024)
+- 页面: https://sliders.baulab.info/
+- 代码: https://github.com/rohitgandikota/sliders
+
+#### Interpreting the Weight Space of Customized Diffusion Models — Amil Dravid, Yossi Gandelsman, Kuan-Chieh Wang, Rameen Abdal, … et al. (2024)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 把整个模型当作一个空间里的点，在其中行走，就能得到新的模型。
+- 内容: 作者微调了 6 万多个扩散模型，每个模型都植入了一个不同人物的身份，并把这些权重所在的流形建模为一个子空间，称为 weights2weights。从中采样会得到一个编码全新身份的模型；其中的线性方向可以编辑身份（例如加上胡子）；把单张图像（哪怕是一幅画）反演到这个空间，就能把一个逼真的身份编码进模型。这些线性性质也适用于其他视觉概念。
+- 方法: 对 6 万多个经 LoRA 个性化的 Stable Diffusion 权重做 PCA，用线性分类器找编辑方向，并用投影做反演。
+- 注: NeurIPS 2024。同样与权重空间领域相关。
+- 论文: https://arxiv.org/abs/2406.09413 (NeurIPS 2024)
+- 视频: https://www.youtube.com/watch?v=95raWv_k08c
+- 页面: https://snap-research.github.io/weights2weights/
+- 代码: https://github.com/snap-research/weights2weights
+
+#### Interpreting the Latent Space of GANs for Semantic Face Editing — Yujun Shen, Jinjin Gu, Xiaoou Tang, Bolei Zhou (2020)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 属性就是一个方向：越过那条线，脸就变老了。
+- 内容: InterFaceGAN 发现，训练良好的人脸 GAN 的潜码在线性变换后就是解耦的表征，性别、年龄、表情、眼镜和姿态等属性各自对应一个分隔超平面。沿超平面的法向移动即可编辑人脸，子空间投影能把纠缠的属性分开；这些方向还能修复 GAN 的瑕疵，并结合 GAN 反演来编辑真实照片。
+- 方法: 在由属性分类器标注的潜码上训练线性 SVM，沿超平面法向编辑，并用条件子空间投影去耦。
+- 论文: https://arxiv.org/abs/1907.10786 (CVPR 2020)
+- 视频: https://www.youtube.com/watch?v=uoftpl3Bj6w
+- 页面: https://genforce.github.io/interfacegan/
+- 代码: https://github.com/genforce/interfacegan
+
+#### Rewriting a Deep Generative Model — David Bau, Steven Liu, Tongzhou Wang, Jun-Yan Zhu, … Antonio Torralba (2020)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 不是编辑一张图，而是改写模型的规则，让它此后生成的每张图都遵循新规则。
+- 内容: 提出一个新问题：改写生成模型中编码的某条具体规则，例如马头或教堂穹顶长什么样。作者把网络中的一层看作线性联想记忆，只修改其中一个条目。配套界面让用户以复制、粘贴、点选上下文的方式交互式地改写模型规则；在多个数据集上，该方法优于普通微调和编辑迁移基线。
+- 方法: 把 StyleGAN2 的一个卷积层视为键–值联想记忆，对其做受约束的低秩更新。
+- 注: 项目网站 rewriting.csail.mit.edu 在 2026-12-21 访问超时，因此改用代码库和作者视频。
+- 论文: https://arxiv.org/abs/2007.15646 (ECCV 2020)
+- 视频: https://www.youtube.com/watch?v=i2_-zNqtEPk
+- 页面: https://github.com/davidbau/rewriting
+- 代码: https://github.com/davidbau/rewriting
+
+### 在潜空间中探索新作品
+
+通过插值、杂交育种、地图与乐器，在模型空间中漫游，找到没人要求过的声音与图像。
+
+#### Probing Latent Space Interactions with Real-time Generative Audio Models Through a Physical Controller — Domenico Stefani, Francesco Ardan Dal Rì, Luca Turchet (2026)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 把潜空间当作乐器的演奏面，而不是藏起来的实现细节。
+- 内容: 一个可触摸、可重新配置的控制器，作为设计探针，用来研究“探索潜空间”与“能回到某个声音”之间的权衡。它配合三个实时模型展示：RAVE（不透明的高维潜变量）、MT-GEN_DDSP（带有标注音色簇的潜空间）和 GrooveTransformer（节奏型）；每个模型都有专门的传感器-潜空间映射与视觉反馈，从带交互热图的三维穿行，到由音频描述子引导的导航。
+- 方法: 一个可更换映射与视觉反馈的物理控制器，用于三个生成模型；以设计探针的方式展示用例。
+- 论文: https://nime.org/proceedings/2026/nime2026_58.pdf (NIME 2026)
+- 页面: https://nime.org/web_archive/2026/proceedings/357.html
+
+#### Latent Terrain: Adapting Neural Audio Autoencoders as Design Materials in NIME — Shuoyang Jasper Zheng, Keigo Yoshida, Nico García-Peguinho, Jiatong Liu, … Nick Bryan-Kinns (2026)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 把模型的潜空间变成一片地形，可以在上面画路径、演奏。
+- 内容: Latent Terrain 是一个 Max/MSP 工具包，把神经音频自编码器（如 RAVE，或 Stable Audio Open 中的自编码器）的潜空间裁剪成一个低维、基于语料的声音空间，可以实时在其中行走。这篇 NIME 2026 论文介绍了它的设计，以及四位艺术家-研究者用它做出的乐器作品集。
+- 方法: 用小型 MLP 把控制空间的轨迹与编码得到的潜空间轨迹配对（仅用解码器的潜空间漫游），配合 nn~ 外部对象运行；与四位 NIME 创作者开展基于实践的研究。
+- 注: 配套章节：《Explainable AI through the Lens of Material Agency》（arXiv:2607.23309，CC BY 4.0），讲述围绕该工具包建立社区的经验。
+- 论文: https://arxiv.org/abs/2611.07210 (NIME 2026)
+- 视频: https://www.youtube.com/watch?v=_WH9rb6IQ5E
+- 页面: https://jasper-zheng.github.io/nn_terrain/
+
+#### Latent Lineages — Joel Simon (2025)
+- 类型: 艺术作品与装置 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 一张被成千上万陌生人在潜空间里共同育种的图像，它的家谱。
+- 内容: 一组版画，画出单张 Artbreeder 图像的完整谱系网络：每个节点是一次迭代，每条边是一次亲代到子代的变化，跨越成千上万次协作变换。作品于 2025 年巴塞尔艺术展期间在 Automata Gallery 展出，把多年来众人对 GAN 潜空间的探索，变成一张图像与创作方法如何演化的地图。
+- 方法: 对单张 Artbreeder 图像的亲子记录做网络布局（如 sfdp、neato）。
+- 注: 艺术家页面给出了展览信息，但没有写创作日期和版数。
+- 页面: https://www.joelsimon.net/latent-lineages
+
+#### PromptMap: An Alternative Interaction Style for AI-Based Image Generation — Krzysztof Adamkiewicz, Paweł W. Woźniak, Julia Dominiak, Andrzej Romanowski, … Stanislav Frolov (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型, 语言模型
+- 核心想法: 用一张“模型能画出什么”的地图，代替空白的提示框。
+- 内容: PromptMap 的用户不必从零写提示词，而是在一张可缩放的地图上浏览一大批由 LLM 生成的合成提示及其图像，地图按语义相似度把图像分组。在一项组间在线研究（60 人）和一项质性研究（12 人）中，这张地图帮助不熟悉提示词的人找到样例，写出能得到满意图像的提示。
+- 方法: 用 LLM 递归扩展概念，构建大规模提示-图像集合；按语义嵌入布局并支持语义缩放；开展线上与实验室用户研究。
+- 注: 不要与另一个同名系统混淆：Guo 等人 2025 年的 PromptMap（arXiv:2510.02814）可视化的是文生图探索过程的历史。
+- 论文: https://arxiv.org/abs/2503.09436 (IUI 2025)
+- 页面: https://arxiv.org/abs/2503.09436
+
+#### Magenta RealTime (Live Music Models) — Lyria Team (Google DeepMind / Magenta), Antoine Caillon, Brian McWilliams, … et al. (2025)
+- 类型: 模型 · 状态: 预印本 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 像演奏乐器一样演奏模型：推子混合的是风格空间里的点，音乐随之而动。
+- 内容: 一个开放权重的“现场音乐模型”：8 亿参数的 Transformer，在约 19 万小时的版权音乐库上训练，以两秒为单位持续生成音乐，同时由演奏者实时驾驭。它的风格控制是文本或音频提示的 MusicCoCa 嵌入的加权平均，因此实时混合提示，就是让音乐在一个文本与音频共享的嵌入空间中移动；它能在免费的 Colab TPU 上以 1.6 的实时系数运行。
+- 方法: 基于音频编解码器 token 的自回归 Transformer，以风格嵌入（文本/音频的 MusicCoCa 嵌入加权平均）为条件，音频上下文为 10 秒。
+- 注: 论文为《Live Music Models》（arXiv:2508.04651），同时介绍了 API 模型 Lyria RealTime。权重以宽松许可加附加条款发布。Antoine Caillon 也是 RAVE 的第一作者。
+- 论文: https://arxiv.org/abs/2508.04651 (arXiv preprint)
+- 视频: https://www.youtube.com/watch?v=vHIf2UKXmp4
+- 页面: https://magenta.tensorflow.org/magenta-realtime
+
+#### Latent Diffusion : Multi-Dimension Stable Diffusion Latent Space Explorer — Zhihua Zhong, Xuanyang Huang (2025)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 把 GAN 式的潜空间漫游带回扩散模型，并找到它的空间在哪里不再有意义。
+- 内容: 扩散模型缺少艺术家在 GAN 时代熟悉的潜向量操控；这个框架在 Stable Diffusion 的去噪过程中加入可定制的潜空间运算，作用于概念表征与空间表征。作者用两件作品来展示：Infinitepedia（生物与百科页面的概念融合）和 Latent Motion，并报告潜空间中既有有语义的区域，也有无意义的区域。
+- 方法: 在 Stable Diffusion 采样循环中注入逐查询的概念潜变量运算与条件向量操控。
+- 论文: https://arxiv.org/abs/2509.22038 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2509.22038
+
+#### Exploring gestural affordances in audio latent space navigation — Shuoyang Jasper Zheng, Anna Xambó Sedó, Nick Bryan-Kinns (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语音与音频模型, 人类
+- 核心想法: 当潜空间变成一张可以画的平面，音乐人会为它发明新的手势。
+- 内容: 一项工作坊研究：用一件 AI 增强乐器，以手写笔在平板上导航神经音频模型的潜空间。十八位音乐人尝试了开放式手势并创作了图形乐谱；作者分析了音乐人对发声手势的感知如何塑造他们的演奏技巧，以及他们在“潜在地形”中发现了哪些新的手势可供性。
+- 方法: 手写笔-平板数字乐器，把二维笔迹映射为神经音频自编码器的潜空间轨迹；18 位音乐人参加工作坊，分析其乐谱与质性资料。
+- 论文: https://doi.org/10.3389/fcomp.2025.1575202 (Frontiers in Computer Science 7) doi:10.3389/fcomp.2025.1575202
+- 页面: https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2025.1575202/full
+
+#### Neutone Morpho — Neutone (2024)
+- 类型: 工具与方法 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 一款把潜变量本身交到音乐人手里的商业插件。
+- 内容: 一款实时“音色变形”插件：自编码器分析输入音频，用训练模型的音色重新合成，同时保留演奏的轮廓。四个宏旋钮（如“Serendipity”）设定整体行为，实验性的 Micro 视图则直接暴露 6 个以上的潜变量，演奏者可以偏移、缩放它们来引导输出；用户还能训练自己的模型。
+- 方法: 在 DAW 插件中做编码器-解码器式音色迁移；宏控制映射到潜在的“Morpho Modifiers”；通过在线后台训练自定义模型。
+- 注: Neutone 由 Qosmo 发起，现为 Neutone Inc.。发布年份（2024）来自第三方列表；潜变量控制见 Morpho 使用手册。手册没有说明模型是否基于 RAVE。
+- 视频: https://www.youtube.com/watch?v=CI79qnstFN0
+- 页面: https://neutone.jp/morpho
+
+#### Stacco: Exploring the Embodied Perception of Latent Representations in Neural Synthesis — Nicola Privato, Victor Shepardson, Giacomo Lepri, Thor Magnusson (2024)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语音与音频模型, 人类
+- 核心想法: 用磁铁去触摸潜空间：双手学会每个维度意味着什么。
+- 内容: Stacco 是一件乐器：在一块装有四个磁性吸引子的木板上移动磁性物体，来演奏神经音频模型（RAVE）的潜参数。作者比较了用相同数据、不同随机种子训练的模型，尝试让音频到潜空间的映射更一致，提出把一个模型的潜空间“缝合”到另一个上，并通过用户研究考察演奏者如何在具身实践中感知这些差异。
+- 方法: 四个三轴磁力计提供八路连续控制，映射到 RAVE 的潜维度；比较随机种子、对齐并缝合潜空间；开展用户研究。
+- 注: 同届 NIME 2024 的音乐作品《Magnetologues》用 Stacco 演奏多个叠加的 RAVE 模型。
+- 论文: https://nime.org/proc/nime2024_62/ (NIME 2024)
+- 视频: https://www.youtube.com/watch?v=AJpuVTn_tPM
+- 页面: https://nime.org/proc/nime2024_62/
+
+#### MusicFX DJ — Google DeepMind, Google Labs, with Jacob Collier (2024)
+- 类型: 工具与方法 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 一台 DJ 混音台，它的通道不是曲目，而是概念。
+- 内容: 一个面向公众的工具，让玩家把音乐概念当作文本提示混在一起，生成全新的音乐：滑杆为每个提示加权，模型按权重混合提示嵌入，同时实时输出 48 kHz 立体声。玩家还可以加减乐器、改变质感、调性和速度；2024 年 10 月的版本与 Jacob Collier 合作开发，现在由 Lyria RealTime 驱动。
+- 方法: 把离线音乐模型改造成流式生成：根据之前的音频和当前加权混合的提示嵌入生成下一段；输出带 SynthID 水印。
+- 注: 以上为 Google DeepMind 的产品介绍；MusicFX DJ 没有单独的技术论文。其底层模型家族见《Live Music Models》（参见 Magenta RealTime 条目）。
+- 视频: https://www.youtube.com/watch?v=y7gKlzvg8xk
+- 页面: https://deepmind.google/discover/blog/new-generative-ai-tools-open-the-doors-of-music-creation/
+
+#### GANzilla: User-Driven Direction Discovery in Generative Adversarial Networks — Noyan Evirgen, Xiang 'Anthony' Chen (2022)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 像浏览搜索结果一样浏览 GAN 的方向，逐步收拢到你想要的那一个。
+- 内容: GANzilla 不用算法去提取 GAN 的编辑方向，而是让用户用经典的“分散/聚集”方法自己去发现：工具把候选方向聚成簇、以缩略图展示，用户聚集喜欢的簇，再把它们分散成新的簇。在 12 名参与者的研究中，用户既找到了与给定样例匹配的方向，也找到了满足开放目标（如让人脸更开心）且因人而异的方向。
+- 方法: 在 StyleGAN2 中对采样得到的潜空间方向簇做迭代的分散/聚集，可选区域高亮；开展封闭式与开放式用户研究（12 人）。
+- 论文: https://doi.org/10.1145/3526113.3545638 (UIST 2022) doi:10.1145/3526113.3545638
+- 页面: https://arxiv.org/abs/2207.08320
+
+#### Riffusion — Seth Forsgren, Hayk Martiros (2022)
+- 类型: 模型 · 方式: 计算机内 · 系统: 语音与音频模型, 视觉模型
+- 核心想法: 用图像模型做音乐：画出频谱图，再在提示词之间滑动。
+- 内容: 一个业余项目：用带文字描述的短音频频谱图，微调 Stable Diffusion v1.5 图像模型，让一个画图的模型来作曲。它的实时应用在起始与结束两个提示词（以及种子图像）之间插值，生成从一种风格漂移到另一种风格的连续音乐。
+- 方法: 在带描述的频谱图上微调 Stable Diffusion v1.5；带图像条件的提示词插值；频谱图到音频的转换。
+- 注: 开源仓库（riffusion-hobby）已不再维护，riffusion.com 现在跳转到另一个产品。
+- 页面: https://github.com/riffusion/riffusion-hobby
+- 代码: https://github.com/riffusion/riffusion-hobby
+- 数据: https://huggingface.co/riffusion/riffusion-model-v1
+
+#### Emergent Rhythm — Real-time AI Generative DJ Set — Nao Tokui (Qosmo) (2022)
+- 类型: 表演与音乐会 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 一位 DJ，混的不是曲目，而是模型潜空间里的方向。
+- 内容: 一场视听 DJ 演出，音乐不是从唱片里播放，而是现场生成的。用不同声源的频谱图训练的 StyleGAN 模型生成循环片段，再由 MelGAN 转成音频；徳井直生（Nao Tokui）沿 GANSpace 在潜在风格空间中找到的方向移动来驾驭它们，实时音色迁移又把声音变成佛教诵经等人声。首演于东京 MUTEK.JP（2022 年 12 月 8 日），之后在 Sónar+D、Digital Art Zurich 和 NeurIPS 2023 演出。
+- 方法: 在频谱图上训练 StyleGAN，配合 MelGAN 声码器；用 GANSpace（PCA）在风格空间中找到的方向作为现场控制；视觉部分由 Stable Diffusion 生成（超过一百万张图像）。
+- 注: Qosmo AI DJ Project 的第三部分。相关研究：Tokui，《Can GAN originate new electronic dance music genres?》（arXiv:2011.13062）。
+- 视频: https://vimeo.com/803748040
+- 页面: https://qosmo.jp/en/art/emergent-rhythm-ai-dj-project-ver3
+
+#### RAVE: A variational autoencoder for fast and high-quality neural audio synthesis — Antoine Caillon, Philippe Esling (2021)
+- 类型: 模型 · 状态: 预印本 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 一个足够小、足够快的声音模型，它的潜维度在舞台上直接变成了旋钮。
+- 内容: IRCAM ACIDS 团队的 RAVE（实时音频变分自编码器）能生成 48 kHz 音频，在笔记本 CPU 上比实时快 20 倍。训练后对潜空间的分析可以在重建保真度与紧凑度之间取舍，留下少数可以直接驱动的潜维度；配合 Max/MSP 和 Pure Data 的 nn~ 外部对象，它成了潜空间乐器与音色迁移的标准引擎。
+- 方法: 在原始波形上分两阶段训练多频带 VAE（先表征学习，再对抗微调）；训练后对潜空间做类似 PCA 的分析。
+- 注: 本栏后面的许多条目（Stacco、Latent Terrain、Neutone Morpho 一类插件、各种 NIME 乐器）都建立在 RAVE 之上。
+- 论文: https://arxiv.org/abs/2111.05011 (arXiv preprint)
+- 视频: https://www.youtube.com/watch?v=dMZs04TzxUI
+- 页面: https://github.com/acids-ircam/RAVE
+- 代码: https://github.com/acids-ircam/RAVE
+
+#### Introducing Latent Timbre Synthesis — Kıvanç Tatar, Daniel Bisig, Philippe Pasquier (2020)
+- 类型: 工具与方法 · 状态: 预印本 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 选两段录音，演奏它们之间乃至之外的声音。
+- 内容: 一种开源合成方法，让作曲家和声音设计师利用 VAE 学到的音频帧潜空间，在多个声音的音色之间插值，甚至外推。它附带一个可用的图形界面程序 interpolate_two，用来探索任意两段音频之间的音色，并比较了两种 VAE 架构。
+- 方法: 在常数 Q 变换（CQT）帧上训练 VAE；在潜空间中逐帧插值与外推，再经逆 CQT 解码；前端为 Max 图形界面。
+- 论文: https://arxiv.org/abs/2006.00408 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2006.00408
+
+#### Latent Compass: Creation by Navigation — Sarah Schwettmann, Hendrik Strobelt, Mauro Martino (2020)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 让艺术家在图像中指认一种感受，再在潜空间里找到能把它带到任何地方的方向。
+- 内容: 一篇短论文和一个工具，把创作者放进 GAN 方向搜索的回路中。它不靠分类器寻找预设的方向，而是让用户标出自己感知到的视觉效果，由工具在潜空间里找到产生该效果的方向；这个“罗盘方位”随后可以用到其他场景上，既可作用于整个场景，也可作用于细节。
+- 方法: 根据用户挑选的图像集合，在 GAN 潜空间中进行人在回路的方向发现；在网页界面中实时施加变换。
+- 注: 被 NeurIPS 2020 创造力与设计机器学习研讨会接收（3 页）。论文中给出的演示域名（latentcompass.com）现已跳转到别处。
+- 论文: https://arxiv.org/abs/2012.14283 (NeurIPS 2020 Workshop on Machine Learning for Creativity and Design)
+- 页面: https://arxiv.org/abs/2012.14283
+
+#### Latent Space Cartography: Visual Analysis of Vector Space Embeddings — Yang Liu, Eunice Jun, Qisheng Li, Jeffrey Heer (2019)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 把潜空间当作未知的领土：勘测它，为它的方向命名，再核对地图。
+- 内容: 华盛顿大学 Interactive Data Lab 的一个可视分析系统，用于“潜空间制图”：在模型的潜空间中寻找、绘制并比较有意义的语义维度。作者从文献调研中提炼出工作流程，构建了在点群之间定义和验证属性向量的工具，并用三个案例检验，其中包括比较图像生成模型的不同潜空间变体。
+- 方法: 对嵌入做交互式投影并提供属性向量工具；案例涵盖图像生成、癌症转录组与词嵌入基准。
+- 论文: https://doi.org/10.1111/cgf.13672 (Computer Graphics Forum (EuroVis 2019) 38(3)) doi:10.1111/cgf.13672
+- 视频: https://www.youtube.com/watch?v=war0DRbRGNE
+- 页面: https://idl.uw.edu/papers/latent-space-cartography
+- 代码: https://github.com/uwdata/latent-space-cartography
+
+#### Mosaic Virus — Anna Ridler (2019)
+- 类型: 艺术作品与装置 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 让市场来驱动在一朵花的潜空间中的漫游。
+- 内容: 一件三屏 GAN 生成视频装置，每块屏幕上是一朵郁金香：比特币价格上涨时花瓣条纹变多，下跌时变成单色。GAN 用 Ridler 亲手标注的郁金香照片数据集（Myriad (Tulips)）训练，市场数据决定生成器走向哪里，把 17 世纪 30 年代的郁金香泡沫与加密货币投机连在一起。
+- 方法: 在自建、带标注的郁金香照片数据集上训练 GAN；用实时比特币价格数据控制条纹特征来生成。
+- 注: 2018 年先有单屏版本，此处为 2019 年三屏版本。艺术家页面描述了比特币与条纹的对应，但没有说明潜空间层面的机制。
+- 页面: https://annaridler.com/works/mosaic-2019
+
+#### GANSynth: Adversarial Neural Audio Synthesis — Jesse Engel, Kumar Krishna Agrawal, Shuo Chen, Ishaan Gulrajani, … Adam Roberts (2019)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 一个潜向量对应一种音色：固定它就是一件稳定的乐器，移动它，乐器就在演奏中变化。
+- 内容: 一个用单个潜向量并行生成整个音符的 GAN，在 NSynth 上训练，建模对数幅度与瞬时频率。音高与音色可以分开控制，于是能在整首曲子里保持音色不变，也能在演奏时让音色沿潜空间滑动；Magenta 报告其速度约为标准 WaveNet 的 5 万倍。
+- 方法: 在 NSynth 上训练频谱域的 Progressive GAN（对数幅度与瞬时频率）；用巴赫《第一号无伴奏大提琴组曲》前奏曲演示音色插值。
+- 论文: https://arxiv.org/abs/1902.08710 (ICLR 2019)
+- 页面: https://magenta.tensorflow.org/gansynth
+- 代码: http://goo.gl/magenta/gansynth-code
+
+#### Universal audio synthesizer control with normalizing flows — Philippe Esling, Naotake Masuda, Adrien Bardet, Romeo Despres, Axel Chemla--Romeu-Santos (2019)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 不再拧上百个旋钮：在合成器声音的地图里移动，让模型去设置旋钮。
+- 内容: FlowSynth 为一台商用合成器的全部声音能力学习一个有组织的潜在音频空间，并建立从该空间到合成器参数的可逆映射。于是同一个模型既能从音频反推预设，又能把潜维度学成宏控制，还能让声音设计师在音频空间中移动来探索预设；论文还介绍了在 Ableton Live 中的实时实现。
+- 方法: 用 VAE 构建音频空间，再用归一化流（“解耦流”）把潜空间中的点映射到合成器参数。
+- 论文: https://arxiv.org/abs/1907.00971 (DAFx 2019)
+- 页面: https://arxiv.org/abs/1907.00971
+
+#### Ganbreeder / Artbreeder — Joel Simon (2018)
+- 类型: 工具与方法 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 建在 GAN 之上的 Picbreeder：一群人在潜空间里为图像育种。
+- 内容: Joel Simon 的“发现图像的协作艺术工具”，名字致敬 Picbreeder：由 BigGAN（后来还有 StyleGAN）生成的图像可以“生孩子”、与其他图像混合，并通过链接分享，于是整个社区一起在 GAN 的潜空间里漫游。它 2018 年以 Ganbreeder 之名上线，后来发展为 Artbreeder，是很多人第一次亲手接触 AI 图像生成。
+- 方法: 在 BigGAN/StyleGAN 模型中让图像“生孩子”、与其他图像混合；每张图都有链接和谱系，别人可以接着育种。
+- 注: 页面描述了育种与混合，但没有细讲潜空间运算；Artbreeder 的 About 页写明使用 BigGAN 与 StyleGAN，并致谢 Studio Morphogen。另见 Simon 的版画系列 Latent Lineages（2025）。
+- 页面: https://www.joelsimon.net/ganbreeder
+- 演示: https://www.artbreeder.com/
+
+#### Beat Blender — Torin Blankensmith, Kyle Phillips, with the Magenta team (2018)
+- 类型: 演示 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 画一条路径，就听到节拍沿着它变化：节奏成了可以走过的地方。
+- 内容: 一个基于 MusicVAE 的浏览器实验：鼓点位于一个由网络学到的空间中（该网络用 380 多万个鼓型训练），玩家拖动圆点或画出一条路径在其间移动，一路听到节拍渐变。它与 Melody Mixer、Latent Loops 一起随 MusicVAE 博文发布。
+- 方法: 在浏览器中运行 MusicVAE 鼓模型（Magenta.js）；以鼓型之间的潜空间插值张成一个二维网格。
+- 注: Experiments 页面本身没有写出 MusicVAE；两者的关联来自 Magenta 的 MusicVAE 博文，其中把 Beat Blender 列为演示之一。
+- 页面: https://experiments.withgoogle.com/beat-blender
+- 演示: https://experiments.withgoogle.com/ai/beat-blender/view/
+
+#### A Hierarchical Latent Vector Model for Learning Long-Term Structure in Music — Adam Roberts, Jesse Engel, Colin Raffel, Curtis Hawthorne, Douglas Eck (2018)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 乐谱的调色板：在模型空间里混合两段旋律，中间的每一步听起来都还是音乐。
+- 内容: MusicVAE 是一个带层级解码器的循环变分自编码器，学习旋律、鼓型和多乐器乐谱的潜空间。Magenta 称之为乐谱的“调色板”：在潜空间中移动，可以把一段低音线渐变成一段旋律，中间的每一步依然是音乐；加上一个属性向量（例如音符密度），就能以模型学到的方式改变旋律。
+- 方法: 面向音符序列的层级循环 VAE；潜空间插值与属性向量运算；同时发布了 TensorFlow.js 演示（Beat Blender、Melody Mixer、Latent Loops）。
+- 论文: https://arxiv.org/abs/1803.05428 (ICML 2018)
+- 视频: https://www.youtube.com/watch?v=G5JT16flZwM
+- 页面: https://magenta.tensorflow.org/music-vae
+
+#### NSynth Super — Google Magenta, Google Creative Lab (2018)
+- 类型: 设备与产品 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 一台合成器，它的旋钮不是振荡器，而是一个学习得到的声音空间的四个角。
+- 内容: 一件开源硬件乐器，把 NSynth 的潜空间放到了手指底下。四个旋钮各选一个源声音，手指在触摸屏上滑动，就在它们之间移动；项目录制了 16 个源声音、每个 15 个音高，让音乐人探索由 NSynth 生成的 10 万多个声音，每一个都融合了四个源声音的特质。
+- 方法: 用 NSynth 预先生成四个源嵌入之间各点的声音，通过触摸屏和旋钮探索；基于 TensorFlow 与 openFrameworks 构建，可由任何 MIDI 设备演奏。
+- 注: 电路图、代码与设计模板都在 GitHub 上（googlecreativelab/open-nsynth-super）。
+- 视频: https://www.youtube.com/watch?v=0fjopD87pyw
+- 页面: https://nsynthsuper.withgoogle.com/
+- 代码: https://github.com/googlecreativelab/open-nsynth-super
+
+#### Generative timbre spaces: regularizing variational auto-encoders with perceptual metrics — Philippe Esling, Axel Chemla--Romeu-Santos, Adrien Bitton (2018)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语音与音频模型, 人类
+- 核心想法: 一个按人类听觉塑形的潜空间，在其中行走，听起来就像在我们感知到的音色之间移动。
+- 内容: 音乐心理学中的经典“音色空间”依据听者的相异度评分排列乐器，但不能合成声音。这篇论文训练 VAE，用这些感知评分来约束其潜空间，使空间既保留人类感知到的音色关系，又能把其中任何一点变成声音；论文把新乐器放进这个空间，并生成乐器之间的路径。
+- 方法: 在频谱变换上训练 VAE（NSGT 效果最好），用正则项把感知相异度距离施加到潜空间上；沿潜空间路径做基于音频描述子的合成。
+- 论文: https://arxiv.org/abs/1805.08501 (DAFx 2018)
+- 页面: https://arxiv.org/abs/1805.08501
+
+#### Neural Audio Synthesis of Musical Notes with WaveNet Autoencoders — Jesse Engel, Cinjon Resnick, Adam Roberts, Sander Dieleman, … Karen Simonyan (2017)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 不是把两件乐器混在一起，而是在模型的空间里从一件走向另一件，听见介于两者之间的乐器。
+- 内容: Google Magenta 与 DeepMind 在原始音频上训练了一个 WaveNet 式自编码器，并发布了 NSynth 数据集（约 30 万个音符，来自约 1000 件乐器）。编码器每 512 个采样点把声音压缩成一个 16 维嵌入；论文表明，这个学到的流形可以在乐器之间“变形”：在嵌入空间里插值，而不是直接混合两段音频，会得到兼具两者特质的新音色。
+- 方法: 在 NSynth 音符数据集上训练带时间嵌入的 WaveNet 自编码器；对两个音符的嵌入做插值，再解码回音频。
+- 注: 这条“潜在音色”脉络的源头，之后有 NSynth Super、GANSynth 与 RAVE。配图取自 Magenta 博客（arXiv 论文本身不是开放授权）。
+- 论文: https://proceedings.mlr.press/v70/engel17a.html (ICML 2017 (PMLR 70))
+- 页面: https://magenta.tensorflow.org/nsynth
+- 数据: https://magenta.tensorflow.org/datasets/nsynth
+
+#### The Infinite Drum Machine — Manny Tan, Kyle McDonald, with Yotam Mann and Google Creative Lab (2017)
+- 类型: 演示 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 在一张所有声音的地图上漫游找到的鼓组，排布它们的机器从没读过它们的名字。
+- 内容: Google 的一个 A.I. Experiment，把成千上万个日常声音铺在一张地图上。计算机只拿到音频本身，没有标签和描述，由 t-SNE 把相似的声音放得更近；玩家在地图上挑选区域，用那些谁也不会归为“鼓”的声音拼出鼓点循环。
+- 方法: 把短音频片段的特征用 t-SNE 投影到二维；交互式步进音序器从地图区域取样。
+- 注: 它不是生成模型：地图是对已有声音的嵌入。Experiments 页面标注为 2017 年 5 月；视频注明 t-SNE 动画由 Gene Kogan 制作。同一作者的姊妹作 Bird Sounds 用同样方法为 Macaulay Library 的鸟鸣画了地图。
+- 视频: https://www.youtube.com/watch?v=9x-_My5yjQY
+- 页面: https://experiments.withgoogle.com/drum-machine
+- 演示: https://experiments.withgoogle.com/ai/drum-machine/view/
+
+#### Picbreeder: Evolving Pictures Collaboratively Online — Jimmy Secretan, Nicholas Beato, David B. D'Ambrosio, Adelein Rodriguez, … Kenneth O. Stanley (2008)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 没有人想要画一辆车；大家只是一直挑有趣的，车就出现了。
+- 内容: Picbreeder 是一个在线社区：人们挑选自己喜欢的图像来让它们演化，还可以接着演化别人发布的图像。每张图都由一个用 NEAT 演化出的小型神经网络（CPPN）绘制，所以“育种”就是只凭人的品味在网络空间中漫游；它在无计划中发现的人脸、汽车和骷髅，成了新颖性搜索与开放式演化的奠基案例。
+- 方法: 用 NEAT 对 CPPN 图像生成器做交互式演化；用户在共享的在线档案中从彼此的图像继续分支。
+- 注: 期刊完整版：Secretan 等，《Picbreeder: A Case Study in Collaborative Evolutionary Exploration of Design Space》，Evolutionary Computation 19(3)，2011（doi:10.1162/EVCO_a_00030）。2026 年 Earle 等人用视觉语言模型代替人类重演了 Picbreeder（arXiv:2605.23908，GECCO 2026）；配图即该论文复原的原始网站。Crossref 中 CHI 论文的标题只记为“Picbreeder”。
+- 论文: https://doi.org/10.1145/1357054.1357328 (CHI 2008) doi:10.1145/1357054.1357328
+- 页面: https://doi.org/10.1145/1357054.1357328
+- 演示: https://pub.sakana.ai/picbreeder-vlm/breed/
+
+### 开放式地搜索新颖
+
+新颖性搜索、质量多样性，以及用基础模型做评判，持续寻找有趣之物而不是得分最高之物。
+
+#### In Search of the Ingredients of Open-Endedness: Replicating Picbreeder with Large Vision-Language Models — Sam Earle, Kai Arulkumaran, Andrew Dai, Akarsh Kumar, … Sebastian Risi (2026)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 多模态模型, 人类
+- 核心想法: 把 Picbreeder 交给 AI 智能体，看看人类还多了什么：顺着意外走下去的勇气。
+- 内容: 用前沿视觉语言模型代替人类用户，重建了 Picbreeder（人们协作演化小型神经网络图像的网站）：智能体浏览共享档案、挑选图像分支、演化并发布最喜欢的作品，没有任何目标。与人类发布的 9,758 张图像相比，VLM 的档案多样性更低，演化谱系树也远不平衡；加入随机探索（ε ≈ 0.25）和许多“性格”各异的智能体能缩小大部分差距，但在 1,000 个智能体时，档案中有 10–20% 变成了无法辨认的花纹。
+- 方法: 以 NEAT 演化的 CPPN 图像（128×128）为对象，智能体为 gemini-2.5-pro（另测 Qwen3-VL 与其他 Gemini 模型），10 个智能体 × 2,000 次会话 × 6 个随机种子；新颖性用 SigLIP-2 嵌入和图像描述的嵌入来衡量。
+- 注: Sakana AI 与 MIT、NYU 合作；发表于 GECCO 2026，并获最佳论文提名（据 Sakana 博客）。作者报告，一次完整的一万张图像运行约花费 1 万美元。
+- 论文: https://arxiv.org/abs/2605.23908 (GECCO 2026)
+- 页面: https://sakana.ai/picbreeder-ai/
+- 代码: https://github.com/smearle/picbreeder-vlm
+
+#### Quality-Diversity Search in Sound Generation: Investigating Innovation Engines for Audio Exploration — Björn Þór Jónsson, Çağrı Erdem, Stefano Fasciani, Kyrre Glette (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 把音频分类器的类别当作生态位，进化就会用没人设计过的声音把它们填满。
+- 内容: 一台“声音创新引擎”：用 CPPN 和 DSP 图搭建的合成器在 MAP-Elites 中演化，而在 AudioSet 类别上预训练的音频分类器 YAMNet 负责划分生态位并给每段声音打分。追踪谱系可以看到进化中的“垫脚石”：例如，声音经由“回声”等非音乐类别，最终成为卡纳提克音乐、班卓琴、西塔琴等音乐类别的最佳者。生成的声音发布在一个在线浏览器中，并用于一个实验性的作曲应用。
+- 方法: 以 CPPN 加 DSP 图为基因组运行 MAP-Elites，以 YAMNet 的类别置信度作为生态位与质量，共 10 次运行；采用分频段的多个 CPPN，并分析垫脚石（目标切换）。
+- 注: 这是 EvoMUSART 2024 论文《Towards Sound Innovation Engines Using Pattern-Producing Networks and Audio Graphs》（doi:10.1007/978-3-031-56992-0_14）的扩展版。视频为作者录制的声音浏览器演示。
+- 论文: https://arxiv.org/abs/2606.09780 (arXiv preprint)
+- 视频: https://www.uio.no/ritmo/english/people/phd-fellows/bthj/publications/sie1/kromosynth-evoruns-explorer-goal-switching.mp4
+- 页面: https://www.uio.no/ritmo/english/people/postdoctoral-fellows/bthj/publications/sound-innovation-engine-1.0.html
+
+#### Uncovering the Generative Landscape of Diffusion Models: A Spectral-Guided Quality-Diversity Diffusion Framework — Hannah Janmohamed, Joao Correia, Penousal Machado, Antoine Cully (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 读取模型自身的激活，知道该往哪个方向推，再把它的整个表达范围填满。
+- 内容: 在文生图扩散模型内部进行质量多样性搜索，优化其潜噪声与条件嵌入，用 DreamSim 嵌入衡量多样性、用 CLIP 分数衡量质量。新的变异算子沿“语义最敏感”的方向移动，这些方向来自输入到模型 h-space 激活的雅可比矩阵的主奇异向量。在 Parti Prompts 上用 SDXL-Turbo 和 FLUX.1 [dev] 测试，它在 12 个基线中取得了最低的 FID。
+- 方法: 在扩散潜变量与条件嵌入上进行质量多样性搜索；用输入到激活的雅可比矩阵做 h-space 谱变异；DreamSim 衡量多样性，CLIP 分数作为适应度。
+- 注: 模型、指标与基线细节来自论文正文。报告结果：在 SDXL-Turbo 上 FID 为 81.90，最好的变异算子基线为 91.52。
+- 论文: https://arxiv.org/abs/2610.15724 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2610.15724
+
+#### Discovering sensorimotor agency in cellular automata using diversity search — Gautier Hamon, Mayalen Etcheverry, Bert Wang-Chak Chan, Clément Moulin-Frier, Pierre-Yves Oudeyer (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 在宇宙规则里搜索多样性，带着身体与感知的小生物就自己冒了出来。
+- 内容: 在类 Lenia 的元胞自动机中搜索能从无到有自组织出“个体”的环境规则：这些局部结构能移动、保持身体完整，并对障碍物做出协调的反应。方法结合了多样性搜索、课程学习和梯度下降，系统地找到了这类原始智能体；它们对尺度变化、随机更新以及训练中未见过的扰动都表现出很强的泛化能力。
+- 方法: 以生物到达的位置为目标空间、加入障碍物进行 IMGEP 目标采样，并沿课程用反向传播优化可微的 Lenia 规则。
+- 注: 这里的多样性是在人工选定的目标空间（位置）中衡量的，而不是学出来的；收录它是因为结果和视频都很惊人。
+- 论文: https://doi.org/10.1126/sciadv.adp0834 (Science Advances 11(44)) doi:10.1126/sciadv.adp0834
+- 视频: https://www.youtube.com/watch?v=mSy4z8nDLno
+- 页面: https://developmentalsystems.org/sensorimotor-lenia/
+
+#### Lluminate — Joel Simon (2025)
+- 类型: 工具与方法 · 方式: 计算机内 · 系统: 语言模型, 多模态模型
+- 核心想法: 给 LLM 一副 Brian Eno 的“迂回策略”卡片和一个 CLIP 空间的新颖性分数，它就会不停地发明。
+- 内容: 一个开源的进化算法：用推理型 LLM（o3-mini）创作并变异作品，在每次提示中注入七种创意策略之一（Oblique Strategies、概念整合、SCAMPER 等），并保留在 CLIP 嵌入空间里最新颖的作品。新颖性取与最近三个邻居的平均余弦距离；在一次 60 代的运行中，新颖性前 15 代迅速上升，之后仍稳步增长。演示领域包括用 Flux-dev 渲染的图像提示、p5.js 时钟、着色器和网页。
+- 方法: 种群循环：总结当前种群，抽取一种创意策略，用 o3-mini 变异或新建作品，用 CLIP 嵌入，保留最新颖者（k=3 最近邻余弦距离）。
+- 注: 艺术家兼研究者的项目文章，未经同行评审；日期根据 2025 年 3 月 3–4 日的实验文件夹推断。
+- 页面: https://www.joelsimon.net/lluminate
+- 代码: https://github.com/joel-simon/lluminate
+
+#### Guiding Evolution of Artificial Life Using Vision-Language Models — Nikhil Baid, Hannah Erlebach, Paul Hellegouarch, Frederico Wieser (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 多模态模型, 语言模型
+- 核心想法: 一个模型负责评判，另一个模型构想下一步要变成什么：一部边发生边书写的进化史。
+- 内容: ASAL++ 在 ASAL 之上加了第二个基础模型：每轮结束后，Gemma-3 观看模拟的视觉历史，用文字提出下一个进化目标，于是目标随时间变得越来越复杂。在 Lenia 中，每次朝一个新提示进化能带来更多视觉新颖性，而朝整串提示进化则得到更连贯、更好解释的进化序列。
+- 方法: 在 Lenia 中进行 ASAL 式的 CLIP 对齐搜索，由 Gemma-3 根据模拟视频生成新的目标提示（比较 EST 与 ETT 两种策略）。
+- 论文: https://arxiv.org/abs/2509.22447 (ALIFE 2025 (MIT Press))
+- 页面: https://arxiv.org/abs/2509.22447
+
+#### Cultural Alien Sampler: Open-ended art generation balancing originality and coherence — Alejandro H. Artiles, Hiromu Yakura, Levin Brinkmann, Mar Canet Sola, … Iyad Rahwan (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型, 视觉模型, 人类
+- 核心想法: 像艺术家一样协调，却又偏离文化的常规：用一个关于惯例的模型去离开惯例。
+- 内容: 一个开放式艺术智能体用两个在 WikiArt 概念上微调的 GPT-2 模型来挑选概念组合：一个判断这些概念能否合理地出现在同一件作品里，另一个判断这种组合在艺术家作品中有多常见。它专找协调却在文化上不典型的组合；在一项人类评估（N = 100）中，它胜过随机选择和 GPT-4o，在感知原创性与和谐度上与艺术学生相当。
+- 方法: 由概念协调模型与文化语境模型（微调的 GPT-2）为概念选择打分，GPT-4o 组合提示，文生图模型出图，新颖性在迭代中反馈。
+- 论文: https://arxiv.org/abs/2510.20849 (NeurIPS 2025 Creative AI Track)
+- 页面: https://arxiv.org/abs/2510.20849
+
+#### Evolve to Inspire: Novelty Search for Diverse Image Generation — Alex Inch, Passawis Chaiyapattanaporn, Yuchen Zhu, Yuan Lu, … Davide Paglieri (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型, 视觉模型
+- 核心想法: 只提一次需求，让进化换着法子一直问下去，直到图像彼此不再相像。
+- 内容: WANDER 通过进化提示词本身，从一个提示出发生成一组多样的图像：GPT-4o-mini 负责变异和重组提示，FLUX-dev 负责出图，CLIP 图像嵌入用来衡量新颖性。“发射器”（emitter）把搜索引向提示空间中的不同区域；在多样性指标上，WANDER 显著优于进化式提示优化的基线，多样性分数一直上升到约第 100 代才趋于平稳。
+- 方法: 在自然语言提示上做新颖性搜索：LLM 变异与交叉，FLUX-dev 生成，CLIP 嵌入衡量新颖性，由发射器引导选择；多样性用 Vendi 分数衡量。
+- 注: 研讨会论文（NeurIPS 2025 GenProCC Workshop）。论文把 Innovation Engine 视为最接近的前作，把 Lluminate 视为同期工作。
+- 论文: https://arxiv.org/abs/2511.00686 (NeurIPS 2025 GenProCC Workshop)
+- 页面: https://arxiv.org/abs/2511.00686
+
+#### Exploring Definitions of Quality and Diversity in Sonic Measurement Spaces — Björn Þór Jónsson, Çağrı Erdem, Stefano Fasciani, Kyrre Glette (2025)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 让声音的地图根据已发现的东西不断重画，搜索就永远不会安定下来。
+- 内容: 研究如何在不强加专家分类的前提下定义声音之间的“不同”。高维音频特征经 PCA 或自编码器投影到 MAP-Elites 搜索的网格上，并随着发现的积累定期重新训练投影。自动生成的行为空间获得的多样性显著高于人工设计的行为空间，动态重构则避免了停滞，其中 PCA 效果最好。
+- 方法: 在 CPPN 加 DSP 图的合成器上运行 MAP-Elites，行为描述子来自对音频特征定期重训的 PCA 或自编码器投影。
+- 论文: https://arxiv.org/abs/2512.02783 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2512.02783
+
+#### LVNS-RAVE: Diversified audio generation with RAVE and Latent Vector Novelty Search — Jinyue Guo, Anna-Maria Christodoulou, Balint Laczko, Kyrre Glette (2024)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语音与音频模型
+- 核心想法: 在声音模型的潜空间里漫游，只保留另一个模型听来是新的东西。
+- 内容: 直接在神经音频生成器 RAVE 的潜空间中进行新颖性搜索，并用预训练音频分类器 VGGish 的嵌入来判断每段声音有多新颖。用多个预训练 RAVE 模型做的实验产生了多样而新颖的音频样本，变异参数则让音乐人可以控制生成过程的走向。
+- 方法: 潜向量新颖性搜索：变异 RAVE 的潜向量，以与档案在 VGGish 嵌入空间中的距离衡量新颖性。
+- 注: 没有找到开放授权的图（arXiv 无 HTML 版，ACM 版本非开放）或作者视频，卡片只显示标题。
+- 论文: https://arxiv.org/abs/2404.14063 (GECCO 2024 Companion) doi:10.1145/3638530.3654432
+- 页面: https://arxiv.org/abs/2404.14063
+
+#### OMNI-EPIC: Open-endedness via Models of human Notions of Interestingness with Environments Programmed in Code — Maxence Faldor, Jenny Zhang, Antoine Cully, Jeff Clune (2024)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型, 机器人与身体
+- 核心想法: 一个懂得人类觉得什么有趣的模型，用代码写出一个接一个、永无止境的新世界。
+- 内容: 在 OMNI 的基础上更进一步：由基础模型直接写出下一个环境及其奖励函数的代码，挑选当前智能体学得会、且相对于历史任务档案而言有趣（有价值又新颖）的任务。在长时间运行中，它生成了一棵不断分叉的任务树，既有截然不同的目标，也有同类任务的有趣变体，并能根据强化学习智能体的进度调整难度。
+- 方法: 基础模型提出下一个任务，写出环境与奖励代码，并对照已学会和失败的任务档案判断是否有趣；随后强化学习智能体在仿真中训练。
+- 注: 这里的产物是任务与世界，而非图像或声音；收录它，是因为它最清楚地展示了基础模型如何充当新颖性的评判者。
+- 论文: https://arxiv.org/abs/2405.15568 (ICLR 2025)
+- 页面: https://omni-epic.vercel.app/
+
+#### Open-Endedness is Essential for Artificial Superhuman Intelligence — Edward Hughes, Michael Dennis, Jack Parker-Holder, Feryal Behbahani, … Tim Rocktäschel (2024)
+- 类型: 综述与观点 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 所谓开放，就是对旁观者而言永远新颖、却又始终可学。
+- 内容: 一篇来自 Google DeepMind 作者的立场论文，相对于观察者来定义开放性：如果一个系统不断产出对该观察者而言既新颖又可学的产物，它就是开放的。论文认为在基础模型之上构建这类系统的条件已经具备，并讨论了其安全影响。
+- 方法: 通过观察者的预测模型与率失真视角给出形式化定义，并以例子说明；没有实验。
+- 注: 这是背景文献，不是系统。它提供的“新颖 × 可学”这套词汇被后来的艺术搜索论文沿用。
+- 论文: https://arxiv.org/abs/2406.04268 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2406.04268
+
+#### Toward Artificial Open-Ended Evolution within Lenia using Quality-Diversity — Maxence Faldor, Antoine Cully (2024)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 只要求每只人工生物“看起来不同”，而“不同”由系统自己学出来，就能培育出一整个物种谱系。
+- 内容: Leniabreeder 把质量多样性算法与 Lenia 结合，演化出一群群栩栩如生、可自组织的自主图案。多样性既可以人工定义（如颜色或速度），也可以无监督地定义为图案在自编码器潜空间中的位置，而这个自编码器就是在这些图案上训练的；无监督的运行显示出多样性与复杂性的持续增长。
+- 方法: 在 Lenia 中运行 MAP-Elites 和 AURORA，用在图案快照上训练的编码器给出无监督描述子（潜轨迹的均值）。
+- 论文: https://arxiv.org/abs/2406.04235 (ALIFE 2024)
+- 视频: https://leniabreeder.github.io/static/experiments/me/pos_linear_velocity_avg/video/0971.mp4
+- 页面: https://leniabreeder.github.io/
+
+#### Automating the Search for Artificial Life with Foundation Models — Akarsh Kumar, Chris Lu, Louis Kirsch, Yujin Tang, … David Ha (2024)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 多模态模型, 视觉模型
+- 核心想法: 让基础模型观看模拟出来的世界、说出哪些是新的，它就能为“可能的生命”绘制地图。
+- 内容: ASAL 让一个视觉语言基础模型（CLIP）去“观看”人工生命模拟的视频，并以三种方式搜索参数：寻找符合文字描述的目标，寻找随时间不断产生新颖性的模拟，以及照亮整个多样化的模拟空间。在 Boids、Particle Life、Game of Life、Lenia 和神经元胞自动机上，它发现了前所未见的 Lenia 与 Boids 生命形态，以及与 Conway 生命游戏一样开放的元胞自动机。
+- 方法: 在视觉语言嵌入空间中计算目标并搜索模拟参数：与文字提示对齐、单次模拟内随时间的新颖性，以及一组模拟之间的多样性。
+- 注: 目前最清楚的例子：在模型的表征空间里搜索新造物。代码开源。
+- 论文: https://arxiv.org/abs/2412.17799 (arXiv preprint)
+- 页面: https://pub.sakana.ai/asal/
+- 代码: https://github.com/SakanaAI/asal
+
+#### OMNI: Open-endedness via Models of human Notions of Interestingness — Jenny Zhang, Joel Lehman, Kenneth Stanley, Jeff Clune (2023)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 基础模型吸收了人类觉得什么有趣，就拿它当开放式搜索的指南针。
+- 内容: 把基础模型当作“有趣性模型”：它读过人类写下的、关于什么有趣什么无聊的大量文字，因此能在无数可学的任务中判断哪些既有价值又新颖。让智能体专注于既可学又有趣的任务，开放式学习的效果优于均匀抽样任务或只看学习进度。
+- 方法: 把已掌握的任务列表交给 LLM，由它挑出有趣的新任务，再结合基于学习进度的课程，在 Crafter、BabyAI 和 AI2-THOR 中实验。
+- 论文: https://arxiv.org/abs/2306.01711 (ICLR 2024)
+- 视频: https://data.jennyzhangzt.com/omni_video.mp4
+- 页面: https://www.jennyzhangzt.com/omni/
+
+#### ConceptLab: Creative Concept Generation using VLM-Guided Diffusion Prior Constraints — Elad Richardson, Kfir Goldberg, Yuval Alaluf, Daniel Cohen-Or (2023)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 多模态模型, 视觉模型
+- 核心想法: 不断问 VLM“这像什么？”，再把答案禁掉，直到它不像任何已有之物。
+- 内容: 提出“创意文生图”任务：为一个宽泛类别发明一个新成员，比如一种不同于任何现有宠物的宠物。新概念在扩散先验的输出空间中优化，约束它留在该类别内、同时远离已知成员；一个问答式视觉语言模型不断说出结果像什么，并把它加为新的约束，把生成推向越来越独特的造物。
+- 方法: 在扩散先验的输出空间中，按正约束与自适应添加的负约束优化新概念，负约束由问答式 VLM 提出。
+- 注: 它不是进化搜索，但在一次优化里体现了同样的逻辑：用模型对“已知”的表征来避开已知。
+- 论文: https://arxiv.org/abs/2308.02669 (arXiv preprint)
+- 视频: https://kfirgoldberg.github.io/ConceptLab/static/figures/conceptlab.mp4
+- 页面: https://kfirgoldberg.github.io/ConceptLab/
+
+#### Quality Diversity through Human Feedback: Towards Open-Ended Diversity-Driven Optimization — Li Ding, Jenny Zhang, Jeff Clune, Lee Spector, Joel Lehman (2023)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型, 人类
+- 核心想法: 问人哪些图看起来相似，由此学出应该在哪个空间里寻找差异。
+- 内容: QDHF 不再人工设定方案之间该沿哪些轴区分，而是从人类的相似性判断中学出这些轴。用在文生图扩散模型的潜空间照明上，它显著提高了生成图像的多样性，用户研究也更偏爱它的结果。
+- 方法: 从人类的相似性判断中逐步推断多样性度量，再用作质量多样性搜索的度量，在扩散模型的潜空间中搜索。
+- 注: 论文中给出的项目页（liding.info/qdhf）在 2026-12-21 无法访问，这里改用代码仓库的预览图。
+- 论文: https://arxiv.org/abs/2310.12103 (ICML 2024)
+- 页面: https://github.com/ld-ing/qdhf
+- 代码: https://github.com/ld-ing/qdhf
+
+#### Quality-Diversity through AI Feedback — Herbie Bradley, Andrew Dai, Hannah Teufel, Jenny Zhang, … Joel Lehman (2023)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 一首诗的“好”与“不同”没人写得出公式，那就让语言模型来同时评判两者。
+- 内容: QDAIF 在创意写作上运行质量多样性搜索：语言模型既负责写出变体，也负责评判质量和多样性（例如观点、故事的类型或结局，以及诗歌）。与非 QD 的对照相比，它用高质量样本覆盖了更多搜索空间；人工评估表明 AI 反馈与人的判断大体一致。
+- 方法: MAP-Elites 用 LMX（语言模型交叉）产生变体，再用提示让语言模型给质量打分，并把每段文字放到多样性坐标轴上。
+- 论文: https://arxiv.org/abs/2310.13032 (ICLR 2024)
+- 视频: https://qdaif.github.io/video/qdaif.mp4
+- 页面: https://qdaif.github.io/
+
+#### Evolution through Large Models — Joel Lehman, Jonathan Gordon, Shawn Jain, Kamal Ndousse, … Kenneth O. Stanley (2022)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 语言模型会做人类会做的那种修改，于是进化变成了在有意义的变体之间搜索。
+- 内容: 把一个在代码上训练过的语言模型当作遗传编程里的变异算子。与 MAP-Elites 结合后，ELM 生成了几十万个可运行的 Python 程序，在 Sodarace 环境中造出会走路的机器人，而这个领域从未出现在模型的预训练数据里。这些结果又被用来训练一个新的条件模型，能为给定地形输出合适的行走者。
+- 方法: 在 Python 程序上运行 MAP-Elites，由在代码上训练的 LLM 提出变异；再用得到的档案微调一个以地形为条件的生成器。
+- 注: “用 LLM 做变异算子”的思路由此而来，后来的 QDAIF、OMNI-EPIC、Lluminate 和 WANDER 都沿用了它。
+- 论文: https://arxiv.org/abs/2206.08896 (arXiv preprint)
+- 页面: https://openai.com/index/evolution-through-large-models/
+
+#### Hierarchically Organized Latent Modules for Exploratory Search in Morphogenetic Systems — Mayalen Etcheverry, Clément Moulin-Frier, Pierre-Yves Oudeyer (2020)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型, 人类
+- 核心想法: 多样性因观者而异，那就给搜索很多双眼睛，再让人来挑。
+- 内容: 论文认为不存在唯一正确的“有趣多样性”，什么算有趣取决于观察者。在 Lenia 中，单一的学习嵌入会让发现结果产生偏向；HOLMES 因此生长出一棵层级化的表征模块树，只需极少的用户反馈，就能把探索引向用户的偏好。
+- 方法: 用一种可动态扩展的模块化架构，无监督地学出一组层级化的多样表征，作为 Lenia 中内在动机目标探索的目标空间，并以少量用户反馈加以引导。
+- 论文: https://arxiv.org/abs/2007.01195 (NeurIPS 2020 (oral))
+- 页面: https://mayalenE.github.io/holmes/
+
+#### Intrinsically Motivated Discovery of Diverse Patterns in Self-Organizing Systems — Chris Reinke, Mayalen Etcheverry, Pierre-Yves Oudeyer (2019)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 让探索者自己学会“什么算不同”，它就能测绘出一片人工生命的世界。
+- 内容: 把在 Lenia（连续版生命游戏）中发现自组织图案的工作，表述为一个自动探索问题。目标探索算法在图案的表征空间中采样目标点，再寻找能到达这些目标的参数；而这个表征由深度自编码器边探索边学习。它发现多样图案的效率，与一个在人类专家整理的图案库上预训练过的系统相当。
+- 方法: 在 Lenia 中运行基于种群的内在动机目标探索（IMGEP），目标空间由增量训练的 VAE 学得，初始状态由 CPPN 生成。
+- 论文: https://arxiv.org/abs/1908.06663 (ICLR 2020)
+- 页面: https://automated-discovery.github.io/
+
+#### Understanding Innovation Engines: Automated Creativity and Improved Stochastic Optimization via Deep Learning — Anh Nguyen, Jason Yosinski, Jeff Clune (2016)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 用训练好的网络的眼睛去衡量新颖，得到的是有意思的新颖，而不是雪花噪点。
+- 内容: 提出 Innovation Engine：在新颖性搜索中，用一个能识别“有意义差异”的深度网络取代人工设计的行为距离。在图像空间里，这意味着搜索被推向产生新种类的图像（教堂、清真寺、方尖碑），而不是新的像素噪声。期刊版扩展了 GECCO 2015 的会议论文，认为这一方法可以自动产出源源不断的有趣方案，包括艺术。
+- 方法: 在图像空间中实现简化版 Innovation Engine：一个训练来识别图像类别的 DNN，在产生多样性的进化算法（MAP-Elites）中充当评委。
+- 注: 会议版为 GECCO 2015 的《Innovation Engines》（doi:10.1145/2739480.2754703）。它是 WANDER、Lluminate 和 ASAL 的直系祖先。没有找到开放授权的图片，卡片只显示标题。
+- 论文: https://doi.org/10.1162/EVCO_a_00189 (Evolutionary Computation 24(3)) doi:10.1162/EVCO_a_00189
+- 页面: https://doi.org/10.1162/EVCO_a_00189
+
+#### Deep Neural Networks are Easily Fooled: High Confidence Predictions for Unrecognizable Images — Anh Nguyen, Jason Yosinski, Jeff Clune (2015)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型
+- 核心想法: 让分类网络当唯一的评委，进化就会找到它深信不疑、人类却叫不出名字的图像。
+- 内容: 研究者让进化搜索（MAP-Elites 加 CPPN 编码的图像）对抗一个 ImageNet 分类网络（AlexNet），生成网络以 99.99% 置信度判为某一类、人眼却只看到花纹的图像。作者把其中一批图像投给怀俄明大学艺术博物馆的一项评审制艺术比赛，作品入选并展出。
+- 方法: 以 DNN 的类别置信度为适应度，在 ImageNet 各类别上运行 MAP-Elites，图像用 CPPN（间接编码）和直接编码表示，另加梯度上升。
+- 注: 这项研究的副产品后来发展为 Innovation Engine（见下一条）：同一个循环，被重新理解为批量产出多样、可辨认图像的机器。
+- 论文: https://doi.org/10.1109/CVPR.2015.7298640 (CVPR 2015) doi:10.1109/CVPR.2015.7298640
+- 视频: https://www.youtube.com/watch?v=M2IebCN9Ht4
+- 页面: https://anhnguyen.me/project/fooling/
+
+#### Abandoning Objectives: Evolution Through the Search for Novelty Alone — Joel Lehman, Kenneth O. Stanley (2011)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 机器人与身体
+- 核心想法: 别再瞄准目标，只奖励新东西，目标常常在路上被顺带找到。
+- 内容: 新颖性搜索的奠基论文。算法不奖励向目标靠近，而是奖励与以往不同的行为，即与历史行为之间的距离。由于简单行为数量有限，追求新颖会自然走向越来越复杂。在具有欺骗性的迷宫导航和双足行走任务上，只追求新颖的搜索反而胜过以目标驱动的搜索。
+- 方法: 进化搜索中用行为新颖性取代适应度，新颖性在人工设计的行为空间里、相对于已见过的行为来衡量。
+- 注: 这个子领域的背景条目：这里的行为空间是人工设计的，后面的条目都把它换成了学到的表征（分类器、CLIP、VLM）。没有找到开放授权的图片或作者视频，卡片只显示标题。
+- 论文: https://doi.org/10.1162/EVCO_a_00025 (Evolutionary Computation) doi:10.1162/EVCO_a_00025
+- 页面: https://doi.org/10.1162/EVCO_a_00025
+
+### 由大脑引导的生成
+
+以皮层编码模型为目标，生成能驱动指定脑区或神经元的图像、声音与刺激。
+
+#### BrainACTIV: Identifying visuo-semantic properties driving cortical selectivity using diffusion-based image manipulation — Diego Garcia Cerdas, Christina Sartzetaki, Magnus Petersen, Gemma Roig, … Iris I. A. Groen (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 人类, 脑模型, 视觉模型
+- 核心想法: 不必为大脑从零作画：拿一张照片，沿着某个脑区的偏好把它往上推或往下推。
+- 内容: 以往为大脑优化的图像合成一次只生成一张图，缺少可以对照的参照。BrainACTIV（Brain Activation Control Through Image Variation）改为从一张真实参照图出发，用预训练扩散模型把它朝目标皮层区预测激活更高或更低的方向改，同时保持原图结构。这些改动确实调节了预测的 fMRI 响应，与已知脑区的偏好类别一致，还能放大偏好同一类别的不同脑区之间的差异。
+- 方法: 用为大脑优化过的 CLIP 嵌入作为扩散模型的条件，并用 SDEdit 从参照图得到初始潜变量，以保留低层结构。
+- 注: ICLR 2025 论文（bioRxiv 预印本 2024 年 10 月）。未找到开放许可的图或项目页，卡片暂无图片。
+- 论文: https://proceedings.iclr.cc/paper_files/paper/2025/hash/19741c617c87a25627682e5714af1501-Abstract-Conference.html (ICLR 2025) doi:10.1101/2024.10.29.620889
+- 页面: https://proceedings.iclr.cc/paper_files/paper/2025/hash/19741c617c87a25627682e5714af1501-Abstract-Conference.html
+
+#### MindSimulator: Exploring Brain Concept Localization via Synthetic FMRI — Guangyin Bao, Qi Zhang, Zixuan Gong, Zhuojia Wu, Duoqian Miao (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 人类, 脑模型, 视觉模型
+- 核心想法: 把功能定位实验搬进模拟大脑里做：凡是能展示的概念，都能做一次定位。
+- 内容: MindSimulator 反过来做：不是为大脑生成图像，而是为图像生成脑数据。生成模型学习在概念相关视觉刺激条件下的 fMRI 活动分布，因此可以为任意概念大量合成“模拟记录”。作者用这些合成数据定位了几个研究充分的概念选择性脑区，与实证结果对照验证，并提出了新的概念选择性脑区候选。
+- 方法: 把 fMRI 自编码器与预训练视觉表征空间对齐，用生成模型为概念图像采样合成 fMRI，再对合成数据做统计定位。
+- 注: ICLR 2025 论文。arXiv 为默认许可、未找到项目页，卡片暂无图片。
+- 论文: https://arxiv.org/abs/2503.02351 (ICLR 2025)
+- 页面: https://iclr.cc/virtual/2025/poster/27898
+
+#### BrainSCUBA: Fine-Grained Natural Language Captions of Visual Cortex Selectivity — Andrew F. Luo, Margaret M. Henderson, Michael J. Tarr, Leila Wehbe (2024)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 人类, 脑模型, 多模态模型, 语言模型
+- 核心想法: 不只给出体素“想看”的图，而是先写出一句话，再按这句话作画。
+- 内容: BrainSCUBA 为每个体素写一句说明：把 fMRI 编码器的体素权重投影到 CLIP 嵌入空间，再用预训练语言模型描述预计最能驱动这个体素的图像。这些说明重现了高级视觉皮层中已知的类别偏好；把说明交给文生图模型，就能得到语义连贯、在模型中激活很高的新图像。作者顺着“人”相关说明的分布追查，在身体选择性区域内部发现了更细的语义选择性。
+- 方法: 训练基于 CLIP 的体素级 fMRI 编码器，把权重投影到自然图像嵌入上，用语言模型生成说明，再做文本条件的图像合成。
+- 注: 与 BrainDiVE 同一团队（luo-2023-braindive，已收录于 alignment › tuning）。发表于 ICLR 2024。
+- 论文: https://arxiv.org/abs/2310.04420 (ICLR 2024)
+- 页面: https://iclr.cc/virtual/2024/poster/17893
+
+#### Most discriminative stimuli for functional cell type clustering — Max F. Burg, Thomas Zenkel, Michaela Vystrčilová, Jonathan Oesterle, … Alexander S. Ecker (2024)
+- 类型: 论文 · 状态: 同行评审 · 方式: 侵入式 · 系统: 小鼠, 猕猴, 其他动物, 脑模型
+- 核心想法: 生成一张能把神经元分门别类的图：刺激就是指纹。
+- 内容: 这个方法要找的不是让单个神经元最兴奋的图像，而是最能把不同神经元群区分开的图像。它在“数字孪生”模型上交替进行刺激优化和神经元聚类重分配，类似期望最大化，在小鼠视网膜、狨猴视网膜和猕猴 V4 中都找回了功能细胞类型。得到的“最具区分性刺激”（MDS）可解释，并且能在新实验中即时判定细胞类型，不必再放映大量自然图像。
+- 方法: 在预测模型（数字孪生）上做基于梯度的刺激合成，并与聚类重分配交替，形成类期望最大化循环，在三个跨物种数据集上测试。
+- 注: ICLR 2024 论文。基于已有的侵入式记录与钙成像数据，刺激合成在计算机中完成。
+- 论文: https://arxiv.org/abs/2401.05342 (ICLR 2024)
+- 页面: https://proceedings.iclr.cc/paper_files/paper/2024/hash/61370b118cd3dcf949f0803ae2d649e0-Abstract-Conference.html
+
+#### Human brain responses are modulated when exposed to optimized natural images or synthetically generated images — Zijin Gu, Keith Jamison, Mert R. Sabuncu, Amy Kuceyeski (2023)
+- 类型: 论文 · 状态: 同行评审 · 方式: 非侵入式 · 系统: 人类, 脑模型, 视觉模型
+- 核心想法: 个性化的大脑模型能做出个性化的“超常刺激”：最懂你面孔区的，是你自己的模型。
+- 内容: NeuroGen 团队把“为大脑优化”的图像重新放回扫描仪里检验。他们用基于 Natural Scenes Dataset 训练的编码模型挑选自然图像、生成合成图像，目标是驱动面孔和身体相关脑区，然后给六名新被试观看。预测为“最大激活”的图像确实比预测为“平均激活”的图像引起更强的响应，增益随编码模型精度提高而增大；用被试本人的个性化模型生成的图像，比用群体模型或他人模型生成的图像更能驱动其面孔区；前颞叶面孔区在两次实验中都更偏好合成图像。
+- 方法: 两项前瞻性 fMRI 实验（6 名被试），刺激为由群体或个体编码模型挑选的自然图像与 NeuroGen 生成的合成图像。
+- 注: 样本较小（6 人），效果最明显的是面孔相关脑区。
+- 论文: https://doi.org/10.1038/s42003-023-05440-7 (Communications Biology) doi:10.1038/s42003-023-05440-7
+- 页面: https://doi.org/10.1038/s42003-023-05440-7
+
+#### Energy Guided Diffusion for Generating Neurally Exciting Images — Paweł A. Pierzchlewicz, Konstantin F. Willeke, Arne F. Nix, … Fabian H. Sinz (2023)
+- 类型: 论文 · 状态: 同行评审 · 方式: 侵入式 · 系统: 猕猴, 脑模型, 视觉模型
+- 核心想法: 让扩散模型负责“像自然图像”，让神经元模型负责说“再像这样一点”。
+- 内容: 用普通梯度上升得到的“最兴奋输入”（MEI）容易过拟合高级视觉区的深度模型。EGG（能量引导）改用学到的猕猴 V4 神经元模型去引导预训练扩散模型；文中还提出了新的注意力读出层，在预测响应上胜过任务驱动的 ResNet。对 V4 模型而言，EGG 生成的单神经元 MEI 跨架构泛化更好，计算时间只需梯度上升的 1/4.7；同一框架还能生成“最兴奋的自然图像”和图像重建。
+- 方法: 在 V4 记录上训练带注意力读出层的数据驱动 CNN，把其预测活动当作能量来引导预训练扩散模型采样，无需重新训练。
+- 注: NeurIPS 2023 论文。模型基于猕猴 V4 的侵入式记录，图像本身在计算机中生成。承接 Walker 等人的 inception loops（walker-2019-inception-loops）。
+- 论文: https://proceedings.neurips.cc/paper_files/paper/2023/hash/67226725b09ca9363637f63f85ed4bba-Abstract-Conference.html (NeurIPS 2023) doi:10.1101/2023.05.18.541176
+- 页面: https://proceedings.neurips.cc/paper_files/paper/2023/hash/67226725b09ca9363637f63f85ed4bba-Abstract-Conference.html
+- 代码: https://github.com/sinzlab/energy-guided-diffusion
+
+#### NeuroGen: Activation optimized image synthesis for discovery neuroscience — Zijin Gu, Keith W. Jamison, Meenakshi Khosla, Emily J. Allen, … Amy Kuceyeski (2022)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 人类, 脑模型, 视觉模型
+- 核心想法: 把脑编码模型当评委、把 GAN 当画师：让大脑模型来点它想看的画。
+- 内容: NeuroGen 把一个用 fMRI 训练的人类视觉皮层编码模型（deepnet-fwRF，基于 Natural Scenes Dataset 拟合）接到 BigGAN-deep 图像生成器上，在生成器中搜索预计能产生指定激活模式的图像，例如让梭状回面孔区的响应最大。只需少量合成图像，就能揭示并放大不同脑区之间、不同个体之间的差异，作者随后在数千张自然图像的实测响应中证实了这些差异。它还能生成某些区域响应组合，是最匹配的自然图像也达不到的。
+- 方法: 用 NSD 的 fMRI 训练 deepnet-fwRF 编码模型，再与 BigGAN-deep 串联，优化生成器的输入，使预测的脑区响应达到目标。
+- 注: 纯计算：响应是预测值而非实测；后续用新 fMRI 扫描验证的工作见 gu-2023-human-brain-responses-modulated。相关条目：luo-2023-braindive 与 bashivan-2019-neural-population-control（alignment › tuning）。
+- 论文: https://doi.org/10.1016/j.neuroimage.2021.118812 (NeuroImage) doi:10.1016/j.neuroimage.2021.118812
+- 页面: https://arxiv.org/abs/2105.07140
+
+#### Brain-Computer Interface for Generating Personally Attractive Images — Michiel Spapé, Keith M. Davis, Lauri Kangassalo, Niklas Ravaja, … Tuukka Ruotsalo (2021)
+- 类型: 论文 · 状态: 同行评审 · 方式: 非侵入式 · 系统: 人类, 视觉模型
+- 核心想法: 美在观者的脑中：生成器从你的脑电里学会你的品味。
+- 内容: GAN 生成了数百张虚拟肖像，逐一展示给 30 名志愿者，他们只需留意自己觉得有吸引力的面孔，同时记录 EEG，不用按任何按键。研究者用这些脑反应在 GAN 潜空间中找出每个人的偏好，再为其生成新面孔。据赫尔辛基大学的新闻稿，在与匹配对照的双盲测试中，新图像符合被试偏好的准确率超过 80%。
+- 方法: 用对 GAN 人脸的 EEG 反应推断每个人在潜空间中的吸引力偏好，生成个性化面孔并双盲评估。
+- 注: 被试人数和准确率来自大学新闻稿；IEEE 论文为开放获取（CC BY）。它以大脑引导生成个人品味，连接了本子领域与“品味”子领域。
+- 论文: https://doi.org/10.1109/TAFFC.2021.3059043 (IEEE Transactions on Affective Computing) doi:10.1109/TAFFC.2021.3059043
+- 视频: https://www.youtube.com/watch?v=5HHzLPPoFmE
+- 页面: https://www.helsinki.fi/en/news/technology/beauty-brain-beholder-ai-generates-personally-attractive-images-reading-brain-data
+
+#### Computational models of category-selective brain regions enable high-throughput tests of selectivity — N. Apurva Ratan Murty, Pouya Bashivan, Alex Abate, James J. DiCarlo, Nancy Kanwisher (2021)
+- 类型: 论文 · 状态: 同行评审 · 方式: 非侵入式 · 系统: 人类, 视觉模型, 脑模型
+- 核心想法: 能预测一个脑区，就能问它最喜欢什么：在几百万张图里问，也在图库之外问。
+- 内容: 作者为梭状回面孔区、海马旁回位置区和纹外身体区建立了神经网络编码模型，数据来自 4 名被试、每人约 10 小时的 fMRI。模型对新图像的预测优于描述性模型，也优于人类专家（总体准确度 0.82，专家为 0.77）。随后用模型筛选约 350 万张图像，并借助 BigGAN 合成预计最能驱动各脑区的图像。所有预测响应最高的图像都毫无歧义地属于面孔、场景或身体类别，这是对“领域特异性”的一次强检验。
+- 方法: 比较 60 个候选网络，建立映射到功能区响应的编码模型，用它筛选 ImageNet、Places2 和 VGGFace2，并引导 BigGAN 合成。
+- 论文: https://doi.org/10.1038/s41467-021-25409-6 (Nature Communications) doi:10.1038/s41467-021-25409-6
+- 页面: https://doi.org/10.1038/s41467-021-25409-6
+
+#### XDream: Finding preferred stimuli for visual neurons using generative networks and gradient-free optimization — Will Xiao, Gabriel Kreiman (2020)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 视觉模型, 脑模型
+- 核心想法: 不需要梯度，为一个神经元“进化”出一张图：同一个闭环既能用于芯片，也能用于皮层。
+- 内容: XDream 把图像生成器与无梯度优化器（遗传算法）接成闭环，演化出目标神经元偏好的图像，也就是 Ponce 等人 2019 年在猕猴皮层上用过的方法。本文用卷积网络单元代替真实神经元做系统评估：它无需先验知识就能找到偏好特征，可跨层、跨架构、跨训练方式泛化，优于暴力搜索，常常也优于对 100 多万张图像的穷举采样。代码以 Python 开源发布。
+- 方法: 用图像生成器加遗传算法，在不同层、架构、初始化和优化器设置下，对卷积网络单元进行评估。
+- 注: 与已收录的猕猴实验 ponce-2019-xdream-evolving-images 互为补充。
+- 论文: https://doi.org/10.1371/journal.pcbi.1007973 (PLOS Computational Biology) doi:10.1371/journal.pcbi.1007973
+- 页面: https://doi.org/10.1371/journal.pcbi.1007973
+
+#### Neuroadaptive modelling for generating images matching perceptual categories — Lauri Kangassalo, Michiel Spapé, Tuukka Ruotsalo (2020)
+- 类型: 论文 · 状态: 同行评审 · 方式: 非侵入式 · 系统: 人类, 视觉模型
+- 核心想法: 大脑里一声无声的“就是它”，不用点击，就能带着生成器在它的空间里前行。
+- 内容: 被试观看一连串由 GAN 生成的逼真人脸，同时专注于某个类别，比如年老或年轻、在笑或不笑。他们对每张脸的 EEG 反应被当作反馈，用来更新“他们在找什么”的模型，GAN 再根据这个模型生成新的人脸。在双盲的后续评估中，被试认为生成的图像符合他们心中的类别。
+- 方法: 把被试对一连串 GAN 人脸的 EEG 反应作为相关性反馈，更新 GAN 潜空间中的意图模型，再生成新图像并双盲评估。
+- 注: 以活生生的人脑（非侵入式 EEG）而不是编码模型作为目标，在生成器潜空间中做由大脑引导的搜索。
+- 论文: https://doi.org/10.1038/s41598-020-71287-1 (Scientific Reports) doi:10.1038/s41598-020-71287-1
+- 视频: https://www.youtube.com/watch?v=HK_MH4w9WvU
+- 页面: https://www.helsinki.fi/en/news/artificial-intelligence/computer-predicts-your-thoughts-creating-images-based-them
+
+### 机器的品味与审美判断
+
+模型如何表征美、偏好与创造力，它们与人脑相比如何，以及这对文化意味着什么。
+
+#### Visual Aesthetic Benchmark: Can Frontier Models Judge Beauty? — Yichen Feng, Yuetai Li, Chunjiang Liu, Yuanyuan Chen, … Zhangchen Xu (2026)
+- 类型: 数据集 · 状态: 预印本 · 方式: 计算机内 · 系统: 多模态模型, 人类
+- 核心想法: 不问“这张有多美”，而问“这几张里哪张最美”，模型与专家的差距便一览无余。
+- 内容: 一次只给一张图打分，并不符合专家真正的判断方式：在 8 名专家标注者的研究中，由分数推出的排序与他们的直接比较几乎对不上。VAB 改为让模型从题材相同的一组图像中挑出最好和最差的一张，共 400 个任务、1195 张图像，涵盖美术、摄影和插画，每个任务由 10 位专家评审给出共识标签。在 20 个前沿多模态模型和 6 个奖励模型中，最强的系统在三种候选顺序下都同时选对最好与最差的比例仅为 26.5%，而人类专家为 68.9%。
+- 方法: 基于图像组的比较式基准，专家共识标注；在候选顺序的不同排列下评估；并用 2000 条专家样本微调一个 35B 模型。
+- 注: 用 2000 条专家样本微调 35B 模型后，其表现接近一个 397B 的开源权重模型。数据集托管于 Hugging Face（需申请，CC BY-NC 4.0）。
+- 论文: https://arxiv.org/abs/2605.12684 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2605.12684
+- 数据: https://huggingface.co/datasets/BakeLab/Visual-Aesthetic-Benchmark
+
+#### Generative AI Produces and Transmits Beauty Bias — AJ Alvero, Deepak Varuvel Dennison, Alexandra Crespin, Heeyon Kim, … (2026)
+- 类型: 论文 · 状态: 预印本 · 系统: 视觉模型, 人类
+- 核心想法: 生成器自带一套“美的标准”，它抬高了真实的人被评判时的门槛。
+- 内容: 作者审计了 2022 至 2026 年间发布的 27 个文生图模型，所用提示词从不提及“美”，并把 51300 张生成人脸与 160196 张真人照片对比。550 名人类评分者认为所有 23 个参与评分的生成器的人脸都比照片更有吸引力；以女性为提示生成的人脸中，37% 的得分超过职业时装模特的中位数；与较深肤色相关的群体得分较低。在一项预注册的招聘实验中（N = 570），先看过高吸引力的 AI 人脸，会降低对同一批真实候选人的可雇用度和可信度评价。
+- 方法: 用三种自动吸引力指标加人类评分审计 27 个生成器，并做预注册的招聘模拟实验。
+- 论文: https://arxiv.org/abs/2610.22553 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2610.22553
+
+#### Whose Taste Is It Anyway? How Visual Preference Models Represent Individuals — Selin Dursun, Mian Irtiza Aftab, Safi Ullah, Dünya Baradari, Pattie Maes (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 人类, 多模态模型
+- 核心想法: 个人品味是个微弱的信号：模型抓得住，但前提是证据组织得当。
+- 内容: 视觉模型能否只凭少量判断学会某个人的品味？作者重新分析 PAMELA 审美评分和 TASTE 设计师排序，发现个人模型在两两预测上比按任务划分的群体参照高出 5.2 个百分点（PAMELA）和 2.3 个百分点（TASTE），收益因人而异。判断如何分组也很关键：把相同的记录重新组成更紧凑的比较集合，会同时降低可重复性和准确率；一项 58 人的探索性评估还发现，文字写成的品味画像中含有因人而异的预测信息。
+- 方法: 对 PAMELA 与 TASTE 做二次分析，比较个人与群体偏好模型，测量可重复性，并评估文字形式的品味画像。
+- 注: 2026 年 12 月刚发布的预印本，通讯作者为 Pattie Maes。
+- 论文: https://arxiv.org/abs/2612.05377 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2612.05377
+
+#### The perceptual primacy of feeling: Affectless visual machines explain a majority of variance in human visually evoked affect — Colin Conwell, Daniel Graham, Chelsea Boccagno, Edward A. Vessel (2025)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 人类, 视觉模型
+- 核心想法: 我们看东西时的许多感受，包括觉得美不美，已经蕴含在一台毫无感受的机器的特征里。
+- 内容: 作者选取 180 个只做过标准计算机视觉任务训练的深度网络，不使用任何情感数据，也不做额外训练，仅对其特征做线性解码，去预测人们对物体、面孔、风景和艺术图像的唤醒度、效价和美感评分，覆盖两个数据集。纯感知模型解释了这三项平均评分中大部分可解释方差。对不同层，以及随机初始化、类别监督和自监督模型的比较表明，关键在于从多样视觉经验中学到的丰富的“前概念”抽象。
+- 方法: 像神经科学家解码神经记录那样，从 180 个预训练视觉模型的特征中线性解码人类情感评分。
+- 论文: https://doi.org/10.1073/pnas.2306025121 (PNAS) doi:10.1073/pnas.2306025121
+- 页面: https://doi.org/10.1073/pnas.2306025121
+
+#### We're Different, We're the Same: Creative Homogeneity Across LLMs — Emily Wenger, Yoed Kenett (2025)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型, 人类
+- 核心想法: 模型不同，想象力相同：同质化是大模型这个“物种”的共性。
+- 内容: 创意产出变窄，是某个聊天机器人的怪癖，还是大模型的通病？Wenger 和 Kenett 让人类和一大批大模型回答标准化创造力测试，并比较群体层面的多样性。即便控制了回答结构等因素，不同大模型的回答之间仍远比不同人的回答之间更相似。这意味着换一个模型并不能找回多样性。
+- 方法: 让人类与多款大模型完成标准化创造力测试，比较群体层面的回答多样性。
+- 注: 未能从 arXiv 页面取得开放许可的图，卡片暂无图片。
+- 论文: https://arxiv.org/abs/2501.19361 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2501.19361
+
+#### The human-authorship halo: attribution bias in literary style evaluation by humans and AI — Wouter Haverals, Meredith Martin (2025)
+- 类型: 论文 · 状态: 预印本 · 系统: 人类, 语言模型
+- 核心想法: 机器评论家学会了我们对机器艺术的偏见，而且比我们更固执。
+- 内容: 作者以 Raymond Queneau 的《Exercises in Style》为材料，让 556 名读者和 13 个 AI 模型在盲评、真实标签和互换标签三种条件下评价 Queneau 原文与 GPT-4 仿写。两者都偏向“人写的”，但 AI 的偏向强 2.5 倍（+34.3 个百分点，人类为 +13.7），一个 14×14 的 AI 评审者与创作者矩阵也确认了这一点（+25.8 个百分点）。标签甚至让评审者颠倒标准：同样的特征，归属不同作者就得到相反的评价。
+- 方法: 两项受控实验，使用盲评、真实标签与反事实标签；评审包括人类读者和 13–14 个 AI 模型。
+- 注: arXiv 早期版本题为《Everyone prefers human writers, including AI》。
+- 论文: https://arxiv.org/abs/2510.08831 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2510.08831
+
+#### Homogenization Effects of Large Language Models on Human Creative Ideation — Barrett R. Anderson, Jash Hemant Shah, Max Kreminski (2024)
+- 类型: 论文 · 状态: 同行评审 · 系统: 人类, 语言模型
+- 核心想法: 每个人的点子都更多了，每个人的点子也更像了。
+- 内容: 在一项 36 人的对照研究中，参与者分别借助 ChatGPT 或另一种创意支持工具完成发散思维任务。使用 ChatGPT 时，不同用户提出的想法在语义上更加趋同，正如“同质化”假设所预言；尽管每个人想出的点子更多、也更详细。ChatGPT 用户还觉得自己对这些想法的责任更小。
+- 方法: 在类 Torrance 任务上比较 ChatGPT 与非大模型创意工具，用用户间的嵌入相似度衡量同质化。
+- 注: 据通讯作者主页，发表于 ACM Creativity & Cognition 2024 并获最佳论文；此处引用 arXiv 版本。
+- 论文: https://arxiv.org/abs/2402.01536 (ACM Creativity & Cognition 2024)
+- 页面: https://arxiv.org/abs/2402.01536
+
+#### Integrative processing in artificial and biological vision predicts the perceived beauty of natural images — Sanjeev Nara, Daniel Kaiser (2024)
+- 类型: 论文 · 状态: 同行评审 · 方式: 非侵入式 · 系统: 人类, 视觉模型
+- 核心想法: 当视觉系统能把局部折叠成一个整体时，图像就显得美。
+- 内容: Nara 和 Kaiser 衡量深度网络对一张图像的“整合程度”：网络对整幅场景的响应，偏离其对各个局部响应平均值的程度。在一个为场景分类训练的 VGG16 中，这个整合分数在四项刺激和设计各不相同的研究中都能预测自然图像的美感评分。配套的 fMRI 研究发现，人脑场景选择区（PPA）中的整合加工同样能预测美感。
+- 方法: 在场景训练的 VGG16 中计算整体与局部激活的偏离，与四项行为研究的美感评分关联，并在 fMRI 模式上做同样分析。
+- 论文: https://doi.org/10.1126/sciadv.adi9294 (Science Advances) doi:10.1126/sciadv.adi9294
+- 页面: https://doi.org/10.1126/sciadv.adi9294
+
+#### Generative AI enhances individual creativity but reduces the collective diversity of novel content — Anil R. Doshi, Oliver P. Hauser (2024)
+- 类型: 论文 · 状态: 同行评审 · 系统: 人类, 语言模型
+- 核心想法: 机器的点子抬高了每个写作者的上限，却压低了整座图书馆的多样性。
+- 内容: 在一项在线实验中，293 名写作者或独立写短篇故事，或可以获得 GPT-4 提供的 1 个或 5 个故事构思，再由 600 名评审打分。AI 构思让故事显得更有创意、写得更好、更有趣，对创造力较低的写作者帮助最大（使用 5 个构思时新颖性提高 8.1%）。但借助 AI 写出的故事彼此更相似：个人变好了，整体却变窄了，形成一种社会困境。
+- 方法: 在线随机实验，三种条件（纯人工、1 个 GPT-4 构思、5 个 GPT-4 构思）；用评审打分和故事之间的嵌入相似度衡量。
+- 论文: https://doi.org/10.1126/sciadv.adn5290 (Science Advances) doi:10.1126/sciadv.adn5290
+- 页面: https://doi.org/10.1126/sciadv.adn5290
+
+#### Using Multimodal Deep Neural Networks to Disentangle Language from Visual Aesthetics — Colin Conwell, Christopher Hamblin, Chelsea Boccagno, David Mayo, … Andrei Barbu (2024)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 人类, 视觉模型, 多模态模型, 语言模型
+- 核心想法: 美也许藏在语言之下：只看图的特征，预测美感几乎和加上语言一样好。
+- 内容: 觉得一张图美，有多少来自说不出的感知，又有多少来自说得出的知识？作者分别从单模态视觉模型、与语言对齐的视觉模型以及语言模型中线性解码，预测人们对自然图像的美感评分。单模态视觉模型（如 SimCLR）解释了绝大部分可解释方差；与语言对齐的模型（如 SLIP）只带来小幅提升；再经 GPT-2 生成图像描述，则没有任何额外收益。
+- 方法: 对 SimCLR、SLIP 和 CLIPCap/GPT-2 的特征做受控比较，用线性回归预测美感评分。
+- 论文: https://arxiv.org/abs/2410.23603 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2410.23603
+
+#### Neural mechanisms underlying the hierarchical construction of perceived aesthetic value — Kiyohito Iigaya, Sanghyun Yi, Iman A. Wahle, Sandy Tanwisuth, … John P. O'Doherty (2023)
+- 类型: 论文 · 状态: 同行评审 · 方式: 非侵入式 · 系统: 人类, 视觉模型
+- 核心想法: 大脑构建“我喜欢”的方式和深度网络很像：先有特征，后有价值。
+- 内容: 六名被试在四天的 fMRI 扫描中各自为 1000 幅不同画作打分。结果显示审美价值是分层构建的：低层与高层特征分布在早期和晚期视觉皮层，并延伸到顶叶和外侧前额叶，再汇聚成内侧前额叶中的整体价值信号。这种全脑范围的计算，与一个改造后用于预测评分的深度卷积网络（VGG-16）的计算相似。
+- 方法: 密集采样 fMRI（6 人 × 1000 幅画），用线性特征求和模型和 VGG-16 特征分析体素响应及功能耦合。
+- 注: 图中画作为 Jean Metzinger 的《Portrait of Albert Gleizes》（公有领域，RISD Museum），论文中已注明。数据与代码见 github.com/kiigaya/Art。
+- 论文: https://doi.org/10.1038/s41467-022-35654-y (Nature Communications) doi:10.1038/s41467-022-35654-y
+- 页面: https://doi.org/10.1038/s41467-022-35654-y
+- 数据: https://github.com/kiigaya/Art
+
+#### ImageReward: Learning and Evaluating Human Preferences for Text-to-Image Generation — Jiazheng Xu, Xiao Liu, Yuchen Wu, Yuxuan Tong, … Yuxiao Dong (2023)
+- 类型: 模型 · 状态: 预印本 · 方式: 计算机内 · 系统: 多模态模型, 人类
+- 核心想法: 品味一旦成了可微分的分数，生成器就可以被训练着去攀爬它。
+- 内容: ImageReward 是一个通用的文生图人类偏好奖励模型，训练数据为通过系统化“评分加排序”流程收集的 13.7 万条专家比较。在人工评估中，它优于现有的评分模型和指标。作者还提出了奖励反馈学习（ReFL），直接针对这个评分器来微调扩散模型。
+- 方法: 在专家对生成图像的评分与排序上训练奖励模型；用 ReFL 针对该奖励微调潜扩散模型。
+- 论文: https://arxiv.org/abs/2304.05977 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2304.05977
+- 代码: https://github.com/THUDM/ImageReward
+
+#### Pick-a-Pic: An Open Dataset of User Preferences for Text-to-Image Generation — Yuval Kirstain, Adam Polyak, Uriel Singer, Shahbuland Matiana, … Omer Levy (2023)
+- 类型: 数据集 · 状态: 预印本 · 方式: 计算机内 · 系统: 多模态模型, 人类
+- 核心想法: 在品味发生的地方收集它（用户的点击），再把它变成模型可以追逐的奖励。
+- 内容: 图像生成的人类偏好数据过去基本掌握在公司手里。作者做了一个网页应用，让用户生成图像并挑出更喜欢的一张，由此建成大型开放数据集 Pick-a-Pic，包含提示词和真实用户的选择。在其上训练的 CLIP 评分模型 PickScore 预测人类偏好的效果优于其他自动指标，与人类对模型的排名也更一致，还能通过重新排序输出来改进现有生成器。
+- 方法: 用网页应用记录用户对生成图像的两两偏好，再以偏好目标微调 CLIP 得到 PickScore。
+- 论文: https://arxiv.org/abs/2305.01569 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2305.01569
+
+#### LAION-Aesthetics — Christoph Schuhmann, Romain Beaumont (LAION) (2022)
+- 类型: 模型 · 方式: 计算机内 · 系统: 多模态模型, 人类
+- 核心想法: 一个只有一层的“美的评委”坐在 Stable Diffusion 上游，悄悄定下了一代模型的品味。
+- 内容: LAION 审美预测器只是 CLIP ViT-L/14 图像嵌入上的一个线性模型，用来预测人们会给一张图打几分（1–10 分）。第二版训练数据包括 17.6 万条 SAC 评分、1.5 万张评过分的 LAION-Logos 和约 25 万张 AVA 照片，随后用它把 LAION-5B 过滤成多个子集：5 分以上 6 亿对、6 分以上 1200 万对、6.5 分以上 62.5 万对。5 分以上的子集被用来训练 Stable Diffusion V1，于是这个小模型的品味，塑造了一代图像生成器学到的东西。
+- 方法: 在 CLIP ViT-L/14 嵌入上做线性回归，训练数据为 SAC、LAION-Logos 与 AVA 评分，再应用于 23.7 亿张英文标注的 LAION 图像。
+- 注: 项目博客，非同行评审论文。其训练评分来自特定的在线社区（SAC）和摄影比赛网站（AVA），所以它所理解的“美”相当狭窄。
+- 页面: https://laion.ai/blog/laion-aesthetics/
+- 代码: https://github.com/christophschuhmann/improved-aesthetic-predictor
+
+#### CLIP knows image aesthetics — Simon Hentschel, Konstantin Kobs, Andreas Hotho (2022)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 多模态模型, 人类
+- 核心想法: 语言监督教会了 CLIP 风格而不只是内容，所以它天生带着几分审美。
+- 内容: 图像美学评估通常基于 ImageNet 分类模型微调，但内容分类任务可能丢掉了构图、光线和风格等与美学相关的信息。作者证明，以自然语言监督训练的 CLIP 是更好的起点：仅靠提示词，CLIP 无需训练就能判断美感；在 AVA 数据集上，基于 CLIP 特征的线性回归优于基于 ImageNet 特征的回归；微调 CLIP 只需少量训练轮次即可收敛，并超过微调后的 ImageNet 模型。
+- 方法: 在 AVA 上分三步：把提示词判断转换为连续分数、在 CLIP 图像特征上做线性探针、完整微调，每一步都与 ImageNet ViT 对比。
+- 注: 解释了为什么 LAION 审美预测器（laion-2022-aesthetics-predictor）这类基于 CLIP 的审美评分器行之有效。
+- 论文: https://doi.org/10.3389/frai.2022.976235 (Frontiers in Artificial Intelligence) doi:10.3389/frai.2022.976235
+- 页面: https://doi.org/10.3389/frai.2022.976235
+
+#### Aesthetic preference for art can be predicted from a mixture of low- and high-level visual features — Kiyohito Iigaya, Sanghyun Yi, Iman A. Wahle, Koranis Tanwisuth, John P. O'Doherty (2021)
+- 类型: 论文 · 状态: 同行评审 · 系统: 人类, 视觉模型
+- 核心想法: 对艺术的品味，看起来像是对视觉网络早已具备的特征做加权求和。
+- 内容: 喜不喜欢一幅画，能否从画面本身预测？Iigaya 等人发现，人们对画作的评分可以用一组共同的、可解释的特征加权组合来解释，既有低层视觉特征，也有高层视觉特征，在个体内部和个体之间都成立。而这些特征会在一个只为物体识别而训练的深度卷积网络中逐层自然浮现。
+- 方法: 收集在线画作评分，建立线性特征求和模型，并在只训练过物体识别的深度卷积网络各层中检验同样的特征。
+- 注: 后续的 fMRI 研究见 iigaya-2023-hierarchical-aesthetic-value。同期配有 News & Views 评论《Beauty is in the eye of the machine》（Zhang & Kreiman 2021）。
+- 论文: https://doi.org/10.1038/s41562-021-01124-6 (Nature Human Behaviour) doi:10.1038/s41562-021-01124-6
+- 页面: https://neuroscience.caltech.edu/news/computers-predict-peoples-tastes-in-art
+
 ## 研究团队与人物
 
 ### 研究者
 
 - **Jean-Rémi King (Meta FAIR Brain & AI / ENS–CNRS)** (巴黎，法国) — 主持 Meta 的 Brain & AI 研究：从 MEG/EEG/fMRI 解码语音、图像与打字内容，并用脑编码模型比较深度网络与人脑。 策展人注: Amber 列出的五条最该追的线之一（Kamitani、Horikawa、Huth、Jean-Rémi King、Phillip Isola）。先读 Défossez 等 2023 年 Nature Machine Intelligence 的非侵入语音解码，再读 TRIBE（Algonauts 2025 冠军）看他转向脑基础模型。他的工作大多先发 arXiv。 https://kingjr.github.io/
+- **Nikhil Singh (Dartmouth College; formerly MIT Media Lab)** (汉诺威，美国) — 研究人机交互、音乐与音频以及多模态机器学习；与 Manuel Cherep、Pattie Maes 合作的 Music Discovery 论文（在 MusicGen 中用稀疏自编码器发现概念）的第一作者。 策展人注: 先读 singh-2025-music-discovery 并打开它的仪表板；代码发布在 Papaya Research 的 GitHub 组织下。 https://www.media.mit.edu/people/nsingh1/overview/
 - **Phillip Isola (MIT CSAIL)** (剑桥（马萨诸塞），美国) — 研究表征学习与视觉；柏拉图表征假说的作者之一，该假说认为在不同数据和模态上训练的模型正趋向对现实的同一种表征。 策展人注: Amber 列出的五条最该追的线之一（Kamitani、Horikawa、Huth、Jean-Rémi King、Phillip Isola）。先读《The Platonic Representation Hypothesis》（Huh、Cheung、Wang 与 Isola，ICML 2024；arXiv 2405.07987）；本站「趋同」领域的大部分工作都在回应它。 https://web.mit.edu/phillipi/
 - **Tomoyasu Horikawa (NTT Communication Science Laboratories)** (神奈川，日本) — 研究看到和回忆的内容在大脑中如何表征，并借助语言模型把 fMRI 活动转写成描述性文字（Mind Captioning）。 策展人注: Amber 列出的五条最该追的线之一（Kamitani、Horikawa、Huth、Jean-Rémi King、Phillip Isola）。先读 2025 年 Science Advances 的 Mind captioning（单作者），它解码的是结构化描述而不是类别标签；再读他与 Kamitani 合作、由他领衔的 2013 年梦境解码。 https://www.kecl.ntt.co.jp/people/tomoyasu.horikawa.hp/
 - **Haggai Maron (Technion / NVIDIA Research)** (海法与特拉维夫，以色列) — 以色列理工学院助理教授、NVIDIA Research 高级研究科学家，研究面向具有对称结构对象的深度学习：集合、图、点云与权重空间。获得 ERC 启动基金项目“面向神经制品的几何深度学习”（2026）。 策展人注: 权重空间学习中关于对称性的一支：DWSNets（ICML 2023）与 Graph Metanetworks（ICLR 2024）。 https://haggaim.github.io/
+- **Kenneth O. Stanley** — 研究者，与 Joel Lehman 一起提出了新颖性搜索，并合著了《Why Greatness Cannot Be Planned》一书。 策展人注: 这个子领域的思想源头：不再为目标优化，而是去寻找有趣之物。他也是 ELM、OMNI、QDAIF 与 ASAL 的合著者。 https://www.kenstanley.net/
 - **Marcello Ienca (Technical University of Munich)** (慕尼黑，德国) — 慕尼黑工业大学 AI 与神经科学伦理教授，领导 AI 与神经科学伦理实验室，并任医学与技术伦理研究所副所长；自 2026 年起任国际神经伦理学会主席。 策展人注: 他与 Roberto Andorno 在 2017 年提出了神经技术时代的新人权；还撰写了欧洲委员会 2021 年的神经技术报告，以及从 GDPR 角度分析“心理数据”的论文。 https://get.med.tum.de/en/people/marcello-ienca
 - **Neel Nanda (Google DeepMind)** (伦敦，英国) — 领导 Google DeepMind 的机制可解释性团队；以逆向解析 grokking、TransformerLens 库、Gemma Scope 稀疏自编码器以及大量入门教学材料著称。 策展人注: 入门的最佳路径：先看他博客上的入门指南，再读《Progress measures for grokking via mechanistic interpretability》（ICLR 2023）。Gemma Scope 的开放 SAE 可在 Neuronpedia 上浏览。 https://www.neelnanda.io/
 - **Nita Farahany (Duke University)** (达勒姆，美国) — 法学教授与伦理学者，在消费级神经技术和职场脑监测日益普及的背景下，主张确立「认知自由」权。 策展人注: 读她的书《The Battle for Your Brain》（2023），这是面向用神经数据做设计的人、讲清法律利害的最易读的一本。 https://law.duke.edu/fac/farahany
 - **Rafael Yuste (Columbia NeuroTechnology Center)** (纽约，美国) — 用光学方法研究皮层回路的神经生物学家，参与推动美国 BRAIN 计划，并倡导保护心理隐私与身份的「神经权利」。 策展人注: 读《Four ethical priorities for neurotechnologies and AI》（Nature 2017），再关注他担任主席的 Neurorights Foundation。 https://ntc.columbia.edu/
+- **Tuukka Ruotsalo (LUT University; earlier University of Helsinki and University of Copenhagen)** (拉赫蒂，芬兰) — 主持一系列脑机接口研究：把 EEG 作为反馈来引导生成模型，从生成符合某个感知类别的图像，到生成符合个人品味的人脸。 策展人注: 先看 kangassalo-2020-neuroadaptive-generative-modelling 和 spape-2021-personally-attractive-images 两个条目中的实验室视频。 https://www.lut.fi/en/profiles/tuukka-ruotsalo
 
 ### 实验室与研究组
 
@@ -5791,6 +6865,8 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - **Neural Prosthetics Translational Laboratory (Stanford) · Frank Willett** (斯坦福，美国) — 为瘫痪者开发皮层内脑机接口（BrainGate 临床试验的一部分）：从运动皮层微电极阵列解码手写、尝试说话以及内心言语。 策展人注: 侵入式，参与者人数很少。按顺序读：手写（Nature 2021）、语音神经假体（Nature 2023）、内心言语（Cell 2025），后者还测试了防止解码用户不想说出的念头的保护机制。 https://nptl.stanford.edu/
 - **Nishimoto Lab (Osaka University / NICT CiNet) with Yu Takagi** (大阪，日本) — 用 fMRI 为自然视觉与认知建立编码和解码模型；与 Yu Takagi 合作，用潜在扩散模型重建被试看到的图像。 策展人注: Takagi 与 Nishimoto 的扩散模型重建（bioRxiv 2022，CVPR 2023）掀起了基于 Stable Diffusion 的解码潮；Nishimoto 2011 年在 Gallant 实验室做的电影重建是经典前作。 https://nishimotolab.org/
 - **UC Davis Neuroprosthetics Lab · Sergey Stavisky & David Brandman** (萨克拉门托，美国) — 在一名渐冻症（ALS）BrainGate2 参与者身上用皮层内电极做语音神经假体：快速校准、可日常使用的语音转文字，以及即时语音合成。 策展人注: 侵入式，结果来自单个参与者。先读 Card 等 2024 年 NEJM（长期日常使用），再读 Wairagkar 等 2025 年 Nature（实时合成语音）。 https://neuroprosthetics.science/
+- **ACIDS (IRCAM)** (巴黎，法国) — IRCAM RepMus 团队中的人工创造智能与数据科学（ACIDS）小组，用深度生成模型研究音乐创造力。开源工具包括 RAVE、FlowSynth 和 Neurorack。 策展人注: RAVE 让潜空间可以在 Max/MSP 与 Pure Data 中被演奏，本栏许多 NIME 潜空间乐器都建立在它之上。 https://acids-ircam.github.io/
+- **Adaptive & Intelligent Robotics Lab (Imperial College London)** (伦敦，英国) — Antoine Cully 的实验室研究质量多样性算法（包括无监督的行为描述子），并把它们用于机器人、人工生命和生成模型。 策展人注: 推荐阅读 faldor-2024-leniabreeder，以及在扩散模型激活空间中运行 QD 的 janmohamed-2026-spectral-qd-diffusion。 https://www.imperial.ac.uk/adaptive-intelligent-robotics/
 - **AIML Lab, University of St. Gallen · Damian Borth** (圣加仑，瑞士) — 圣加仑大学计算机科学研究所的人工智能与机器学习教席，研究表征学习、遥感，以及大约自 2019 年起的“从已训练网络群体中学习”（权重空间学习）。 策展人注: Weight Space Labs 背后这条权重空间研究脉络的学术根据地。先读 Hyper-Representations、Model Zoos 数据集，再读 SANE。 https://hsg-aiml.github.io/
 - **ATR Brain Information Communication Research Laboratory · Mitsuo Kawato** (京都，日本) — 计算神经科学实验室，提出解码神经反馈（DecNef）：用 fMRI 解码器给出奖励反馈，让人在不知道目标内容的情况下学会产生特定脑活动模式。 策展人注: 这是向表征「写入」最清楚的非侵入例子。读 Shibata 等 2011 年 Science：在从未呈现刺激的情况下产生知觉学习。 https://bicr.atr.jp/
 - **Bau Lab (Northeastern University) · David Bau** (波士顿，美国) — 在神经网络内部定位并编辑知识，并主持美国国家深度推理设施 NDIF，让研究者远程访问大型开放权重模型的内部。 策展人注: 先读 ROME《Locating and Editing Factual Associations in GPT》（NeurIPS 2022）；如果想在没有自己 GPU 的情况下对大模型做实验，再读 NNsight/NDIF 论文。 https://baulab.info/
@@ -5799,28 +6875,38 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - **E11 Bio** (阿拉米达，美国) — 非营利的聚焦型研究机构，借助蛋白质条形码、膨胀显微和机器学习（PRISM），目标是把全脑连接组学的成本降到足以做整只小鼠脑。 策展人注: 读 PRISM 技术页和 2025 年预印本：用光学显微镜而不是电镜来追踪神经元。2024 年的路线图对小鼠全脑连接组的成本给出了冷静的估算。 https://e11.bio/
 - **Eleos AI Research** (美国（非营利）) — 一家非营利机构，致力于理解并应对 AI 系统可能具有的道德地位：研究 AI 意识与福利，评估前沿模型，并为 AI 公司和政策制定者提供建议。 策展人注: 这一领域中关于模型福利的一面。先读本站收录的《Taking AI Welfare Seriously》（Long 等，2024）和《Consciousness in Artificial Intelligence》（Butlin 等，2023）。 https://eleosai.org/
 - **EvLab (MIT) · Evelina Fedorenko** (剑桥（马萨诸塞），美国) — 用 fMRI 和颅内数据研究人类语言网络，并检验哪些语言模型最能预测它的反应。 策展人注: 读 Schrimpf 等 2021 年 PNAS：以预测下一个词为目标的模型最能预测语言网络的反应，是 LLM 与大脑对齐研究的奠基结果之一。 https://evlab.mit.edu/
+- **Flowers Lab (Inria)** (波尔多，法国) — Inria 的研究团队，研究好奇心驱动的学习与内在动机目标探索，并将其用于在 Lenia 等自组织系统中自动发现图案与智能体。 策展人注: 率先用学习到的表征去搜索 Lenia。推荐阅读 reinke-2019-imgep-lenia、etcheverry-2020-holmes 和 hamon-2024-sensorimotor-lenia。 https://flowers.inria.fr/
 - **Gallant Lab (UC Berkeley) · Jack Gallant** (伯克利，美国) — 开创了基于 fMRI 的自然视觉与语言体素级编码模型，并首次从脑活动重建电影画面。 策展人注: 本页许多团队都出自这里（Nishimoto、Huth）。读 Nishimoto 等 2011 年 Current Biology 和 Huth 等 2016 年 Nature。 https://gallantlab.org/
+- **GEM Lab (Generative Modeling Lab, Virginia Tech) · Pinar Yanardag** (布莱克斯堡，美国) — 研究图像生成模型如何表征概念，以及如何在无需提示词或标注的情况下找到并利用其潜在方向。 策展人注: 先读 NoiseCLR（CVPR 2024）了解无监督方向发现，再读 ConceptAttention（ICML 2025）看概念在扩散 Transformer 中的位置。 https://gemlab-vt.github.io/
 - **GLADIA (Sapienza University of Rome) · Emanuele Rodolà** (罗马，意大利) — 研究模型之间的潜空间通信：相对表征、潜空间翻译、模型拼接与合并。 策展人注: 「表征之间迁移」最主要的学术阵地。读《Relative representations enable zero-shot latent space communication》（ICLR 2023）。也是 UniReps 的组织方之一。 https://gladia.di.uniroma1.it/
 - **Hebart Lab (Justus Liebig University Giessen / MPI CBS) · Martin Hebart** (吉森 / 莱比锡，德国) — 大规模研究物体在心智和大脑中的表征，主持 THINGS 计划：一套共享的物体概念与图像，配有 fMRI、MEG 和数以百万计的行为判断。 策展人注: 读 THINGS-data（eLife 2023）。许多脑与模型比较的论文都用同一套刺激，因此结果可以互相对照。 https://hebartlab.com/
+- **Iigaya Lab (Columbia University) · Kiyohito Iigaya** (纽约，美国) — 计算精神病学实验室，用特征模型、深度网络和 fMRI 研究人如何构建价值，包括对艺术的审美价值。 策展人注: 先读 Iigaya 等 2021（Nature Human Behaviour），再读与 Caltech 的 John O'Doherty 合作的 fMRI 后续研究 Iigaya 等 2023（Nature Communications）。 https://www.iigayalab.com/
 - **Insight + Interaction Lab (Harvard) · Fernanda Viégas & Martin Wattenberg** (剑桥（马萨诸塞），美国) — 面向 AI 内部机制的可视化与 HCI：在序列模型中探测世界模型（Othello-GPT），以及一个展示并让用户调节聊天机器人「对用户的内部画像」的仪表盘（TalkTuner）。 策展人注: 是 Pat 组 Neural Transparency 最直接的前作。读《Designing a Dashboard for Transparency and Control of Conversational AI》（arXiv 2406.07882）。实验室网站现注明已不再活跃，作为档案保留。 https://insight.seas.harvard.edu/
 - **Intelligent Biomedical Systems Lab (Indiana University) · Feng Guo** (布卢明顿，美国) — 生物工程实验室，打造了 Brainoware：把多电极阵列上的脑类器官当作自适应储备池计算机，用于语音识别和时间序列预测。 策展人注: 读 Cai 等 2023 年 Nature Electronics（在 Amber 的清单上）。任务规模很小，类器官充当的是储备池，并不像网络那样被训练。 https://luddy.iu.edu/people/guo-feng.html
+- **Intelligent Instruments Lab (University of Iceland)** (雷克雅未克，冰岛) — 冰岛大学一个由欧洲研究理事会（ERC）资助的实验室，设计内嵌创造性 AI 的乐器，并研究人们如何演奏它们。 策展人注: NIME 上基于 RAVE 的乐器的重要据点（Stacco 2024、TECHNO-UTOPIA 2026）。 https://iil.is/
 - **Interdisciplinary Centre for Computer Music Research (ICCMR), University of Plymouth** (英国普利茅斯) — Eduardo Miranda 领导的计算机音乐研究中心，为重度残障者开发脑机音乐接口（BCMI），并由此组建 Paramusical Ensemble。 策展人注: 先读 2011 年 Music and Medicine 的论文，再看 Activating Memory 的演出片段；Miranda 编的 Guide to Brain-Computer Music Interfacing（2014）是这个领域的手册。 https://www.plymouth.ac.uk/research/iccmr
+- **Jeff Clune's Lab (University of British Columbia)** (温哥华，加拿大) — Jeff Clune 的研究组研究开放性、质量多样性与“能生成 AI 的算法”，包括把基础模型当作“什么有趣”的评判者。 策展人注: 从 Innovation Engine（2015/2016）到 QDHF、OMNI 和 OMNI-EPIC，这条线都出自该组。先读 nguyen-2016-innovation-engines，再读 zhang-2023-omni。 https://www.jeffclune.com/
 - **Kanwisher Lab (MIT) · Nancy Kanwisher** (剑桥（马萨诸塞），美国) — 用 fMRI 绘制人脑的功能组织，从梭状回面孔区（FFA）开始；如今借助深度网络追问大脑为何会形成专门化脑区。 策展人注: 经典是 1997 年 J Neurosci 的 FFA 论文；近期工作用面孔和物体训练网络，看专门化是否会自发出现。 https://web.mit.edu/bcs/nklab/
 - **Kübler group, Interventionspsychologie, University of Würzburg** (德国维尔茨堡) — Andrea Kübler 的教席，为 ALS 与闭锁综合征患者开发脑机接口，其中包括被 ALS 艺术家在家使用的 P300 脑绘画。 https://www.psychologie.uni-wuerzburg.de/int/projekte/brain-painting/
 - **Lichtman Lab (Harvard) · Jeff Lichtman** (剑桥（马萨诸塞），美国) — 电镜连接组学；与 Google 合作，在突触分辨率下重建了一立方毫米的人类颞叶皮层（H01，约 1.4 PB）。 策展人注: 读 Shapson-Coe 等 2024 年 Science《A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution》。实验室网站屏蔽脚本访问，因此链接指向他在哈佛 MCB 的主页。 https://www.mcb.harvard.edu/directory/jeff-lichtman/
 - **MedARC · Paul Scotti** (线上开放协作) — 开放的社区研究组，做出了 MindEye 和 MindEye2：用对比学习和扩散先验从 fMRI 重建看到的图像；MindEye2 对新被试只需约 1 小时数据。 策展人注: 读 MindEye2（arXiv 2403.11207；ICML 2024）。研究在 Discord 上公开进行，是外部人员参与脑解码的一个范例。 https://www.medarc.ai/
 - **NerDS Lab (University of Pennsylvania) · Eva Dyer** (费城，美国) — 面向神经数据的机器学习；打造了 POYO：把单个放电事件当作 token 的 Transformer，使同一个模型能跨动物、跨记录批次和跨设备训练。 策展人注: 读《A Unified, Scalable Framework for Neural Population Decoding》（NeurIPS 2023），这是放电层面基础模型的奠基论文之一。 https://nerdslab.github.io/
+- **Neural Dynamics of Visual Cognition (Freie Universität Berlin) · Radoslaw Cichy** (柏林，德国) — 用 fMRI、EEG 和深度网络编码模型研究视觉皮层如何表征世界，并用计算机内实验挑选能控制脑响应的图像。 策展人注: 先读 gifford-2025-relational-neural-control（Nature Human Behaviour 2025）。Cichy 也是 Algonauts Project（algonauts）的共同发起人。 https://www.ewi-psy.fu-berlin.de/psychologie/arbeitsbereiche/neural_dyn_of_vis_cog/index.html
 - **NEUROLIVE** (伦敦，英国) — 欧洲研究理事会资助的项目（Goldsmiths、UCL、马普经验美学研究所、Siobhan Davies Studios），在现场舞蹈演出中记录观众的大脑与身体。 https://neurolive.info/
 - **Organoid Intelligence group (Johns Hopkins) · Thomas Hartung & Lena Smirnova** (巴尔的摩，美国) — 提出「类器官智能」（OI）概念，为用脑类器官做生物计算制定了研究纲领，并从一开始就让伦理学者和公众参与（《巴尔的摩宣言》）。 策展人注: 读 Frontiers in Science 的主文章（2023）。Hartung 本人估计，达到小鼠水平的 OI 系统可能还需要几十年。 https://www.frontiersin.org/journals/science/article-hubs/organoid-intelligence-a-new-biocomputing-frontier
 - **Pașca Lab (Stanford) · Sergiu Pașca** (斯坦福，美国) — 构建人脑类器官与组装体（assembloid）研究发育和疾病，并把人类皮层类器官移植进大鼠脑中，使其融入神经回路。 策展人注: 读 Revah 等 2022 年 Nature（类器官移植），这是移植方向及相关伦理讨论的参照点。 https://med.stanford.edu/pascalab.html
+- **RITMO Centre for Interdisciplinary Studies in Rhythm, Time and Motion (University of Oslo)** (奥斯陆，挪威) — 奥斯陆大学的研究中心，Kyrre Glette 的团队在这里把质量多样性与新颖性搜索用于声音合成和神经音频模型。 策展人注: 在声音领域做开放式搜索的主要团队。先读 jonsson-2026-sound-innovation-engines。 https://www.uio.no/ritmo/english/
+- **Sinz Lab (University of Göttingen) · Fabian Sinz** (哥廷根，德国) — 构建视觉神经元的预测性“数字孪生”模型，并用它们合成“最兴奋输入”，近来也借助扩散模型。 策展人注: 先读 pierzchlewicz-2023-energy-guided-diffusion；该实验室的工作源于与 Andreas Tolias 合作的 inception loops（walker-2019-inception-loops）。 https://sinzlab.org/
 - **Stanford NeuroAI Lab · Daniel Yamins** (斯坦福，美国) — 构建任务优化和自监督的神经网络，作为感觉皮层以及儿童和动物学习方式的模型。 策展人注: 「目标驱动」建模思路由此开始：先读 Yamins 等 2014 年 PNAS，再读 Zhuang 等 2021 年 PNAS——自监督模型与腹侧视觉通路的匹配度与监督模型相当。 https://neuroailab.stanford.edu/
 - **Steve M. Potter Lab (Georgia Tech)** (亚特兰大，美国) — 神经工程实验室，在多电极阵列上培养神经元，并把它们接入“animat”和机器人；MEART 与 Silent Barrage 的活体“大脑”就养在这里。 https://potterlab.org/
 - **SymbioticA (University of Western Australia)** (珀斯，澳大利亚) — 西澳大学的艺术实验室，致力于生命科学的研究、学习和动手实践；MEART、cellF 和 Revivification 都出自这里。 https://www.symbiotica.uwa.edu.au/
+- **Tarr Lab (Carnegie Mellon University) · Michael Tarr** (匹兹堡，美国) — 视觉认知实验室，与 Leila Wehbe 合作提出了 BrainDiVE 和 BrainSCUBA：用扩散模型和语言模型为视觉皮层各区域的偏好生成图像与文字说明。 策展人注: 先读 luo-2023-braindive，再读 luo-2024-brainscuba。 https://sites.google.com/andrew.cmu.edu/tarrlab/
 - **Tolias Lab (Stanford) · Andreas Tolias** (斯坦福，美国) — 大规模记录小鼠视觉皮层，并构建神经活动的「数字孪生」基础模型；是 MICrONS 和 Enigma 计划的核心团队之一。 策展人注: 读 Wang 等 2025 年 Nature：一个能泛化到新刺激类型的小鼠视觉皮层基础模型；再关注 Enigma 计划的规模化版本。实验室已从 Baylor 搬到斯坦福。 https://toliaslab.org/
 - **Transluce** (旧金山，美国) — 非营利研究机构，开发理解 AI 系统的开放工具，包括为大语言模型每个神经元自动生成描述，以及用于探查模型内部的观测界面 Monitor。 策展人注: 除 Pat 组之外，另一个把可解释性当作界面问题来做的团队。先试用 Monitor 界面，再读《Scaling Automatic Neuron Description》。 https://transluce.org/
 - **Tsao Lab (UC Berkeley) · Doris Tsao** (伯克利，美国) — 研究灵长类大脑如何表征面孔、物体和三维场景；发现面孔细胞编码低维面孔空间的坐标轴，因此可以从约 200 个神经元重建面孔。 策展人注: 读 Chang 与 Tsao 2017 年 Cell《The Code for Facial Identity in the Primate Brain》，是神经编码看起来像深度网络潜空间的清晰例子。 https://tsaolab.berkeley.edu/
 - **van Dijk Lab (Yale) · David van Dijk** (纽黑文，美国) — 面向生物与医学的 AI；打造了 BrainLM：用掩码预测在大量 fMRI 记录上预训练的基础模型。 策展人注: 读《BrainLM: A foundation model for brain activity recordings》（bioRxiv 2023），是 fMRI 基础模型的参照点。 https://www.vandijklab.org/
 - **Visual Inference Lab (Columbia) · Nikolaus Kriegeskorte** (纽约，美国) — 构建视觉的神经网络模型，并用人和灵长类的脑活动来检验；提出了表征相似性分析（RSA），这是比较大脑与模型的标准工具。 策展人注: 做任何脑与模型比较之前，先读 2008 年的 RSA 论文；再读 Khaligh-Razavi 与 Kriegeskorte 2014 年 PLOS Comp Bio，较早展示了深度监督网络可以解释 IT 皮层。实验室网站屏蔽脚本访问，因此链接指向他在哥伦比亚大学的主页。 https://www.vagelos.columbia.edu/profile/nikolaus-kriegeskorte-phd
+- **Visual Neuroaesthetics Lab (VisNA, City College of New York) · Edward Vessel** (纽约，美国) — 研究审美体验的神经与计算基础，包括机器视觉特征能在多大程度上解释人类的美感。 策展人注: 先读 conwell-2025-perceptual-primacy-of-feeling（PNAS 2025）：180 个没有任何情感训练的视觉模型，解释了美感评分中大部分可解释方差。 https://visnalab.ccny.cuny.edu/
 
 ### 企业实验室与公司
 
@@ -5833,10 +6919,12 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - **Goodfire** (旧金山，美国) — 可解释性公司，开发理解和操控神经网络的工具，包括特征级交互界面，以及对科学模型（如 Arc Institute 的 Evo 2）的解释。 策展人注: 与 Amber 的 HCI 视角相关，因为它把特征做成产品界面；与科学相关，因为它把可解释性用到生物基础模型上。读《Interpreting Evo 2》。 https://www.goodfire.com/
 - **Google Research Connectomics · Viren Jain** (山景城，美国) — Google 团队，为电镜连接组学开发机器学习分割方法（flood-filling networks），参与完成果蝇半脑、H01 人类皮层片段和 FlyWire。 策展人注: 连接组学中 AI 的一侧。从「Neural mapping」网站和 H01 论文（Science 2024）读起。 https://sites.research.google/gr/neural-mapping/
 - **Kernel** (洛杉矶，美国) — 可穿戴脑测量：Kernel Flow 是一种头盔式时域 fNIRS 系统，通道数高，并可结合 EEG。 策展人注: 非侵入，是这里对 HCI 最友好的硬件，但 fNIRS 速度慢、只能测浅层。读 Kernel Flow 系统论文（J Biomedical Optics 2022）。 https://www.kernel.com/
+- **Magenta (Google)** (山景城，美国) — Google 关于音乐与艺术机器学习的研究项目。做出了 NSynth、NSynth Super、MusicVAE、GANSynth，并与 Google DeepMind 的 Lyria 团队一起发布了开放权重的 Magenta RealTime。 策展人注: 潜空间音乐工具最集中的来源，从 2017 年的插值演示到 2025 年的现场音乐模型。先看 NSynth、MusicVAE 与 Magenta RealTime。 https://magenta.withgoogle.com/
 - **Meta FAIR Brain & AI** (巴黎，法国) — Meta 基础研究团队中研究大脑与 AI 的小组：非侵入地解码语音、图像和打字内容，以及脑编码基础模型 TRIBE；TRIBE v2（2026）用 700 多名志愿者的 fMRI 训练。 策展人注: 以工业级的数据和算力做脑建模，成果大多以 arXiv 论文和非商业许可的开源代码发布。读 TRIBE（Algonauts 2025 冠军）和 TRIBE v2 的发布文章。 https://ai.meta.com/blog/tribe-v2-brain-predictive-foundation-model/
 - **Neuralink** (弗里蒙特，美国) — 开发全植入式无线脑机接口（N1 植入体，由手术机器人植入），用于控制光标和设备；另有刺激视觉皮层的 Blindsight。 策展人注: 侵入式。大部分结果来自公司自述（博客、直播），而非同行评审论文；可对照 BrainGate 的文献来看其说法。 https://neuralink.com/
 - **Paradromics** (奥斯汀，美国) — 开发 Connexus：高通道数的皮层内脑机接口，目标是恢复言语与交流。 策展人注: 侵入式。可作为 Neuralink 在高带宽方向上的主要竞争者来关注；目前公开结果多为公司自述。 https://www.paradromics.com/
 - **Precision Neuroscience** (纽约，美国) — 薄膜皮层表面电极阵列（Layer 7，1024 个电极），经颅骨上的细缝滑入；该阵列于 2025 年获得 FDA 510(k) 许可，可植入最长 30 天。 策展人注: 微创的皮层表面记录。获批的是电极阵列本身（如术中脑功能定位），而非完整的无线脑机接口；公司表示后者仍在开发中。 https://precisionneuro.io/
+- **Qosmo** (东京，日本) — 东京的“AI 创造力与音乐实验室”，由徳井直生（Nao Tokui）于 2009 年创立，制作 AI 音乐演出、工具与装置；Neutone AI 音频插件平台由它发起。 策展人注: 徳井直生的 AI DJ Project（以 Emergent Rhythm 为代表）是“在模型潜空间中移动来现场演出”最清晰的案例之一。 https://qosmo.jp/en
 - **Sakana AI** (东京，日本) — 东京的 AI 公司，研究包括进化式模型合并，以及根据文字生成 LoRA 适配器的超网络。 策展人注: 读《Evolutionary Optimization of Model Merging Recipes》（Nature Machine Intelligence 2025）和 Text-to-LoRA（ICML 2025）。所列人员为这两篇论文的作者。 https://sakana.ai/
 - **Synchron** (纽约，美国) — 血管内脑机接口：Stentrode 经血管送到运动皮层旁，无需开颅，让瘫痪者控制数字设备。 策展人注: 微创（无需开颅），但带宽低于皮层内电极阵列。读首例人体报告（Oxley 等，J NeuroInterventional Surgery 2021）。 https://synchron.com/
 
@@ -5872,6 +6960,7 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - **Alexander Mordvintsev** — Google 研究者，2015 年 5 月创造了 DeepDream，并合著了 Distill 上关于特征可视化与可微图像参数化的文章；他的个人网站目前以人工生命研究为主。 https://znah.net/
 - **Alvin Lucier** (美国) — 美国作曲家，1965 年的 Music for Solo Performer 是第一部用放大脑电波演奏的作品；他后来的许多作品探讨声音的物理行为。 策展人注: 先看 Music for Solo Performer，它是整条“脑波音乐”脉络的起点。 https://brahms.ircam.fr/en/composer/alvin-lucier
 - **Ani Liu** (纽约，美国) — 以研究为基础的艺术家，游走于艺术、科学与性别议题之间；多件作品使用 EEG，包括《Mind in the Machine》（2017）。 https://ani-liu.com/
+- **Anna Ridler** — 自建数据集并在其上训练 GAN 的艺术家；在《Mosaic Virus》（2018–2019）中，比特币价格操控着 GAN 生成的郁金香。 策展人注: 《Mosaic Virus》宜与其背后手工标注的数据集作品《Myriad (Tulips)》一起看。 https://annaridler.com/
 - **Audrey Crews (NeuraArt Studio)** (美国) — Neuralink 试验参与者，用植入物控制光标创作抽象数字艺术，并通过自己的 NeuraArt Studio 出售版画。 https://neuraartstudio.com/
 - **Collective Act (Dreamachine)** (伦敦，英国) — 由 Jennifer Crook 领导的制作机构，与 Assemble、Jon Hopkins 及萨塞克斯大学的意识科学家共同创作了 Dreamachine。 https://dreamachine.world/
 - **Daito Manabe (Rhizomatiks / Studio Daito Manabe)** (东京，日本) — 1976 年生于东京的艺术家、程序员和 DJ，2006 年创立 Rhizomatiks；自 2014 年起与 Kamitani 合作研究脑解码，自 2022 年起与软银和东京大学合作研究大脑类器官。 策展人注: 同时跨越解码图像（dissonant imaginary）与活体组织（Brain Processing Unit）两条线。 https://www.daito.ws
@@ -5881,6 +6970,7 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - **Greg Dunn (Greg A. Dunn Design)** (费城，美国 / 索非亚，保加利亚) — 由神经科学家转为艺术家，其水墨画、金箔作品以及与物理学家 Brian Edwards 共同发明的反射微蚀刻，以科学上准确的方式描绘神经元与脑回路。 https://www.gregadunn.com
 - **Guy Ben-Ary** (珀斯，澳大利亚) — 常驻珀斯的艺术家与研究者，任职于西澳大学 SymbioticA；二十多年来用培养神经元和类器官创作半活体艺术，从 MEART 到 Revivification。 策展人注: “作为艺术家的活体神经元”这条线的核心人物；他的网站为每个项目都提供了视频记录。 https://guybenary.com
 - **Jake Elwes** — 早期作品对分类器做反向工程、在潜空间中穿行的艺术家；后来以 Zizi 项目闻名。 https://www.jakeelwes.com/
+- **Joel Simon** — 使用进化算法与生成模型创作的艺术家与工具制作者：2018 年创建了 Ganbreeder（后来发展为 Artbreeder），也是 Lluminate 的作者——一个用语言模型做新颖性搜索的开源方案。 策展人注: 把 Picbreeder 式的交互演化与 GAN 潜空间连接起来；Latent Lineages（2025）可视化了 Artbreeder 人群的发现。 https://www.joelsimon.net/
 - **Laura Jade** (悉尼，澳大利亚) — 澳大利亚灯光艺术家，其 Brainlight 系列雕塑把实时 EEG 转化为光。 https://laurajade.com.au/
 - **Lia Chavez** (纽约，美国) — 以光、冥想与 EEG 创作的艺术家，作品有《The Octave of Visible Light: A Meditation Nightclub》（2015）。 https://www.liachavez.com/
 - **Lisa Park** (美国) — 用生物反馈传感器（EEG、心率）把自己和参与者的内在状态转化为声音、水与光的艺术家。 https://www.thelisapark.com

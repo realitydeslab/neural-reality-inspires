@@ -136,6 +136,15 @@ FIELDS = [
         S("machine","Neural networks as brains","作为大脑的神经网络","Art made by looking inside artificial networks the way neuroscience looks inside brains: dreams, features and latent spaces.","像神经科学观察大脑那样观察人工网络而做出的艺术：梦境、特征与潜空间。"),
         S("connectome","Connectomes & neuroimaging as art","作为艺术的连接组与神经影像","Wiring diagrams, cell labelling and brain scans turned into images, prints and films.","把接线图、细胞标记与脑扫描转化为图像、版画与影片。"),
         S("bci","Art by BCI users","脑机接口使用者的创作","Paintings, music and writing made by people who create through a brain–computer interface.","通过脑机接口进行创作的人所完成的绘画、音乐与文字。")]),
+ dict(id="neuroaesthetics", en="Machine Neuroaesthetics", zh="机器神经美学",
+  desc_en="Using the neural representations of generative models to find new works: discovering the concepts a music or image model has learned, many with no human name, steering generation through them, mapping and walking latent spaces, open-ended search for the novel, generation guided by models of the brain, and the taste of machines themselves.",
+  desc_zh="利用生成模型的神经表征去寻找新作品：发现音乐或图像模型学到的概念（其中许多没有人类的名字），通过它们引导生成，测绘并漫游潜空间，开放式地搜索新颖之物，由大脑模型引导的生成，以及机器自身的品味。",
+  subs=[S("concepts","Discovering concepts in generative models","发现生成模型中的概念","Dictionary learning, sparse autoencoders and dissection that reveal what music, image and video generators represent inside.","用字典学习、稀疏自编码器和网络解剖，揭示音乐、图像与视频生成模型内部表征了什么。"),
+        S("steering","Steering generation through features","通过特征引导生成","Turning discovered units, directions and features into controls: sliders, rewrites and feature-level edits of what a model makes.","把发现的单元、方向与特征变成控制手段：滑杆、改写，以及在特征层面编辑模型生成的内容。"),
+        S("explore","Exploring latent spaces for new works","在潜空间中探索新作品","Interpolation, breeding, maps and instruments for wandering a model's space and finding sounds and images nobody asked for.","通过插值、杂交育种、地图与乐器，在模型空间中漫游，找到没人要求过的声音与图像。"),
+        S("novelty","Open-ended search for the new","开放式地搜索新颖","Novelty search, quality-diversity and foundation-model judges that keep looking for what is interesting rather than what scores best.","新颖性搜索、质量多样性，以及用基础模型做评判，持续寻找有趣之物而不是得分最高之物。"),
+        S("brain","Brain-guided generation","由大脑引导的生成","Images, sounds and stimuli generated to drive a chosen brain region or neuron, using encoding models of cortex as the objective.","以皮层编码模型为目标，生成能驱动指定脑区或神经元的图像、声音与刺激。"),
+        S("taste","Machine taste & aesthetic judgement","机器的品味与审美判断","How models represent beauty, preference and creativity, how that compares with human brains, and what it does to culture.","模型如何表征美、偏好与创造力，它们与人脑相比如何，以及这对文化意味着什么。")]),
 ]
 
 GROUPS = [
@@ -143,7 +152,7 @@ GROUPS = [
  {"id": "meet", "en": "Where brains and models meet", "zh": "大脑与模型相遇", "fields": ["alignment", "convergence", "foundation", "transfer"]},
  {"id": "rw", "en": "Reading and writing brains", "zh": "读写大脑", "fields": ["decoding", "bci", "writing"]},
  {"id": "machines", "en": "Machines and living tissue as brains", "zh": "作为大脑的机器与活组织", "fields": ["interp", "weights", "organoid", "society"]},
- {"id": "art", "en": "Art made with it", "zh": "用它创作的艺术", "fields": ["art"]},
+ {"id": "art", "en": "Art and machine aesthetics", "zh": "艺术与机器美学", "fields": ["art", "neuroaesthetics"]},
 ]
 
 SYSTEMS = [

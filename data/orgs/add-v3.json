@@ -106,7 +106,8 @@
    "name": "Sakana AI",
    "type": "industry",
    "fields": [
-    "weights"
+    "weights",
+    "neuroaesthetics"
    ],
    "people": [
     "David Ha",

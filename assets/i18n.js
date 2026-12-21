@@ -2,7 +2,7 @@
 window.NRI_I18N = {
   en: {
     title: "Representations, <em>in neurons and in weights</em>.",
-    lede: "How do brains and machines represent the world, and can one read, write or translate the other? A map of neural representation across animal brains, human neuroscience and AI models: connectomes and emulated flies, neural codes, brain foundation models, the Platonic convergence of networks and cortex, representation transfer from large models to small ones and between brains, decoding of images, words and dreams, brain–computer interfaces, brain stimulation, interpretability as the neuroscience of models, organoids that compute, and a column of art made with all of it: brainwave music, EEG installations, decoded dreams, neurons that draw. Every entry checked against its source, with images, videos and paper links.",
+    lede: "How do brains and machines represent the world, and can one read, write or translate the other? A map of neural representation across animal brains, human neuroscience and AI models: connectomes and emulated flies, neural codes, brain foundation models, the Platonic convergence of networks and cortex, representation transfer from large models to small ones and between brains, decoding of images, words and dreams, brain–computer interfaces, brain stimulation, interpretability as the neuroscience of models, organoids that compute, a column of art made with all of it (brainwave music, EEG installations, decoded dreams, neurons that draw), and machine neuroaesthetics: searching the representation spaces of generative models for new works. Every entry checked against its source, with images, videos and paper links.",
     lang_toggle: "中文",
     stat_works: "Works", stat_fields: "Fields · subfields", stat_groups: "Groups & people", stat_papers: "Papers", stat_visual: "With image or video", stat_span: "Span",
     tab_atlas: "Atlas", tab_highlights: "Highlights", tab_new: "What's New",
@@ -26,7 +26,7 @@ window.NRI_I18N = {
     has_video: "▶ With video", has_paper: "¶ With paper", clear: "Clear",
     f_field: "Field", f_system: "System", f_signal: "Signal", f_access: "Access", f_kind: "Type", f_status: "Status", f_collection: "List",
     collections: "Lists", collections_lede: "Sets of works that belong together.",
-    atlas_lede: "Thirteen fields of research in four groups, and a column of art made with them. Open a field to browse it by sub-field; every card opens the work with its video or figures, what it found, its caveats and its links.",
+    atlas_lede: "Thirteen fields of research in four groups, then art made with them and machine neuroaesthetics. Open a field to browse it by sub-field; every card opens the work with its video or figures, what it found, its caveats and its links.",
     atlas_open: (n) => `Open · ${n} works →`,
     field_count: (n, a) => `${n} works` + (a ? ` · ${a} more from other fields` : ""), field_people: "Who",
     also_title: "Also relevant", also_desc: "Works whose main field is elsewhere but that belong here too.",
@@ -54,7 +54,7 @@ window.NRI_I18N = {
   },
   zh: {
     title: "表征，<em>在神经元里，也在权重里</em>。",
-    lede: "大脑与机器如何表征世界？一方能否读取、写入或翻译另一方？这是一张关于神经表征的地图，横跨动物大脑、人类神经科学与 AI 模型：连接组与仿真果蝇、神经编码、脑基础模型、网络与皮层的“柏拉图式”趋同、从大模型到小模型以及大脑之间的表征迁移、对图像、语言与梦境的解码、脑机接口、脑刺激、作为模型神经科学的可解释性，会计算的类器官，以及专门一栏用这些技术创作的艺术：脑波音乐、EEG 装置、被解码的梦、会画画的神经元。每一项都对照原始来源核实，并附图片、视频与论文链接。",
+    lede: "大脑与机器如何表征世界？一方能否读取、写入或翻译另一方？这是一张关于神经表征的地图，横跨动物大脑、人类神经科学与 AI 模型：连接组与仿真果蝇、神经编码、脑基础模型、网络与皮层的“柏拉图式”趋同、从大模型到小模型以及大脑之间的表征迁移、对图像、语言与梦境的解码、脑机接口、脑刺激、作为模型神经科学的可解释性，会计算的类器官，专门一栏用这些技术创作的艺术（脑波音乐、EEG 装置、被解码的梦、会画画的神经元），以及机器神经美学：在生成模型的表征空间里寻找新作品。每一项都对照原始来源核实，并附图片、视频与论文链接。",
     lang_toggle: "EN",
     stat_works: "条目", stat_fields: "领域 · 子领域", stat_groups: "团队与人物", stat_papers: "论文", stat_visual: "有图或视频", stat_span: "年份",
     tab_atlas: "总览", tab_highlights: "亮点", tab_new: "最新",
@@ -78,7 +78,7 @@ window.NRI_I18N = {
     has_video: "▶ 有视频", has_paper: "¶ 有论文", clear: "清除",
     f_field: "领域", f_system: "系统", f_signal: "信号", f_access: "方式", f_kind: "类型", f_status: "状态", f_collection: "清单",
     collections: "清单", collections_lede: "应当放在一起看的条目。",
-    atlas_lede: "四组共十三个研究领域，外加一栏用它们创作的艺术。打开一个领域可按子领域浏览；每张卡片都能打开对应条目，看到它的视频或图、发现、局限和链接。",
+    atlas_lede: "四组共十三个研究领域，之后是用它们创作的艺术与机器神经美学。打开一个领域可按子领域浏览；每张卡片都能打开对应条目，看到它的视频或图、发现、局限和链接。",
     atlas_open: (n) => `打开 · ${n} 项 →`,
     field_count: (n, a) => `${n} 项` + (a ? ` · 另有 ${a} 项来自其他领域` : ""), field_people: "团队",
     also_title: "同样相关", also_desc: "主领域在别处、但也属于这里的条目。",

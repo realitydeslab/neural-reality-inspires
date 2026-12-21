@@ -1,0 +1,1793 @@
+{
+ "batch": "neuroaes-brain-taste",
+ "works": [
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "alignment"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "gu-2022-neurogen",
+   "sub": "brain",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "NeuroGen: Activation optimized image synthesis for discovery neuroscience",
+   "year": 2022,
+   "date": "2021-05-15",
+   "authors": "Zijin Gu, Keith W. Jamison, Meenakshi Khosla, Emily J. Allen, … Amy Kuceyeski",
+   "systems": [
+    "human",
+    "brain-model",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "NeuroGen chains an fMRI-trained encoding model of human visual cortex (deepnet-fwRF, fitted to the Natural Scenes Dataset) to the BigGAN-deep image generator, and searches the generator for images predicted to produce a chosen activation pattern, such as maximal response in the fusiform face area. A handful of synthetic images was enough to expose and amplify differences between regions and between individuals, which the authors then confirmed in several thousand measured natural-image responses. It also produced images predicted to reach regional response patterns that no best-matching natural image could reach.",
+   "description_zh": "NeuroGen 把一个用 fMRI 训练的人类视觉皮层编码模型（deepnet-fwRF，基于 Natural Scenes Dataset 拟合）接到 BigGAN-deep 图像生成器上，在生成器中搜索预计能产生指定激活模式的图像，例如让梭状回面孔区的响应最大。只需少量合成图像，就能揭示并放大不同脑区之间、不同个体之间的差异，作者随后在数千张自然图像的实测响应中证实了这些差异。它还能生成某些区域响应组合，是最匹配的自然图像也达不到的。",
+   "idea_en": "Treat a brain encoding model as the critic and a GAN as the painter: let the brain model ask for the picture.",
+   "idea_zh": "把脑编码模型当评委、把 GAN 当画师：让大脑模型来点它想看的画。",
+   "method": "Encoding model (deepnet-fwRF) trained on NSD fMRI, concatenated with BigGAN-deep, whose inputs are optimised so the predicted regional response hits a target.",
+   "method_zh": "用 NSD 的 fMRI 训练 deepnet-fwRF 编码模型，再与 BigGAN-deep 串联，优化生成器的输入，使预测的脑区响应达到目标。",
+   "note": "In silico: responses are predicted, not measured; the follow-up with new fMRI scans is gu-2023-human-brain-responses-modulated. Related existing entries: luo-2023-braindive and bashivan-2019-neural-population-control (alignment › tuning).",
+   "note_zh": "纯计算：响应是预测值而非实测；后续用新 fMRI 扫描验证的工作见 gu-2023-human-brain-responses-modulated。相关条目：luo-2023-braindive 与 bashivan-2019-neural-population-control（alignment › tuning）。",
+   "keywords": [
+    "NeuroGen",
+    "brain-optimized image synthesis",
+    "Natural Scenes Dataset",
+    "BigGAN",
+    "fusiform face area"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.neuroimage.2021.118812",
+    "arxiv": "2105.07140",
+    "doi": "10.1016/j.neuroimage.2021.118812",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeuroImage",
+    "title": "NeuroGen: Activation optimized image synthesis for discovery neuroscience"
+   },
+   "source_url": "https://arxiv.org/abs/2105.07140",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2105.07140v1/figures/comp-1-1.png",
+     "kind": "figure",
+     "credit": "Gu et al. 2021, arXiv:2105.07140, Fig. 3",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2105.07140"
+    },
+    {
+     "url": "https://arxiv.org/html/2105.07140v1/figures/workflow.png",
+     "kind": "figure",
+     "credit": "Gu et al. 2021, arXiv:2105.07140, Fig. 1",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2105.07140"
+    }
+   ],
+   "verified": "arxiv abs page + crossref 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "alignment"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "gu-2023-human-brain-responses-modulated",
+   "sub": "brain",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "Human brain responses are modulated when exposed to optimized natural images or synthetically generated images",
+   "year": 2023,
+   "date": "2023-04-18",
+   "authors": "Zijin Gu, Keith Jamison, Mert R. Sabuncu, Amy Kuceyeski",
+   "systems": [
+    "human",
+    "brain-model",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "The NeuroGen team put brain-optimised images back into the scanner. Encoding models trained on the Natural Scenes Dataset picked natural images and generated synthetic ones predicted to drive face and body regions, which were shown to six new volunteers. Images predicted to be maximal did evoke higher responses than images predicted to be average, the gain grew with encoding-model accuracy, and synthetic images from a person's own encoding model drove their face areas harder than images made from group or other people's models; the anterior temporal face area favoured synthetic over natural images in both experiments.",
+   "description_zh": "NeuroGen 团队把“为大脑优化”的图像重新放回扫描仪里检验。他们用基于 Natural Scenes Dataset 训练的编码模型挑选自然图像、生成合成图像，目标是驱动面孔和身体相关脑区，然后给六名新被试观看。预测为“最大激活”的图像确实比预测为“平均激活”的图像引起更强的响应，增益随编码模型精度提高而增大；用被试本人的个性化模型生成的图像，比用群体模型或他人模型生成的图像更能驱动其面孔区；前颞叶面孔区在两次实验中都更偏好合成图像。",
+   "idea_en": "Personalised brain models make personalised super-stimuli: your own model knows what drives your face area.",
+   "idea_zh": "个性化的大脑模型能做出个性化的“超常刺激”：最懂你面孔区的，是你自己的模型。",
+   "method": "Two prospective fMRI experiments (6 participants) with natural images selected and synthetic images generated (NeuroGen) from group-level and individual encoding models.",
+   "method_zh": "两项前瞻性 fMRI 实验（6 名被试），刺激为由群体或个体编码模型挑选的自然图像与 NeuroGen 生成的合成图像。",
+   "note": "Small sample (six participants); the face regions show the clearest effects.",
+   "note_zh": "样本较小（6 人），效果最明显的是面孔相关脑区。",
+   "keywords": [
+    "NeuroGen",
+    "personalized encoding model",
+    "synthetic stimuli",
+    "aTLfaces",
+    "fMRI validation"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s42003-023-05440-7",
+    "arxiv": "2304.09225",
+    "doi": "10.1038/s42003-023-05440-7",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Communications Biology",
+    "title": "Human brain responses are modulated when exposed to optimized natural images or synthetically generated images"
+   },
+   "source_url": "https://doi.org/10.1038/s42003-023-05440-7",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2304.09225v1/workflow1.png",
+     "kind": "figure",
+     "credit": "Gu et al. 2023, arXiv:2304.09225, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://arxiv.org/html/2304.09225"
+    }
+   ],
+   "verified": "crossref + europepmc abstract 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "alignment"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [
+    "kanwisher-lab",
+    "dicarlo-lab"
+   ],
+   "id": "ratan-murty-2021-category-selective-models",
+   "sub": "brain",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "Computational models of category-selective brain regions enable high-throughput tests of selectivity",
+   "year": 2021,
+   "date": "2021-09-20",
+   "authors": "N. Apurva Ratan Murty, Pouya Bashivan, Alex Abate, James J. DiCarlo, Nancy Kanwisher",
+   "systems": [
+    "human",
+    "vision-model",
+    "brain-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Neural-network encoding models of the fusiform face area, parahippocampal place area and extrastriate body area, fitted to about 10 hours of fMRI per participant in four people, predicted responses to new images better than descriptive models and better than human experts (overall accuracy 0.82 vs 0.77 for experts). The models were then used to screen about 3.5 million images and to synthesise images with BigGAN predicted to drive each region hardest. Every top-predicted image was an unambiguous face, place or body, a strong test that supports domain specificity.",
+   "description_zh": "作者为梭状回面孔区、海马旁回位置区和纹外身体区建立了神经网络编码模型，数据来自 4 名被试、每人约 10 小时的 fMRI。模型对新图像的预测优于描述性模型，也优于人类专家（总体准确度 0.82，专家为 0.77）。随后用模型筛选约 350 万张图像，并借助 BigGAN 合成预计最能驱动各脑区的图像。所有预测响应最高的图像都毫无歧义地属于面孔、场景或身体类别，这是对“领域特异性”的一次强检验。",
+   "idea_en": "If you can predict a brain region, you can ask it what it likes best, across millions of images and beyond them.",
+   "idea_zh": "能预测一个脑区，就能问它最喜欢什么：在几百万张图里问，也在图库之外问。",
+   "method": "ANN encoding models (60 candidates compared) mapped to fROI responses, used to screen ImageNet, Places2 and VGGFace2 and to drive BigGAN synthesis.",
+   "method_zh": "比较 60 个候选网络，建立映射到功能区响应的编码模型，用它筛选 ImageNet、Places2 和 VGGFace2，并引导 BigGAN 合成。",
+   "keywords": [
+    "FFA",
+    "PPA",
+    "EBA",
+    "category selectivity",
+    "image synthesis",
+    "high-throughput screening"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-021-25409-6",
+    "arxiv": "",
+    "doi": "10.1038/s41467-021-25409-6",
+    "pmid": "",
+    "pmcid": "PMC8452636",
+    "venue": "Nature Communications",
+    "title": "Computational models of category-selective brain regions enable high-throughput tests of selectivity"
+   },
+   "source_url": "https://doi.org/10.1038/s41467-021-25409-6",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7ba4/8452636/0cf3a09ab9b0/41467_2021_25409_Fig4_HTML.jpg",
+     "kind": "figure",
+     "credit": "Ratan Murty et al. 2021, Nature Communications, Fig. 4",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8452636/"
+    }
+   ],
+   "verified": "crossref + PMC full text 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "alignment"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [
+    "tarr-lab"
+   ],
+   "id": "luo-2024-brainscuba",
+   "sub": "brain",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "BrainSCUBA: Fine-Grained Natural Language Captions of Visual Cortex Selectivity",
+   "year": 2024,
+   "date": "2023-10-06",
+   "authors": "Andrew F. Luo, Margaret M. Henderson, Michael J. Tarr, Leila Wehbe",
+   "systems": [
+    "human",
+    "brain-model",
+    "multimodal-model",
+    "llm"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "BrainSCUBA writes a caption for every voxel: it projects an fMRI encoder's voxel weights into CLIP's embedding space and uses a pretrained language model to describe the images predicted to drive that voxel most. The captions reproduce known category preferences across higher visual cortex, and feeding them to a text-to-image model yields new images that are semantically coherent and highly activating in the model. Exploring the distribution of 'person' captions, the authors found fine-grained semantic selectivity inside body-selective areas.",
+   "description_zh": "BrainSCUBA 为每个体素写一句说明：把 fMRI 编码器的体素权重投影到 CLIP 嵌入空间，再用预训练语言模型描述预计最能驱动这个体素的图像。这些说明重现了高级视觉皮层中已知的类别偏好；把说明交给文生图模型，就能得到语义连贯、在模型中激活很高的新图像。作者顺着“人”相关说明的分布追查，在身体选择性区域内部发现了更细的语义选择性。",
+   "idea_en": "Instead of a picture of what a voxel wants, ask for a sentence, then paint the sentence.",
+   "idea_zh": "不只给出体素“想看”的图，而是先写出一句话，再按这句话作画。",
+   "method": "CLIP-based voxel-wise fMRI encoder, projection of its weights onto natural-image embeddings, captioning with a pretrained language model, then text-conditioned image synthesis.",
+   "method_zh": "训练基于 CLIP 的体素级 fMRI 编码器，把权重投影到自然图像嵌入上，用语言模型生成说明，再做文本条件的图像合成。",
+   "note": "Same group as BrainDiVE (luo-2023-braindive, already in alignment › tuning). ICLR 2024.",
+   "note_zh": "与 BrainDiVE 同一团队（luo-2023-braindive，已收录于 alignment › tuning）。发表于 ICLR 2024。",
+   "keywords": [
+    "BrainSCUBA",
+    "voxel captioning",
+    "CLIP",
+    "Natural Scenes Dataset",
+    "text-to-image"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2310.04420",
+    "arxiv": "2310.04420",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2024",
+    "title": "BrainSCUBA: Fine-Grained Natural Language Captions of Visual Cortex Selectivity"
+   },
+   "source_url": "https://iclr.cc/virtual/2024/poster/17893",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2310.04420v3/fig_pdf/S2_supp.jpg",
+     "kind": "figure",
+     "credit": "Luo et al. 2023, arXiv:2310.04420, Fig. 5",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2310.04420"
+    },
+    {
+     "url": "https://arxiv.org/html/2310.04420v3/arch.png",
+     "kind": "figure",
+     "credit": "Luo et al. 2023, arXiv:2310.04420, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2310.04420"
+    }
+   ],
+   "verified": "arxiv abs page + ICLR virtual page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "alignment"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "cerdas-2025-brainactiv",
+   "sub": "brain",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "BrainACTIV: Identifying visuo-semantic properties driving cortical selectivity using diffusion-based image manipulation",
+   "year": 2025,
+   "date": "2024-10-31",
+   "authors": "Diego Garcia Cerdas, Christina Sartzetaki, Magnus Petersen, Gemma Roig, … Iris I. A. Groen",
+   "systems": [
+    "human",
+    "brain-model",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "Earlier brain-optimised synthesis makes one image at a time, with nothing to compare it to. BrainACTIV (Brain Activation Control Through Image Variation) instead starts from a real reference image and uses pretrained diffusion models to push it towards higher or lower predicted activity in a target cortical region while keeping its structure. The edits modulate predicted fMRI responses, agree with the known preferred categories of established regions, and sharpen differences between regions that prefer the same category.",
+   "description_zh": "以往为大脑优化的图像合成一次只生成一张图，缺少可以对照的参照。BrainACTIV（Brain Activation Control Through Image Variation）改为从一张真实参照图出发，用预训练扩散模型把它朝目标皮层区预测激活更高或更低的方向改，同时保持原图结构。这些改动确实调节了预测的 fMRI 响应，与已知脑区的偏好类别一致，还能放大偏好同一类别的不同脑区之间的差异。",
+   "idea_en": "Don't paint from scratch for the brain: take one photo and nudge it up or down a region's preference.",
+   "idea_zh": "不必为大脑从零作画：拿一张照片，沿着某个脑区的偏好把它往上推或往下推。",
+   "method": "Brain-optimised CLIP embeddings condition a diffusion model, with SDEdit initial latents from the reference image to retain low-level structure.",
+   "method_zh": "用为大脑优化过的 CLIP 嵌入作为扩散模型的条件，并用 SDEdit 从参照图得到初始潜变量，以保留低层结构。",
+   "note": "ICLR 2025 (bioRxiv preprint Oct 2024). No openly licensed figure or project page found, so the card has no image.",
+   "note_zh": "ICLR 2025 论文（bioRxiv 预印本 2024 年 10 月）。未找到开放许可的图或项目页，卡片暂无图片。",
+   "keywords": [
+    "BrainACTIV",
+    "diffusion",
+    "SDEdit",
+    "image manipulation",
+    "category-selective cortex"
+   ],
+   "paper": {
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/19741c617c87a25627682e5714af1501-Abstract-Conference.html",
+    "arxiv": "",
+    "doi": "10.1101/2024.10.29.620889",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2025",
+    "title": "BrainACTIV: Identifying visuo-semantic properties driving cortical selectivity using diffusion-based image manipulation"
+   },
+   "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/19741c617c87a25627682e5714af1501-Abstract-Conference.html",
+   "images": [],
+   "verified": "crossref (bioRxiv) + ICLR proceedings page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "decoding"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "bao-2025-mindsimulator",
+   "sub": "brain",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "MindSimulator: Exploring Brain Concept Localization via Synthetic FMRI",
+   "year": 2025,
+   "date": "2025-03-04",
+   "authors": "Guangyin Bao, Qi Zhang, Zixuan Gong, Zhuojia Wu, Duoqian Miao",
+   "systems": [
+    "human",
+    "brain-model",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "in-silico",
+   "description": "Instead of generating images for the brain, MindSimulator generates brain data for images. A generative model learns the distribution of fMRI activity conditioned on concept-oriented visual stimuli, so large sets of simulated recordings can be produced for any concept. Using these synthetic recordings, the authors localise several well-studied concept-selective regions, validate them against empirical findings, and propose candidates for new concept-selective regions.",
+   "description_zh": "MindSimulator 反过来做：不是为大脑生成图像，而是为图像生成脑数据。生成模型学习在概念相关视觉刺激条件下的 fMRI 活动分布，因此可以为任意概念大量合成“模拟记录”。作者用这些合成数据定位了几个研究充分的概念选择性脑区，与实证结果对照验证，并提出了新的概念选择性脑区候选。",
+   "idea_en": "Run the localiser experiment inside a simulated brain, for any concept you can show.",
+   "idea_zh": "把功能定位实验搬进模拟大脑里做：凡是能展示的概念，都能做一次定位。",
+   "method": "fMRI autoencoder aligned to a pretrained visual representation space, with a generative model that samples synthetic fMRI for concept images; regions found by statistics on the synthetic data.",
+   "method_zh": "把 fMRI 自编码器与预训练视觉表征空间对齐，用生成模型为概念图像采样合成 fMRI，再对合成数据做统计定位。",
+   "note": "ICLR 2025. No open figure licence (arXiv default licence) and no project page found, so the card has no image.",
+   "note_zh": "ICLR 2025 论文。arXiv 为默认许可、未找到项目页，卡片暂无图片。",
+   "keywords": [
+    "MindSimulator",
+    "synthetic fMRI",
+    "concept localization",
+    "generative encoding model"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2503.02351",
+    "arxiv": "2503.02351",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2025",
+    "title": "MindSimulator: Exploring Brain Concept Localization via Synthetic FMRI"
+   },
+   "source_url": "https://iclr.cc/virtual/2025/poster/27898",
+   "images": [],
+   "verified": "arxiv abs page + ICLR virtual page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "alignment"
+   ],
+   "code_url": "https://github.com/sinzlab/energy-guided-diffusion",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [
+    "sinz-lab"
+   ],
+   "id": "pierzchlewicz-2023-energy-guided-diffusion",
+   "sub": "brain",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "Energy Guided Diffusion for Generating Neurally Exciting Images",
+   "year": 2023,
+   "date": "2023-05-20",
+   "authors": "Paweł A. Pierzchlewicz, Konstantin F. Willeke, Arne F. Nix, … Fabian H. Sinz",
+   "systems": [
+    "macaque",
+    "brain-model",
+    "vision-model"
+   ],
+   "signals": [
+    "intracortical",
+    "activations"
+   ],
+   "access": "invasive",
+   "description": "Most exciting inputs (MEIs) made by plain gradient ascent tend to overfit deep models of higher visual areas. EGG (energy guidance) instead steers a pretrained diffusion model with a learned model of macaque V4 neurons, introduced here with a new attention readout that beats a task-driven ResNet at predicting responses. For V4 models, EGG's single-neuron MEIs generalised better across architectures than gradient ascent while needing 4.7x less compute, and the same framework produced most exciting natural images and reconstructions.",
+   "description_zh": "用普通梯度上升得到的“最兴奋输入”（MEI）容易过拟合高级视觉区的深度模型。EGG（能量引导）改用学到的猕猴 V4 神经元模型去引导预训练扩散模型；文中还提出了新的注意力读出层，在预测响应上胜过任务驱动的 ResNet。对 V4 模型而言，EGG 生成的单神经元 MEI 跨架构泛化更好，计算时间只需梯度上升的 1/4.7；同一框架还能生成“最兴奋的自然图像”和图像重建。",
+   "idea_en": "Let a diffusion model keep the images natural while a neuron model says 'more like this'.",
+   "idea_zh": "让扩散模型负责“像自然图像”，让神经元模型负责说“再像这样一点”。",
+   "method": "Data-driven CNN core with attention readout trained on V4 recordings; its predicted activity acts as an energy that guides sampling of a pretrained diffusion model, with no retraining.",
+   "method_zh": "在 V4 记录上训练带注意力读出层的数据驱动 CNN，把其预测活动当作能量来引导预训练扩散模型采样，无需重新训练。",
+   "note": "NeurIPS 2023. Uses macaque V4 recordings (invasive); the images themselves are generated in silico. Follows Walker et al.'s inception loops (walker-2019-inception-loops).",
+   "note_zh": "NeurIPS 2023 论文。模型基于猕猴 V4 的侵入式记录，图像本身在计算机中生成。承接 Walker 等人的 inception loops（walker-2019-inception-loops）。",
+   "keywords": [
+    "most exciting inputs",
+    "MEI",
+    "energy guidance",
+    "diffusion",
+    "macaque V4"
+   ],
+   "paper": {
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/67226725b09ca9363637f63f85ed4bba-Abstract-Conference.html",
+    "arxiv": "",
+    "doi": "10.1101/2023.05.18.541176",
+    "pmid": "",
+    "pmcid": "PMC10245650",
+    "venue": "NeurIPS 2023",
+    "title": "Energy Guided Diffusion for Generating Neurally Exciting Images"
+   },
+   "source_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/67226725b09ca9363637f63f85ed4bba-Abstract-Conference.html",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/14cc/10245650/23f9f2358042/nihpp-2023.05.18.541176v1-f0005.jpg",
+     "kind": "figure",
+     "credit": "Pierzchlewicz et al. 2023, bioRxiv 2023.05.18.541176, Fig. 5",
+     "licence": "CC BY-NC 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10245650/"
+    }
+   ],
+   "verified": "europepmc abstract + NeurIPS proceedings page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "codes"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "burg-2024-most-discriminative-stimuli",
+   "sub": "brain",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "Most discriminative stimuli for functional cell type clustering",
+   "year": 2024,
+   "date": "2023-11-29",
+   "authors": "Max F. Burg, Thomas Zenkel, Michaela Vystrčilová, Jonathan Oesterle, … Alexander S. Ecker",
+   "systems": [
+    "mouse",
+    "macaque",
+    "other-animal",
+    "brain-model"
+   ],
+   "signals": [
+    "imaging",
+    "intracortical",
+    "activations"
+   ],
+   "access": "invasive",
+   "description": "Instead of the image that excites one neuron most, this method synthesises the image that best tells groups of neurons apart. It alternates stimulus optimisation on a digital-twin model with reassignment of neurons to clusters, like expectation-maximisation, and recovers functional cell types in mouse retina, marmoset retina and macaque V4. The resulting most discriminative stimuli (MDS) are interpretable and can classify cell types on the fly in new experiments without showing a large natural-image set.",
+   "description_zh": "这个方法要找的不是让单个神经元最兴奋的图像，而是最能把不同神经元群区分开的图像。它在“数字孪生”模型上交替进行刺激优化和神经元聚类重分配，类似期望最大化，在小鼠视网膜、狨猴视网膜和猕猴 V4 中都找回了功能细胞类型。得到的“最具区分性刺激”（MDS）可解释，并且能在新实验中即时判定细胞类型，不必再放映大量自然图像。",
+   "idea_en": "Generate the picture that sorts neurons into kinds: a stimulus as a fingerprint.",
+   "idea_zh": "生成一张能把神经元分门别类的图：刺激就是指纹。",
+   "method": "EM-like loop of gradient-based stimulus synthesis on predictive (digital twin) models and cluster reassignment, tested on three datasets across species.",
+   "method_zh": "在预测模型（数字孪生）上做基于梯度的刺激合成，并与聚类重分配交替，形成类期望最大化循环，在三个跨物种数据集上测试。",
+   "note": "ICLR 2024. Built on existing invasive recordings and calcium imaging; synthesis is in silico.",
+   "note_zh": "ICLR 2024 论文。基于已有的侵入式记录与钙成像数据，刺激合成在计算机中完成。",
+   "keywords": [
+    "most discriminative stimuli",
+    "MDS",
+    "digital twin",
+    "cell types",
+    "retina",
+    "V4"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2401.05342",
+    "arxiv": "2401.05342",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2024",
+    "title": "Most discriminative stimuli for functional cell type clustering"
+   },
+   "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/61370b118cd3dcf949f0803ae2d649e0-Abstract-Conference.html",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2401.05342v2/Fig1_smaller.png",
+     "kind": "figure",
+     "credit": "Burg et al. 2023, arXiv:2401.05342, Fig. 1",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2401.05342"
+    }
+   ],
+   "verified": "arxiv abs page + ICLR proceedings page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "alignment"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "xiao-2020-xdream",
+   "sub": "brain",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "XDream: Finding preferred stimuli for visual neurons using generative networks and gradient-free optimization",
+   "year": 2020,
+   "date": "2020-06-15",
+   "authors": "Will Xiao, Gabriel Kreiman",
+   "systems": [
+    "vision-model",
+    "brain-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "XDream couples an image generator with a gradient-free optimiser (a genetic algorithm) in a closed loop to evolve images that a target neuron prefers, the method used with macaque cortex in Ponce et al. 2019. Here it is tested systematically on ConvNet units standing in for neurons: it finds preferred features without prior knowledge, generalises across layers, architectures and training regimes, beats brute-force search and often beats exhaustive sampling of more than 1 million images. It is released as open-source Python code.",
+   "description_zh": "XDream 把图像生成器与无梯度优化器（遗传算法）接成闭环，演化出目标神经元偏好的图像，也就是 Ponce 等人 2019 年在猕猴皮层上用过的方法。本文用卷积网络单元代替真实神经元做系统评估：它无需先验知识就能找到偏好特征，可跨层、跨架构、跨训练方式泛化，优于暴力搜索，常常也优于对 100 多万张图像的穷举采样。代码以 Python 开源发布。",
+   "idea_en": "Evolve a picture for a neuron, no gradients needed: the same loop works on silicon and on cortex.",
+   "idea_zh": "不需要梯度，为一个神经元“进化”出一张图：同一个闭环既能用于芯片，也能用于皮层。",
+   "method": "Image generator plus genetic algorithm, evaluated on in silico ConvNet units across layers, architectures, initialisations and optimisers.",
+   "method_zh": "用图像生成器加遗传算法，在不同层、架构、初始化和优化器设置下，对卷积网络单元进行评估。",
+   "note": "Companion to the macaque experiment already in the gallery: ponce-2019-xdream-evolving-images.",
+   "note_zh": "与已收录的猕猴实验 ponce-2019-xdream-evolving-images 互为补充。",
+   "keywords": [
+    "XDream",
+    "activation maximization",
+    "genetic algorithm",
+    "generative network",
+    "preferred stimuli"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1371/journal.pcbi.1007973",
+    "arxiv": "",
+    "doi": "10.1371/journal.pcbi.1007973",
+    "pmid": "32542056",
+    "pmcid": "PMC7316361",
+    "venue": "PLOS Computational Biology",
+    "title": "XDream: Finding preferred stimuli for visual neurons using generative networks and gradient-free optimization"
+   },
+   "source_url": "https://doi.org/10.1371/journal.pcbi.1007973",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/485a/7316361/7714a03bcce3/pcbi.1007973.g001.jpg",
+     "kind": "figure",
+     "credit": "Xiao & Kreiman 2020, PLOS Computational Biology, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7316361/"
+    }
+   ],
+   "verified": "crossref + europepmc abstract 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "bci"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [
+    "ruotsalo-group"
+   ],
+   "id": "kangassalo-2020-neuroadaptive-generative-modelling",
+   "sub": "brain",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "Neuroadaptive modelling for generating images matching perceptual categories",
+   "year": 2020,
+   "date": "2020-09-07",
+   "authors": "Lauri Kangassalo, Michiel Spapé, Tuukka Ruotsalo",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "description": "Participants watched a stream of photorealistic GAN faces while focusing on a category such as old or young, smiling or not. Their EEG responses to each face were used as feedback to update a model of what they were looking for, and the GAN then generated new faces from that model. In a double-blind follow-up the participants judged the generated images as matching the intended category.",
+   "description_zh": "被试观看一连串由 GAN 生成的逼真人脸，同时专注于某个类别，比如年老或年轻、在笑或不笑。他们对每张脸的 EEG 反应被当作反馈，用来更新“他们在找什么”的模型，GAN 再根据这个模型生成新的人脸。在双盲的后续评估中，被试认为生成的图像符合他们心中的类别。",
+   "idea_en": "Your brain's quiet 'that one' steers a generator through its space, without a click.",
+   "idea_zh": "大脑里一声无声的“就是它”，不用点击，就能带着生成器在它的空间里前行。",
+   "method": "EEG responses to a stream of GAN faces used as relevance feedback to update an intent model in the GAN latent space; new images generated and evaluated double-blind.",
+   "method_zh": "把被试对一连串 GAN 人脸的 EEG 反应作为相关性反馈，更新 GAN 潜空间中的意图模型，再生成新图像并双盲评估。",
+   "note": "Brain-guided search of a generator's latent space with a live human brain (non-invasive EEG) as the objective, rather than an encoding model.",
+   "note_zh": "以活生生的人脑（非侵入式 EEG）而不是编码模型作为目标，在生成器潜空间中做由大脑引导的搜索。",
+   "keywords": [
+    "neuroadaptive generative modelling",
+    "EEG",
+    "GAN",
+    "brain-computer interface",
+    "faces"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41598-020-71287-1",
+    "arxiv": "",
+    "doi": "10.1038/s41598-020-71287-1",
+    "pmid": "",
+    "pmcid": "PMC7477223",
+    "venue": "Scientific Reports",
+    "title": "Neuroadaptive modelling for generating images matching perceptual categories"
+   },
+   "source_url": "https://www.helsinki.fi/en/news/artificial-intelligence/computer-predicts-your-thoughts-creating-images-based-them",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=HK_MH4w9WvU",
+    "credit": "The Cognitive Computing Group"
+   },
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7b62/7477223/ae13131856a5/41598_2020_71287_Fig3_HTML.jpg",
+     "kind": "figure",
+     "credit": "Kangassalo et al. 2020, Scientific Reports, Fig. 3",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7477223/"
+    }
+   ],
+   "verified": "crossref + europepmc abstract 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "bci"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [
+    "ruotsalo-group"
+   ],
+   "id": "spape-2021-personally-attractive-images",
+   "sub": "brain",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "Brain-Computer Interface for Generating Personally Attractive Images",
+   "year": 2021,
+   "date": "2021-02",
+   "authors": "Michiel Spapé, Keith M. Davis, Lauri Kangassalo, Niklas Ravaja, … Tuukka Ruotsalo",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "description": "A GAN produced hundreds of artificial portraits that were shown one by one to 30 volunteers, who simply attended to the faces they found attractive while EEG was recorded; no button presses. The brain responses were used to find each person's preferences in the GAN's latent space and to generate new faces for them. In a double-blind test against matched controls, the new images matched the participants' preferences with over 80% accuracy, according to the University of Helsinki release.",
+   "description_zh": "GAN 生成了数百张虚拟肖像，逐一展示给 30 名志愿者，他们只需留意自己觉得有吸引力的面孔，同时记录 EEG，不用按任何按键。研究者用这些脑反应在 GAN 潜空间中找出每个人的偏好，再为其生成新面孔。据赫尔辛基大学的新闻稿，在与匹配对照的双盲测试中，新图像符合被试偏好的准确率超过 80%。",
+   "idea_en": "Beauty in the brain of the beholder: a generator learns your taste from your EEG.",
+   "idea_zh": "美在观者的脑中：生成器从你的脑电里学会你的品味。",
+   "method": "EEG responses to GAN faces used to infer each person's attractiveness preferences in the latent space; personalised faces generated and evaluated double-blind.",
+   "method_zh": "用对 GAN 人脸的 EEG 反应推断每个人在潜空间中的吸引力偏好，生成个性化面孔并双盲评估。",
+   "note": "Participant count and accuracy come from the university press release; the IEEE paper is open access (CC BY). Brain-guided generation of personal taste, bridging this sub-field and 'taste'.",
+   "note_zh": "被试人数和准确率来自大学新闻稿；IEEE 论文为开放获取（CC BY）。它以大脑引导生成个人品味，连接了本子领域与“品味”子领域。",
+   "keywords": [
+    "EEG",
+    "GAN",
+    "attractiveness",
+    "personal preference",
+    "brain-computer interface"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1109/TAFFC.2021.3059043",
+    "arxiv": "",
+    "doi": "10.1109/TAFFC.2021.3059043",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "IEEE Transactions on Affective Computing",
+    "title": "Brain-Computer Interface for Generating Personally Attractive Images"
+   },
+   "source_url": "https://www.helsinki.fi/en/news/technology/beauty-brain-beholder-ai-generates-personally-attractive-images-reading-brain-data",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5HHzLPPoFmE",
+    "credit": "Mich Spape"
+   },
+   "images": [
+    {
+     "url": "https://www.helsinki.fi/assets/drupal/s3fs-public/styles/og_images/public/migrated-news/196241-spaperuotsalo3_1184.jpg?itok=vygy1O0-",
+     "kind": "press",
+     "credit": "University of Helsinki",
+     "licence": "© University of Helsinki, press image",
+     "source": "https://www.helsinki.fi/en/news/technology/beauty-brain-beholder-ai-generates-personally-attractive-images-reading-brain-data"
+    }
+   ],
+   "verified": "crossref + University of Helsinki news page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "alignment"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [
+    "iigaya-lab"
+   ],
+   "id": "iigaya-2021-aesthetic-preference-art",
+   "sub": "taste",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "Aesthetic preference for art can be predicted from a mixture of low- and high-level visual features",
+   "year": 2021,
+   "date": "2021-05-20",
+   "authors": "Kiyohito Iigaya, Sanghyun Yi, Iman A. Wahle, Koranis Tanwisuth, John P. O'Doherty",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "behaviour",
+    "activations"
+   ],
+   "access": "",
+   "description": "Can liking a painting be predicted from what is in the image? Iigaya and colleagues show that people's ratings of paintings can be explained by a weighted mix of low-level and high-level visual features, within and across individuals, using a common set of interpretable features. The same features emerge hierarchically inside a deep convolutional network trained only to recognise objects.",
+   "description_zh": "喜不喜欢一幅画，能否从画面本身预测？Iigaya 等人发现，人们对画作的评分可以用一组共同的、可解释的特征加权组合来解释，既有低层视觉特征，也有高层视觉特征，在个体内部和个体之间都成立。而这些特征会在一个只为物体识别而训练的深度卷积网络中逐层自然浮现。",
+   "idea_en": "Taste in art looks like a weighted sum over features a vision network already has.",
+   "idea_zh": "对艺术的品味，看起来像是对视觉网络早已具备的特征做加权求和。",
+   "method": "Online ratings of paintings, a linear feature summation model, and a DCNN trained on object recognition whose layers are probed for the same features.",
+   "method_zh": "收集在线画作评分，建立线性特征求和模型，并在只训练过物体识别的深度卷积网络各层中检验同样的特征。",
+   "note": "The fMRI follow-up is iigaya-2023-hierarchical-aesthetic-value. Accompanied by a News & Views, 'Beauty is in the eye of the machine' (Zhang & Kreiman 2021).",
+   "note_zh": "后续的 fMRI 研究见 iigaya-2023-hierarchical-aesthetic-value。同期配有 News & Views 评论《Beauty is in the eye of the machine》（Zhang & Kreiman 2021）。",
+   "keywords": [
+    "aesthetic value",
+    "visual art",
+    "linear feature summation",
+    "DCNN",
+    "preference prediction"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41562-021-01124-6",
+    "arxiv": "",
+    "doi": "10.1038/s41562-021-01124-6",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Nature Human Behaviour",
+    "title": "Aesthetic preference for art can be predicted from a mixture of low- and high-level visual features"
+   },
+   "source_url": "https://neuroscience.caltech.edu/news/computers-predict-peoples-tastes-in-art",
+   "images": [
+    {
+     "url": "https://caltechsites-prod-assets.resources.caltech.edu/root/images/JODoherty-AbstractArt-WEB.de732c6c.fill-1600x810-c100.jpg",
+     "kind": "press",
+     "credit": "Caltech",
+     "licence": "© Caltech, press image",
+     "source": "https://neuroscience.caltech.edu/news/computers-predict-peoples-tastes-in-art"
+    }
+   ],
+   "verified": "crossref + europepmc abstract + Caltech news page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "alignment"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "https://github.com/kiigaya/Art",
+   "collections": [],
+   "groups": [
+    "iigaya-lab"
+   ],
+   "id": "iigaya-2023-hierarchical-aesthetic-value",
+   "sub": "taste",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "Neural mechanisms underlying the hierarchical construction of perceived aesthetic value",
+   "year": 2023,
+   "date": "2023-01-24",
+   "authors": "Kiyohito Iigaya, Sanghyun Yi, Iman A. Wahle, Sandy Tanwisuth, … John P. O'Doherty",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Six participants each rated 1,000 different paintings over four days of fMRI scanning. Aesthetic value appeared to be built hierarchically: low- and high-level features were represented across early and late visual cortex and into parietal and lateral prefrontal cortex, which then fed an overall value signal in medial prefrontal cortex. These brain-wide computations resembled those of a deep convolutional network (VGG-16) adapted to predict the ratings.",
+   "description_zh": "六名被试在四天的 fMRI 扫描中各自为 1000 幅不同画作打分。结果显示审美价值是分层构建的：低层与高层特征分布在早期和晚期视觉皮层，并延伸到顶叶和外侧前额叶，再汇聚成内侧前额叶中的整体价值信号。这种全脑范围的计算，与一个改造后用于预测评分的深度卷积网络（VGG-16）的计算相似。",
+   "idea_en": "The brain builds 'I like it' like a deep network does: features first, value last.",
+   "idea_zh": "大脑构建“我喜欢”的方式和深度网络很像：先有特征，后有价值。",
+   "method": "Dense-sampling fMRI (6 people × 1,000 paintings), linear feature summation model and VGG-16 features related to voxel responses and functional coupling.",
+   "method_zh": "密集采样 fMRI（6 人 × 1000 幅画），用线性特征求和模型和 VGG-16 特征分析体素响应及功能耦合。",
+   "note": "Figure shows Jean Metzinger's Portrait of Albert Gleizes (public domain; RISD Museum), as credited in the paper. Data and code at github.com/kiigaya/Art.",
+   "note_zh": "图中画作为 Jean Metzinger 的《Portrait of Albert Gleizes》（公有领域，RISD Museum），论文中已注明。数据与代码见 github.com/kiigaya/Art。",
+   "keywords": [
+    "aesthetic value",
+    "fMRI",
+    "medial prefrontal cortex",
+    "VGG-16",
+    "visual art"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-022-35654-y",
+    "arxiv": "",
+    "doi": "10.1038/s41467-022-35654-y",
+    "pmid": "",
+    "pmcid": "PMC9873760",
+    "venue": "Nature Communications",
+    "title": "Neural mechanisms underlying the hierarchical construction of perceived aesthetic value"
+   },
+   "source_url": "https://doi.org/10.1038/s41467-022-35654-y",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/113a/9873760/1a0bfdd5a049/41467_2022_35654_Fig1_HTML.jpg",
+     "kind": "figure",
+     "credit": "Iigaya et al. 2023, Nature Communications, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873760/"
+    }
+   ],
+   "verified": "crossref + PMC full text 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "alignment"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [
+    "visna-lab"
+   ],
+   "id": "conwell-2025-perceptual-primacy-of-feeling",
+   "sub": "taste",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "The perceptual primacy of feeling: Affectless visual machines explain a majority of variance in human visually evoked affect",
+   "year": 2025,
+   "date": "2025-01-23",
+   "authors": "Colin Conwell, Daniel Graham, Chelsea Boccagno, Edward A. Vessel",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "behaviour",
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "180 deep networks trained only on standard computer-vision tasks, with no affect data and no extra training, were linearly decoded to predict human ratings of arousal, valence and beauty for objects, faces, landscapes and art across two datasets. Purely perceptual models explained a majority of the explainable variance in average ratings of all three. Comparisons between layers and between random, category-supervised and self-supervised models point to rich, preconceptual abstraction learned from diverse visual experience as the driver.",
+   "description_zh": "作者选取 180 个只做过标准计算机视觉任务训练的深度网络，不使用任何情感数据，也不做额外训练，仅对其特征做线性解码，去预测人们对物体、面孔、风景和艺术图像的唤醒度、效价和美感评分，覆盖两个数据集。纯感知模型解释了这三项平均评分中大部分可解释方差。对不同层，以及随机初始化、类别监督和自监督模型的比较表明，关键在于从多样视觉经验中学到的丰富的“前概念”抽象。",
+   "idea_en": "Much of what we feel when we look, and whether we find it beautiful, is already in the features of a machine that feels nothing.",
+   "idea_zh": "我们看东西时的许多感受，包括觉得美不美，已经蕴含在一台毫无感受的机器的特征里。",
+   "method": "Linear decoding of human affect ratings from features of 180 pretrained vision models, decoding them the way neuroscientists decode neural recordings.",
+   "method_zh": "像神经科学家解码神经记录那样，从 180 个预训练视觉模型的特征中线性解码人类情感评分。",
+   "keywords": [
+    "visual aesthetics",
+    "beauty",
+    "valence",
+    "arousal",
+    "deep neural networks",
+    "linear decoding"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1073/pnas.2306025121",
+    "arxiv": "",
+    "doi": "10.1073/pnas.2306025121",
+    "pmid": "",
+    "pmcid": "PMC11789064",
+    "venue": "PNAS",
+    "title": "The perceptual primacy of feeling: Affectless visual machines explain a majority of variance in human visually evoked affect"
+   },
+   "source_url": "https://doi.org/10.1073/pnas.2306025121",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ccd3/11789064/daeccc6a8275/pnas.2306025121fig01.jpg",
+     "kind": "figure",
+     "credit": "Conwell et al. 2025, PNAS, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11789064/"
+    }
+   ],
+   "verified": "crossref + europepmc abstract 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "alignment"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "conwell-2024-disentangle-language-visual-aesthetics",
+   "sub": "taste",
+   "kind": "paper",
+   "status": "preprint",
+   "title": "Using Multimodal Deep Neural Networks to Disentangle Language from Visual Aesthetics",
+   "year": 2024,
+   "date": "2024-10-31",
+   "authors": "Colin Conwell, Christopher Hamblin, Chelsea Boccagno, David Mayo, … Andrei Barbu",
+   "systems": [
+    "human",
+    "vision-model",
+    "multimodal-model",
+    "llm"
+   ],
+   "signals": [
+    "behaviour",
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "How much of finding an image beautiful is perception we cannot put into words, and how much is knowledge we can? The authors predict human beauty ratings of natural images by linear decoding from unimodal vision models, language-aligned vision models and language models. Unimodal vision models (e.g. SimCLR) account for the vast majority of explainable variance, language-aligned models (e.g. SLIP) add small gains, and captions generated through GPT-2 add nothing further.",
+   "description_zh": "觉得一张图美，有多少来自说不出的感知，又有多少来自说得出的知识？作者分别从单模态视觉模型、与语言对齐的视觉模型以及语言模型中线性解码，预测人们对自然图像的美感评分。单模态视觉模型（如 SimCLR）解释了绝大部分可解释方差；与语言对齐的模型（如 SLIP）只带来小幅提升；再经 GPT-2 生成图像描述，则没有任何额外收益。",
+   "idea_en": "Beauty may live below words: vision-only features predict it almost as well as anything with language.",
+   "idea_zh": "美也许藏在语言之下：只看图的特征，预测美感几乎和加上语言一样好。",
+   "method": "Controlled comparisons of SimCLR, SLIP and CLIPCap/GPT-2 features with linear regression onto beauty ratings.",
+   "method_zh": "对 SimCLR、SLIP 和 CLIPCap/GPT-2 的特征做受控比较，用线性回归预测美感评分。",
+   "keywords": [
+    "beauty",
+    "vision-language models",
+    "CLIP",
+    "SLIP",
+    "ineffability"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2410.23603",
+    "arxiv": "2410.23603",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Using Multimodal Deep Neural Networks to Disentangle Language from Visual Aesthetics"
+   },
+   "source_url": "https://arxiv.org/abs/2410.23603",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2410.23603v1/figures/figure1.png",
+     "kind": "figure",
+     "credit": "Conwell et al. 2024, arXiv:2410.23603, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2410.23603"
+    }
+   ],
+   "verified": "arxiv abs page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "alignment"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "nara-2024-integrative-processing-beauty",
+   "sub": "taste",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "Integrative processing in artificial and biological vision predicts the perceived beauty of natural images",
+   "year": 2024,
+   "date": "2024-03-01",
+   "authors": "Sanjeev Nara, Daniel Kaiser",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations",
+    "behaviour"
+   ],
+   "access": "non-invasive",
+   "description": "Nara and Kaiser measure how much a deep network integrates an image: how far its response to the whole scene deviates from the average of its responses to the parts. This integration score in a VGG16 trained on scenes predicted beauty ratings of natural images across four studies with different stimuli and designs. A complementary fMRI study found that integrative processing in human scene-selective cortex (PPA) likewise predicts perceived beauty.",
+   "description_zh": "Nara 和 Kaiser 衡量深度网络对一张图像的“整合程度”：网络对整幅场景的响应，偏离其对各个局部响应平均值的程度。在一个为场景分类训练的 VGG16 中，这个整合分数在四项刺激和设计各不相同的研究中都能预测自然图像的美感评分。配套的 fMRI 研究发现，人脑场景选择区（PPA）中的整合加工同样能预测美感。",
+   "idea_en": "Images feel beautiful when the visual system can fold their parts into one whole.",
+   "idea_zh": "当视觉系统能把局部折叠成一个整体时，图像就显得美。",
+   "method": "Whole-versus-parts activation deviation in a scene-trained VGG16, related to beauty ratings in four behavioural studies, plus the same analysis on fMRI patterns.",
+   "method_zh": "在场景训练的 VGG16 中计算整体与局部激活的偏离，与四项行为研究的美感评分关联，并在 fMRI 模式上做同样分析。",
+   "keywords": [
+    "beauty",
+    "integration",
+    "processing fluency",
+    "VGG16",
+    "scene perception",
+    "PPA"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1126/sciadv.adi9294",
+    "arxiv": "",
+    "doi": "10.1126/sciadv.adi9294",
+    "pmid": "",
+    "pmcid": "PMC10906925",
+    "venue": "Science Advances",
+    "title": "Integrative processing in artificial and biological vision predicts the perceived beauty of natural images"
+   },
+   "source_url": "https://doi.org/10.1126/sciadv.adi9294",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8eb5/10906925/5f852ce9b6ef/sciadv.adi9294-f1.jpg",
+     "kind": "figure",
+     "credit": "Nara & Kaiser 2024, Science Advances, Fig. 1",
+     "licence": "CC BY-NC 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10906925/"
+    }
+   ],
+   "verified": "crossref + europepmc abstract + PMC licence 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "hentschel-2022-clip-knows-image-aesthetics",
+   "sub": "taste",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "CLIP knows image aesthetics",
+   "year": 2022,
+   "date": "2022-11-25",
+   "authors": "Simon Hentschel, Konstantin Kobs, Andreas Hotho",
+   "systems": [
+    "multimodal-model",
+    "human"
+   ],
+   "signals": [
+    "activations",
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "description": "Image aesthetic assessment usually fine-tunes an ImageNet classifier, but content classification may discard what matters for aesthetics, such as composition, lighting and style. The authors show that CLIP, trained with natural-language supervision, is a better base: prompts alone let CLIP judge aesthetics without training, a linear regression on CLIP features beats one on ImageNet features on the AVA dataset, and fine-tuned CLIP converges in a fraction of the epochs and outperforms a fine-tuned ImageNet model.",
+   "description_zh": "图像美学评估通常基于 ImageNet 分类模型微调，但内容分类任务可能丢掉了构图、光线和风格等与美学相关的信息。作者证明，以自然语言监督训练的 CLIP 是更好的起点：仅靠提示词，CLIP 无需训练就能判断美感；在 AVA 数据集上，基于 CLIP 特征的线性回归优于基于 ImageNet 特征的回归；微调 CLIP 只需少量训练轮次即可收敛，并超过微调后的 ImageNet 模型。",
+   "idea_en": "Language supervision taught CLIP style, not just content, so it already has an aesthetic sense.",
+   "idea_zh": "语言监督教会了 CLIP 风格而不只是内容，所以它天生带着几分审美。",
+   "method": "Three steps on AVA: prompt engineering converted to a scalar score, linear probe on CLIP image features, full fine-tuning, each compared against an ImageNet ViT.",
+   "method_zh": "在 AVA 上分三步：把提示词判断转换为连续分数、在 CLIP 图像特征上做线性探针、完整微调，每一步都与 ImageNet ViT 对比。",
+   "note": "Explains why CLIP-based aesthetic scorers such as the LAION aesthetic predictor (laion-2022-aesthetics-predictor) work.",
+   "note_zh": "解释了为什么 LAION 审美预测器（laion-2022-aesthetics-predictor）这类基于 CLIP 的审美评分器行之有效。",
+   "keywords": [
+    "CLIP",
+    "image aesthetic assessment",
+    "AVA",
+    "linear probe",
+    "prompting"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/frai.2022.976235",
+    "arxiv": "",
+    "doi": "10.3389/frai.2022.976235",
+    "pmid": "",
+    "pmcid": "PMC9732445",
+    "venue": "Frontiers in Artificial Intelligence",
+    "title": "CLIP knows image aesthetics"
+   },
+   "source_url": "https://doi.org/10.3389/frai.2022.976235",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/76c5/9732445/f391affdfe0c/frai-05-976235-g0004.jpg",
+     "kind": "figure",
+     "credit": "Hentschel et al. 2022, Frontiers in Artificial Intelligence, Fig. 4",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9732445/"
+    }
+   ],
+   "verified": "crossref + europepmc abstract 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [],
+   "code_url": "https://github.com/christophschuhmann/improved-aesthetic-predictor",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "laion-2022-aesthetics-predictor",
+   "sub": "taste",
+   "kind": "model",
+   "status": "other",
+   "title": "LAION-Aesthetics",
+   "year": 2022,
+   "date": "2022-08-16",
+   "authors": "Christoph Schuhmann, Romain Beaumont (LAION)",
+   "systems": [
+    "multimodal-model",
+    "human"
+   ],
+   "signals": [
+    "activations",
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "description": "LAION's aesthetic predictor is a simple linear model on CLIP ViT-L/14 image embeddings, trained to predict how much people like an image on a 1-10 scale. Version 2 was trained on 176,000 SAC ratings, 15,000 rated LAION-Logos and about 250,000 AVA photos, then used to filter LAION-5B into subsets such as 600M pairs with score 5 or more, 12M with 6 or more and 625K with 6.5 or more. The score-5 subset was used to train Stable Diffusion V1, so this small model's taste shaped what a generation of image generators learned.",
+   "description_zh": "LAION 审美预测器只是 CLIP ViT-L/14 图像嵌入上的一个线性模型，用来预测人们会给一张图打几分（1–10 分）。第二版训练数据包括 17.6 万条 SAC 评分、1.5 万张评过分的 LAION-Logos 和约 25 万张 AVA 照片，随后用它把 LAION-5B 过滤成多个子集：5 分以上 6 亿对、6 分以上 1200 万对、6.5 分以上 62.5 万对。5 分以上的子集被用来训练 Stable Diffusion V1，于是这个小模型的品味，塑造了一代图像生成器学到的东西。",
+   "idea_en": "A one-layer judge of beauty, sitting upstream of Stable Diffusion, quietly set the taste of a generation of models.",
+   "idea_zh": "一个只有一层的“美的评委”坐在 Stable Diffusion 上游，悄悄定下了一代模型的品味。",
+   "method": "Linear regression on CLIP ViT-L/14 embeddings trained on SAC, LAION-Logos and AVA ratings; applied to 2.37B English-caption LAION images.",
+   "method_zh": "在 CLIP ViT-L/14 嵌入上做线性回归，训练数据为 SAC、LAION-Logos 与 AVA 评分，再应用于 23.7 亿张英文标注的 LAION 图像。",
+   "note": "Project blog, not a peer-reviewed paper. The ratings behind it come from a particular online community (SAC) and photo-contest site (AVA), so its notion of beauty is narrow.",
+   "note_zh": "项目博客，非同行评审论文。其训练评分来自特定的在线社区（SAC）和摄影比赛网站（AVA），所以它所理解的“美”相当狭窄。",
+   "keywords": [
+    "LAION-Aesthetics",
+    "aesthetic predictor",
+    "CLIP",
+    "Stable Diffusion",
+    "dataset filtering"
+   ],
+   "source_url": "https://laion.ai/blog/laion-aesthetics/",
+   "images": [
+    {
+     "url": "https://laion.ai/images/blog/LAION-Aesthetics.jpg",
+     "kind": "og",
+     "credit": "LAION",
+     "licence": "© LAION, from the project page",
+     "source": "https://laion.ai/blog/laion-aesthetics/"
+    }
+   ],
+   "verified": "page (LAION blog) 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "kirstain-2023-pick-a-pic",
+   "sub": "taste",
+   "kind": "dataset",
+   "status": "preprint",
+   "title": "Pick-a-Pic: An Open Dataset of User Preferences for Text-to-Image Generation",
+   "year": 2023,
+   "date": "2023-05-02",
+   "authors": "Yuval Kirstain, Adam Polyak, Uriel Singer, Shahbuland Matiana, … Omer Levy",
+   "systems": [
+    "multimodal-model",
+    "human"
+   ],
+   "signals": [
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "description": "Human preference data for image generators used to be locked inside companies. The authors built a web app where people generate images and pick the one they prefer, creating Pick-a-Pic, a large open dataset of prompts and real users' choices. A CLIP-based scorer trained on it, PickScore, predicts human preferences better than other automatic metrics and correlates better with human rankings of models; it can also improve existing generators by re-ranking their outputs.",
+   "description_zh": "图像生成的人类偏好数据过去基本掌握在公司手里。作者做了一个网页应用，让用户生成图像并挑出更喜欢的一张，由此建成大型开放数据集 Pick-a-Pic，包含提示词和真实用户的选择。在其上训练的 CLIP 评分模型 PickScore 预测人类偏好的效果优于其他自动指标，与人类对模型的排名也更一致，还能通过重新排序输出来改进现有生成器。",
+   "idea_en": "Collect taste where it happens, in people's clicks, and turn it into a reward a model can chase.",
+   "idea_zh": "在品味发生的地方收集它（用户的点击），再把它变成模型可以追逐的奖励。",
+   "method": "Web app logging pairwise preferences over generated images; CLIP fine-tuned with a preference objective to give PickScore.",
+   "method_zh": "用网页应用记录用户对生成图像的两两偏好，再以偏好目标微调 CLIP 得到 PickScore。",
+   "keywords": [
+    "Pick-a-Pic",
+    "PickScore",
+    "human preference",
+    "text-to-image",
+    "reward model"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2305.01569",
+    "arxiv": "2305.01569",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Pick-a-Pic: An Open Dataset of User Preferences for Text-to-Image Generation"
+   },
+   "source_url": "https://arxiv.org/abs/2305.01569",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2305.01569v2/teaser.png",
+     "kind": "figure",
+     "credit": "Kirstain et al. 2023, arXiv:2305.01569, Fig. 1",
+     "licence": "CC0 1.0",
+     "source": "https://arxiv.org/html/2305.01569"
+    }
+   ],
+   "verified": "arxiv abs page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [],
+   "code_url": "https://github.com/THUDM/ImageReward",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "xu-2023-imagereward",
+   "sub": "taste",
+   "kind": "model",
+   "status": "preprint",
+   "title": "ImageReward: Learning and Evaluating Human Preferences for Text-to-Image Generation",
+   "year": 2023,
+   "date": "2023-04-12",
+   "authors": "Jiazheng Xu, Xiao Liu, Yuchen Wu, Yuxuan Tong, … Yuxiao Dong",
+   "systems": [
+    "multimodal-model",
+    "human"
+   ],
+   "signals": [
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "description": "ImageReward is a general-purpose reward model of human preference for text-to-image generation, trained on 137k expert comparisons gathered with a systematic rating-and-ranking pipeline. In human evaluation it outperformed existing scoring models and metrics. The authors also introduce Reward Feedback Learning (ReFL), which tunes diffusion models directly against the scorer.",
+   "description_zh": "ImageReward 是一个通用的文生图人类偏好奖励模型，训练数据为通过系统化“评分加排序”流程收集的 13.7 万条专家比较。在人工评估中，它优于现有的评分模型和指标。作者还提出了奖励反馈学习（ReFL），直接针对这个评分器来微调扩散模型。",
+   "idea_en": "Once taste is a differentiable score, generators can be trained to climb it.",
+   "idea_zh": "品味一旦成了可微分的分数，生成器就可以被训练着去攀爬它。",
+   "method": "Reward model trained on expert ratings and rankings of generated images; ReFL fine-tunes latent diffusion models against the reward.",
+   "method_zh": "在专家对生成图像的评分与排序上训练奖励模型；用 ReFL 针对该奖励微调潜扩散模型。",
+   "keywords": [
+    "ImageReward",
+    "ReFL",
+    "human preference",
+    "reward model",
+    "text-to-image"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2304.05977",
+    "arxiv": "2304.05977",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "ImageReward: Learning and Evaluating Human Preferences for Text-to-Image Generation"
+   },
+   "source_url": "https://arxiv.org/abs/2304.05977",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2304.05977v4/top1_demo_tune_select_compressed.png",
+     "kind": "figure",
+     "credit": "Xu et al. 2023, arXiv:2304.05977, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2304.05977"
+    }
+   ],
+   "verified": "arxiv abs page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "society"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "doshi-2024-genai-creativity-diversity",
+   "sub": "taste",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+   "year": 2024,
+   "date": "2024-07-12",
+   "authors": "Anil R. Doshi, Oliver P. Hauser",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "behaviour"
+   ],
+   "access": "",
+   "description": "In an online experiment, 293 writers wrote short stories either alone or with access to one or five story ideas from GPT-4, and 600 evaluators rated the results. AI ideas made stories more creative, better written and more enjoyable, most of all for less creative writers (novelty up 8.1% with five ideas). But AI-assisted stories were more similar to each other than stories written by humans alone: individually better, collectively narrower, a social dilemma.",
+   "description_zh": "在一项在线实验中，293 名写作者或独立写短篇故事，或可以获得 GPT-4 提供的 1 个或 5 个故事构思，再由 600 名评审打分。AI 构思让故事显得更有创意、写得更好、更有趣，对创造力较低的写作者帮助最大（使用 5 个构思时新颖性提高 8.1%）。但借助 AI 写出的故事彼此更相似：个人变好了，整体却变窄了，形成一种社会困境。",
+   "idea_en": "Machine ideas raise each writer's ceiling while lowering the variety of the whole library.",
+   "idea_zh": "机器的点子抬高了每个写作者的上限，却压低了整座图书馆的多样性。",
+   "method": "Online randomised experiment with three conditions (human only, one GPT-4 idea, five GPT-4 ideas); evaluator ratings and embedding similarity between stories.",
+   "method_zh": "在线随机实验，三种条件（纯人工、1 个 GPT-4 构思、5 个 GPT-4 构思）；用评审打分和故事之间的嵌入相似度衡量。",
+   "keywords": [
+    "creativity",
+    "homogenization",
+    "GPT-4",
+    "collective diversity",
+    "short stories"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1126/sciadv.adn5290",
+    "arxiv": "",
+    "doi": "10.1126/sciadv.adn5290",
+    "pmid": "38996021",
+    "pmcid": "PMC11244532",
+    "venue": "Science Advances",
+    "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content"
+   },
+   "source_url": "https://doi.org/10.1126/sciadv.adn5290",
+   "images": [
+    {
+     "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e9e4/11244532/78eaa5fa2295/sciadv.adn5290-f1.jpg",
+     "kind": "figure",
+     "credit": "Doshi & Hauser 2024, Science Advances, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532/"
+    }
+   ],
+   "verified": "crossref + PMC full text 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "society"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "anderson-2024-homogenization-creative-ideation",
+   "sub": "taste",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "title": "Homogenization Effects of Large Language Models on Human Creative Ideation",
+   "year": 2024,
+   "date": "2024-02-02",
+   "authors": "Barrett R. Anderson, Jash Hemant Shah, Max Kreminski",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "behaviour"
+   ],
+   "access": "",
+   "description": "In a 36-participant comparative study, people generated ideas for divergent-thinking tasks with ChatGPT or with an alternative creativity support tool. With ChatGPT, different users produced less semantically distinct ideas from one another, as the homogenisation hypothesis predicted, even though each user generated more and more detailed ideas. ChatGPT users also felt less responsible for the ideas they produced.",
+   "description_zh": "在一项 36 人的对照研究中，参与者分别借助 ChatGPT 或另一种创意支持工具完成发散思维任务。使用 ChatGPT 时，不同用户提出的想法在语义上更加趋同，正如“同质化”假设所预言；尽管每个人想出的点子更多、也更详细。ChatGPT 用户还觉得自己对这些想法的责任更小。",
+   "idea_en": "Everyone gets more ideas, and everyone's ideas look more alike.",
+   "idea_zh": "每个人的点子都更多了，每个人的点子也更像了。",
+   "method": "Within-subjects comparison of ChatGPT and a non-LLM creativity support tool on Torrance-style tasks; homogenisation measured by embedding similarity across users.",
+   "method_zh": "在类 Torrance 任务上比较 ChatGPT 与非大模型创意工具，用用户间的嵌入相似度衡量同质化。",
+   "note": "ACM Creativity & Cognition 2024, Best Paper (per the senior author's publication page); cited via arXiv.",
+   "note_zh": "据通讯作者主页，发表于 ACM Creativity & Cognition 2024 并获最佳论文；此处引用 arXiv 版本。",
+   "keywords": [
+    "homogenization",
+    "ChatGPT",
+    "creativity support tools",
+    "divergent thinking"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2402.01536",
+    "arxiv": "2402.01536",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ACM Creativity & Cognition 2024",
+    "title": "Homogenization Effects of Large Language Models on Human Creative Ideation"
+   },
+   "source_url": "https://arxiv.org/abs/2402.01536",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2402.01536v2/HomogenizationAnalysisLessBlurry.png",
+     "kind": "figure",
+     "credit": "Anderson et al. 2024, arXiv:2402.01536, Fig. 1",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2402.01536"
+    }
+   ],
+   "verified": "arxiv abs page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "society"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "wenger-2025-creative-homogeneity-across-llms",
+   "sub": "taste",
+   "kind": "paper",
+   "status": "preprint",
+   "title": "We're Different, We're the Same: Creative Homogeneity Across LLMs",
+   "year": 2025,
+   "date": "2025-01-31",
+   "authors": "Emily Wenger, Yoed Kenett",
+   "systems": [
+    "llm",
+    "human"
+   ],
+   "signals": [
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "description": "Is the narrowing of creative output a quirk of one chatbot, or of LLMs in general? Wenger and Kenett elicited answers to standardised creativity tests from humans and from a broad set of LLMs and compared population-level diversity. LLM responses were much more similar to other LLMs' responses than human responses were to each other, even after controlling for response structure, suggesting that switching models will not restore diversity.",
+   "description_zh": "创意产出变窄，是某个聊天机器人的怪癖，还是大模型的通病？Wenger 和 Kenett 让人类和一大批大模型回答标准化创造力测试，并比较群体层面的多样性。即便控制了回答结构等因素，不同大模型的回答之间仍远比不同人的回答之间更相似。这意味着换一个模型并不能找回多样性。",
+   "idea_en": "Different models, same imagination: the homogeneity is in LLMs as a species.",
+   "idea_zh": "模型不同，想象力相同：同质化是大模型这个“物种”的共性。",
+   "method": "Standardised creativity tests given to humans and a broad set of LLMs; population-level response diversity compared.",
+   "method_zh": "让人类与多款大模型完成标准化创造力测试，比较群体层面的回答多样性。",
+   "note": "No openly licensed figure could be extracted from the arXiv page, so the card has no image.",
+   "note_zh": "未能从 arXiv 页面取得开放许可的图，卡片暂无图片。",
+   "keywords": [
+    "creative homogeneity",
+    "LLMs",
+    "divergent thinking",
+    "population diversity"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2501.19361",
+    "arxiv": "2501.19361",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "We're Different, We're the Same: Creative Homogeneity Across LLMs"
+   },
+   "source_url": "https://arxiv.org/abs/2501.19361",
+   "images": [],
+   "verified": "arxiv abs page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "society"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "haverals-2025-human-authorship-halo",
+   "sub": "taste",
+   "kind": "paper",
+   "status": "preprint",
+   "title": "The human-authorship halo: attribution bias in literary style evaluation by humans and AI",
+   "year": 2025,
+   "date": "2025-10-09",
+   "authors": "Wouter Haverals, Meredith Martin",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "behaviour"
+   ],
+   "access": "",
+   "description": "Using Raymond Queneau's Exercises in Style, 556 people and 13 AI models judged passages by Queneau or by GPT-4 under blind, correctly labelled and swapped labels. Both showed a pro-human attribution bias, but the models' bias was 2.5 times stronger (+34.3 percentage points against +13.7 for humans), and a 14 x 14 matrix of AI evaluators and creators confirmed it (+25.8 points). Labels even made evaluators invert their criteria, praising or faulting identical features depending on who supposedly wrote them.",
+   "description_zh": "作者以 Raymond Queneau 的《Exercises in Style》为材料，让 556 名读者和 13 个 AI 模型在盲评、真实标签和互换标签三种条件下评价 Queneau 原文与 GPT-4 仿写。两者都偏向“人写的”，但 AI 的偏向强 2.5 倍（+34.3 个百分点，人类为 +13.7），一个 14×14 的 AI 评审者与创作者矩阵也确认了这一点（+25.8 个百分点）。标签甚至让评审者颠倒标准：同样的特征，归属不同作者就得到相反的评价。",
+   "idea_en": "Machine critics have learned our prejudice against machine art, and they hold it more strongly than we do.",
+   "idea_zh": "机器评论家学会了我们对机器艺术的偏见，而且比我们更固执。",
+   "method": "Two controlled experiments with blind, accurate and counterfactual authorship labels; human raters and 13-14 AI evaluators.",
+   "method_zh": "两项受控实验，使用盲评、真实标签与反事实标签；评审包括人类读者和 13–14 个 AI 模型。",
+   "note": "Earlier arXiv version was titled 'Everyone prefers human writers, including AI'.",
+   "note_zh": "arXiv 早期版本题为《Everyone prefers human writers, including AI》。",
+   "keywords": [
+    "attribution bias",
+    "literary style",
+    "LLM evaluators",
+    "Queneau",
+    "AI art perception"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2510.08831",
+    "arxiv": "2510.08831",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "The human-authorship halo: attribution bias in literary style evaluation by humans and AI"
+   },
+   "source_url": "https://arxiv.org/abs/2510.08831",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2510.08831v2/experiment_design_fit_for_PNAS_SC.png",
+     "kind": "figure",
+     "credit": "Haverals & Martin 2025, arXiv:2510.08831, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2510.08831"
+    }
+   ],
+   "verified": "arxiv abs page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "https://huggingface.co/datasets/BakeLab/Visual-Aesthetic-Benchmark",
+   "collections": [],
+   "groups": [],
+   "id": "feng-2026-visual-aesthetic-benchmark",
+   "sub": "taste",
+   "kind": "dataset",
+   "status": "preprint",
+   "title": "Visual Aesthetic Benchmark: Can Frontier Models Judge Beauty?",
+   "year": 2026,
+   "date": "2026-05-12",
+   "authors": "Yichen Feng, Yuetai Li, Chunjiang Liu, Yuanyuan Chen, … Zhangchen Xu",
+   "systems": [
+    "multimodal-model",
+    "human"
+   ],
+   "signals": [
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "description": "Scoring one image at a time misses how experts actually judge: in a study with eight expert annotators, score-derived rankings agreed poorly with their direct comparisons. VAB instead asks models to pick the best and worst from sets of images with matched subject matter: 400 tasks and 1,195 images across fine art, photography and illustration, labelled by 10 expert judges each. Across 20 frontier multimodal models and six reward models, the best system got both best and worst right, robustly across orderings, in only 26.5% of tasks against 68.9% for human experts.",
+   "description_zh": "一次只给一张图打分，并不符合专家真正的判断方式：在 8 名专家标注者的研究中，由分数推出的排序与他们的直接比较几乎对不上。VAB 改为让模型从题材相同的一组图像中挑出最好和最差的一张，共 400 个任务、1195 张图像，涵盖美术、摄影和插画，每个任务由 10 位专家评审给出共识标签。在 20 个前沿多模态模型和 6 个奖励模型中，最强的系统在三种候选顺序下都同时选对最好与最差的比例仅为 26.5%，而人类专家为 68.9%。",
+   "idea_en": "Ask a model which of these is the most beautiful, not how beautiful this is, and the gap with experts opens wide.",
+   "idea_zh": "不问“这张有多美”，而问“这几张里哪张最美”，模型与专家的差距便一览无余。",
+   "method": "Set-based comparative benchmark with expert consensus labels; evaluation across candidate permutations; fine-tuning a 35B model on 2,000 expert examples.",
+   "method_zh": "基于图像组的比较式基准，专家共识标注；在候选顺序的不同排列下评估；并用 2000 条专家样本微调一个 35B 模型。",
+   "note": "Fine-tuning a 35B model on 2,000 expert examples brought it close to a 397B open-weight model. Dataset on Hugging Face (gated, CC BY-NC 4.0).",
+   "note_zh": "用 2000 条专家样本微调 35B 模型后，其表现接近一个 397B 的开源权重模型。数据集托管于 Hugging Face（需申请，CC BY-NC 4.0）。",
+   "keywords": [
+    "aesthetic judgment",
+    "MLLM",
+    "benchmark",
+    "expert annotation",
+    "comparative evaluation"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2605.12684",
+    "arxiv": "2605.12684",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Visual Aesthetic Benchmark: Can Frontier Models Judge Beauty?"
+   },
+   "source_url": "https://arxiv.org/abs/2605.12684",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2605.12684v1/teaser.png",
+     "kind": "figure",
+     "credit": "Feng et al. 2026, arXiv:2605.12684, Fig. 1",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://arxiv.org/html/2605.12684"
+    }
+   ],
+   "verified": "arxiv abs page + ICML 2026 workshop page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [
+    "fluid-interfaces"
+   ],
+   "id": "dursun-2026-whose-taste",
+   "sub": "taste",
+   "kind": "paper",
+   "status": "preprint",
+   "title": "Whose Taste Is It Anyway? How Visual Preference Models Represent Individuals",
+   "year": 2026,
+   "date": "2026-12-03",
+   "authors": "Selin Dursun, Mian Irtiza Aftab, Safi Ullah, Dünya Baradari, Pattie Maes",
+   "systems": [
+    "human",
+    "multimodal-model"
+   ],
+   "signals": [
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "description": "Can a visual model learn one person's taste from a few judgments? Re-analysing PAMELA aesthetic ratings and TASTE designer rankings, the authors find that personal models beat task-specific population references on pairwise prediction by 5.2 percentage points on PAMELA and 2.3 on TASTE, with benefits varying across people. How judgments are grouped matters: regrouping the same recorded judgments into tighter comparison sets lowered both repeatability and accuracy, and an exploratory study with 58 participants found person-specific information in written taste profiles.",
+   "description_zh": "视觉模型能否只凭少量判断学会某个人的品味？作者重新分析 PAMELA 审美评分和 TASTE 设计师排序，发现个人模型在两两预测上比按任务划分的群体参照高出 5.2 个百分点（PAMELA）和 2.3 个百分点（TASTE），收益因人而异。判断如何分组也很关键：把相同的记录重新组成更紧凑的比较集合，会同时降低可重复性和准确率；一项 58 人的探索性评估还发现，文字写成的品味画像中含有因人而异的预测信息。",
+   "idea_en": "Your taste is a small signal: models can catch it, but only if the evidence is organised well.",
+   "idea_zh": "个人品味是个微弱的信号：模型抓得住，但前提是证据组织得当。",
+   "method": "Secondary analyses of PAMELA and TASTE with personal versus population preference models, repeatability measures and a written-profile evaluation.",
+   "method_zh": "对 PAMELA 与 TASTE 做二次分析，比较个人与群体偏好模型，测量可重复性，并评估文字形式的品味画像。",
+   "note": "Very recent preprint (December 2026); senior author Pattie Maes.",
+   "note_zh": "2026 年 12 月刚发布的预印本，通讯作者为 Pattie Maes。",
+   "keywords": [
+    "personalization",
+    "aesthetic preference",
+    "PAMELA",
+    "taste profiles",
+    "visual preference models"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.05377",
+    "arxiv": "2612.05377",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Whose Taste Is It Anyway? How Visual Preference Models Represent Individuals"
+   },
+   "source_url": "https://arxiv.org/abs/2612.05377",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.05377v1/figures/fig01-study-overview-2.jpg",
+     "kind": "figure",
+     "credit": "Dursun et al. 2026, arXiv:2612.05377, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.05377"
+    }
+   ],
+   "verified": "arxiv abs page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "also": [
+    "society"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "groups": [],
+   "id": "alvero-2026-genai-beauty-bias",
+   "sub": "taste",
+   "kind": "paper",
+   "status": "preprint",
+   "title": "Generative AI Produces and Transmits Beauty Bias",
+   "year": 2026,
+   "date": "2026-10-15",
+   "authors": "AJ Alvero, Deepak Varuvel Dennison, Alexandra Crespin, Heeyon Kim, …",
+   "systems": [
+    "vision-model",
+    "human"
+   ],
+   "signals": [
+    "behaviour"
+   ],
+   "access": "",
+   "description": "The authors audited 27 text-to-image generators released between 2022 and 2026 with prompts that never mention beauty, comparing 51,300 generated faces with 160,196 photographs of real people. Human raters (550) judged the faces from all 23 rated generators as more attractive than photographs, 37% of female-prompted faces outscored the median professional fashion model, and groups associated with darker skin received lower scores. In a preregistered hiring experiment (N = 570), seeing attractive AI faces lowered the hireability and trustworthiness of the same real candidates.",
+   "description_zh": "作者审计了 2022 至 2026 年间发布的 27 个文生图模型，所用提示词从不提及“美”，并把 51300 张生成人脸与 160196 张真人照片对比。550 名人类评分者认为所有 23 个参与评分的生成器的人脸都比照片更有吸引力；以女性为提示生成的人脸中，37% 的得分超过职业时装模特的中位数；与较深肤色相关的群体得分较低。在一项预注册的招聘实验中（N = 570），先看过高吸引力的 AI 人脸，会降低对同一批真实候选人的可雇用度和可信度评价。",
+   "idea_en": "Generators carry a built-in taste for beauty, and it raises the bar real people are judged against.",
+   "idea_zh": "生成器自带一套“美的标准”，它抬高了真实的人被评判时的门槛。",
+   "method": "Audit of 27 generators with three automated attractiveness measures plus human ratings, and a preregistered hiring simulation.",
+   "method_zh": "用三种自动吸引力指标加人类评分审计 27 个生成器，并做预注册的招聘模拟实验。",
+   "keywords": [
+    "beauty bias",
+    "text-to-image",
+    "audit",
+    "attractiveness",
+    "race and gender"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2610.22553",
+    "arxiv": "2610.22553",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Generative AI Produces and Transmits Beauty Bias"
+   },
+   "source_url": "https://arxiv.org/abs/2610.22553",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2610.22553v1/figures/Figure_1_main_FROM_SCRATCH_resized.png",
+     "kind": "figure",
+     "credit": "Alvero et al. 2026, arXiv:2610.22553, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2610.22553"
+    }
+   ],
+   "verified": "arxiv abs page 2026-12-21"
+  }
+ ],
+ "leads": [
+  {
+   "title": "Beauty is in the ELBO of the Beholder: A Variational Account of Processing Fluency in Face Perception (López & Triesch 2026)",
+   "url": "https://arxiv.org/abs/2608.24219",
+   "why": "VAEs trained without attractiveness labels: human attractiveness ratings align with the ELBO direction (597 Chicago Face Database faces). Verified on arXiv (CC BY) but its figures are uncaptioned in the HTML, so no reliable figure credit yet.",
+   "status": "open"
+  },
+  {
+   "title": "Can Vision Language Models Assess Graphic Design Aesthetics? A Benchmark, Evaluation, and Dataset Perspective (AesEval-Bench, 2026)",
+   "url": "https://arxiv.org/abs/2603.01083",
+   "why": "VLMs as judges of graphic-design aesthetics; verified, CC BY figures. Left out to keep the batch to 28; add if the taste sub needs a design-specific benchmark.",
+   "status": "open"
+  },
+  {
+   "title": "Macaques recognize features in synthetic images derived from ventral stream neurons (PNAS 2023)",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.2213034120",
+   "why": "Closed-loop evolved images from V1/V4/PIT neurons tested behaviourally in monkeys; extends Ponce et al. 2019. Not yet verified via Crossref.",
+   "status": "open"
+  },
+  {
+   "title": "Deep learning-driven characterization of single cell tuning in primate visual area V4 (Willeke et al., bioRxiv 2023)",
+   "url": "https://www.biorxiv.org/content/10.1101/2023.05.12.540591v1",
+   "why": "MEIs for over a thousand V4 neurons with closed-loop verification; Sinz/Tolias line. Not yet verified.",
+   "status": "open"
+  },
+  {
+   "title": "Brain-Supervised Image Editing (Davis, de la Torre-Ortiz & Ruotsalo, CVPR 2022)",
+   "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Davis_Brain-Supervised_Image_Editing_CVPR_2022_paper.pdf",
+   "why": "EEG-derived semantic directions in a GAN latent space used to edit new images; third paper in the Helsinki brain-guided GAN line. Not yet verified; CVF licence is not CC.",
+   "status": "open"
+  },
+  {
+   "title": "Latent neural architecture organising shared aesthetic evaluations of visual artworks (Nature Communications 2026)",
+   "url": "https://www.nature.com/articles/s41467-026-73153-6",
+   "why": "7T fMRI model of artwork appeal along meaning and value; check whether it uses DNN features before adding to taste.",
+   "status": "open"
+  },
+  {
+   "title": "Distinct Spatiotemporal Representations of Image Beauty and Image Quality (bioRxiv 2026)",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.08.20.745789v1",
+   "why": "EEG-fMRI fusion separating beauty from image quality; possible DNN comparison. Not yet verified.",
+   "status": "open"
+  },
+  {
+   "title": "Do Multimodal Large Language Models Have 'Good Taste'? An Evaluation of MLLMs via the Visual Aesthetic Sensitivity Test (PACLIC 2025)",
+   "url": "https://aclanthology.org/2025.paclic-1.37",
+   "why": "Gives five MLLMs the classic VAST test of aesthetic sensitivity; findings not yet read.",
+   "status": "open"
+  },
+  {
+   "title": "AesBiasBench: Evaluating Bias and Alignment in Multimodal Language Models for Personalized Image Aesthetic Assessment (EMNLP 2025)",
+   "url": "https://arxiv.org/abs/2509.11620",
+   "why": "Demographic bias and human alignment of MLLM aesthetic judges. Not yet verified.",
+   "status": "open"
+  },
+  {
+   "title": "Sparsity in an artificial neural network predicts beauty (Dibot et al., PLOS Computational Biology 2023)",
+   "url": "https://www.biorxiv.org/content/10.1101/2022.09.27.508760v1.full.pdf",
+   "why": "DNN neuronal sparsity explains up to 28% of beauty-score variance (47% with a feature model) for faces and paintings; processing-fluency account like nara-2024. Not yet verified.",
+   "status": "open"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Driving and suppressing the human language network using large language models (Tuckute et al. 2024)",
+   "url": "https://www.nature.com/articles/s41562-023-01783-7",
+   "why_dropped": "duplicate of tuckute-2024-driving-suppressing-language",
+   "from": "search"
+  },
+  {
+   "title": "Brain Diffusion for Visual Exploration: Cortical Discovery using Large Scale Generative Models (BrainDiVE, Luo et al. 2023)",
+   "url": "https://arxiv.org/abs/2306.03089",
+   "why_dropped": "duplicate of luo-2023-braindive",
+   "from": "search"
+  },
+  {
+   "title": "Neural population control via deep image synthesis (Bashivan, Kar & DiCarlo 2019)",
+   "url": "https://doi.org/10.1126/science.aav9436",
+   "why_dropped": "duplicate of bashivan-2019-neural-population-control",
+   "from": "search"
+  },
+  {
+   "title": "Inception loops discover what excites neurons most using deep predictive models (Walker et al. 2019)",
+   "url": "https://doi.org/10.1038/s41593-019-0517-x",
+   "why_dropped": "duplicate of walker-2019-inception-loops",
+   "from": "search"
+  },
+  {
+   "title": "Evolving images for visual neurons using a deep generative network reveals coding principles and neuronal preferences (Ponce et al. 2019)",
+   "url": "https://doi.org/10.1016/j.cell.2019.04.005",
+   "why_dropped": "duplicate of ponce-2019-xdream-evolving-images",
+   "from": "search"
+  },
+  {
+   "title": "Brain-optimised music or sound synthesis against an auditory-cortex encoding model",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6292651/",
+   "why_dropped": "could not verify: no 2019-2026 work found that synthesises sounds or music to maximally drive auditory cortex through an encoding model; the closest (Norman-Haignere & McDermott 2018, model-matched sounds) matches responses rather than maximising them",
+   "from": "search"
+  },
+  {
+   "title": "In silico discovery of representational relationships across visual cortex",
+   "url": "https://arxiv.org/abs/2411.10872",
+   "why_dropped": "duplicate of gifford-2024-relational-neural-control (listed in neuroaesthetics via also)",
+   "from": "search"
+  }
+ ]
+}

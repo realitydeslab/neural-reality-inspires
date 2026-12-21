@@ -1,10 +1,10 @@
 [
  {
   "date": "2026-12-21",
-  "en": "New column: Neural Art, 84 works",
-  "zh": "新栏目：神经艺术，84 件作品",
-  "note_en": "Not only papers: a dedicated column for art made with these technologies. Brainwave music from Alvin Lucier's Music for Solo Performer (1965) and David Rosenboom to brain–computer music interfacing; EEG installations from Nina Sobell and Mariko Mori to Refik Anadol's Melting Memories; Abramović and Dikker's Mutual Gaze, brain operas and synchronised audiences; Pierre Huyghe's works built on Kamitani-lab fMRI reconstruction; living neurons that draw and play (MEART, cellF, Revivification); DeepDream, Distill's feature visualisations and other art made by looking inside networks; connectome art; and paintings, drawings and music by people who use a BCI.",
-  "note_zh": "不只是论文：专门开出一栏，收录用这些技术创作的艺术。从 Alvin Lucier 的 Music for Solo Performer（1965）和 David Rosenboom 到脑机音乐接口的脑波音乐；从 Nina Sobell、森万里子到 Refik Anadol 的 Melting Memories 的 EEG 装置；Abramović 与 Dikker 的相互凝视、脑歌剧与同步的观众；Pierre Huyghe 基于神谷之康实验室 fMRI 重建的作品；会画画、会演奏的活体神经元（MEART、cellF、Revivification）；DeepDream、Distill 的特征可视化等“看进网络内部”的艺术；连接组艺术；以及脑机接口使用者的绘画、素描与音乐。"
+  "en": "New: Neural Art (84 works) and Machine Neuroaesthetics (114 works)",
+  "zh": "新增：神经艺术（84 件）与机器神经美学（114 项）",
+  "note_en": "Two new fields. Neural Art collects art made with these technologies: brainwave music from Alvin Lucier (1965) on, EEG installations and performances, Pierre Huyghe's fMRI-decoded works, living neurons that draw and play, DeepDream and feature visualisation, connectome art, and work by BCI users. Machine Neuroaesthetics uses the neural representations of generative models to find new works, after MIT's Music Discovery (ICLR 2026): 30 papers that discover concepts inside music, speech, image and video generators and steer with them; latent-space instruments from NSynth to Magenta RealTime; open-ended search from Innovation Engines to ASAL; images generated to drive chosen brain regions; and how machines represent beauty, taste and creativity.",
+  "note_zh": "新增两个领域。“神经艺术”收录用这些技术创作的艺术：从 Alvin Lucier（1965）开始的脑波音乐、EEG 装置与表演、Pierre Huyghe 基于 fMRI 解码的作品、会画画会演奏的活体神经元、DeepDream 与特征可视化、连接组艺术，以及脑机接口使用者的创作。“机器神经美学”以 MIT 的 Music Discovery（ICLR 2026）为范例，利用生成模型的神经表征寻找新作品：30 篇在音乐、语音、图像与视频生成模型中发现概念并据此引导生成的论文；从 NSynth 到 Magenta RealTime 的潜空间乐器；从 Innovation Engines 到 ASAL 的开放式搜索；为驱动指定脑区而生成的图像；以及机器如何表征美、品味与创造力。"
  },
  {
   "date": "2026-12-20",

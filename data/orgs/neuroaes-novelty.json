@@ -1,0 +1,131 @@
+{
+ "batch": "neuroaes-novelty",
+ "orgs": [
+  {
+   "id": "clune-lab",
+   "name": "Jeff Clune's Lab (University of British Columbia)",
+   "type": "lab",
+   "fields": [
+    "neuroaesthetics"
+   ],
+   "people": [
+    "Jeff Clune",
+    "Jenny Zhang",
+    "Anh Nguyen (alumnus)"
+   ],
+   "based": "Vancouver, CA",
+   "based_zh": "温哥华，加拿大",
+   "description": "Jeff Clune's group works on open-endedness, quality-diversity and AI-generating algorithms, including foundation models used as judges of what is interesting.",
+   "description_zh": "Jeff Clune 的研究组研究开放性、质量多样性与“能生成 AI 的算法”，包括把基础模型当作“什么有趣”的评判者。",
+   "note": "The line from the Innovation Engine (2015/2016) through QDHF, OMNI and OMNI-EPIC runs through this group. Start with nguyen-2016-innovation-engines, then zhang-2023-omni.",
+   "note_zh": "从 Innovation Engine（2015/2016）到 QDHF、OMNI 和 OMNI-EPIC，这条线都出自该组。先读 nguyen-2016-innovation-engines，再读 zhang-2023-omni。",
+   "known_for": [
+    "Innovation Engines (GECCO 2015, Evolutionary Computation 2016)",
+    "Deep Neural Networks are Easily Fooled (CVPR 2015)",
+    "OMNI (ICLR 2024)",
+    "OMNI-EPIC (ICLR 2025)"
+   ],
+   "url": "https://www.jeffclune.com/"
+  },
+  {
+   "id": "kenneth-stanley",
+   "name": "Kenneth O. Stanley",
+   "type": "researcher",
+   "fields": [
+    "neuroaesthetics"
+   ],
+   "people": [
+    "Kenneth O. Stanley"
+   ],
+   "based": "",
+   "based_zh": "",
+   "description": "Researcher who introduced novelty search with Joel Lehman and co-wrote the book 'Why Greatness Cannot Be Planned'.",
+   "description_zh": "研究者，与 Joel Lehman 一起提出了新颖性搜索，并合著了《Why Greatness Cannot Be Planned》一书。",
+   "note": "The intellectual origin of this sub-field: stop optimising for an objective and search for the interesting. Co-author of ELM, OMNI, QDAIF and ASAL.",
+   "note_zh": "这个子领域的思想源头：不再为目标优化，而是去寻找有趣之物。他也是 ELM、OMNI、QDAIF 与 ASAL 的合著者。",
+   "known_for": [
+    "Novelty search (Evolutionary Computation 2011)",
+    "Why Greatness Cannot Be Planned (2015)",
+    "Evolution through Large Models (2022)"
+   ],
+   "url": "https://www.kenstanley.net/"
+  },
+  {
+   "id": "flowers-lab",
+   "name": "Flowers Lab (Inria)",
+   "type": "lab",
+   "fields": [
+    "neuroaesthetics"
+   ],
+   "people": [
+    "Pierre-Yves Oudeyer",
+    "Mayalen Etcheverry",
+    "Clément Moulin-Frier",
+    "Chris Reinke",
+    "Gautier Hamon"
+   ],
+   "based": "Bordeaux, FR",
+   "based_zh": "波尔多，法国",
+   "description": "Inria team on curiosity-driven learning and intrinsically motivated goal exploration, applied to the automated discovery of patterns and agents in self-organising systems such as Lenia.",
+   "description_zh": "Inria 的研究团队，研究好奇心驱动的学习与内在动机目标探索，并将其用于在 Lenia 等自组织系统中自动发现图案与智能体。",
+   "note": "Pioneered searching Lenia with learned representations. Read reinke-2019-imgep-lenia, etcheverry-2020-holmes and hamon-2024-sensorimotor-lenia.",
+   "note_zh": "率先用学习到的表征去搜索 Lenia。推荐阅读 reinke-2019-imgep-lenia、etcheverry-2020-holmes 和 hamon-2024-sensorimotor-lenia。",
+   "known_for": [
+    "IMGEP automated discovery in Lenia (ICLR 2020)",
+    "HOLMES (NeurIPS 2020)",
+    "Sensorimotor Lenia (Science Advances 2025)"
+   ],
+   "url": "https://flowers.inria.fr/"
+  },
+  {
+   "id": "airl-imperial",
+   "name": "Adaptive & Intelligent Robotics Lab (Imperial College London)",
+   "type": "lab",
+   "fields": [
+    "neuroaesthetics"
+   ],
+   "people": [
+    "Antoine Cully",
+    "Maxence Faldor",
+    "Hannah Janmohamed"
+   ],
+   "based": "London, UK",
+   "based_zh": "伦敦，英国",
+   "description": "Antoine Cully's lab works on quality-diversity algorithms, including unsupervised behaviour descriptors, and applies them to robotics, artificial life and generative models.",
+   "description_zh": "Antoine Cully 的实验室研究质量多样性算法（包括无监督的行为描述子），并把它们用于机器人、人工生命和生成模型。",
+   "note": "Read faldor-2024-leniabreeder and janmohamed-2026-spectral-qd-diffusion, which runs QD inside a diffusion model's activations.",
+   "note_zh": "推荐阅读 faldor-2024-leniabreeder，以及在扩散模型激活空间中运行 QD 的 janmohamed-2026-spectral-qd-diffusion。",
+   "known_for": [
+    "Leniabreeder (ALIFE 2024)",
+    "OMNI-EPIC (ICLR 2025)",
+    "Spectral-Guided Quality-Diversity Diffusion (2026)"
+   ],
+   "url": "https://www.imperial.ac.uk/adaptive-intelligent-robotics/"
+  },
+  {
+   "id": "ritmo-oslo",
+   "name": "RITMO Centre for Interdisciplinary Studies in Rhythm, Time and Motion (University of Oslo)",
+   "type": "lab",
+   "fields": [
+    "neuroaesthetics"
+   ],
+   "people": [
+    "Kyrre Glette",
+    "Björn Þór Jónsson",
+    "Çağrı Erdem",
+    "Stefano Fasciani"
+   ],
+   "based": "Oslo, NO",
+   "based_zh": "奥斯陆，挪威",
+   "description": "University of Oslo centre where Kyrre Glette's group applies quality-diversity and novelty search to sound synthesis and neural audio models.",
+   "description_zh": "奥斯陆大学的研究中心，Kyrre Glette 的团队在这里把质量多样性与新颖性搜索用于声音合成和神经音频模型。",
+   "note": "The main group doing open-ended search for sounds. Read jonsson-2026-sound-innovation-engines first.",
+   "note_zh": "在声音领域做开放式搜索的主要团队。先读 jonsson-2026-sound-innovation-engines。",
+   "known_for": [
+    "Sound Innovation Engines (EvoMUSART 2024; 2026)",
+    "LVNS-RAVE (GECCO 2024 Companion)"
+   ],
+   "url": "https://www.uio.no/ritmo/english/"
+  }
+ ]
+}

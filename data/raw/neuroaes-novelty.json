@@ -1,0 +1,1544 @@
+{
+ "batch": "neuroaes-novelty",
+ "works": [
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "lehman-2011-abandoning-objectives",
+   "title": "Abandoning Objectives: Evolution Through the Search for Novelty Alone",
+   "year": 2011,
+   "authors": "Joel Lehman, Kenneth O. Stanley",
+   "groups": [
+    "kenneth-stanley"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "robot"
+   ],
+   "signals": [
+    "behaviour"
+   ],
+   "description": "The founding paper of novelty search. Instead of rewarding progress towards a goal, the algorithm rewards behaviour that differs from what has been seen before, measured as distance to behaviours seen before. Because there are only so many simple behaviours, the search drifts towards increasing complexity. On deceptive maze-navigation and biped-walking tasks, searching for novelty alone outperformed objective-driven search.",
+   "description_zh": "新颖性搜索的奠基论文。算法不奖励向目标靠近，而是奖励与以往不同的行为，即与历史行为之间的距离。由于简单行为数量有限，追求新颖会自然走向越来越复杂。在具有欺骗性的迷宫导航和双足行走任务上，只追求新颖的搜索反而胜过以目标驱动的搜索。",
+   "idea_en": "Stop aiming at the goal; reward whatever is new, and the goal is often found on the way.",
+   "idea_zh": "别再瞄准目标，只奖励新东西，目标常常在路上被顺带找到。",
+   "method": "Evolutionary search in which fitness is replaced by behavioural novelty, measured in a hand-designed behaviour space against previously seen behaviours.",
+   "method_zh": "进化搜索中用行为新颖性取代适应度，新颖性在人工设计的行为空间里、相对于已见过的行为来衡量。",
+   "note": "Context for this sub-field: here the behaviour space is hand-designed. Every later entry replaces it with a learned representation (a classifier, CLIP, a VLM). No openly licensed image or author video found; the card shows the title.",
+   "note_zh": "这个子领域的背景条目：这里的行为空间是人工设计的，后面的条目都把它换成了学到的表征（分类器、CLIP、VLM）。没有找到开放授权的图片或作者视频，卡片只显示标题。",
+   "keywords": [
+    "novelty search",
+    "open-endedness",
+    "deception",
+    "Why Greatness Cannot Be Planned"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1162/EVCO_a_00025",
+    "arxiv": "",
+    "doi": "10.1162/EVCO_a_00025",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Evolutionary Computation",
+    "title": "Abandoning Objectives: Evolution Through the Search for Novelty Alone"
+   },
+   "source_url": "https://doi.org/10.1162/EVCO_a_00025",
+   "images": [],
+   "verified": "crossref 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "nguyen-2015-fooled",
+   "title": "Deep Neural Networks are Easily Fooled: High Confidence Predictions for Unrecognizable Images",
+   "year": 2015,
+   "date": "2014-12-05",
+   "authors": "Anh Nguyen, Jason Yosinski, Jeff Clune",
+   "groups": [
+    "clune-lab"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Evolutionary search (MAP-Elites with CPPN-encoded images) was run against an ImageNet classifier (AlexNet) to produce images the network labels with 99.99% confidence as a given class, though humans see only patterns. The authors submitted a selection of the evolved images to a selective art competition at the University of Wyoming Art Museum, where they were accepted and displayed.",
+   "description_zh": "研究者让进化搜索（MAP-Elites 加 CPPN 编码的图像）对抗一个 ImageNet 分类网络（AlexNet），生成网络以 99.99% 置信度判为某一类、人眼却只看到花纹的图像。作者把其中一批图像投给怀俄明大学艺术博物馆的一项评审制艺术比赛，作品入选并展出。",
+   "idea_en": "Let a classifier be the only judge, and evolution finds images it loves that no human would name.",
+   "idea_zh": "让分类网络当唯一的评委，进化就会找到它深信不疑、人类却叫不出名字的图像。",
+   "method": "MAP-Elites over ImageNet classes, with the DNN's class confidence as fitness, using CPPN (indirect) and direct image encodings, plus gradient ascent.",
+   "method_zh": "以 DNN 的类别置信度为适应度，在 ImageNet 各类别上运行 MAP-Elites，图像用 CPPN（间接编码）和直接编码表示，另加梯度上升。",
+   "note": "A by-product of this study became the Innovation Engine (next entry): the same loop, read as a machine for producing diverse, recognisable images.",
+   "note_zh": "这项研究的副产品后来发展为 Innovation Engine（见下一条）：同一个循环，被重新理解为批量产出多样、可辨认图像的机器。",
+   "keywords": [
+    "fooling images",
+    "MAP-Elites",
+    "CPPN",
+    "AlexNet",
+    "art museum"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1109/CVPR.2015.7298640",
+    "arxiv": "1412.1897",
+    "doi": "10.1109/CVPR.2015.7298640",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "CVPR 2015",
+    "title": "Deep neural networks are easily fooled: High confidence predictions for unrecognizable images"
+   },
+   "source_url": "https://anhnguyen.me/project/fooling/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=M2IebCN9Ht4",
+    "credit": "Evolving AI Lab"
+   },
+   "images": [
+    {
+     "url": "https://anhnguyen.me/wp-content/uploads/2017/03/diversity_40_images_label.png",
+     "kind": "og",
+     "credit": "Anh Nguyen",
+     "licence": "© Anh Nguyen, from the project page",
+     "source": "https://anhnguyen.me/project/fooling/"
+    }
+   ],
+   "verified": "crossref + arxiv abs + ar5iv full text 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "nguyen-2016-innovation-engines",
+   "title": "Understanding Innovation Engines: Automated Creativity and Improved Stochastic Optimization via Deep Learning",
+   "year": 2016,
+   "authors": "Anh Nguyen, Jason Yosinski, Jeff Clune",
+   "groups": [
+    "clune-lab"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Proposes the Innovation Engine: novelty search in which the hand-made behavioural distance is replaced by a deep network that recognises interesting differences between artefacts. In image space this means the search is pushed to produce new kinds of images (churches, mosques, obelisks) rather than new pixel noise. The journal paper expands the GECCO 2015 conference version and argues the approach could automate endless streams of interesting solutions, including art.",
+   "description_zh": "提出 Innovation Engine：在新颖性搜索中，用一个能识别“有意义差异”的深度网络取代人工设计的行为距离。在图像空间里，这意味着搜索被推向产生新种类的图像（教堂、清真寺、方尖碑），而不是新的像素噪声。期刊版扩展了 GECCO 2015 的会议论文，认为这一方法可以自动产出源源不断的有趣方案，包括艺术。",
+   "idea_en": "Novelty measured in a trained network's eyes is interesting novelty, not static.",
+   "idea_zh": "用训练好的网络的眼睛去衡量新颖，得到的是有意思的新颖，而不是雪花噪点。",
+   "method": "A simplified Innovation Engine in image space: a DNN trained to recognise image categories acts as the judge inside a diversity-generating evolutionary algorithm (MAP-Elites).",
+   "method_zh": "在图像空间中实现简化版 Innovation Engine：一个训练来识别图像类别的 DNN，在产生多样性的进化算法（MAP-Elites）中充当评委。",
+   "note": "Conference version: 'Innovation Engines', GECCO 2015 (doi:10.1145/2739480.2754703). The direct ancestor of WANDER, Lluminate and ASAL. No openly licensed image found; the card shows the title.",
+   "note_zh": "会议版为 GECCO 2015 的《Innovation Engines》（doi:10.1145/2739480.2754703）。它是 WANDER、Lluminate 和 ASAL 的直系祖先。没有找到开放授权的图片，卡片只显示标题。",
+   "keywords": [
+    "Innovation Engine",
+    "novelty search",
+    "MAP-Elites",
+    "CPPN",
+    "automated creativity"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1162/EVCO_a_00189",
+    "arxiv": "",
+    "doi": "10.1162/EVCO_a_00189",
+    "pmid": "27367139",
+    "pmcid": "",
+    "venue": "Evolutionary Computation 24(3)",
+    "title": "Understanding Innovation Engines: Automated Creativity and Improved Stochastic Optimization via Deep Learning"
+   },
+   "source_url": "https://doi.org/10.1162/EVCO_a_00189",
+   "images": [],
+   "verified": "crossref (abstract) 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "reinke-2019-imgep-lenia",
+   "title": "Intrinsically Motivated Discovery of Diverse Patterns in Self-Organizing Systems",
+   "year": 2019,
+   "date": "2019-08-19",
+   "authors": "Chris Reinke, Mayalen Etcheverry, Pierre-Yves Oudeyer",
+   "groups": [
+    "flowers-lab"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "also": [
+    "art"
+   ],
+   "description": "Frames the discovery of self-organising patterns in Lenia, a continuous Game of Life, as automated exploration. A goal-exploration algorithm samples target points in a representation of patterns and searches for parameters that reach them; the representation is learned on the fly by a deep autoencoder. It found diverse patterns as efficiently as a system pre-trained on a hand-made database of patterns identified by human experts.",
+   "description_zh": "把在 Lenia（连续版生命游戏）中发现自组织图案的工作，表述为一个自动探索问题。目标探索算法在图案的表征空间中采样目标点，再寻找能到达这些目标的参数；而这个表征由深度自编码器边探索边学习。它发现多样图案的效率，与一个在人类专家整理的图案库上预训练过的系统相当。",
+   "idea_en": "Let the explorer learn its own picture of what counts as different, and it maps a world of artificial creatures.",
+   "idea_zh": "让探索者自己学会“什么算不同”，它就能测绘出一片人工生命的世界。",
+   "method": "Population-based intrinsically motivated goal exploration (IMGEP) with an incrementally trained VAE goal space and CPPN initial states, in Lenia.",
+   "method_zh": "在 Lenia 中运行基于种群的内在动机目标探索（IMGEP），目标空间由增量训练的 VAE 学得，初始状态由 CPPN 生成。",
+   "keywords": [
+    "Lenia",
+    "IMGEP",
+    "curiosity",
+    "goal space",
+    "autoencoder",
+    "artificial life"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/1908.06663",
+    "arxiv": "1908.06663",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2020",
+    "title": "Intrinsically Motivated Discovery of Diverse Patterns in Self-Organizing Systems"
+   },
+   "source_url": "https://automated-discovery.github.io/",
+   "images": [
+    {
+     "url": "https://automated-discovery.github.io/assets/media/image/png/diversity_statisticspace_animals_adapted.png",
+     "kind": "og",
+     "credit": "Flowers Lab (Inria)",
+     "licence": "© Flowers Lab (Inria), from the project page",
+     "source": "https://automated-discovery.github.io/"
+    }
+   ],
+   "verified": "arxiv abs (comment: ICLR 2020) 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "etcheverry-2020-holmes",
+   "title": "Hierarchically Organized Latent Modules for Exploratory Search in Morphogenetic Systems",
+   "year": 2020,
+   "date": "2020-07-02",
+   "authors": "Mayalen Etcheverry, Clément Moulin-Frier, Pierre-Yves Oudeyer",
+   "groups": [
+    "flowers-lab"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model",
+    "human"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Argues there is no single ground-truth 'interesting diversity': what counts depends on the observer. In Lenia, a single learned embedding biased what was discovered, so HOLMES grows a hierarchy of representation modules and steers exploration towards a user's preferences from a very small amount of feedback.",
+   "description_zh": "论文认为不存在唯一正确的“有趣多样性”，什么算有趣取决于观察者。在 Lenia 中，单一的学习嵌入会让发现结果产生偏向；HOLMES 因此生长出一棵层级化的表征模块树，只需极少的用户反馈，就能把探索引向用户的偏好。",
+   "idea_en": "Diversity is in the eye of the beholder, so give the search many eyes and let a person choose.",
+   "idea_zh": "多样性因观者而异，那就给搜索很多双眼睛，再让人来挑。",
+   "method": "A dynamic, modular architecture that learns a hierarchy of diverse representations without supervision, used as goal spaces for intrinsically motivated goal exploration in Lenia and steered by a little user feedback.",
+   "method_zh": "用一种可动态扩展的模块化架构，无监督地学出一组层级化的多样表征，作为 Lenia 中内在动机目标探索的目标空间，并以少量用户反馈加以引导。",
+   "keywords": [
+    "meta-diversity search",
+    "HOLMES",
+    "Lenia",
+    "discovery assistant"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2007.01195",
+    "arxiv": "2007.01195",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2020 (oral)",
+    "title": "Hierarchically Organized Latent Modules for Exploratory Search in Morphogenetic Systems"
+   },
+   "source_url": "https://mayalenE.github.io/holmes/",
+   "images": [
+    {
+     "url": "https://mayalenE.github.io/holmes/assets/media/image/gif/lenia_explanation.gif",
+     "kind": "og",
+     "credit": "Mayalen Etcheverry",
+     "licence": "© Mayalen Etcheverry, from the project page",
+     "source": "https://mayalenE.github.io/holmes/"
+    }
+   ],
+   "verified": "arxiv abs (journal ref NeurIPS 2020) 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "lehman-2022-elm",
+   "title": "Evolution through Large Models",
+   "year": 2022,
+   "date": "2022-06-17",
+   "authors": "Joel Lehman, Jonathan Gordon, Shawn Jain, Kamal Ndousse, … Kenneth O. Stanley",
+   "groups": [
+    "kenneth-stanley"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [],
+   "description": "Uses a code-trained language model as the mutation operator in genetic programming. Combined with MAP-Elites, ELM generated hundreds of thousands of working Python programs that build walking robots in the Sodarace domain, which the model had never seen in pre-training. The results were then used to train a new conditional model that outputs a suitable walker for a given terrain.",
+   "description_zh": "把一个在代码上训练过的语言模型当作遗传编程里的变异算子。与 MAP-Elites 结合后，ELM 生成了几十万个可运行的 Python 程序，在 Sodarace 环境中造出会走路的机器人，而这个领域从未出现在模型的预训练数据里。这些结果又被用来训练一个新的条件模型，能为给定地形输出合适的行走者。",
+   "idea_en": "A language model makes the kind of edits a human would, which turns evolution into a search through meaningful variations.",
+   "idea_zh": "语言模型会做人类会做的那种修改，于是进化变成了在有意义的变体之间搜索。",
+   "method": "MAP-Elites over Python programs, with code-trained LLMs proposing mutations; archive used to fine-tune a terrain-conditioned generator.",
+   "method_zh": "在 Python 程序上运行 MAP-Elites，由在代码上训练的 LLM 提出变异；再用得到的档案微调一个以地形为条件的生成器。",
+   "note": "The LLM-as-variation-operator idea behind QDAIF, OMNI-EPIC, Lluminate and WANDER.",
+   "note_zh": "“用 LLM 做变异算子”的思路由此而来，后来的 QDAIF、OMNI-EPIC、Lluminate 和 WANDER 都沿用了它。",
+   "keywords": [
+    "ELM",
+    "Sodarace",
+    "MAP-Elites",
+    "LLM mutation",
+    "open-endedness"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2206.08896",
+    "arxiv": "2206.08896",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Evolution through Large Models"
+   },
+   "source_url": "https://openai.com/index/evolution-through-large-models/",
+   "images": [
+    {
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/e4e06b94-2272-464c-64f454546ce9/e24e3da6c5f8222281c2ffd2cf1ea422/image-94.webp?w=1600&h=900&fit=fill",
+     "kind": "og",
+     "credit": "OpenAI",
+     "licence": "© OpenAI, from the project page",
+     "source": "https://openai.com/index/evolution-through-large-models/"
+    }
+   ],
+   "verified": "arxiv abs + openai page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "zhang-2023-omni",
+   "title": "OMNI: Open-endedness via Models of human Notions of Interestingness",
+   "year": 2023,
+   "date": "2023-06-02",
+   "authors": "Jenny Zhang, Joel Lehman, Kenneth Stanley, Jeff Clune",
+   "groups": [
+    "clune-lab",
+    "kenneth-stanley"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "signals": [],
+   "description": "Uses a foundation model as a 'model of interestingness': because it has read what humans write about what they find interesting or boring, it can judge which of countless learnable tasks are worthwhile and novel. Focusing an agent on tasks that are both learnable and interesting improved open-ended learning over uniform task sampling or learning progress alone.",
+   "description_zh": "把基础模型当作“有趣性模型”：它读过人类写下的、关于什么有趣什么无聊的大量文字，因此能在无数可学的任务中判断哪些既有价值又新颖。让智能体专注于既可学又有趣的任务，开放式学习的效果优于均匀抽样任务或只看学习进度。",
+   "idea_en": "A foundation model has absorbed what people find interesting; use it as the compass of open-ended search.",
+   "idea_zh": "基础模型吸收了人类觉得什么有趣，就拿它当开放式搜索的指南针。",
+   "method": "An LLM prompted with the list of mastered tasks picks which new tasks are interesting, combined with learning-progress curricula in Crafter, BabyAI and AI2-THOR.",
+   "method_zh": "把已掌握的任务列表交给 LLM，由它挑出有趣的新任务，再结合基于学习进度的课程，在 Crafter、BabyAI 和 AI2-THOR 中实验。",
+   "keywords": [
+    "OMNI",
+    "model of interestingness",
+    "auto-curriculum",
+    "open-endedness"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2306.01711",
+    "arxiv": "2306.01711",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2024",
+    "title": "OMNI: Open-endedness via Models of human Notions of Interestingness"
+   },
+   "source_url": "https://www.jennyzhangzt.com/omni/",
+   "video": {
+    "url": "https://data.jennyzhangzt.com/omni_video.mp4",
+    "credit": "Jenny Zhang"
+   },
+   "images": [
+    {
+     "url": "https://data.jennyzhangzt.com/omni_architecture.png",
+     "kind": "og",
+     "credit": "Jenny Zhang",
+     "licence": "© Jenny Zhang, from the project page",
+     "source": "https://www.jennyzhangzt.com/omni/"
+    }
+   ],
+   "verified": "arxiv abs + project page (ICLR 2024) 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "bradley-2023-qdaif",
+   "title": "Quality-Diversity through AI Feedback",
+   "year": 2023,
+   "date": "2023-10-19",
+   "authors": "Herbie Bradley, Andrew Dai, Hannah Teufel, Jenny Zhang, … Joel Lehman",
+   "groups": [
+    "clune-lab",
+    "kenneth-stanley"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm"
+   ],
+   "signals": [],
+   "description": "QDAIF runs quality-diversity search on creative writing, with language models both writing variations and judging quality and diversity (for example opinions, a story's genre or ending, and poetry). It covered more of the search space with high-quality samples than non-QD controls, and human evaluation showed reasonable agreement with the AI feedback.",
+   "description_zh": "QDAIF 在创意写作上运行质量多样性搜索：语言模型既负责写出变体，也负责评判质量和多样性（例如观点、故事的类型或结局，以及诗歌）。与非 QD 的对照相比，它用高质量样本覆盖了更多搜索空间；人工评估表明 AI 反馈与人的判断大体一致。",
+   "idea_en": "When nobody can write down 'good' or 'different' for a poem, ask a language model to judge both.",
+   "idea_zh": "一首诗的“好”与“不同”没人写得出公式，那就让语言模型来同时评判两者。",
+   "method": "MAP-Elites with LMX (language-model crossover) for variation and LM prompts that score quality and place each text on diversity axes.",
+   "method_zh": "MAP-Elites 用 LMX（语言模型交叉）产生变体，再用提示让语言模型给质量打分，并把每段文字放到多样性坐标轴上。",
+   "keywords": [
+    "QDAIF",
+    "quality-diversity",
+    "AI feedback",
+    "creative writing",
+    "MAP-Elites"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2310.13032",
+    "arxiv": "2310.13032",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2024",
+    "title": "Quality-Diversity through AI Feedback"
+   },
+   "source_url": "https://qdaif.github.io/",
+   "video": {
+    "url": "https://qdaif.github.io/video/qdaif.mp4",
+    "credit": "QDAIF authors"
+   },
+   "images": [
+    {
+     "url": "https://qdaif.github.io/img/qdaif_paper.png",
+     "kind": "og",
+     "credit": "QDAIF authors",
+     "licence": "© QDAIF authors, from the project page",
+     "source": "https://qdaif.github.io/"
+    }
+   ],
+   "verified": "arxiv abs + project page (ICLR 2024) 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "https://github.com/ld-ing/qdhf",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "ding-2023-qdhf",
+   "title": "Quality Diversity through Human Feedback: Towards Open-Ended Diversity-Driven Optimization",
+   "year": 2023,
+   "date": "2023-10-18",
+   "authors": "Li Ding, Jenny Zhang, Jeff Clune, Lee Spector, Joel Lehman",
+   "groups": [
+    "clune-lab"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model",
+    "human"
+   ],
+   "signals": [
+    "activations",
+    "behaviour"
+   ],
+   "description": "Instead of hand-crafting the axes along which solutions should differ, QDHF learns them from human judgements of similarity, Applied to latent space illumination of a text-to-image diffusion model, it substantially increased the diversity of generated images, and users preferred the results.",
+   "description_zh": "QDHF 不再人工设定方案之间该沿哪些轴区分，而是从人类的相似性判断中学出这些轴。用在文生图扩散模型的潜空间照明上，它显著提高了生成图像的多样性，用户研究也更偏爱它的结果。",
+   "idea_en": "Ask people which images look alike, and learn the space in which to seek difference.",
+   "idea_zh": "问人哪些图看起来相似，由此学出应该在哪个空间里寻找差异。",
+   "method": "Diversity metrics progressively inferred from human similarity judgements, then used as the measures of a quality-diversity search over a diffusion model's latent space.",
+   "method_zh": "从人类的相似性判断中逐步推断多样性度量，再用作质量多样性搜索的度量，在扩散模型的潜空间中搜索。",
+   "keywords": [
+    "QDHF",
+    "quality-diversity",
+    "human feedback",
+    "latent space illumination",
+    "Stable Diffusion"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2310.12103",
+    "arxiv": "2310.12103",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2024",
+    "title": "Quality Diversity through Human Feedback: Towards Open-Ended Diversity-Driven Optimization"
+   },
+   "source_url": "https://github.com/ld-ing/qdhf",
+   "images": [
+    {
+     "url": "https://opengraph.githubassets.com/a5c64c0e07b2016bcdc58b588a0b383082cb5ff572236368e126dc0de88b7c88/ld-ing/qdhf",
+     "kind": "og",
+     "credit": "Li Ding (GitHub repository)",
+     "licence": "© Li Ding (GitHub repository), from the project page",
+     "source": "https://github.com/ld-ing/qdhf"
+    }
+   ],
+   "note": "The project page named in the paper (liding.info/qdhf) did not resolve on 2026-12-21; the repository's preview card is used instead.",
+   "note_zh": "论文中给出的项目页（liding.info/qdhf）在 2026-12-21 无法访问，这里改用代码仓库的预览图。",
+   "verified": "arxiv abs (comment: ICML 2024) + github 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "richardson-2023-conceptlab",
+   "title": "ConceptLab: Creative Concept Generation using VLM-Guided Diffusion Prior Constraints",
+   "year": 2023,
+   "date": "2023-08-03",
+   "authors": "Elad Richardson, Kfir Goldberg, Yuval Alaluf, Daniel Cohen-Or",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "multimodal-model",
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Poses 'creative text-to-image generation': inventing a new member of a broad category, such as a pet unlike any existing pet. The concept is optimised in the output space of a diffusion prior under constraints that keep it in the category but away from known members; a question-answering vision-language model keeps naming what the result resembles and adds that as a new constraint, pushing towards ever more unique creations.",
+   "description_zh": "提出“创意文生图”任务：为一个宽泛类别发明一个新成员，比如一种不同于任何现有宠物的宠物。新概念在扩散先验的输出空间中优化，约束它留在该类别内、同时远离已知成员；一个问答式视觉语言模型不断说出结果像什么，并把它加为新的约束，把生成推向越来越独特的造物。",
+   "idea_en": "Keep asking a VLM 'what does this look like?' and forbid the answer, until it looks like nothing that exists.",
+   "idea_zh": "不断问 VLM“这像什么？”，再把答案禁掉，直到它不像任何已有之物。",
+   "method": "Optimise a new concept in the output space of a diffusion prior under positive and adaptively added negative constraints, with a question-answering VLM proposing the negatives.",
+   "method_zh": "在扩散先验的输出空间中，按正约束与自适应添加的负约束优化新概念，负约束由问答式 VLM 提出。",
+   "keywords": [
+    "creative generation",
+    "diffusion prior",
+    "VLM",
+    "negative constraints",
+    "new concepts"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2308.02669",
+    "arxiv": "2308.02669",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "ConceptLab: Creative Concept Generation using VLM-Guided Diffusion Prior Constraints"
+   },
+   "source_url": "https://kfirgoldberg.github.io/ConceptLab/",
+   "video": {
+    "url": "https://kfirgoldberg.github.io/ConceptLab/static/figures/conceptlab.mp4",
+    "credit": "ConceptLab authors"
+   },
+   "images": [
+    {
+     "url": "https://kfirgoldberg.github.io/ConceptLab/static/images/og_tag_header_image.jpg",
+     "kind": "og",
+     "credit": "ConceptLab authors",
+     "licence": "© ConceptLab authors, from the project page",
+     "source": "https://kfirgoldberg.github.io/ConceptLab/"
+    }
+   ],
+   "note": "Not an evolutionary search, but the same logic in one optimisation: a model's representation of the known is used to steer away from it.",
+   "note_zh": "它不是进化搜索，但在一次优化里体现了同样的逻辑：用模型对“已知”的表征来避开已知。",
+   "verified": "arxiv abs + project page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "faldor-2024-omni-epic",
+   "title": "OMNI-EPIC: Open-endedness via Models of human Notions of Interestingness with Environments Programmed in Code",
+   "year": 2024,
+   "date": "2024-05-24",
+   "authors": "Maxence Faldor, Jenny Zhang, Antoine Cully, Jeff Clune",
+   "groups": [
+    "clune-lab",
+    "airl-imperial"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm",
+    "robot"
+   ],
+   "signals": [],
+   "description": "Extends OMNI so that foundation models write the code of each next environment and its reward function, choosing tasks that are learnable for the current agent and interesting (worthwhile and novel) relative to an archive of past tasks. In long runs it generated a branching tree of widely different tasks and variations of similar ones, and adapted task difficulty to reinforcement-learning agents' progress.",
+   "description_zh": "在 OMNI 的基础上更进一步：由基础模型直接写出下一个环境及其奖励函数的代码，挑选当前智能体学得会、且相对于历史任务档案而言有趣（有价值又新颖）的任务。在长时间运行中，它生成了一棵不断分叉的任务树，既有截然不同的目标，也有同类任务的有趣变体，并能根据强化学习智能体的进度调整难度。",
+   "idea_en": "A model that knows what humans find interesting writes an endless sequence of new worlds in code.",
+   "idea_zh": "一个懂得人类觉得什么有趣的模型，用代码写出一个接一个、永无止境的新世界。",
+   "method": "Foundation models propose the next task, write its environment and reward code, and judge interestingness against an archive of learned and failed tasks; RL agents then train on it in simulation.",
+   "method_zh": "基础模型提出下一个任务，写出环境与奖励代码，并对照已学会和失败的任务档案判断是否有趣；随后强化学习智能体在仿真中训练。",
+   "keywords": [
+    "OMNI-EPIC",
+    "open-endedness",
+    "environment generation",
+    "model of interestingness"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2405.15568",
+    "arxiv": "2405.15568",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2025",
+    "title": "OMNI-EPIC: Open-endedness via Models of human Notions of Interestingness with Environments Programmed in Code"
+   },
+   "source_url": "https://omni-epic.vercel.app/",
+   "images": [
+    {
+     "url": "https://omni-epic.vercel.app/main.png",
+     "kind": "og",
+     "credit": "OMNI-EPIC authors",
+     "licence": "© OMNI-EPIC authors, from the project page",
+     "source": "https://omni-epic.vercel.app/"
+    },
+    {
+     "url": "https://arxiv.org/html/2405.15568v3/results_long_run.png",
+     "kind": "figure",
+     "credit": "Faldor et al. 2024, arXiv:2405.15568, Fig. 2",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://arxiv.org/html/2405.15568"
+    }
+   ],
+   "note": "The artefacts here are tasks and worlds rather than images or sounds; included as the clearest case of a foundation model acting as the judge of novelty.",
+   "note_zh": "这里的产物是任务与世界，而非图像或声音；收录它，是因为它最清楚地展示了基础模型如何充当新颖性的评判者。",
+   "verified": "arxiv abs + project page (ICLR 2025) 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "faldor-2024-leniabreeder",
+   "title": "Toward Artificial Open-Ended Evolution within Lenia using Quality-Diversity",
+   "year": 2024,
+   "date": "2024-06-06",
+   "authors": "Maxence Faldor, Antoine Cully",
+   "groups": [
+    "airl-imperial"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "also": [
+    "art"
+   ],
+   "description": "Leniabreeder combines quality-diversity algorithms with Lenia to evolve populations of lifelike, self-organising autonomous patterns. Diversity can be defined by hand (for example colour or speed) or unsupervised, as positions in the latent space of an autoencoder trained on the patterns themselves; the unsupervised runs showed sustained growth of diversity and complexity.",
+   "description_zh": "Leniabreeder 把质量多样性算法与 Lenia 结合，演化出一群群栩栩如生、可自组织的自主图案。多样性既可以人工定义（如颜色或速度），也可以无监督地定义为图案在自编码器潜空间中的位置，而这个自编码器就是在这些图案上训练的；无监督的运行显示出多样性与复杂性的持续增长。",
+   "idea_en": "Breed artificial creatures by asking only that each one look different, in a space the system learns itself.",
+   "idea_zh": "只要求每只人工生物“看起来不同”，而“不同”由系统自己学出来，就能培育出一整个物种谱系。",
+   "method": "MAP-Elites and AURORA in Lenia, with an encoder trained on pattern snapshots giving the unsupervised descriptors (mean latent trajectory).",
+   "method_zh": "在 Lenia 中运行 MAP-Elites 和 AURORA，用在图案快照上训练的编码器给出无监督描述子（潜轨迹的均值）。",
+   "keywords": [
+    "Leniabreeder",
+    "Lenia",
+    "quality-diversity",
+    "AURORA",
+    "open-ended evolution"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2406.04235",
+    "arxiv": "2406.04235",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ALIFE 2024",
+    "title": "Toward Artificial Open-Ended Evolution within Lenia using Quality-Diversity"
+   },
+   "source_url": "https://leniabreeder.github.io/",
+   "video": {
+    "url": "https://leniabreeder.github.io/static/experiments/me/pos_linear_velocity_avg/video/0971.mp4",
+    "credit": "Leniabreeder authors"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2406.04235v1/me.png",
+     "kind": "figure",
+     "credit": "Faldor & Cully 2024, arXiv:2406.04235, Fig. 3",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2406.04235"
+    }
+   ],
+   "verified": "arxiv abs (comment: ALife conference) + project page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "hamon-2024-sensorimotor-lenia",
+   "title": "Discovering sensorimotor agency in cellular automata using diversity search",
+   "year": 2025,
+   "date": "2024-02-14",
+   "authors": "Gautier Hamon, Mayalen Etcheverry, Bert Wang-Chak Chan, Clément Moulin-Frier, Pierre-Yves Oudeyer",
+   "groups": [
+    "flowers-lab"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [],
+   "also": [
+    "art"
+   ],
+   "description": "Searches Lenia-like cellular automata for environment rules that self-organise 'individuals' from nothing: localised structures that move, keep their integrity and react coherently to obstacles. Combining diversity search, curriculum learning and gradient descent, the method systematically found such primitive agents, which generalised to changes of scale, random updates and perturbations not seen during training.",
+   "description_zh": "在类 Lenia 的元胞自动机中搜索能从无到有自组织出“个体”的环境规则：这些局部结构能移动、保持身体完整，并对障碍物做出协调的反应。方法结合了多样性搜索、课程学习和梯度下降，系统地找到了这类原始智能体；它们对尺度变化、随机更新以及训练中未见过的扰动都表现出很强的泛化能力。",
+   "idea_en": "Search a universe's rules for diversity, and creatures with a body and a sense of the world fall out.",
+   "idea_zh": "在宇宙规则里搜索多样性，带着身体与感知的小生物就自己冒了出来。",
+   "method": "IMGEP goal sampling over creature positions with obstacles, differentiable Lenia rules optimised by backpropagation along a curriculum.",
+   "method_zh": "以生物到达的位置为目标空间、加入障碍物进行 IMGEP 目标采样，并沿课程用反向传播优化可微的 Lenia 规则。",
+   "note": "Diversity is measured in a hand-chosen goal space (positions), not a learned one; included for its striking open-ended results and video.",
+   "note_zh": "这里的多样性是在人工选定的目标空间（位置）中衡量的，而不是学出来的；收录它是因为结果和视频都很惊人。",
+   "keywords": [
+    "Sensorimotor Lenia",
+    "agency",
+    "cellular automata",
+    "diversity search",
+    "IMGEP"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1126/sciadv.adp0834",
+    "arxiv": "2402.10236",
+    "doi": "10.1126/sciadv.adp0834",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Science Advances 11(44)",
+    "title": "Discovering sensorimotor agency in cellular automata using diversity search"
+   },
+   "source_url": "https://developmentalsystems.org/sensorimotor-lenia/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mSy4z8nDLno",
+    "credit": "Bert Chan (Azul)"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2402.10236v1/System_fig1.png",
+     "kind": "figure",
+     "credit": "Hamon et al. 2024, arXiv:2402.10236, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2402.10236"
+    },
+    {
+     "url": "https://developmentalsystems.org/sensorimotor-lenia/public/crea1.png",
+     "kind": "og",
+     "credit": "Flowers Lab (Inria)",
+     "licence": "© Flowers Lab (Inria), from the project page",
+     "source": "https://developmentalsystems.org/sensorimotor-lenia/"
+    }
+   ],
+   "verified": "crossref + arxiv abs 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "hughes-2024-open-endedness-asi",
+   "title": "Open-Endedness is Essential for Artificial Superhuman Intelligence",
+   "year": 2024,
+   "date": "2024-06-06",
+   "authors": "Edward Hughes, Michael Dennis, Jack Parker-Holder, Feryal Behbahani, … Tim Rocktäschel",
+   "kind": "review",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [],
+   "description": "A position paper from Google DeepMind authors that defines open-endedness relative to an observer: a system is open-ended if it keeps producing artefacts that are both novel and learnable to that observer. It argues that the ingredients are now in place to build such systems on top of foundation models, and examines the safety implications.",
+   "description_zh": "一篇来自 Google DeepMind 作者的立场论文，相对于观察者来定义开放性：如果一个系统不断产出对该观察者而言既新颖又可学的产物，它就是开放的。论文认为在基础模型之上构建这类系统的条件已经具备，并讨论了其安全影响。",
+   "idea_en": "Open-ended means: forever new, yet still learnable, to someone watching.",
+   "idea_zh": "所谓开放，就是对旁观者而言永远新颖、却又始终可学。",
+   "method": "Formal definition via an observer's predictive model and rate-distortion view, illustrated with examples; no experiments.",
+   "method_zh": "通过观察者的预测模型与率失真视角给出形式化定义，并以例子说明；没有实验。",
+   "note": "Context, not a system. Useful for the vocabulary (novelty × learnability) that later art-search papers adopt.",
+   "note_zh": "这是背景文献，不是系统。它提供的“新颖 × 可学”这套词汇被后来的艺术搜索论文沿用。",
+   "keywords": [
+    "open-endedness",
+    "position paper",
+    "novelty",
+    "learnability",
+    "ASI"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2406.04268",
+    "arxiv": "2406.04268",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Open-Endedness is Essential for Artificial Superhuman Intelligence"
+   },
+   "source_url": "https://arxiv.org/abs/2406.04268",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2406.04268v1/assets/OE_AIS_Final.png",
+     "kind": "figure",
+     "credit": "Hughes et al. 2024, arXiv:2406.04268, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2406.04268"
+    }
+   ],
+   "verified": "arxiv abs 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "https://github.com/SakanaAI/asal",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "kumar-2024-asal",
+   "title": "Automating the Search for Artificial Life with Foundation Models",
+   "year": 2024,
+   "date": "2024-12-23",
+   "authors": "Akarsh Kumar, Chris Lu, Louis Kirsch, Yujin Tang, … David Ha",
+   "groups": [
+    "sakana-ai"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "multimodal-model",
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "also": [
+    "art"
+   ],
+   "description": "ASAL uses a vision-language foundation model (CLIP) to watch the videos of artificial-life simulations and search their parameters in three ways: for a target described in words, for simulations that keep producing novelty over time, and to illuminate a whole space of diverse simulations. Across Boids, Particle Life, Game of Life, Lenia and Neural Cellular Automata it discovered previously unseen Lenia and Boids lifeforms and cellular automata as open-ended as Conway's Game of Life.",
+   "description_zh": "ASAL 让一个视觉语言基础模型（CLIP）去“观看”人工生命模拟的视频，并以三种方式搜索参数：寻找符合文字描述的目标，寻找随时间不断产生新颖性的模拟，以及照亮整个多样化的模拟空间。在 Boids、Particle Life、Game of Life、Lenia 和神经元胞自动机上，它发现了前所未见的 Lenia 与 Boids 生命形态，以及与 Conway 生命游戏一样开放的元胞自动机。",
+   "idea_en": "Let a foundation model watch simulated worlds and say which ones are new, and it maps the space of possible life.",
+   "idea_zh": "让基础模型观看模拟出来的世界、说出哪些是新的，它就能为“可能的生命”绘制地图。",
+   "method": "Search over simulation parameters with objectives computed in a vision-language embedding space: alignment with a text prompt, novelty over time within a rollout, and diversity across a set of simulations.",
+   "method_zh": "在视觉语言嵌入空间中计算目标并搜索模拟参数：与文字提示对齐、单次模拟内随时间的新颖性，以及一组模拟之间的多样性。",
+   "note": "The clearest current example of searching a model's representation space for new artefacts. Code is open.",
+   "note_zh": "目前最清楚的例子：在模型的表征空间里搜索新造物。代码开源。",
+   "keywords": [
+    "ASAL",
+    "artificial life",
+    "CLIP",
+    "Lenia",
+    "Particle Life",
+    "illumination"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2412.17799",
+    "arxiv": "2412.17799",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Automating the Search for Artificial Life with Foundation Models"
+   },
+   "source_url": "https://pub.sakana.ai/asal/",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2412.17799v2/atlas_lenia_compressed.png",
+     "kind": "figure",
+     "credit": "Kumar et al. 2024, arXiv:2412.17799, Fig. 6",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2412.17799"
+    },
+    {
+     "url": "https://arxiv.org/html/2412.17799v2/teaser.png",
+     "kind": "figure",
+     "credit": "Kumar et al. 2024, arXiv:2412.17799, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2412.17799"
+    }
+   ],
+   "verified": "arxiv abs + Sakana project page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "guo-2024-lvns-rave",
+   "title": "LVNS-RAVE: Diversified audio generation with RAVE and Latent Vector Novelty Search",
+   "year": 2024,
+   "date": "2024-04-22",
+   "authors": "Jinyue Guo, Anna-Maria Christodoulou, Balint Laczko, Kyrre Glette",
+   "groups": [
+    "ritmo-oslo"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "audio-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Runs novelty search directly in the latent space of RAVE, a neural audio generator, and uses the embeddings of VGGish, a pretrained audio classifier, to judge how novel each sound is. Experiments with several pretrained RAVE models produced diversified, novel audio samples, and the mutation parameters give musicians control over how the generation process behaves.",
+   "description_zh": "直接在神经音频生成器 RAVE 的潜空间中进行新颖性搜索，并用预训练音频分类器 VGGish 的嵌入来判断每段声音有多新颖。用多个预训练 RAVE 模型做的实验产生了多样而新颖的音频样本，变异参数则让音乐人可以控制生成过程的走向。",
+   "idea_en": "Wander a sound model's latent space and keep only what another model hears as new.",
+   "idea_zh": "在声音模型的潜空间里漫游，只保留另一个模型听来是新的东西。",
+   "method": "Latent Vector Novelty Search: mutate RAVE latent vectors, score novelty by distance in VGGish embedding space to an archive.",
+   "method_zh": "潜向量新颖性搜索：变异 RAVE 的潜向量，以与档案在 VGGish 嵌入空间中的距离衡量新颖性。",
+   "note": "No openly licensed figure (arXiv HTML unavailable, ACM version not open) or author video found; the card shows the title.",
+   "note_zh": "没有找到开放授权的图（arXiv 无 HTML 版，ACM 版本非开放）或作者视频，卡片只显示标题。",
+   "keywords": [
+    "RAVE",
+    "VGGish",
+    "novelty search",
+    "latent space",
+    "sound design"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2404.14063",
+    "arxiv": "2404.14063",
+    "doi": "10.1145/3638530.3654432",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "GECCO 2024 Companion",
+    "title": "LVNS-RAVE: Diversified audio generation with RAVE and Latent Vector Novelty Search"
+   },
+   "source_url": "https://arxiv.org/abs/2404.14063",
+   "images": [],
+   "verified": "arxiv abs + crossref 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "https://github.com/joel-simon/lluminate",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "simon-2025-lluminate",
+   "title": "Lluminate",
+   "year": 2025,
+   "date": "2025-03",
+   "authors": "Joel Simon",
+   "groups": [
+    "joel-simon"
+   ],
+   "kind": "tool",
+   "status": "other",
+   "systems": [
+    "llm",
+    "multimodal-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "An open-source evolutionary algorithm that uses a reasoning LLM (o3-mini) to create and mutate artefacts, injects one of seven formal creative strategies (Oblique Strategies, conceptual blending, SCAMPER and others) into each prompt, and keeps the artefacts that are most novel in CLIP embedding space. Novelty is the average cosine distance to the three nearest neighbours; in a 60-generation run it rose quickly for 15 generations and then kept growing. Demonstrated on image prompts rendered with Flux-dev, p5.js clocks, shaders and web pages.",
+   "description_zh": "一个开源的进化算法：用推理型 LLM（o3-mini）创作并变异作品，在每次提示中注入七种创意策略之一（Oblique Strategies、概念整合、SCAMPER 等），并保留在 CLIP 嵌入空间里最新颖的作品。新颖性取与最近三个邻居的平均余弦距离；在一次 60 代的运行中，新颖性前 15 代迅速上升，之后仍稳步增长。演示领域包括用 Flux-dev 渲染的图像提示、p5.js 时钟、着色器和网页。",
+   "idea_en": "Give an LLM Brian Eno's cards and a CLIP-space novelty score, and it keeps inventing.",
+   "idea_zh": "给 LLM 一副 Brian Eno 的“迂回策略”卡片和一个 CLIP 空间的新颖性分数，它就会不停地发明。",
+   "method": "Population loop: summarise population, sample a creative strategy, mutate or create with o3-mini, embed with CLIP, keep the most novel (k=3 nearest-neighbour cosine distance).",
+   "method_zh": "种群循环：总结当前种群，抽取一种创意策略，用 o3-mini 变异或新建作品，用 CLIP 嵌入，保留最新颖者（k=3 最近邻余弦距离）。",
+   "note": "Artist-researcher's project write-up, not peer-reviewed; the date is inferred from experiment folders dated 3–4 March 2025.",
+   "note_zh": "艺术家兼研究者的项目文章，未经同行评审；日期根据 2025 年 3 月 3–4 日的实验文件夹推断。",
+   "keywords": [
+    "Lluminate",
+    "novelty search",
+    "CLIP",
+    "creative strategies",
+    "Oblique Strategies",
+    "LLM evolution"
+   ],
+   "source_url": "https://www.joelsimon.net/lluminate",
+   "images": [
+    {
+     "url": "https://joelsimon.net/lluminate/preview-2.webp",
+     "kind": "og",
+     "credit": "Joel Simon",
+     "licence": "© Joel Simon, from the project page",
+     "source": "https://www.joelsimon.net/lluminate"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "baid-2025-asal-plus-plus",
+   "title": "Guiding Evolution of Artificial Life Using Vision-Language Models",
+   "year": 2025,
+   "date": "2025-09-26",
+   "authors": "Nikhil Baid, Hannah Erlebach, Paul Hellegouarch, Frederico Wieser",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "multimodal-model",
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "also": [
+    "art"
+   ],
+   "description": "ASAL++ adds a second foundation model to ASAL: after each round, Gemma-3 watches the simulation's visual history and proposes the next evolutionary target in words, so targets grow more complex over time. In Lenia, evolving towards one new prompt at a time gave more visual novelty, while evolving towards the whole sequence of prompts gave more coherent, interpretable evolutionary sequences.",
+   "description_zh": "ASAL++ 在 ASAL 之上加了第二个基础模型：每轮结束后，Gemma-3 观看模拟的视觉历史，用文字提出下一个进化目标，于是目标随时间变得越来越复杂。在 Lenia 中，每次朝一个新提示进化能带来更多视觉新颖性，而朝整串提示进化则得到更连贯、更好解释的进化序列。",
+   "idea_en": "One model judges, another dreams up the next thing to become: a story of evolution written as it happens.",
+   "idea_zh": "一个模型负责评判，另一个模型构想下一步要变成什么：一部边发生边书写的进化史。",
+   "method": "ASAL CLIP-alignment search in Lenia with Gemma-3 generating new target prompts from rollout videos (EST vs ETT strategies).",
+   "method_zh": "在 Lenia 中进行 ASAL 式的 CLIP 对齐搜索，由 Gemma-3 根据模拟视频生成新的目标提示（比较 EST 与 ETT 两种策略）。",
+   "keywords": [
+    "ASAL++",
+    "Lenia",
+    "Gemma-3",
+    "CLIP",
+    "open-ended evolution"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2509.22447",
+    "arxiv": "2509.22447",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ALIFE 2025 (MIT Press)",
+    "title": "Guiding Evolution of Artificial Life Using Vision-Language Models"
+   },
+   "source_url": "https://arxiv.org/abs/2509.22447",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2509.22447v1/Experiments/Figures/PLACEHOLDER_Tree_of_life_caterpillar_lenia.png",
+     "kind": "figure",
+     "credit": "Baid et al. 2025, arXiv:2509.22447, Fig. 5",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2509.22447"
+    }
+   ],
+   "verified": "arxiv abs (comment: accepted to ALIFE 2025) 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "artiles-2025-cultural-alien-sampler",
+   "title": "Cultural Alien Sampler: Open-ended art generation balancing originality and coherence",
+   "year": 2025,
+   "date": "2025-10-21",
+   "authors": "Alejandro H. Artiles, Hiromu Yakura, Levin Brinkmann, Mar Canet Sola, … Iyad Rahwan",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm",
+    "vision-model",
+    "human"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "An open-ended art agent picks concept combinations using two GPT-2 models fine-tuned on WikiArt concepts: one scores whether concepts plausibly co-occur in an artwork, the other how typical the combination is within artists' bodies of work. It targets combinations that are coherent but culturally atypical; in a human evaluation (N = 100) it beat random selection and GPT-4o and matched art students on perceived originality and harmony.",
+   "description_zh": "一个开放式艺术智能体用两个在 WikiArt 概念上微调的 GPT-2 模型来挑选概念组合：一个判断这些概念能否合理地出现在同一件作品里，另一个判断这种组合在艺术家作品中有多常见。它专找协调却在文化上不典型的组合；在一项人类评估（N = 100）中，它胜过随机选择和 GPT-4o，在感知原创性与和谐度上与艺术学生相当。",
+   "idea_en": "Be coherent like an artist but atypical for the culture: a model of convention used to leave it.",
+   "idea_zh": "像艺术家一样协调，却又偏离文化的常规：用一个关于惯例的模型去离开惯例。",
+   "method": "Concept selection scored by a Concept Coherence Model and a Cultural Context Model (fine-tuned GPT-2), prompts composed by GPT-4o, images from a text-to-image model, novelty fed back across iterations.",
+   "method_zh": "由概念协调模型与文化语境模型（微调的 GPT-2）为概念选择打分，GPT-4o 组合提示，文生图模型出图，新颖性在迭代中反馈。",
+   "keywords": [
+    "Cultural Alien Sampler",
+    "open-ended art",
+    "originality",
+    "coherence",
+    "WikiArt"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2510.20849",
+    "arxiv": "2510.20849",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2025 Creative AI Track",
+    "title": "Cultural Alien Sampler: Open-ended art generation balancing originality and coherence"
+   },
+   "source_url": "https://arxiv.org/abs/2510.20849",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2510.20849v1/fig1_small.png",
+     "kind": "figure",
+     "credit": "Artiles et al. 2025, arXiv:2510.20849, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2510.20849"
+    }
+   ],
+   "verified": "arxiv abs (comment: NeurIPS 2025 Creative AI Track) 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "inch-2025-wander",
+   "title": "Evolve to Inspire: Novelty Search for Diverse Image Generation",
+   "year": 2025,
+   "date": "2025-11-01",
+   "authors": "Alex Inch, Passawis Chaiyapattanaporn, Yuchen Zhu, Yuan Lu, … Davide Paglieri",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "llm",
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "WANDER generates a diverse set of images from a single prompt by evolving the prompt itself: GPT-4o-mini mutates and recombines prompts, FLUX-dev renders them, and CLIP image embeddings measure novelty. 'Emitters' steer the search into distinct regions of prompt space; WANDER significantly outperformed evolutionary prompt-optimisation baselines on diversity, and the diversity score kept rising until about the 100th generation.",
+   "description_zh": "WANDER 通过进化提示词本身，从一个提示出发生成一组多样的图像：GPT-4o-mini 负责变异和重组提示，FLUX-dev 负责出图，CLIP 图像嵌入用来衡量新颖性。“发射器”（emitter）把搜索引向提示空间中的不同区域；在多样性指标上，WANDER 显著优于进化式提示优化的基线，多样性分数一直上升到约第 100 代才趋于平稳。",
+   "idea_en": "Ask once, and let evolution keep asking differently until the images stop resembling each other.",
+   "idea_zh": "只提一次需求，让进化换着法子一直问下去，直到图像彼此不再相像。",
+   "method": "Novelty search over natural-language prompts: LLM mutation and crossover, FLUX-dev generation, CLIP-embedding novelty, emitter-guided selection; diversity measured by Vendi score.",
+   "method_zh": "在自然语言提示上做新颖性搜索：LLM 变异与交叉，FLUX-dev 生成，CLIP 嵌入衡量新颖性，由发射器引导选择；多样性用 Vendi 分数衡量。",
+   "note": "Workshop paper (NeurIPS 2025 GenProCC Workshop). Cites the Innovation Engine as its closest predecessor and Lluminate as concurrent work.",
+   "note_zh": "研讨会论文（NeurIPS 2025 GenProCC Workshop）。论文把 Innovation Engine 视为最接近的前作，把 Lluminate 视为同期工作。",
+   "keywords": [
+    "WANDER",
+    "novelty search",
+    "CLIP",
+    "FLUX",
+    "prompt evolution",
+    "emitters"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2511.00686",
+    "arxiv": "2511.00686",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2025 GenProCC Workshop",
+    "title": "Evolve to Inspire: Novelty Search for Diverse Image Generation"
+   },
+   "source_url": "https://arxiv.org/abs/2511.00686",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2511.00686v1/figures/comparison_wide.png",
+     "kind": "figure",
+     "credit": "Inch et al. 2025, arXiv:2511.00686, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2511.00686"
+    }
+   ],
+   "verified": "arxiv abs + html full text 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "jonsson-2025-sonic-measurement-spaces",
+   "title": "Exploring Definitions of Quality and Diversity in Sonic Measurement Spaces",
+   "year": 2025,
+   "date": "2025-12-02",
+   "authors": "Björn Þór Jónsson, Çağrı Erdem, Stefano Fasciani, Kyrre Glette",
+   "groups": [
+    "ritmo-oslo"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "audio-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Asks how to define 'different' for sounds without imposing an expert's categories. High-dimensional audio features are projected by PCA or autoencoders onto the grid of a MAP-Elites search, and the projection is retrained at intervals as discoveries accumulate. Automatic behaviour spaces achieved significantly greater diversity than handcrafted ones, and dynamic reconfiguration prevented stagnation, with PCA most effective.",
+   "description_zh": "研究如何在不强加专家分类的前提下定义声音之间的“不同”。高维音频特征经 PCA 或自编码器投影到 MAP-Elites 搜索的网格上，并随着发现的积累定期重新训练投影。自动生成的行为空间获得的多样性显著高于人工设计的行为空间，动态重构则避免了停滞，其中 PCA 效果最好。",
+   "idea_en": "Let the map of sound be redrawn by what has already been found, so the search never settles.",
+   "idea_zh": "让声音的地图根据已发现的东西不断重画，搜索就永远不会安定下来。",
+   "method": "MAP-Elites over CPPN + DSP-graph synthesisers, with behaviour descriptors from periodically retrained PCA or autoencoder projections of audio features.",
+   "method_zh": "在 CPPN 加 DSP 图的合成器上运行 MAP-Elites，行为描述子来自对音频特征定期重训的 PCA 或自编码器投影。",
+   "keywords": [
+    "quality-diversity",
+    "sound synthesis",
+    "MAP-Elites",
+    "unsupervised behaviour space",
+    "kromosynth"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2512.02783",
+    "arxiv": "2512.02783",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Exploring Definitions of Quality and Diversity in Sonic Measurement Spaces"
+   },
+   "source_url": "https://arxiv.org/abs/2512.02783",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2512.02783v1/SIE2pipeline_sans-UMAP.png",
+     "kind": "figure",
+     "credit": "Jónsson et al. 2025, arXiv:2512.02783, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2512.02783"
+    }
+   ],
+   "verified": "arxiv abs 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "https://github.com/smearle/picbreeder-vlm",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "earle-2026-picbreeder-vlm",
+   "title": "In Search of the Ingredients of Open-Endedness: Replicating Picbreeder with Large Vision-Language Models",
+   "year": 2026,
+   "date": "2026-04-01",
+   "authors": "Sam Earle, Kai Arulkumaran, Andrew Dai, Akarsh Kumar, … Sebastian Risi",
+   "groups": [
+    "sakana-ai"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "multimodal-model",
+    "human"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Rebuilds Picbreeder, the website where people collaboratively evolved images from small neural networks, with frontier vision-language models in place of the human users: agents browse a shared archive, pick images to branch from, evolve them and publish favourites, with no target. Compared with 9,758 human-published images, VLM archives were less diverse and their family trees far less balanced; random exploration (ε ≈ 0.25) and many agents with different 'personalities' closed much of the gap, but at 1,000 agents 10–20% of the archive became uninterpretable patterns.",
+   "description_zh": "用前沿视觉语言模型代替人类用户，重建了 Picbreeder（人们协作演化小型神经网络图像的网站）：智能体浏览共享档案、挑选图像分支、演化并发布最喜欢的作品，没有任何目标。与人类发布的 9,758 张图像相比，VLM 的档案多样性更低，演化谱系树也远不平衡；加入随机探索（ε ≈ 0.25）和许多“性格”各异的智能体能缩小大部分差距，但在 1,000 个智能体时，档案中有 10–20% 变成了无法辨认的花纹。",
+   "idea_en": "Hand Picbreeder to AI agents and see what humans still add: the courage to follow a surprise.",
+   "idea_zh": "把 Picbreeder 交给 AI 智能体，看看人类还多了什么：顺着意外走下去的勇气。",
+   "method": "NEAT-evolved CPPN images (128×128), gemini-2.5-pro agents (plus Qwen3-VL and other Gemini models), 10 agents × 2,000 sessions over 6 seeds; novelty measured with SigLIP-2 embeddings and caption embeddings.",
+   "method_zh": "以 NEAT 演化的 CPPN 图像（128×128）为对象，智能体为 gemini-2.5-pro（另测 Qwen3-VL 与其他 Gemini 模型），10 个智能体 × 2,000 次会话 × 6 个随机种子；新颖性用 SigLIP-2 嵌入和图像描述的嵌入来衡量。",
+   "note": "Sakana AI with MIT and NYU; GECCO 2026, nominated for best paper (Sakana blog). The authors report about USD 10k per full 10k-image run.",
+   "note_zh": "Sakana AI 与 MIT、NYU 合作；发表于 GECCO 2026，并获最佳论文提名（据 Sakana 博客）。作者报告，一次完整的一万张图像运行约花费 1 万美元。",
+   "keywords": [
+    "Picbreeder",
+    "VLM agents",
+    "open-endedness",
+    "CPPN",
+    "SigLIP",
+    "GECCO 2026"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2605.23908",
+    "arxiv": "2605.23908",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "GECCO 2026",
+    "title": "In Search of the Ingredients of Open-Endedness: Replicating Picbreeder with Large Vision-Language Models"
+   },
+   "source_url": "https://sakana.ai/picbreeder-ai/",
+   "images": [
+    {
+     "url": "https://pub.sakana.ai/picbreeder-vlm/assets/teaser_hero.png",
+     "kind": "og",
+     "credit": "Sakana AI",
+     "licence": "© Sakana AI, from the project page",
+     "source": "https://pub.sakana.ai/picbreeder-vlm"
+    },
+    {
+     "url": "https://arxiv.org/html/2605.23908v2/figs/teaser/img_000234.png",
+     "kind": "figure",
+     "credit": "Earle et al. 2026, arXiv:2605.23908, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2605.23908"
+    }
+   ],
+   "verified": "arxiv abs (journal ref GECCO '26) + html full text + Sakana blog 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "jonsson-2026-sound-innovation-engines",
+   "title": "Quality-Diversity Search in Sound Generation: Investigating Innovation Engines for Audio Exploration",
+   "year": 2026,
+   "date": "2026-06-08",
+   "authors": "Björn Þór Jónsson, Çağrı Erdem, Stefano Fasciani, Kyrre Glette",
+   "groups": [
+    "ritmo-oslo"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "audio-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A Sound Innovation Engine: sound synthesisers built from CPPNs and DSP graphs are evolved with MAP-Elites, while YAMNet, an audio classifier pretrained on AudioSet classes, defines the niches and scores each sound. Tracing lineages shows evolutionary stepping stones, for example sounds becoming elites for musical classes such as Carnatic music, banjo and sitar via non-musical classes such as echo. The generated sounds are published in an online explorer and used in an experimental composition app.",
+   "description_zh": "一台“声音创新引擎”：用 CPPN 和 DSP 图搭建的合成器在 MAP-Elites 中演化，而在 AudioSet 类别上预训练的音频分类器 YAMNet 负责划分生态位并给每段声音打分。追踪谱系可以看到进化中的“垫脚石”：例如，声音经由“回声”等非音乐类别，最终成为卡纳提克音乐、班卓琴、西塔琴等音乐类别的最佳者。生成的声音发布在一个在线浏览器中，并用于一个实验性的作曲应用。",
+   "idea_en": "Let an audio classifier's categories be the niches, and evolution fills them with sounds nobody designed.",
+   "idea_zh": "把音频分类器的类别当作生态位，进化就会用没人设计过的声音把它们填满。",
+   "method": "MAP-Elites with CPPN + DSP-graph genomes, YAMNet class confidences as niches and quality, 10 runs; multiple frequency-band CPPNs; stepping-stone (goal-switch) analysis.",
+   "method_zh": "以 CPPN 加 DSP 图为基因组运行 MAP-Elites，以 YAMNet 的类别置信度作为生态位与质量，共 10 次运行；采用分频段的多个 CPPN，并分析垫脚石（目标切换）。",
+   "note": "Extended version of 'Towards Sound Innovation Engines Using Pattern-Producing Networks and Audio Graphs' (EvoMUSART 2024, doi:10.1007/978-3-031-56992-0_14). Video is the authors' explorer recording.",
+   "note_zh": "这是 EvoMUSART 2024 论文《Towards Sound Innovation Engines Using Pattern-Producing Networks and Audio Graphs》（doi:10.1007/978-3-031-56992-0_14）的扩展版。视频为作者录制的声音浏览器演示。",
+   "keywords": [
+    "Sound Innovation Engine",
+    "YAMNet",
+    "MAP-Elites",
+    "CPPN",
+    "kromosynth",
+    "stepping stones"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2606.09780",
+    "arxiv": "2606.09780",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Quality-Diversity Search in Sound Generation: Investigating Innovation Engines for Audio Exploration"
+   },
+   "source_url": "https://www.uio.no/ritmo/english/people/postdoctoral-fellows/bthj/publications/sound-innovation-engine-1.0.html",
+   "video": {
+    "url": "https://www.uio.no/ritmo/english/people/phd-fellows/bthj/publications/sie1/kromosynth-evoruns-explorer-goal-switching.mp4",
+    "credit": "Björn Þór Jónsson (RITMO, University of Oslo)"
+   },
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2606.09780v1/sound-innovation-engine-2.png",
+     "kind": "figure",
+     "credit": "Jónsson et al. 2026, arXiv:2606.09780, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2606.09780"
+    }
+   ],
+   "verified": "arxiv abs + html captions + crossref (EvoMUSART version) 2026-12-21"
+  },
+  {
+   "field": "neuroaesthetics",
+   "sub": "novelty",
+   "access": "in-silico",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "id": "janmohamed-2026-spectral-qd-diffusion",
+   "title": "Uncovering the Generative Landscape of Diffusion Models: A Spectral-Guided Quality-Diversity Diffusion Framework",
+   "year": 2026,
+   "date": "2026-10-11",
+   "authors": "Hannah Janmohamed, Joao Correia, Penousal Machado, Antoine Cully",
+   "groups": [
+    "airl-imperial"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Runs quality-diversity search inside a text-to-image diffusion model, optimising its latent noise and conditioning embeddings, with DreamSim embeddings measuring diversity and CLIP score measuring quality. A new mutation operator moves along the directions of greatest semantic sensitivity, found from the principal singular vectors of the Jacobian from input to the model's h-space activations. On Parti Prompts with SDXL-Turbo and FLUX.1 [dev] it achieved the lowest FID against 12 baselines.",
+   "description_zh": "在文生图扩散模型内部进行质量多样性搜索，优化其潜噪声与条件嵌入，用 DreamSim 嵌入衡量多样性、用 CLIP 分数衡量质量。新的变异算子沿“语义最敏感”的方向移动，这些方向来自输入到模型 h-space 激活的雅可比矩阵的主奇异向量。在 Parti Prompts 上用 SDXL-Turbo 和 FLUX.1 [dev] 测试，它在 12 个基线中取得了最低的 FID。",
+   "idea_en": "Read the model's own activations to know which way to nudge, then fill its whole expressive range.",
+   "idea_zh": "读取模型自身的激活，知道该往哪个方向推，再把它的整个表达范围填满。",
+   "method": "Quality-diversity search over diffusion latents and conditioning; h-space spectral mutation from the input-to-activation Jacobian; DreamSim diversity, CLIP-score fitness.",
+   "method_zh": "在扩散潜变量与条件嵌入上进行质量多样性搜索；用输入到激活的雅可比矩阵做 h-space 谱变异；DreamSim 衡量多样性，CLIP 分数作为适应度。",
+   "note": "Model, metric and baseline details are from the paper's full text. Reported: FID 81.90 vs 91.52 for the best variation-operator baseline on SDXL-Turbo.",
+   "note_zh": "模型、指标与基线细节来自论文正文。报告结果：在 SDXL-Turbo 上 FID 为 81.90，最好的变异算子基线为 91.52。",
+   "keywords": [
+    "quality-diversity",
+    "diffusion",
+    "h-space",
+    "Jacobian",
+    "DreamSim",
+    "FLUX"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2610.15724",
+    "arxiv": "2610.15724",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Uncovering the Generative Landscape of Diffusion Models: A Spectral-Guided Quality-Diversity Diffusion Framework"
+   },
+   "source_url": "https://arxiv.org/abs/2610.15724",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2610.15724v1/figures/teaser/teaser-ours-a.jpg",
+     "kind": "figure",
+     "credit": "Janmohamed et al. 2026, arXiv:2610.15724, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2610.15724"
+    }
+   ],
+   "verified": "arxiv abs + html full text 2026-12-21"
+  }
+ ],
+ "leads": [
+  {
+   "title": "Language Model Crossover: Variation through Few-Shot Prompting (Meyerson et al. 2023)",
+   "url": "https://arxiv.org/abs/2302.12170",
+   "why": "LMX, the LLM variation operator used by QDAIF; evolves text-to-image prompts among other genomes. Verified on arXiv; not open-licence, no project page.",
+   "status": "open"
+  },
+  {
+   "title": "Differentiable Quality Diversity (Fontaine & Nikolaidis 2021)",
+   "url": "https://arxiv.org/abs/2106.03894",
+   "why": "MEGA; latent space illumination of StyleGAN with CLIP-based objective and measures. Verified on arXiv; no allowed image found.",
+   "status": "open"
+  },
+  {
+   "title": "CAN: Creative Adversarial Networks (Elgammal et al. 2017)",
+   "url": "https://arxiv.org/abs/1706.07068",
+   "why": "Novelty as deviation from a learned style classifier; maybe better in 'taste' or 'explore'. Verified on arXiv; no allowed image.",
+   "status": "open"
+  },
+  {
+   "title": "MAP-Elites with Transverse Assessment for Multimodal Problems in Creative Domains (Zammit, Liapis, Yannakakis 2024)",
+   "url": "https://arxiv.org/abs/2403.07182",
+   "why": "QD over multimodal creative artefacts (image + text) judged by models; verified on arXiv, not read in full.",
+   "status": "open"
+  },
+  {
+   "title": "Large Language Models as In-context AI Generators for Quality-Diversity (Lim, Flageat, Cully 2024)",
+   "url": "https://arxiv.org/abs/2404.15794",
+   "why": "LLM as QD generator; domains are BBO and policy search, not artefacts. Background only.",
+   "status": "open"
+  },
+  {
+   "title": "Towards Sound Innovation Engines Using Pattern-Producing Networks and Audio Graphs (EvoMUSART 2024)",
+   "url": "https://doi.org/10.1007/978-3-031-56992-0_14",
+   "why": "Conference version of jonsson-2026-sound-innovation-engines; folded into that entry's note.",
+   "status": "open"
+  },
+  {
+   "title": "Flow-Lenia (Plantec et al.)",
+   "url": "https://arxiv.org/abs/2212.07906",
+   "why": "Mass-conserving Lenia used as a substrate for open-ended evolution; not itself a representation-guided search. Not verified in this batch.",
+   "status": "open"
+  },
+  {
+   "title": "Picbreeder (Secretan et al. 2008/2011)",
+   "url": "https://picbreeder.org/",
+   "why": "Human-driven interactive evolution, the baseline for earle-2026-picbreeder-vlm; probably belongs in 'explore'. Not verified in this batch.",
+   "status": "open"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "MAP-Elites: Illuminating search spaces by mapping elites (Mouret & Clune 2015)",
+   "url": "https://arxiv.org/abs/1504.04909",
+   "why_dropped": "off-topic: background algorithm, not itself used for art; its art use is covered by nguyen-2015-fooled and nguyen-2016-innovation-engines",
+   "from": "search"
+  },
+  {
+   "title": "Why Greatness Cannot Be Planned (Stanley & Lehman 2015, book)",
+   "url": "https://www.kenstanley.net/",
+   "why_dropped": "context only; represented by lehman-2011-abandoning-objectives and the kenneth-stanley org record",
+   "from": "search"
+  },
+  {
+   "title": "Foundation Model Self-Play / Darwin Gödel Machine / The AI Scientist",
+   "url": "https://arxiv.org/abs/2505.22954",
+   "why_dropped": "off-topic: open-ended search over agents, code or science, not aesthetic artefacts",
+   "from": "search"
+  },
+  {
+   "title": "ASAL YouTube video p4YirERTVF0",
+   "url": "https://www.youtube.com/watch?v=p4YirERTVF0",
+   "why_dropped": "embedded on the ASAL page but made by a third party (Tom Mohr, Particle Life), not the authors",
+   "from": "search"
+  },
+  {
+   "title": "Parameter-Efficient Neuroevolution for Diverse LLM Generation (Guo, Wu, Yiu 2026)",
+   "url": "https://arxiv.org/abs/2605.09781",
+   "why_dropped": "off-topic: diversity of LLM text outputs via prompt-embedding evolution, no artefact or aesthetic focus",
+   "from": "search"
+  },
+  {
+   "title": "Training-Free Generation of Diverse and High-Fidelity Images via Prompt Semantic Space Optimization (2025)",
+   "url": "https://arxiv.org/abs/2511.19811",
+   "why_dropped": "could not verify in time; diversity sampling rather than open-ended search",
+   "from": "search"
+  }
+ ]
+}

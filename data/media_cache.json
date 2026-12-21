@@ -21946,5 +21946,3175 @@
 "src": "assets/img/36f1693915853df0.webp",
 "w": 800,
 "h": 1025
+},
+"doi:10.1016/j.neuroimage.2021.118812": {
+"doi": "10.1016/j.neuroimage.2021.118812",
+"ok": true,
+"type": "doi",
+"title": "NeuroGen: Activation optimized image synthesis for discovery neuroscience",
+"authors": [
+"Zijin Gu",
+"Keith Wakefield Jamison",
+"Meenakshi Khosla",
+"Emily J. Allen",
+"Yihan Wu",
+"Ghislain St-Yves",
+"…"
+],
+"n_authors": 10,
+"year": 2022,
+"venue": "NeuroImage",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1016/j.neuroimage.2021.118812"
+},
+"doi:10.1038/s42003-023-05440-7": {
+"doi": "10.1038/s42003-023-05440-7",
+"ok": true,
+"type": "doi",
+"title": "Human brain responses are modulated when exposed to optimized natural images or synthetically generated images",
+"authors": [
+"Zijin Gu",
+"Keith Jamison",
+"Mert R. Sabuncu",
+"Amy Kuceyeski"
+],
+"n_authors": 4,
+"year": 2023,
+"venue": "Communications Biology",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.1038/s42003-023-05440-7"
+},
+"doi:10.1038/s41467-021-25409-6": {
+"doi": "10.1038/s41467-021-25409-6",
+"ok": true,
+"type": "doi",
+"title": "Computational models of category-selective brain regions enable high-throughput tests of selectivity",
+"authors": [
+"N. Apurva Ratan Murty",
+"Pouya Bashivan",
+"Alex Abate",
+"James J. DiCarlo",
+"Nancy Kanwisher"
+],
+"n_authors": 5,
+"year": 2021,
+"venue": "Nature Communications",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.1038/s41467-021-25409-6"
+},
+"doi:10.1101/2024.10.29.620889": {
+"doi": "10.1101/2024.10.29.620889",
+"ok": true,
+"type": "doi",
+"title": "BrainACTIV: Identifying visuo-semantic properties driving cortical selectivity using diffusion-based image manipulation",
+"authors": [
+"Diego Garcia Cerdas",
+"Christina Sartzetaki",
+"Magnus Petersen",
+"Gemma Roig",
+"Pascal Mettes",
+"Iris I.A. Groen"
+],
+"n_authors": 6,
+"year": 2024,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "https://www.biorxiv.org/about/FAQ#license",
+"is_cc": false,
+"url": "https://doi.org/10.1101/2024.10.29.620889"
+},
+"doi:10.1101/2023.05.18.541176": {
+"doi": "10.1101/2023.05.18.541176",
+"ok": true,
+"type": "doi",
+"title": "Energy Guided Diffusion for Generating Neurally Exciting Images",
+"authors": [
+"Paweł A. Pierzchlewicz",
+"Konstantin F. Willeke",
+"Arne F. Nix",
+"Pavithra Elumalai",
+"Kelli Restivo",
+"Tori Shinn",
+"…"
+],
+"n_authors": 12,
+"year": 2023,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1101/2023.05.18.541176"
+},
+"doi:10.1371/journal.pcbi.1007973": {
+"doi": "10.1371/journal.pcbi.1007973",
+"ok": true,
+"type": "doi",
+"title": "XDream: Finding preferred stimuli for visual neurons using generative networks and gradient-free optimization",
+"authors": [
+"Will Xiao",
+"Gabriel Kreiman"
+],
+"n_authors": 2,
+"year": 2020,
+"venue": "PLOS Computational Biology",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1371/journal.pcbi.1007973"
+},
+"video:youtube:HK_MH4w9WvU": {
+"url": "https://www.youtube.com/watch?v=HK_MH4w9WvU",
+"ok": true,
+"platform": "youtube",
+"id": "HK_MH4w9WvU",
+"title": "Neuroadaptive modelling for generating images matching perceptual categories",
+"author": "The Cognitive Computing Group",
+"thumbnail": "https://i.ytimg.com/vi/HK_MH4w9WvU/hqdefault.jpg"
+},
+"doi:10.1038/s41598-020-71287-1": {
+"doi": "10.1038/s41598-020-71287-1",
+"ok": true,
+"type": "doi",
+"title": "Neuroadaptive modelling for generating images matching perceptual categories",
+"authors": [
+"Lauri Kangassalo",
+"Michiel Spapé",
+"Tuukka Ruotsalo"
+],
+"n_authors": 3,
+"year": 2020,
+"venue": "Scientific Reports",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.1038/s41598-020-71287-1"
+},
+"video:youtube:5HHzLPPoFmE": {
+"url": "https://www.youtube.com/watch?v=5HHzLPPoFmE",
+"ok": true,
+"platform": "youtube",
+"id": "5HHzLPPoFmE",
+"title": "Brain-computer interface for generating personally attractive images",
+"author": "Mich Spape",
+"thumbnail": "https://i.ytimg.com/vi/5HHzLPPoFmE/hqdefault.jpg"
+},
+"doi:10.1109/taffc.2021.3059043": {
+"doi": "10.1109/taffc.2021.3059043",
+"ok": true,
+"type": "doi",
+"title": "Brain-Computer Interface for Generating Personally Attractive Images",
+"authors": [
+"Michiel Spapé",
+"Keith M. Davis",
+"Lauri Kangassalo",
+"Niklas Ravaja",
+"Zania Sovijärvi-Spapé",
+"Tuukka Ruotsalo"
+],
+"n_authors": 6,
+"year": 2023,
+"venue": "IEEE Transactions on Affective Computing",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0/legalcode",
+"is_cc": true,
+"url": "https://doi.org/10.1109/taffc.2021.3059043"
+},
+"doi:10.1038/s41562-021-01124-6": {
+"doi": "10.1038/s41562-021-01124-6",
+"ok": true,
+"type": "doi",
+"title": "Aesthetic preference for art can be predicted from a mixture of low- and high-level visual features",
+"authors": [
+"Kiyohito Iigaya",
+"Sanghyun Yi",
+"Iman A. Wahle",
+"Koranis Tanwisuth",
+"John P. O’Doherty"
+],
+"n_authors": 5,
+"year": 2021,
+"venue": "Nature Human Behaviour",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.springernature.com/gp/researchers/text-and-data-mining",
+"is_cc": false,
+"url": "https://doi.org/10.1038/s41562-021-01124-6"
+},
+"doi:10.1038/s41467-022-35654-y": {
+"doi": "10.1038/s41467-022-35654-y",
+"ok": true,
+"type": "doi",
+"title": "Neural mechanisms underlying the hierarchical construction of perceived aesthetic value",
+"authors": [
+"Kiyohito Iigaya",
+"Sanghyun Yi",
+"Iman A. Wahle",
+"Sandy Tanwisuth",
+"Logan Cross",
+"John P. O’Doherty"
+],
+"n_authors": 6,
+"year": 2023,
+"venue": "Nature Communications",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.1038/s41467-022-35654-y"
+},
+"doi:10.1073/pnas.2306025121": {
+"doi": "10.1073/pnas.2306025121",
+"ok": true,
+"type": "doi",
+"title": "The perceptual primacy of feeling: Affectless visual machines explain a majority of variance in human visually evoked affect",
+"authors": [
+"Colin Conwell",
+"Daniel Graham",
+"Chelsea Boccagno",
+"Edward A. Vessel"
+],
+"n_authors": 4,
+"year": 2025,
+"venue": "Proceedings of the National Academy of Sciences",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1073/pnas.2306025121"
+},
+"doi:10.1126/sciadv.adi9294": {
+"doi": "10.1126/sciadv.adi9294",
+"ok": true,
+"type": "doi",
+"title": "Integrative processing in artificial and biological vision predicts the perceived beauty of natural images",
+"authors": [
+"Sanjeev Nara",
+"Daniel Kaiser"
+],
+"n_authors": 2,
+"year": 2024,
+"venue": "Science Advances",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1126/sciadv.adi9294"
+},
+"doi:10.3389/frai.2022.976235": {
+"doi": "10.3389/frai.2022.976235",
+"ok": true,
+"type": "doi",
+"title": "CLIP knows image aesthetics",
+"authors": [
+"Simon Hentschel",
+"Konstantin Kobs",
+"Andreas Hotho"
+],
+"n_authors": 3,
+"year": 2022,
+"venue": "Frontiers in Artificial Intelligence",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.3389/frai.2022.976235"
+},
+"doi:10.1126/sciadv.adn5290": {
+"doi": "10.1126/sciadv.adn5290",
+"ok": true,
+"type": "doi",
+"title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+"authors": [
+"Anil R. Doshi",
+"Oliver P. Hauser"
+],
+"n_authors": 2,
+"year": 2024,
+"venue": "Science Advances",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1126/sciadv.adn5290"
+},
+"video:mp4:https://musicdiscovery.media.mit.edu/landing-assets/steering/steering_1-steered.mp4": {
+"url": "https://musicdiscovery.media.mit.edu/landing-assets/steering/steering_1-steered.mp4",
+"ok": true,
+"platform": "mp4",
+"id": "https://musicdiscovery.media.mit.edu/landing-assets/steering/steering_1-steered.mp4",
+"content_type": "video/mp4"
+},
+"video:youtube:yVCgUYe4JTM": {
+"url": "https://www.youtube.com/watch?v=yVCgUYe4JTM",
+"ok": true,
+"platform": "youtube",
+"id": "yVCgUYe4JTM",
+"title": "GAN Dissection: Visualizing and Understanding Generative Adversarial Networks",
+"author": "Net Dissection",
+"thumbnail": "https://i.ytimg.com/vi/yVCgUYe4JTM/hqdefault.jpg"
+},
+"video:youtube:jdTICDa_eAI": {
+"url": "https://www.youtube.com/watch?v=jdTICDa_eAI",
+"ok": true,
+"platform": "youtube",
+"id": "jdTICDa_eAI",
+"title": "GANSpace: Discovering Interpretable GAN Controls",
+"author": "Erik Härkönen",
+"thumbnail": "https://i.ytimg.com/vi/jdTICDa_eAI/hqdefault.jpg"
+},
+"video:youtube:U7qRotRGr1w": {
+"url": "https://www.youtube.com/watch?v=U7qRotRGr1w",
+"ok": true,
+"platform": "youtube",
+"id": "U7qRotRGr1w",
+"title": "StyleSpace Analysis: Disentangled Controls for StyleGAN Image Generation",
+"author": "Zongze Wu",
+"thumbnail": "https://i.ytimg.com/vi/U7qRotRGr1w/hqdefault.jpg"
+},
+"video:youtube:RA2KzZ25F5I": {
+"url": "https://www.youtube.com/watch?v=RA2KzZ25F5I",
+"ok": true,
+"platform": "youtube",
+"id": "RA2KzZ25F5I",
+"title": "[CVPR2024] NoiseCLR - Teaser Video",
+"author": "Yusuf Dalva",
+"thumbnail": "https://i.ytimg.com/vi/RA2KzZ25F5I/hqdefault.jpg"
+},
+"video:youtube:i2_-zNqtEPk": {
+"url": "https://www.youtube.com/watch?v=i2_-zNqtEPk",
+"ok": true,
+"platform": "youtube",
+"id": "i2_-zNqtEPk",
+"title": "Rewriting a Deep Generative Model (Preview)",
+"author": "David Bau",
+"thumbnail": "https://i.ytimg.com/vi/i2_-zNqtEPk/hqdefault.jpg"
+},
+"video:youtube:uoftpl3Bj6w": {
+"url": "https://www.youtube.com/watch?v=uoftpl3Bj6w",
+"ok": true,
+"platform": "youtube",
+"id": "uoftpl3Bj6w",
+"title": "InterFaceGAN Demo (CVPR 2020)",
+"author": "Damon Shen",
+"thumbnail": "https://i.ytimg.com/vi/uoftpl3Bj6w/hqdefault.jpg"
+},
+"video:youtube:95raWv_k08c": {
+"url": "https://www.youtube.com/watch?v=95raWv_k08c",
+"ok": true,
+"platform": "youtube",
+"id": "95raWv_k08c",
+"title": "Interpreting the Weight Space of Customized Diffusion Models",
+"author": "Amil Dravid",
+"thumbnail": "https://i.ytimg.com/vi/95raWv_k08c/hqdefault.jpg"
+},
+"video:youtube:0fjopD87pyw": {
+"url": "https://www.youtube.com/watch?v=0fjopD87pyw",
+"ok": true,
+"platform": "youtube",
+"id": "0fjopD87pyw",
+"title": "Making music with NSynth Super",
+"author": "Google",
+"thumbnail": "https://i.ytimg.com/vi/0fjopD87pyw/hqdefault.jpg"
+},
+"video:youtube:G5JT16flZwM": {
+"url": "https://www.youtube.com/watch?v=G5JT16flZwM",
+"ok": true,
+"platform": "youtube",
+"id": "G5JT16flZwM",
+"title": "MusicVAE: Melody 2-bar \"Loop\" Interpolation",
+"author": "Magenta",
+"thumbnail": "https://i.ytimg.com/vi/G5JT16flZwM/hqdefault.jpg"
+},
+"video:youtube:dMZs04TzxUI": {
+"url": "https://www.youtube.com/watch?v=dMZs04TzxUI",
+"ok": true,
+"platform": "youtube",
+"id": "dMZs04TzxUI",
+"title": "Realtime Neural Audio Synthesis - RAVE + nn~ #1",
+"author": "Acids Team - Ircam",
+"thumbnail": "https://i.ytimg.com/vi/dMZs04TzxUI/hqdefault.jpg"
+},
+"doi:10.1145/1357054.1357328": {
+"doi": "10.1145/1357054.1357328",
+"ok": true,
+"type": "doi",
+"title": "Picbreeder",
+"authors": [
+"Jimmy Secretan",
+"Nicholas Beato",
+"David B. D Ambrosio",
+"Adelein Rodriguez",
+"Adam Campbell",
+"Kenneth O. Stanley"
+],
+"n_authors": 6,
+"year": 2008,
+"venue": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/1357054.1357328"
+},
+"video:youtube:9x-_My5yjQY": {
+"url": "https://www.youtube.com/watch?v=9x-_My5yjQY",
+"ok": true,
+"platform": "youtube",
+"id": "9x-_My5yjQY",
+"title": "A.I. Experiments: The Infinite Drum Machine",
+"author": "Google for Developers",
+"thumbnail": "https://i.ytimg.com/vi/9x-_My5yjQY/hqdefault.jpg"
+},
+"video:youtube:war0DRbRGNE": {
+"url": "https://www.youtube.com/watch?v=war0DRbRGNE",
+"ok": true,
+"platform": "youtube",
+"id": "war0DRbRGNE",
+"title": "Latent Space Cartography",
+"author": "Yang Liu",
+"thumbnail": "https://i.ytimg.com/vi/war0DRbRGNE/hqdefault.jpg"
+},
+"doi:10.1111/cgf.13672": {
+"doi": "10.1111/cgf.13672",
+"ok": true,
+"type": "doi",
+"title": "Latent Space Cartography: Visual Analysis of Vector Space Embeddings",
+"authors": [
+"Yang Liu",
+"Eunice Jun",
+"Qisheng Li",
+"Jeffrey Heer"
+],
+"n_authors": 4,
+"year": 2019,
+"venue": "Computer Graphics Forum",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+"is_cc": false,
+"url": "https://doi.org/10.1111/cgf.13672"
+},
+"video:vimeo:803748040": {
+"url": "https://vimeo.com/803748040",
+"ok": true,
+"platform": "vimeo",
+"id": "803748040",
+"embeddable": true,
+"title": "Nao Tokui / Emergent Rhythm — Real-time AI Generative Live Set / MUTEK.JP 2022.12.8 (digest)",
+"thumbnail": "https://i.vimeocdn.com/video/1622513299-91832fc5c8890eda8ebcf56d637b13ab77df53920ffc25cc365446a5a157c34d-d?f=webp&region=us"
+},
+"doi:10.1145/3526113.3545638": {
+"doi": "10.1145/3526113.3545638",
+"ok": true,
+"type": "doi",
+"title": "GANzilla: User-Driven Direction Discovery in Generative Adversarial Networks",
+"authors": [
+"Noyan Evirgen",
+"Xiang 'Anthony' Chen"
+],
+"n_authors": 2,
+"year": 2022,
+"venue": "Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1145/3526113.3545638"
+},
+"video:youtube:vHIf2UKXmp4": {
+"url": "https://www.youtube.com/watch?v=vHIf2UKXmp4",
+"ok": true,
+"platform": "youtube",
+"id": "vHIf2UKXmp4",
+"title": "Magenta RealTime Audio Prompting",
+"author": "Magenta",
+"thumbnail": "https://i.ytimg.com/vi/vHIf2UKXmp4/hqdefault.jpg"
+},
+"video:youtube:y7gKlzvg8xk": {
+"url": "https://www.youtube.com/watch?v=y7gKlzvg8xk",
+"ok": true,
+"platform": "youtube",
+"id": "y7gKlzvg8xk",
+"title": "Jacob Collier x Gen Music | Google Lab Sessions | Full Session",
+"author": "Google",
+"thumbnail": "https://i.ytimg.com/vi/y7gKlzvg8xk/hqdefault.jpg"
+},
+"video:youtube:CI79qnstFN0": {
+"url": "https://www.youtube.com/watch?v=CI79qnstFN0",
+"ok": true,
+"platform": "youtube",
+"id": "CI79qnstFN0",
+"title": "Neutone Morpho, real-time Tone Morphing plugin, has arrived!",
+"author": "Neutone",
+"thumbnail": "https://i.ytimg.com/vi/CI79qnstFN0/hqdefault.jpg"
+},
+"doi:10.3389/fcomp.2025.1575202": {
+"doi": "10.3389/fcomp.2025.1575202",
+"ok": true,
+"type": "doi",
+"title": "Exploring gestural affordances in audio latent space navigation",
+"authors": [
+"Shuoyang Jasper Zheng",
+"Anna Xambó Sedó",
+"Nick Bryan-Kinns"
+],
+"n_authors": 3,
+"year": 2025,
+"venue": "Frontiers in Computer Science",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.3389/fcomp.2025.1575202"
+},
+"video:youtube:_WH9rb6IQ5E": {
+"url": "https://www.youtube.com/watch?v=_WH9rb6IQ5E",
+"ok": true,
+"platform": "youtube",
+"id": "_WH9rb6IQ5E",
+"title": "[NIME 2026] Latent Terrain: Adapting Neural Audio Autoencoders as Design Materials in NIME",
+"author": "Augmented Instruments Lab",
+"thumbnail": "https://i.ytimg.com/vi/_WH9rb6IQ5E/hqdefault.jpg"
+},
+"video:youtube:AJpuVTn_tPM": {
+"url": "https://www.youtube.com/watch?v=AJpuVTn_tPM",
+"ok": true,
+"platform": "youtube",
+"id": "AJpuVTn_tPM",
+"title": "Stacco: Exploring the Embodied Perception of Latent Representations in Neural Synthesis",
+"author": "NIME_2024",
+"thumbnail": "https://i.ytimg.com/vi/AJpuVTn_tPM/hqdefault.jpg"
+},
+"doi:10.5281/zenodo.13904899": {
+"doi": "10.5281/zenodo.13904899",
+"ok": false,
+"type": "doi",
+"error": "HTTPError: HTTP Error 404: Not Found"
+},
+"doi:10.1162/evco_a_00025": {
+"doi": "10.1162/evco_a_00025",
+"ok": true,
+"type": "doi",
+"title": "Abandoning Objectives: Evolution Through the Search for Novelty Alone",
+"authors": [
+"Joel Lehman",
+"Kenneth O. Stanley"
+],
+"n_authors": 2,
+"year": 2011,
+"venue": "Evolutionary Computation",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1162/evco_a_00025"
+},
+"video:youtube:M2IebCN9Ht4": {
+"url": "https://www.youtube.com/watch?v=M2IebCN9Ht4",
+"ok": true,
+"platform": "youtube",
+"id": "M2IebCN9Ht4",
+"title": "Deep Neural Networks are Easily Fooled",
+"author": "Evolving AI Lab",
+"thumbnail": "https://i.ytimg.com/vi/M2IebCN9Ht4/hqdefault.jpg"
+},
+"doi:10.1109/cvpr.2015.7298640": {
+"doi": "10.1109/cvpr.2015.7298640",
+"ok": true,
+"type": "doi",
+"title": "Deep neural networks are easily fooled: High confidence predictions for unrecognizable images",
+"authors": [
+"Anh Nguyen",
+"Jason Yosinski",
+"Jeff Clune"
+],
+"n_authors": 3,
+"year": 2015,
+"venue": "2015 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1109/cvpr.2015.7298640"
+},
+"doi:10.1162/evco_a_00189": {
+"doi": "10.1162/evco_a_00189",
+"ok": true,
+"type": "doi",
+"title": "Understanding Innovation Engines: Automated Creativity and Improved Stochastic Optimization via Deep Learning",
+"authors": [
+"A. Nguyen",
+"J. Yosinski",
+"J. Clune"
+],
+"n_authors": 3,
+"year": 2016,
+"venue": "Evolutionary Computation",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1162/evco_a_00189"
+},
+"video:mp4:https://data.jennyzhangzt.com/omni_video.mp4": {
+"url": "https://data.jennyzhangzt.com/omni_video.mp4",
+"ok": true,
+"platform": "mp4",
+"id": "https://data.jennyzhangzt.com/omni_video.mp4",
+"content_type": "video/mp4"
+},
+"video:mp4:https://qdaif.github.io/video/qdaif.mp4": {
+"url": "https://qdaif.github.io/video/qdaif.mp4",
+"ok": true,
+"platform": "mp4",
+"id": "https://qdaif.github.io/video/qdaif.mp4",
+"content_type": "video/mp4"
+},
+"video:mp4:https://kfirgoldberg.github.io/ConceptLab/static/figures/conceptlab.mp4": {
+"url": "https://kfirgoldberg.github.io/ConceptLab/static/figures/conceptlab.mp4",
+"ok": true,
+"platform": "mp4",
+"id": "https://kfirgoldberg.github.io/ConceptLab/static/figures/conceptlab.mp4",
+"content_type": "video/mp4"
+},
+"video:mp4:https://leniabreeder.github.io/static/experiments/me/pos_linear_velocity_avg/video/0971.mp4": {
+"url": "https://leniabreeder.github.io/static/experiments/me/pos_linear_velocity_avg/video/0971.mp4",
+"ok": true,
+"platform": "mp4",
+"id": "https://leniabreeder.github.io/static/experiments/me/pos_linear_velocity_avg/video/0971.mp4",
+"content_type": "video/mp4"
+},
+"video:youtube:mSy4z8nDLno": {
+"url": "https://www.youtube.com/watch?v=mSy4z8nDLno",
+"ok": true,
+"platform": "youtube",
+"id": "mSy4z8nDLno",
+"title": "Artificial Life uses Machine Learning to learn how to survive",
+"author": "Bert Chan (Azul)",
+"thumbnail": "https://i.ytimg.com/vi/mSy4z8nDLno/hqdefault.jpg"
+},
+"doi:10.1126/sciadv.adp0834": {
+"doi": "10.1126/sciadv.adp0834",
+"ok": true,
+"type": "doi",
+"title": "Discovering sensorimotor agency in cellular automata using diversity search",
+"authors": [
+"Gautier Hamon",
+"Mayalen Etcheverry",
+"Bert Wang-Chak Chan",
+"Clément Moulin-Frier",
+"Pierre-Yves Oudeyer"
+],
+"n_authors": 5,
+"year": 2025,
+"venue": "Science Advances",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1126/sciadv.adp0834"
+},
+"doi:10.1145/3638530.3654432": {
+"doi": "10.1145/3638530.3654432",
+"ok": true,
+"type": "doi",
+"title": "LVNS-RAVE: Diversified audio generation with RAVE and Latent Vector Novelty Search",
+"authors": [
+"Jinyue Guo",
+"Anna-Maria Christodoulou",
+"Balint Laczko",
+"Kyrre Glette"
+],
+"n_authors": 4,
+"year": 2024,
+"venue": "Proceedings of the Genetic and Evolutionary Computation Conference Companion",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/3638530.3654432"
+},
+"video:mp4:https://www.uio.no/ritmo/english/people/phd-fellows/bthj/publications/sie1/kromosynth-evoruns-explorer-goal-switching.mp4": {
+"url": "https://www.uio.no/ritmo/english/people/phd-fellows/bthj/publications/sie1/kromosynth-evoruns-explorer-goal-switching.mp4",
+"ok": true,
+"platform": "mp4",
+"id": "https://www.uio.no/ritmo/english/people/phd-fellows/bthj/publications/sie1/kromosynth-evoruns-explorer-goal-switching.mp4",
+"content_type": "video/mp4"
+},
+"arxiv:2105.07140": {
+"arxiv": "2105.07140",
+"ok": true,
+"type": "arxiv",
+"title": "NeuroGen: activation optimized image synthesis for discovery neuroscience",
+"authors": [
+"Gu, Zijin",
+"Jamison, Keith W.",
+"Khosla, Meenakshi",
+"Allen, Emily J.",
+"Wu, Yihan",
+"Naselaris, Thomas",
+"…"
+],
+"n_authors": 9,
+"year": 2021,
+"date": "2021-05-15",
+"licence": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2105.07140"
+},
+"arxiv:2304.09225": {
+"arxiv": "2304.09225",
+"ok": true,
+"type": "arxiv",
+"title": "Modulating human brain responses via optimal natural image selection and synthetic image generation",
+"authors": [
+"Gu, Zijin",
+"Jamison, Keith",
+"Sabuncu, Mert R.",
+"Kuceyeski, Amy"
+],
+"n_authors": 4,
+"year": 2023,
+"date": "2023-04-18",
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2304.09225"
+},
+"arxiv:2310.04420": {
+"arxiv": "2310.04420",
+"ok": true,
+"type": "arxiv",
+"title": "BrainSCUBA: Fine-Grained Natural Language Captions of Visual Cortex Selectivity",
+"authors": [
+"Luo, Andrew F.",
+"Henderson, Margaret M.",
+"Tarr, Michael J.",
+"Wehbe, Leila"
+],
+"n_authors": 4,
+"year": 2023,
+"date": "2023-10-06",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2310.04420"
+},
+"arxiv:2503.02351": {
+"arxiv": "2503.02351",
+"ok": true,
+"type": "arxiv",
+"title": "MindSimulator: Exploring Brain Concept Localization via Synthetic FMRI",
+"authors": [
+"Bao, Guangyin",
+"Zhang, Qi",
+"Gong, Zixuan",
+"Wu, Zhuojia",
+"Miao, Duoqian"
+],
+"n_authors": 5,
+"year": 2025,
+"date": "2025-03-04",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2503.02351"
+},
+"arxiv:2401.05342": {
+"arxiv": "2401.05342",
+"ok": true,
+"type": "arxiv",
+"title": "Most discriminative stimuli for functional cell type clustering",
+"authors": [
+"Burg, Max F.",
+"Zenkel, Thomas",
+"Vystrčilová, Michaela",
+"Oesterle, Jonathan",
+"Höfling, Larissa",
+"Willeke, Konstantin F.",
+"…"
+],
+"n_authors": 18,
+"year": 2023,
+"date": "2023-11-29",
+"licence": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2401.05342"
+},
+"pmid:32542056": {
+"pmid": "32542056",
+"ok": true,
+"type": "pmid",
+"title": "XDream: Finding preferred stimuli for visual neurons using generative networks and gradient-free optimization",
+"authors": [
+"Xiao W",
+"Kreiman G"
+],
+"journal": "PLoS computational biology",
+"year": 2020,
+"pubtype": [
+"Journal Article",
+"Research Support, N.I.H., Extramural",
+"Research Support, U.S. Gov't, Non-P.H.S."
+],
+"doi": "10.1371/journal.pcbi.1007973",
+"pmcid": "PMC7316361",
+"url": "https://pubmed.ncbi.nlm.nih.gov/32542056/"
+},
+"arxiv:2410.23603": {
+"arxiv": "2410.23603",
+"ok": true,
+"type": "arxiv",
+"title": "Using Multimodal Deep Neural Networks to Disentangle Language from Visual Aesthetics",
+"authors": [
+"Conwell, Colin",
+"Hamblin, Christopher",
+"Boccagno, Chelsea",
+"Mayo, David",
+"Cummings, Jesse",
+"Isik, Leyla",
+"…"
+],
+"n_authors": 7,
+"year": 2024,
+"date": "2024-10-31",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2410.23603"
+},
+"arxiv:2305.01569": {
+"arxiv": "2305.01569",
+"ok": true,
+"type": "arxiv",
+"title": "Pick-a-Pic: An Open Dataset of User Preferences for Text-to-Image Generation",
+"authors": [
+"Kirstain, Yuval",
+"Polyak, Adam",
+"Singer, Uriel",
+"Matiana, Shahbuland",
+"Penna, Joe",
+"Levy, Omer"
+],
+"n_authors": 6,
+"year": 2023,
+"date": "2023-05-02",
+"licence": "http://creativecommons.org/publicdomain/zero/1.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2305.01569"
+},
+"arxiv:2304.05977": {
+"arxiv": "2304.05977",
+"ok": true,
+"type": "arxiv",
+"title": "ImageReward: Learning and Evaluating Human Preferences for Text-to-Image Generation",
+"authors": [
+"Xu, Jiazheng",
+"Liu, Xiao",
+"Wu, Yuchen",
+"Tong, Yuxuan",
+"Li, Qinkai",
+"Ding, Ming",
+"…"
+],
+"n_authors": 8,
+"year": 2023,
+"date": "2023-04-12",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2304.05977"
+},
+"pmid:38996021": {
+"pmid": "38996021",
+"ok": true,
+"type": "pmid",
+"title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+"authors": [
+"Doshi AR",
+"Hauser OP"
+],
+"journal": "Science advances",
+"year": 2024,
+"pubtype": [
+"Journal Article",
+"Research Support, Non-U.S. Gov't"
+],
+"doi": "10.1126/sciadv.adn5290",
+"pmcid": "PMC11244532",
+"url": "https://pubmed.ncbi.nlm.nih.gov/38996021/"
+},
+"arxiv:2402.01536": {
+"arxiv": "2402.01536",
+"ok": true,
+"type": "arxiv",
+"title": "Homogenization Effects of Large Language Models on Human Creative Ideation",
+"authors": [
+"Anderson, Barrett R.",
+"Shah, Jash Hemant",
+"Kreminski, Max"
+],
+"n_authors": 3,
+"year": 2024,
+"date": "2024-02-02",
+"licence": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2402.01536"
+},
+"arxiv:2501.19361": {
+"arxiv": "2501.19361",
+"ok": true,
+"type": "arxiv",
+"title": "We're Different, We're the Same: Creative Homogeneity Across LLMs",
+"authors": [
+"Wenger, Emily",
+"Kenett, Yoed"
+],
+"n_authors": 2,
+"year": 2025,
+"date": "2025-01-31",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2501.19361"
+},
+"arxiv:2510.08831": {
+"arxiv": "2510.08831",
+"ok": true,
+"type": "arxiv",
+"title": "The human-authorship halo: attribution bias in literary style evaluation by humans and AI",
+"authors": [
+"Haverals, Wouter",
+"Martin, Meredith"
+],
+"n_authors": 2,
+"year": 2025,
+"date": "2025-10-09",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2510.08831"
+},
+"arxiv:2605.12684": {
+"arxiv": "2605.12684",
+"ok": true,
+"type": "arxiv",
+"title": "Visual Aesthetic Benchmark: Can Frontier Models Judge Beauty?",
+"authors": [
+"Feng, Yichen",
+"Li, Yuetai",
+"Liu, Chunjiang",
+"Chen, Yuanyuan",
+"Jiang, Fengqing",
+"Huang, Yue",
+"…"
+],
+"n_authors": 17,
+"year": 2026,
+"date": "2026-05-12",
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2605.12684"
+},
+"arxiv:2612.05377": {
+"arxiv": "2612.05377",
+"ok": true,
+"type": "arxiv",
+"title": "Whose Taste Is It Anyway? How Visual Preference Models Represent Individuals",
+"authors": [
+"Dursun, Selin",
+"Aftab, Mian Irtiza",
+"Ullah, Safi",
+"Baradari, Dünya",
+"Maes, Pattie"
+],
+"n_authors": 5,
+"year": 2026,
+"date": "2026-12-03",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.05377"
+},
+"arxiv:2610.22553": {
+"arxiv": "2610.22553",
+"ok": true,
+"type": "arxiv",
+"title": "Generative AI Produces and Transmits Beauty Bias",
+"authors": [
+"Alvero, AJ",
+"Dennison, Deepak Varuvel",
+"Crespin, Alexandra",
+"Kim, Heeyon",
+"Regla-Vargas, Alejandra",
+"Akerkar, Avani",
+"…"
+],
+"n_authors": 8,
+"year": 2026,
+"date": "2026-10-15",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2610.22553"
+},
+"arxiv:2505.18186": {
+"arxiv": "2505.18186",
+"ok": true,
+"type": "arxiv",
+"title": "Discovering and Steering Interpretable Concepts in Large Generative Music Models",
+"authors": [
+"Singh, Nikhil",
+"Cherep, Manuel",
+"Maes, Pattie"
+],
+"n_authors": 3,
+"year": 2025,
+"date": "2025-05-18",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2505.18186"
+},
+"arxiv:1811.10597": {
+"arxiv": "1811.10597",
+"ok": true,
+"type": "arxiv",
+"title": "GAN Dissection: Visualizing and Understanding Generative Adversarial Networks",
+"authors": [
+"Bau, David",
+"Zhu, Jun-Yan",
+"Strobelt, Hendrik",
+"Zhou, Bolei",
+"Tenenbaum, Joshua B.",
+"Freeman, William T.",
+"…"
+],
+"n_authors": 7,
+"year": 2018,
+"date": "2018-11-26",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/1811.10597"
+},
+"arxiv:2004.02546": {
+"arxiv": "2004.02546",
+"ok": true,
+"type": "arxiv",
+"title": "GANSpace: Discovering Interpretable GAN Controls",
+"authors": [
+"Härkönen, Erik",
+"Hertzmann, Aaron",
+"Lehtinen, Jaakko",
+"Paris, Sylvain"
+],
+"n_authors": 4,
+"year": 2020,
+"date": "2020-04-06",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "Advances in Neural Information Processing Systems 33 (NeurIPS 2020), 9841-9850",
+"url": "https://arxiv.org/abs/2004.02546"
+},
+"arxiv:2011.12799": {
+"arxiv": "2011.12799",
+"ok": true,
+"type": "arxiv",
+"title": "StyleSpace Analysis: Disentangled Controls for StyleGAN Image Generation",
+"authors": [
+"Wu, Zongze",
+"Lischinski, Dani",
+"Shechtman, Eli"
+],
+"n_authors": 3,
+"year": 2020,
+"date": "2020-11-25",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2011.12799"
+},
+"arxiv:2210.10960": {
+"arxiv": "2210.10960",
+"ok": true,
+"type": "arxiv",
+"title": "Diffusion Models already have a Semantic Latent Space",
+"authors": [
+"Kwon, Mingi",
+"Jeong, Jaeseok",
+"Uh, Youngjung"
+],
+"n_authors": 3,
+"year": 2022,
+"date": "2022-10-20",
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2210.10960"
+},
+"arxiv:2312.05390": {
+"arxiv": "2312.05390",
+"ok": true,
+"type": "arxiv",
+"title": "NoiseCLR: A Contrastive Learning Approach for Unsupervised Discovery of Interpretable Directions in Diffusion Models",
+"authors": [
+"Dalva, Yusuf",
+"Yanardag, Pinar"
+],
+"n_authors": 2,
+"year": 2023,
+"date": "2023-12-08",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2312.05390"
+},
+"arxiv:2306.00966": {
+"arxiv": "2306.00966",
+"ok": true,
+"type": "arxiv",
+"title": "The Hidden Language of Diffusion Models",
+"authors": [
+"Chefer, Hila",
+"Lang, Oran",
+"Geva, Mor",
+"Polosukhin, Volodymyr",
+"Shocher, Assaf",
+"Irani, Michal",
+"…"
+],
+"n_authors": 8,
+"year": 2023,
+"date": "2023-06-01",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2306.00966"
+},
+"arxiv:2306.05357": {
+"arxiv": "2306.05357",
+"ok": true,
+"type": "arxiv",
+"title": "Unsupervised Compositional Concepts Discovery with Text-to-Image Generative Models",
+"authors": [
+"Liu, Nan",
+"Du, Yilun",
+"Li, Shuang",
+"Tenenbaum, Joshua B.",
+"Torralba, Antonio"
+],
+"n_authors": 5,
+"year": 2023,
+"date": "2023-06-08",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2306.05357"
+},
+"arxiv:2107.05677": {
+"arxiv": "2107.05677",
+"ok": true,
+"type": "arxiv",
+"title": "Codified audio language modeling learns useful representations for music information retrieval",
+"authors": [
+"Castellon, Rodrigo",
+"Donahue, Chris",
+"Liang, Percy"
+],
+"n_authors": 3,
+"year": 2021,
+"date": "2021-07-12",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2107.05677"
+},
+"arxiv:2410.22366": {
+"arxiv": "2410.22366",
+"ok": true,
+"type": "arxiv",
+"title": "One-Step is Enough: Sparse Autoencoders for Text-to-Image Diffusion Models",
+"authors": [
+"Surkov, Viacheslav",
+"Wendler, Chris",
+"Mari, Antonio",
+"Terekhov, Mikhail",
+"Deschenaux, Justin",
+"West, Robert",
+"…"
+],
+"n_authors": 8,
+"year": 2024,
+"date": "2024-10-28",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2410.22366"
+},
+"arxiv:2505.24360": {
+"arxiv": "2505.24360",
+"ok": true,
+"type": "arxiv",
+"title": "Interpreting Large Text-to-Image Diffusion Models with Dictionary Learning",
+"authors": [
+"Shabalin, Stepan",
+"Panda, Ayush",
+"Kharlapenko, Dmitrii",
+"Ali, Abdur Raheem",
+"Hao, Yixiong",
+"Conmy, Arthur"
+],
+"n_authors": 6,
+"year": 2025,
+"date": "2025-05-30",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2505.24360"
+},
+"arxiv:2504.15473": {
+"arxiv": "2504.15473",
+"ok": true,
+"type": "arxiv",
+"title": "Emergence and Evolution of Interpretable Concepts in Diffusion Models",
+"authors": [
+"Tinaz, Berk",
+"Fabian, Zalan",
+"Soltanolkotabi, Mahdi"
+],
+"n_authors": 3,
+"year": 2025,
+"date": "2025-04-21",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2504.15473"
+},
+"arxiv:2502.04320": {
+"arxiv": "2502.04320",
+"ok": true,
+"type": "arxiv",
+"title": "ConceptAttention: Diffusion Transformers Learn Highly Interpretable Features",
+"authors": [
+"Helbling, Alec",
+"Meral, Tuna Han Salih",
+"Hoover, Ben",
+"Yanardag, Pinar",
+"Chau, Duen Horng"
+],
+"n_authors": 5,
+"year": 2025,
+"date": "2025-02-06",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2502.04320"
+},
+"arxiv:2502.01639": {
+"arxiv": "2502.01639",
+"ok": true,
+"type": "arxiv",
+"title": "SliderSpace: Decomposing the Visual Capabilities of Diffusion Models",
+"authors": [
+"Gandikota, Rohit",
+"Wu, Zongze",
+"Zhang, Richard",
+"Bau, David",
+"Shechtman, Eli",
+"Kolkin, Nick"
+],
+"n_authors": 6,
+"year": 2025,
+"date": "2025-02-03",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2502.01639"
+},
+"arxiv:2510.23802": {
+"arxiv": "2510.23802",
+"ok": true,
+"type": "arxiv",
+"title": "Learning Interpretable Features in Audio Latent Spaces via Sparse Autoencoders",
+"authors": [
+"Paek, Nathan",
+"Zang, Yongyi",
+"Yang, Qihui",
+"Leistikow, Randal"
+],
+"n_authors": 4,
+"year": 2025,
+"date": "2025-10-27",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2510.23802"
+},
+"arxiv:2606.10029": {
+"arxiv": "2606.10029",
+"ok": true,
+"type": "arxiv",
+"title": "Interpreting and Steering a Text-to-Speech Language Model with Sparse Autoencoders",
+"authors": [
+"Koriagin, Nikita",
+"Aparin, Georgii",
+"Balagansky, Nikita",
+"Gavrilov, Daniil"
+],
+"n_authors": 4,
+"year": 2026,
+"date": "2026-06-08",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2606.10029"
+},
+"arxiv:2603.02919": {
+"arxiv": "2603.02919",
+"ok": true,
+"type": "arxiv",
+"title": "Interpretable Motion-Attentive Maps: Spatio-Temporally Localizing Concepts in Video Diffusion Transformers",
+"authors": [
+"Jun, Youngjun",
+"Kang, Seil",
+"Han, Woojung",
+"Hwang, Seong Jae"
+],
+"n_authors": 4,
+"year": 2026,
+"date": "2026-03-03",
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2603.02919"
+},
+"arxiv:2509.05323": {
+"arxiv": "2509.05323",
+"ok": true,
+"type": "arxiv",
+"title": "Attention of a Kiss: Generative Video Attention Maps as Explainable and Creative Material",
+"authors": [
+"Cole, Adam",
+"Grierson, Mick"
+],
+"n_authors": 2,
+"year": 2025,
+"date": "2025-08-30",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2509.05323"
+},
+"arxiv:2606.15796": {
+"arxiv": "2606.15796",
+"ok": true,
+"type": "arxiv",
+"title": "DifFRACT: Diffusion Feature Reconstruction and Attribution for Circuit Tracing",
+"authors": [
+"Mazur, Artyom",
+"Konovalova, Nina",
+"Alanov, Aibek"
+],
+"n_authors": 3,
+"year": 2026,
+"date": "2026-06-14",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2606.15796"
+},
+"arxiv:2007.15646": {
+"arxiv": "2007.15646",
+"ok": true,
+"type": "arxiv",
+"title": "Rewriting a Deep Generative Model",
+"authors": [
+"Bau, David",
+"Liu, Steven",
+"Wang, Tongzhou",
+"Zhu, Jun-Yan",
+"Torralba, Antonio"
+],
+"n_authors": 5,
+"year": 2020,
+"date": "2020-07-30",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2007.15646"
+},
+"arxiv:1907.10786": {
+"arxiv": "1907.10786",
+"ok": true,
+"type": "arxiv",
+"title": "Interpreting the Latent Space of GANs for Semantic Face Editing",
+"authors": [
+"Shen, Yujun",
+"Gu, Jinjin",
+"Tang, Xiaoou",
+"Zhou, Bolei"
+],
+"n_authors": 4,
+"year": 2019,
+"date": "2019-07-25",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/1907.10786"
+},
+"arxiv:2311.12092": {
+"arxiv": "2311.12092",
+"ok": true,
+"type": "arxiv",
+"title": "Concept Sliders: LoRA Adaptors for Precise Control in Diffusion Models",
+"authors": [
+"Gandikota, Rohit",
+"Materzynska, Joanna",
+"Zhou, Tingrui",
+"Torralba, Antonio",
+"Bau, David"
+],
+"n_authors": 5,
+"year": 2023,
+"date": "2023-11-20",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2311.12092"
+},
+"arxiv:2501.18052": {
+"arxiv": "2501.18052",
+"ok": true,
+"type": "arxiv",
+"title": "SAeUron: Interpretable Concept Unlearning in Diffusion Models with Sparse Autoencoders",
+"authors": [
+"Cywiński, Bartosz",
+"Deja, Kamil"
+],
+"n_authors": 2,
+"year": 2025,
+"date": "2025-01-29",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2501.18052"
+},
+"arxiv:2501.19066": {
+"arxiv": "2501.19066",
+"ok": true,
+"type": "arxiv",
+"title": "Concept Steerers: Leveraging K-Sparse Autoencoders for Test-Time Controllable Generations",
+"authors": [
+"Kim, Dahye",
+"Ghadiyaram, Deepti"
+],
+"n_authors": 2,
+"year": 2025,
+"date": "2025-01-31",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2501.19066"
+},
+"arxiv:2504.04479": {
+"arxiv": "2504.04479",
+"ok": true,
+"type": "arxiv",
+"title": "Activation Patching for Interpretable Steering in Music Generation",
+"authors": [
+"Facchiano, Simone",
+"Strano, Giorgio",
+"Crisostomi, Donato",
+"Tallini, Irene",
+"Mencattini, Tommaso",
+"Galasso, Fabio",
+"…"
+],
+"n_authors": 7,
+"year": 2025,
+"date": "2025-04-06",
+"licence": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2504.04479"
+},
+"arxiv:2506.10225": {
+"arxiv": "2506.10225",
+"ok": true,
+"type": "arxiv",
+"title": "Genre Controlled Music Generation via Activation Steering",
+"authors": [
+"Narashiman, Swathi",
+"Mathur, Pranay",
+"Panda, Dipanshu",
+"Joe, Jayden Koshy",
+"R, Harshith M",
+"Veerakumar, Anish",
+"…"
+],
+"n_authors": 8,
+"year": 2025,
+"date": "2025-06-11",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2506.10225"
+},
+"arxiv:2510.19127": {
+"arxiv": "2510.19127",
+"ok": true,
+"type": "arxiv",
+"title": "Steering Autoregressive Music Generation with Recursive Feature Machines",
+"authors": [
+"Zhao, Daniel",
+"Beaglehole, Daniel",
+"Berg-Kirkpatrick, Taylor",
+"McAuley, Julian",
+"Novack, Zachary"
+],
+"n_authors": 5,
+"year": 2025,
+"date": "2025-10-21",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2510.19127"
+},
+"arxiv:2602.11910": {
+"arxiv": "2602.11910",
+"ok": true,
+"type": "arxiv",
+"title": "TADA! Tuning Audio Diffusion Models through Activation Steering",
+"authors": [
+"Staniszewski, Łukasz",
+"Zaleska, Katarzyna",
+"Modrzejewski, Mateusz",
+"Deja, Kamil"
+],
+"n_authors": 4,
+"year": 2026,
+"date": "2026-02-12",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2602.11910"
+},
+"arxiv:2610.32007": {
+"arxiv": "2610.32007",
+"ok": true,
+"type": "arxiv",
+"title": "MI-MIDI 2: From Observation to Control with Sparse Autoencoders in Text-to-MIDI Generation",
+"authors": [
+"Poćwiardowski, Jakub",
+"Modrzejewski, Mateusz"
+],
+"n_authors": 2,
+"year": 2026,
+"date": "2026-10-23",
+"licence": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2610.32007"
+},
+"arxiv:2609.39625": {
+"arxiv": "2609.39625",
+"ok": true,
+"type": "arxiv",
+"title": "D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders",
+"authors": [
+"Xu, Xinyue",
+"Zhang, Jiahao",
+"Hu, Lijie",
+"Hase, Peter",
+"Wang, Hao"
+],
+"n_authors": 5,
+"year": 2026,
+"date": "2026-09-30",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2609.39625"
+},
+"arxiv:2606.01479": {
+"arxiv": "2606.01479",
+"ok": true,
+"type": "arxiv",
+"title": "Sparse Autoencoders for Interpretable Emotion Control in Text-to-Speech",
+"authors": [
+"Du, Hongfei",
+"Shi, Jiacheng",
+"Lu, Sidi",
+"Zhou, Gang",
+"Gao, Ye"
+],
+"n_authors": 5,
+"year": 2026,
+"date": "2026-05-31",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2606.01479"
+},
+"arxiv:2508.03543": {
+"arxiv": "2508.03543",
+"ok": true,
+"type": "arxiv",
+"title": "EmoSteer-TTS: Fine-Grained and Training-Free Emotion-Controllable Text-to-Speech via Activation Steering",
+"authors": [
+"Xie, Tianxin",
+"Yang, Shan",
+"Li, Chenxing",
+"Yu, Dong",
+"Liu, Li"
+],
+"n_authors": 5,
+"year": 2025,
+"date": "2025-08-05",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2508.03543"
+},
+"arxiv:2609.03629": {
+"arxiv": "2609.03629",
+"ok": true,
+"type": "arxiv",
+"title": "EraseSAE: Surgical Concept Erasure in Text-to-Video Diffusion Models via Sparse Autoencoders",
+"authors": [
+"Wang, Xinghao",
+"Li, Dong",
+"Yu, Wei",
+"Pan, Yingwei",
+"Gong, Tao",
+"Chu, Qi",
+"…"
+],
+"n_authors": 8,
+"year": 2026,
+"date": "2026-09-03",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2609.03629"
+},
+"arxiv:2606.04775": {
+"arxiv": "2606.04775",
+"ok": true,
+"type": "arxiv",
+"title": "Activation Steering of Video Generation Models via Reduced-Order Linear Optimal Control",
+"authors": [
+"Hong, Jihoon",
+"Chan, Alice",
+"Dai, Qiyue",
+"Skifstad, Julian",
+"Chou, Glen"
+],
+"n_authors": 5,
+"year": 2026,
+"date": "2026-06-03",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2606.04775"
+},
+"arxiv:2406.09413": {
+"arxiv": "2406.09413",
+"ok": true,
+"type": "arxiv",
+"title": "Interpreting the Weight Space of Customized Diffusion Models",
+"authors": [
+"Dravid, Amil",
+"Gandelsman, Yossi",
+"Wang, Kuan-Chieh",
+"Abdal, Rameen",
+"Wetzstein, Gordon",
+"Efros, Alexei A.",
+"…"
+],
+"n_authors": 7,
+"year": 2024,
+"date": "2024-06-13",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2406.09413"
+},
+"arxiv:1704.01279": {
+"arxiv": "1704.01279",
+"ok": true,
+"type": "arxiv",
+"title": "Neural Audio Synthesis of Musical Notes with WaveNet Autoencoders",
+"authors": [
+"Engel, Jesse",
+"Resnick, Cinjon",
+"Roberts, Adam",
+"Dieleman, Sander",
+"Eck, Douglas",
+"Simonyan, Karen",
+"…"
+],
+"n_authors": 7,
+"year": 2017,
+"date": "2017-04-05",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/1704.01279"
+},
+"arxiv:1803.05428": {
+"arxiv": "1803.05428",
+"ok": true,
+"type": "arxiv",
+"title": "A Hierarchical Latent Vector Model for Learning Long-Term Structure in Music",
+"authors": [
+"Roberts, Adam",
+"Engel, Jesse",
+"Raffel, Colin",
+"Hawthorne, Curtis",
+"Eck, Douglas"
+],
+"n_authors": 5,
+"year": 2018,
+"date": "2018-03-13",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "ICML 2018",
+"url": "https://arxiv.org/abs/1803.05428"
+},
+"arxiv:1902.08710": {
+"arxiv": "1902.08710",
+"ok": true,
+"type": "arxiv",
+"title": "GANSynth: Adversarial Neural Audio Synthesis",
+"authors": [
+"Engel, Jesse",
+"Agrawal, Kumar Krishna",
+"Chen, Shuo",
+"Gulrajani, Ishaan",
+"Donahue, Chris",
+"Roberts, Adam"
+],
+"n_authors": 6,
+"year": 2019,
+"date": "2019-02-23",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/1902.08710"
+},
+"arxiv:2111.05011": {
+"arxiv": "2111.05011",
+"ok": true,
+"type": "arxiv",
+"title": "RAVE: A variational autoencoder for fast and high-quality neural audio synthesis",
+"authors": [
+"Caillon, Antoine",
+"Esling, Philippe"
+],
+"n_authors": 2,
+"year": 2021,
+"date": "2021-11-09",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2111.05011"
+},
+"arxiv:2012.14283": {
+"arxiv": "2012.14283",
+"ok": true,
+"type": "arxiv",
+"title": "Latent Compass: Creation by Navigation",
+"authors": [
+"Schwettmann, Sarah",
+"Strobelt, Hendrik",
+"Martino, Mauro"
+],
+"n_authors": 3,
+"year": 2020,
+"date": "2020-12-20",
+"licence": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2012.14283"
+},
+"arxiv:1805.08501": {
+"arxiv": "1805.08501",
+"ok": true,
+"type": "arxiv",
+"title": "Generative timbre spaces: regularizing variational auto-encoders with perceptual metrics",
+"authors": [
+"Esling, Philippe",
+"Chemla--Romeu-Santos, Axel",
+"Bitton, Adrien"
+],
+"n_authors": 3,
+"year": 2018,
+"date": "2018-05-22",
+"licence": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/1805.08501"
+},
+"arxiv:1907.00971": {
+"arxiv": "1907.00971",
+"ok": true,
+"type": "arxiv",
+"title": "Universal audio synthesizer control with normalizing flows",
+"authors": [
+"Esling, Philippe",
+"Masuda, Naotake",
+"Bardet, Adrien",
+"Despres, Romeo",
+"Chemla--Romeu-Santos, Axel"
+],
+"n_authors": 5,
+"year": 2019,
+"date": "2019-07-01",
+"licence": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/1907.00971"
+},
+"arxiv:2006.00408": {
+"arxiv": "2006.00408",
+"ok": true,
+"type": "arxiv",
+"title": "Introducing Latent Timbre Synthesis",
+"authors": [
+"Tatar, K.",
+"Bisig, D.",
+"Pasquier, P."
+],
+"n_authors": 3,
+"year": 2020,
+"date": "2020-05-31",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2006.00408"
+},
+"arxiv:2207.08320": {
+"arxiv": "2207.08320",
+"ok": true,
+"type": "arxiv",
+"title": "GANzilla: User-Driven Direction Discovery in Generative Adversarial Networks",
+"authors": [
+"Evirgen, Noyan",
+"Chen, Xiang 'Anthony'"
+],
+"n_authors": 2,
+"year": 2022,
+"date": "2022-07-17",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2207.08320"
+},
+"arxiv:2508.04651": {
+"arxiv": "2508.04651",
+"ok": true,
+"type": "arxiv",
+"title": "Live Music Models",
+"authors": [
+"Lyria Team",
+"Caillon, Antoine",
+"McWilliams, Brian",
+"Tarakajian, Cassie",
+"Simon, Ian",
+"Manco, Ilaria",
+"…"
+],
+"n_authors": 36,
+"year": 2025,
+"date": "2025-08-06",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2508.04651"
+},
+"arxiv:2611.07210": {
+"arxiv": "2611.07210",
+"ok": true,
+"type": "arxiv",
+"title": "Latent Terrain: Adapting Neural Audio Autoencoders as Design Materials in NIME",
+"authors": [
+"Zheng, Shuoyang Jasper",
+"Yoshida, Keigo",
+"García-Peguinho, Nico",
+"Liu, Jiatong",
+"Hearn, Dan",
+"Sedó, Anna Xambó",
+"…"
+],
+"n_authors": 7,
+"year": 2026,
+"date": "2026-11-04",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2611.07210"
+},
+"arxiv:2503.09436": {
+"arxiv": "2503.09436",
+"ok": true,
+"type": "arxiv",
+"title": "PromptMap: An Alternative Interaction Style for AI-Based Image Generation",
+"authors": [
+"Adamkiewicz, Krzysztof",
+"Woźniak, Paweł W.",
+"Dominiak, Julia",
+"Romanowski, Andrzej",
+"Karolus, Jakob",
+"Frolov, Stanislav"
+],
+"n_authors": 6,
+"year": 2025,
+"date": "2025-03-12",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2503.09436"
+},
+"arxiv:2509.22038": {
+"arxiv": "2509.22038",
+"ok": true,
+"type": "arxiv",
+"title": "Latent Diffusion : Multi-Dimension Stable Diffusion Latent Space Explorer",
+"authors": [
+"Zhong, Zhihua",
+"Huang, Xuanyang"
+],
+"n_authors": 2,
+"year": 2025,
+"date": "2025-09-26",
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2509.22038"
+},
+"arxiv:1412.1897": {
+"arxiv": "1412.1897",
+"ok": true,
+"type": "arxiv",
+"title": "Deep Neural Networks are Easily Fooled: High Confidence Predictions for Unrecognizable Images",
+"authors": [
+"Nguyen, Anh",
+"Yosinski, Jason",
+"Clune, Jeff"
+],
+"n_authors": 3,
+"year": 2014,
+"date": "2014-12-05",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/1412.1897"
+},
+"pmid:27367139": {
+"pmid": "27367139",
+"ok": true,
+"type": "pmid",
+"title": "Understanding Innovation Engines: Automated Creativity and Improved Stochastic Optimization via Deep Learning",
+"authors": [
+"Nguyen A",
+"Yosinski J",
+"Clune J"
+],
+"journal": "Evolutionary computation",
+"year": 2016,
+"pubtype": [
+"Journal Article"
+],
+"doi": "10.1162/EVCO_a_00189",
+"pmcid": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/27367139/"
+},
+"arxiv:1908.06663": {
+"arxiv": "1908.06663",
+"ok": true,
+"type": "arxiv",
+"title": "Intrinsically Motivated Discovery of Diverse Patterns in Self-Organizing Systems",
+"authors": [
+"Reinke, Chris",
+"Etcheverry, Mayalen",
+"Oudeyer, Pierre-Yves"
+],
+"n_authors": 3,
+"year": 2019,
+"date": "2019-08-19",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/1908.06663"
+},
+"arxiv:2007.01195": {
+"arxiv": "2007.01195",
+"ok": true,
+"type": "arxiv",
+"title": "Hierarchically Organized Latent Modules for Exploratory Search in Morphogenetic Systems",
+"authors": [
+"Etcheverry, Mayalen",
+"Moulin-Frier, Clement",
+"Oudeyer, Pierre-Yves"
+],
+"n_authors": 3,
+"year": 2020,
+"date": "2020-07-02",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "Advances in Neural Information Processing Systems 33 (NeurIPS 2020 - oral)",
+"url": "https://arxiv.org/abs/2007.01195"
+},
+"arxiv:2206.08896": {
+"arxiv": "2206.08896",
+"ok": true,
+"type": "arxiv",
+"title": "Evolution through Large Models",
+"authors": [
+"Lehman, Joel",
+"Gordon, Jonathan",
+"Jain, Shawn",
+"Ndousse, Kamal",
+"Yeh, Cathy",
+"Stanley, Kenneth O."
+],
+"n_authors": 6,
+"year": 2022,
+"date": "2022-06-17",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2206.08896"
+},
+"arxiv:2306.01711": {
+"arxiv": "2306.01711",
+"ok": true,
+"type": "arxiv",
+"title": "OMNI: Open-endedness via Models of human Notions of Interestingness",
+"authors": [
+"Zhang, Jenny",
+"Lehman, Joel",
+"Stanley, Kenneth",
+"Clune, Jeff"
+],
+"n_authors": 4,
+"year": 2023,
+"date": "2023-06-02",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2306.01711"
+},
+"arxiv:2310.13032": {
+"arxiv": "2310.13032",
+"ok": true,
+"type": "arxiv",
+"title": "Quality-Diversity through AI Feedback",
+"authors": [
+"Bradley, Herbie",
+"Dai, Andrew",
+"Teufel, Hannah",
+"Zhang, Jenny",
+"Oostermeijer, Koen",
+"Bellagente, Marco",
+"…"
+],
+"n_authors": 10,
+"year": 2023,
+"date": "2023-10-19",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2310.13032"
+},
+"arxiv:2310.12103": {
+"arxiv": "2310.12103",
+"ok": true,
+"type": "arxiv",
+"title": "Quality Diversity through Human Feedback: Towards Open-Ended Diversity-Driven Optimization",
+"authors": [
+"Ding, Li",
+"Zhang, Jenny",
+"Clune, Jeff",
+"Spector, Lee",
+"Lehman, Joel"
+],
+"n_authors": 5,
+"year": 2023,
+"date": "2023-10-18",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2310.12103"
+},
+"arxiv:2308.02669": {
+"arxiv": "2308.02669",
+"ok": true,
+"type": "arxiv",
+"title": "ConceptLab: Creative Concept Generation using VLM-Guided Diffusion Prior Constraints",
+"authors": [
+"Richardson, Elad",
+"Goldberg, Kfir",
+"Alaluf, Yuval",
+"Cohen-Or, Daniel"
+],
+"n_authors": 4,
+"year": 2023,
+"date": "2023-08-03",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2308.02669"
+},
+"arxiv:2405.15568": {
+"arxiv": "2405.15568",
+"ok": true,
+"type": "arxiv",
+"title": "OMNI-EPIC: Open-endedness via Models of human Notions of Interestingness with Environments Programmed in Code",
+"authors": [
+"Faldor, Maxence",
+"Zhang, Jenny",
+"Cully, Antoine",
+"Clune, Jeff"
+],
+"n_authors": 4,
+"year": 2024,
+"date": "2024-05-24",
+"licence": "http://creativecommons.org/licenses/by-sa/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2405.15568"
+},
+"arxiv:2406.04235": {
+"arxiv": "2406.04235",
+"ok": true,
+"type": "arxiv",
+"title": "Toward Artificial Open-Ended Evolution within Lenia using Quality-Diversity",
+"authors": [
+"Faldor, Maxence",
+"Cully, Antoine"
+],
+"n_authors": 2,
+"year": 2024,
+"date": "2024-06-06",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2406.04235"
+},
+"arxiv:2402.10236": {
+"arxiv": "2402.10236",
+"ok": true,
+"type": "arxiv",
+"title": "Discovering Sensorimotor Agency in Cellular Automata using Diversity Search",
+"authors": [
+"Hamon, Gautier",
+"Etcheverry, Mayalen",
+"Chan, Bert Wang-Chak",
+"Moulin-Frier, Clément",
+"Oudeyer, Pierre-Yves"
+],
+"n_authors": 5,
+"year": 2024,
+"date": "2024-02-14",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "Sci. Adv. 11 (44), eadp0834, (2025)",
+"url": "https://arxiv.org/abs/2402.10236"
+},
+"arxiv:2406.04268": {
+"arxiv": "2406.04268",
+"ok": true,
+"type": "arxiv",
+"title": "Open-Endedness is Essential for Artificial Superhuman Intelligence",
+"authors": [
+"Hughes, Edward",
+"Dennis, Michael",
+"Parker-Holder, Jack",
+"Behbahani, Feryal",
+"Mavalankar, Aditi",
+"Shi, Yuge",
+"…"
+],
+"n_authors": 8,
+"year": 2024,
+"date": "2024-06-06",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2406.04268"
+},
+"arxiv:2412.17799": {
+"arxiv": "2412.17799",
+"ok": true,
+"type": "arxiv",
+"title": "Automating the Search for Artificial Life with Foundation Models",
+"authors": [
+"Kumar, Akarsh",
+"Lu, Chris",
+"Kirsch, Louis",
+"Tang, Yujin",
+"Stanley, Kenneth O.",
+"Isola, Phillip",
+"…"
+],
+"n_authors": 7,
+"year": 2024,
+"date": "2024-12-23",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2412.17799"
+},
+"arxiv:2404.14063": {
+"arxiv": "2404.14063",
+"ok": true,
+"type": "arxiv",
+"title": "LVNS-RAVE: Diversified audio generation with RAVE and Latent Vector Novelty Search",
+"authors": [
+"Guo, Jinyue",
+"Christodoulou, Anna-Maria",
+"Laczko, Balint",
+"Glette, Kyrre"
+],
+"n_authors": 4,
+"year": 2024,
+"date": "2024-04-22",
+"licence": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2404.14063"
+},
+"arxiv:2509.22447": {
+"arxiv": "2509.22447",
+"ok": true,
+"type": "arxiv",
+"title": "Guiding Evolution of Artificial Life Using Vision-Language Models",
+"authors": [
+"Baid, Nikhil",
+"Erlebach, Hannah",
+"Hellegouarch, Paul",
+"Wieser, Frederico"
+],
+"n_authors": 4,
+"year": 2025,
+"date": "2025-09-26",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2509.22447"
+},
+"arxiv:2510.20849": {
+"arxiv": "2510.20849",
+"ok": true,
+"type": "arxiv",
+"title": "Cultural Alien Sampler: Open-ended art generation balancing originality and coherence",
+"authors": [
+"Artiles, Alejandro H.",
+"Yakura, Hiromu",
+"Brinkmann, Levin",
+"Sola, Mar Canet",
+"Alhaija, Hassan Abu",
+"Serna, Ignacio",
+"…"
+],
+"n_authors": 9,
+"year": 2025,
+"date": "2025-10-21",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2510.20849"
+},
+"arxiv:2511.00686": {
+"arxiv": "2511.00686",
+"ok": true,
+"type": "arxiv",
+"title": "Evolve to Inspire: Novelty Search for Diverse Image Generation",
+"authors": [
+"Inch, Alex",
+"Chaiyapattanaporn, Passawis",
+"Zhu, Yuchen",
+"Lu, Yuan",
+"Ko, Ting-Wen",
+"Paglieri, Davide"
+],
+"n_authors": 6,
+"year": 2025,
+"date": "2025-11-01",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2511.00686"
+},
+"arxiv:2512.02783": {
+"arxiv": "2512.02783",
+"ok": true,
+"type": "arxiv",
+"title": "Exploring Definitions of Quality and Diversity in Sonic Measurement Spaces",
+"authors": [
+"Jónsson, Björn Þór",
+"Erdem, Çağrı",
+"Fasciani, Stefano",
+"Glette, Kyrre"
+],
+"n_authors": 4,
+"year": 2025,
+"date": "2025-12-02",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2512.02783"
+},
+"arxiv:2605.23908": {
+"arxiv": "2605.23908",
+"ok": true,
+"type": "arxiv",
+"title": "In Search of the Ingredients of Open-Endedness: Replicating Picbreeder with Large Vision-Language Models",
+"authors": [
+"Earle, Sam",
+"Arulkumaran, Kai",
+"Dai, Andrew",
+"Kumar, Akarsh",
+"Togelius, Julian",
+"Risi, Sebastian"
+],
+"n_authors": 6,
+"year": 2026,
+"date": "2026-04-01",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "Proceedings of the Genetic and Evolutionary Computation Conference (GECCO &#39;26), July 13-17, 2026, San José, Costa Rica. ACM, 2026",
+"url": "https://arxiv.org/abs/2605.23908"
+},
+"arxiv:2606.09780": {
+"arxiv": "2606.09780",
+"ok": true,
+"type": "arxiv",
+"title": "Quality-Diversity Search in Sound Generation: Investigating Innovation Engines for Audio Exploration",
+"authors": [
+"Jónsson, Björn Þór",
+"Erdem, Çağrı",
+"Fasciani, Stefano",
+"Glette, Kyrre"
+],
+"n_authors": 4,
+"year": 2026,
+"date": "2026-06-08",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2606.09780"
+},
+"arxiv:2610.15724": {
+"arxiv": "2610.15724",
+"ok": true,
+"type": "arxiv",
+"title": "Uncovering the Generative Landscape of Diffusion Models: A Spectral-Guided Quality-Diversity Diffusion Framework",
+"authors": [
+"Janmohamed, Hannah",
+"Correia, Joao",
+"Machado, Penousal",
+"Cully, Antoine"
+],
+"n_authors": 4,
+"year": 2026,
+"date": "2026-10-11",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2610.15724"
+},
+"loc:https://kfirgoldberg.github.io/ConceptLab/static/images/og_tag_header_image.jpg": {
+"src": "assets/img/16f9018b69134803.webp",
+"w": 512,
+"h": 512
+},
+"loc:https://arxiv.org/html/2402.10236v1/System_fig1.png": {
+"src": "assets/img/c97a8d3ab75bd739.webp",
+"w": 800,
+"h": 625
+},
+"loc:https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7b62/7477223/ae13131856a5/41598_2020_71287_Fig3_HTML.jpg": {
+"src": "assets/img/b1a1df9a8ce7a2e3.webp",
+"w": 793,
+"h": 328
+},
+"loc:https://i.ytimg.com/vi/5HHzLPPoFmE/hqdefault.jpg": {
+"src": "assets/img/71f56ce3cf9a8aa4.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://arxiv.org/html/1907.00971v1/flow_paper_workflow_full.png": {
+"src": "assets/img/90716cd038aaaaa2.webp",
+"w": 800,
+"h": 323
+},
+"loc:https://arxiv.org/html/2105.07140v1/figures/comp-1-1.png": {
+"src": "assets/img/d4881622ef77c95d.webp",
+"w": 800,
+"h": 498
+},
+"loc:https://i.ytimg.com/vi/yVCgUYe4JTM/maxresdefault.jpg": {
+"src": "assets/img/13fbf2d7d094b5d4.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ccd3/11789064/daeccc6a8275/pnas.2306025121fig01.jpg": {
+"src": "assets/img/0f634adf88822632.webp",
+"w": 748,
+"h": 271
+},
+"loc:https://arxiv.org/html/2606.04775v1/front_fig_v2.png": {
+"src": "assets/img/e9870c5b784f4dda.webp",
+"w": 800,
+"h": 522
+},
+"loc:https://i.ytimg.com/vi/_WH9rb6IQ5E/maxresdefault.jpg": {
+"src": "assets/img/9d1204652c61ddfd.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://sliderspace.baulab.info/images/paper/intro.png": {
+"src": "assets/img/e85726dec20a8400.webp",
+"w": 800,
+"h": 264
+},
+"loc:https://github.com/jasper-zheng/nn_terrain/blob/pages/assets/open-graphic.jpg?raw=true": {
+"src": "assets/img/83607fbd08f79701.webp",
+"w": 800,
+"h": 420
+},
+"loc:https://i.ytimg.com/vi/0fjopD87pyw/hqdefault.jpg": {
+"src": "assets/img/0e01ed55d3ecbd0d.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/M2IebCN9Ht4/maxresdefault.jpg": {
+"failed": true,
+"error": "HTTPError: HTTP Error 404: Not Found"
+},
+"loc:https://arxiv.org/html/2605.12684v1/teaser.png": {
+"src": "assets/img/4969e61841d75fc1.webp",
+"w": 800,
+"h": 443
+},
+"loc:https://arxiv.org/html/2511.00686v1/figures/comparison_wide.png": {
+"src": "assets/img/c991675684e4cfb7.webp",
+"w": 800,
+"h": 200
+},
+"loc:https://arxiv.org/html/2510.23802v1/figur1.png": {
+"src": "assets/img/68f7070d4eee53fc.webp",
+"w": 800,
+"h": 297
+},
+"loc:https://github.com/CSAILVision/gandissect/raw/master/doc/ganpaint.gif": {
+"src": "assets/img/b8b9cf6edeaa79cd.webp",
+"w": 320,
+"h": 257
+},
+"loc:https://arxiv.org/html/2512.02783v1/SIE2pipeline_sans-UMAP.png": {
+"src": "assets/img/28f0f19d78b6da7b.webp",
+"w": 800,
+"h": 459
+},
+"loc:https://arxiv.org/html/2509.22038v1/infinitepedia.png": {
+"src": "assets/img/faa61d3fdcd83b79.webp",
+"w": 800,
+"h": 401
+},
+"loc:https://arxiv.org/html/2111.05011v2/first_page_figure.png": {
+"src": "assets/img/34bf3c6b7ec947be.webp",
+"w": 800,
+"h": 212
+},
+"loc:https://i.ytimg.com/vi/_WH9rb6IQ5E/hqdefault.jpg": {
+"src": "assets/img/9ef81c2cc3062833.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://arxiv.org/html/2603.02919v2/fig2.png": {
+"src": "assets/img/25cf36b780b65f2d.webp",
+"w": 800,
+"h": 291
+},
+"loc:https://developmentalsystems.org/sensorimotor-lenia/public/crea1.png": {
+"failed": true,
+"error": "ValueError: too small (91, 66)"
+},
+"loc:https://arxiv.org/html/2105.07140v1/figures/workflow.png": {
+"src": "assets/img/ebe3de819f1ce42a.webp",
+"w": 737,
+"h": 701
+},
+"loc:https://arxiv.org/html/2606.04775v1/fig_concept.png": {
+"src": "assets/img/dec7f81682053e3b.webp",
+"w": 800,
+"h": 79
+},
+"loc:https://i.ytimg.com/vi/dMZs04TzxUI/hqdefault.jpg": {
+"src": "assets/img/011cbf4998c41b29.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/uoftpl3Bj6w/hqdefault.jpg": {
+"src": "assets/img/6aacd64648c2eadf.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/AJpuVTn_tPM/maxresdefault.jpg": {
+"src": "assets/img/a96301cc63ee85a8.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://arxiv.org/html/2401.05342v2/Fig1_smaller.png": {
+"src": "assets/img/160d076c3998d214.webp",
+"w": 662,
+"h": 226
+},
+"loc:https://i.ytimg.com/vi/5HHzLPPoFmE/maxresdefault.jpg": {
+"src": "assets/img/afb3704d8d22313e.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://arxiv.org/html/2605.23908v2/figs/teaser/img_000234.png": {
+"src": "assets/img/dcfc0f255e173965.webp",
+"w": 128,
+"h": 128
+},
+"loc:https://arxiv.org/html/2606.10029v1/figures/layer_sweep.png": {
+"src": "assets/img/cebb722072194c0b.webp",
+"w": 800,
+"h": 326
+},
+"loc:https://arxiv.org/html/2602.11910v3/teaser11.png": {
+"src": "assets/img/210774e7f6a8b672.webp",
+"w": 800,
+"h": 365
+},
+"loc:https://qdaif.github.io/img/qdaif_paper.png": {
+"src": "assets/img/1e9a2a0088010959.webp",
+"w": 800,
+"h": 1034
+},
+"loc:https://i.ytimg.com/vi/dMZs04TzxUI/maxresdefault.jpg": {
+"src": "assets/img/3dd80d831487b698.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/i2_-zNqtEPk/maxresdefault.jpg": {
+"failed": true,
+"error": "HTTPError: HTTP Error 404: Not Found"
+},
+"loc:https://i.ytimg.com/vi/CI79qnstFN0/hqdefault.jpg": {
+"src": "assets/img/4c852596108a3ca1.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://arxiv.org/html/2305.01569v2/teaser.png": {
+"src": "assets/img/29a0a06d24d9d972.webp",
+"w": 800,
+"h": 288
+},
+"loc:https://mayalenE.github.io/holmes/assets/media/image/gif/lenia_explanation.gif": {
+"src": "assets/img/f52b2131c108c352.webp",
+"w": 640,
+"h": 360
+},
+"loc:https://lh3.googleusercontent.com/4wO5EuZ1Y4PoYO8QUL7vKtle0HZPKjmNuM-ihf8G-M4yW7g_UBnb9CrZnS8tHHEX8My6cnM4_9_AxG8LaW3NXKqK9nnSGg": {
+"src": "assets/img/7ced5fd1e6e2aa26.webp",
+"w": 512,
+"h": 288
+},
+"loc:https://i.ytimg.com/vi/mSy4z8nDLno/hqdefault.jpg": {
+"src": "assets/img/6c1c16219929c874.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://github.com/harskish/ganspace/raw/master/teaser.jpg": {
+"src": "assets/img/c84a1039b1177d34.webp",
+"w": 800,
+"h": 500
+},
+"loc:https://i.ytimg.com/vi/M2IebCN9Ht4/hqdefault.jpg": {
+"src": "assets/img/8ed68567595dfc03.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://github.com/betterze/StyleSpace/raw/main/imgs/stylespace_short.gif": {
+"src": "assets/img/a60f7dad5b607d4f.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/U7qRotRGr1w/maxresdefault.jpg": {
+"src": "assets/img/a3dd63ed35a7b592.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/war0DRbRGNE/hqdefault.jpg": {
+"src": "assets/img/f8d1a75250c2e376.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://annaridler.com/thumbnails/works/mosaic-2019.webp": {
+"src": "assets/img/2e89c4e3b611e496.webp",
+"w": 512,
+"h": 341
+},
+"loc:https://laion.ai/images/blog/LAION-Aesthetics.jpg": {
+"src": "assets/img/957a936da0283f7c.webp",
+"w": 800,
+"h": 602
+},
+"loc:https://www.frontiersin.org/files/Articles/1575202/xml-images/fcomp-07-1575202-g0003.webp": {
+"src": "assets/img/187f9be699c2efa1.webp",
+"w": 800,
+"h": 215
+},
+"loc:https://arxiv.org/html/2605.23908v2/figs/Picbreeder-2_p0.png": {
+"src": "assets/img/db00f38b3503cdf1.webp",
+"w": 800,
+"h": 1132
+},
+"loc:https://neutone.jp/morpho/images/og-morpho.jpg": {
+"src": "assets/img/d5636d357ddbedd5.webp",
+"w": 800,
+"h": 451
+},
+"loc:https://opengraph.githubassets.com/fb472cc12e1d748c10011ce8f6441689df071a396345f455d487b2851c4e8c11/Artalmaz31/DifFRACT": {
+"src": "assets/img/9d90513072992d5e.webp",
+"w": 800,
+"h": 400
+},
+"loc:https://i.ytimg.com/vi/mSy4z8nDLno/maxresdefault.jpg": {
+"src": "assets/img/8b38de8ea04edb2d.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://automated-discovery.github.io/assets/media/image/png/diversity_statisticspace_animals_adapted.png": {
+"src": "assets/img/b037cb7716e9845e.webp",
+"w": 508,
+"h": 255
+},
+"loc:https://i.ytimg.com/vi/9x-_My5yjQY/maxresdefault.jpg": {
+"src": "assets/img/0a5fbe8ccf1f51da.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.vimeocdn.com/video/1622513299-91832fc5c8890eda8ebcf56d637b13ab77df53920ffc25cc365446a5a157c34d-d?f=webp&region=us": {
+"src": "assets/img/52c3c1f3dd2f4249.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://arxiv.org/html/2611.07210v1/images/interfaces.jpg": {
+"src": "assets/img/3fde4a1c5d50b19a.webp",
+"w": 800,
+"h": 1009
+},
+"loc:https://qosmo.jp/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjhi4pj6pvhnp%2F5RoatAcXacZkasWNEyHFlv%2F4745df5c99af05f0bad28e76cb975388%2FDSC03017-1-1536x864-1.jpg%3Ffm%3Dwebp%26w%3D1920%26h%3D1080%26fit%3Dpad%26bg%3Drgb%3A000000&w=3840&q=90": {
+"src": "assets/img/4b94c71ba6255561.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://joelsimon.net/lluminate/preview-2.webp": {
+"src": "assets/img/b416d5c812ea4a68.webp",
+"w": 752,
+"h": 750
+},
+"loc:https://i.ytimg.com/vi/HK_MH4w9WvU/maxresdefault.jpg": {
+"failed": true,
+"error": "HTTPError: HTTP Error 404: Not Found"
+},
+"loc:https://idl.uw.edu/images/figures/latent-space-cartography.png": {
+"src": "assets/img/6552b8332613e6ce.webp",
+"w": 800,
+"h": 310
+},
+"loc:https://arxiv.org/html/2412.17799v2/teaser.png": {
+"src": "assets/img/689fad86fdb8e724.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://arxiv.org/html/2406.04268v1/assets/OE_AIS_Final.png": {
+"src": "assets/img/8b2c6b3f0b17b887.webp",
+"w": 800,
+"h": 548
+},
+"loc:https://i.ytimg.com/vi/HK_MH4w9WvU/hqdefault.jpg": {
+"src": "assets/img/93d02b9606092d45.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/war0DRbRGNE/maxresdefault.jpg": {
+"src": "assets/img/94e430a00c9b2497.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/y7gKlzvg8xk/maxresdefault.jpg": {
+"src": "assets/img/fbcdcba53f8eadc7.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://magenta.withgoogle.com/assets/magenta_realtime/magenta_realtime_cover.png": {
+"src": "assets/img/2ff5f7eb7e17c815.webp",
+"w": 800,
+"h": 397
+},
+"loc:https://i.ytimg.com/vi/jdTICDa_eAI/hqdefault.jpg": {
+"src": "assets/img/6006041d4b014861.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://arxiv.org/html/2107.05677v1/fig1.png": {
+"src": "assets/img/9141e6a35cf34596.webp",
+"w": 800,
+"h": 326
+},
+"loc:https://caltechsites-prod-assets.resources.caltech.edu/root/images/JODoherty-AbstractArt-WEB.de732c6c.fill-1600x810-c100.jpg": {
+"src": "assets/img/b6864c1083d2916c.webp",
+"w": 800,
+"h": 406
+},
+"loc:https://www.joelsimon.net/imgs/latent-lineages/0de234950ed25bbdea8085f7e650_4096_sfdp_layout.jpeg": {
+"src": "assets/img/b74c46b6f8746121.webp",
+"w": 800,
+"h": 800
+},
+"loc:https://hila-chefer.github.io/Conceptor/static/figures/teaser.gif": {
+"src": "assets/img/3da6bf1eda6961ce.webp",
+"w": 800,
+"h": 292
+},
+"loc:https://i.ytimg.com/vi/G5JT16flZwM/hqdefault.jpg": {
+"src": "assets/img/faacdbb1bed3dbd7.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://arxiv.org/html/2506.10225v2/Jaccard.png": {
+"src": "assets/img/0c2253ba6d12bf9e.webp",
+"w": 723,
+"h": 571
+},
+"loc:https://cdn.ncbi.nlm.nih.gov/pmc/blobs/76c5/9732445/f391affdfe0c/frai-05-976235-g0004.jpg": {
+"src": "assets/img/52f02471da8d0cbe.webp",
+"w": 767,
+"h": 486
+},
+"loc:https://opengraph.githubassets.com/a5c64c0e07b2016bcdc58b588a0b383082cb5ff572236368e126dc0de88b7c88/ld-ing/qdhf": {
+"src": "assets/img/c42819154ccb9a6b.webp",
+"w": 800,
+"h": 400
+},
+"loc:https://arxiv.org/html/2310.04420v3/fig_pdf/S2_supp.jpg": {
+"src": "assets/img/5c059fea271eb443.webp",
+"w": 800,
+"h": 775
+},
+"loc:https://cdn.ncbi.nlm.nih.gov/pmc/blobs/485a/7316361/7714a03bcce3/pcbi.1007973.g001.jpg": {
+"src": "assets/img/cc10f30d4e1c2b39.webp",
+"w": 777,
+"h": 383
+},
+"loc:https://arxiv.org/html/2405.15568v3/results_long_run.png": {
+"src": "assets/img/5064b0077972279e.webp",
+"w": 800,
+"h": 445
+},
+"loc:https://i.ytimg.com/vi/vHIf2UKXmp4/hqdefault.jpg": {
+"src": "assets/img/99198936d08392fa.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/CI79qnstFN0/maxresdefault.jpg": {
+"src": "assets/img/e7f6ccc106171fad.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e9e4/11244532/78eaa5fa2295/sciadv.adn5290-f1.jpg": {
+"src": "assets/img/7f23d651b5c1f3da.webp",
+"w": 778,
+"h": 314
+},
+"loc:https://arxiv.org/html/1805.08501v3/latentSpaces_dafx.png": {
+"src": "assets/img/79092abe61862008.webp",
+"w": 800,
+"h": 206
+},
+"loc:https://sliders.baulab.info/images/paper/main.png": {
+"src": "assets/img/4785560457d14866.webp",
+"w": 800,
+"h": 263
+},
+"loc:https://arxiv.org/html/2501.18052v3/teaser.png": {
+"src": "assets/img/4f7ddb5fd9b40c1e.webp",
+"w": 567,
+"h": 804
+},
+"loc:https://i.ytimg.com/vi/uoftpl3Bj6w/maxresdefault.jpg": {
+"src": "assets/img/c2870df32b7a15f9.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/i2_-zNqtEPk/hqdefault.jpg": {
+"src": "assets/img/036a5fabe6208aba.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/yVCgUYe4JTM/hqdefault.jpg": {
+"src": "assets/img/ac7935a6ec1b575f.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/vHIf2UKXmp4/maxresdefault.jpg": {
+"src": "assets/img/136793cf79a1e20d.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://arxiv.org/html/2412.17799v2/atlas_lenia_compressed.png": {
+"src": "assets/img/c8338144b496cd36.webp",
+"w": 800,
+"h": 435
+},
+"loc:https://arxiv.org/html/2207.08320v2/figures/fig1.png": {
+"src": "assets/img/ebce7ae335c50ab9.webp",
+"w": 800,
+"h": 496
+},
+"loc:https://arxiv.org/html/2510.20849v1/fig1_small.png": {
+"src": "assets/img/6e0b00517c9b616f.webp",
+"w": 800,
+"h": 248
+},
+"loc:https://arxiv.org/html/2310.04420v3/arch.png": {
+"src": "assets/img/51927d10649f0c58.webp",
+"w": 800,
+"h": 549
+},
+"loc:https://i.ytimg.com/vi/AJpuVTn_tPM/hqdefault.jpg": {
+"src": "assets/img/f14e4f91251397cf.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/0fjopD87pyw/maxresdefault.jpg": {
+"src": "assets/img/b42440d4b4370d3a.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://arxiv.org/html/2610.15724v1/figures/teaser/teaser-ours-a.jpg": {
+"src": "assets/img/82c6338900159e51.webp",
+"w": 768,
+"h": 768
+},
+"loc:https://i.ytimg.com/vi/9x-_My5yjQY/hqdefault.jpg": {
+"src": "assets/img/2be3c21e99e1adc0.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://i.ytimg.com/vi/RA2KzZ25F5I/maxresdefault.jpg": {
+"src": "assets/img/7027ac19b6ff4489.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://sinzlab.org/images/people/group3.png": {
+"src": "assets/img/47188c4b439d2c3d.webp",
+"w": 777,
+"h": 754
+},
+"loc:https://magenta.tensorflow.org/assets/nsynth_04_05_17/NSynth_blog_figs_InterpolateZ.png": {
+"src": "assets/img/eb541cea9bad6f2c.webp",
+"w": 800,
+"h": 246
+},
+"loc:https://data.jennyzhangzt.com/omni_architecture.png": {
+"src": "assets/img/80e9a2536c06c074.webp",
+"w": 800,
+"h": 188
+},
+"loc:https://arxiv.org/html/2304.05977v4/top1_demo_tune_select_compressed.png": {
+"src": "assets/img/d1093fef5718eb22.webp",
+"w": 585,
+"h": 554
+},
+"loc:https://noiseclr.github.io/static/images/Teaser.png": {
+"src": "assets/img/e46e9742b22c8ffc.webp",
+"w": 800,
+"h": 439
+},
+"loc:https://arxiv.org/html/2510.08831v2/experiment_design_fit_for_PNAS_SC.png": {
+"src": "assets/img/db8710dcfee827bb.webp",
+"w": 537,
+"h": 475
+},
+"loc:https://i.ytimg.com/vi/95raWv_k08c/hqdefault.jpg": {
+"src": "assets/img/4f2036dfcdfbda7e.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://github.com/davidbau/rewriting/raw/master/images/horse-hat-edit.gif": {
+"src": "assets/img/621fae80b668afe4.webp",
+"w": 640,
+"h": 368
+},
+"loc:https://anhnguyen.me/wp-content/uploads/2017/03/diversity_40_images_label.png": {
+"src": "assets/img/0beb13e6a7d60398.webp",
+"w": 700,
+"h": 625
+},
+"loc:https://i.ytimg.com/vi/RA2KzZ25F5I/hqdefault.jpg": {
+"src": "assets/img/8380b749dc901cda.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://arxiv.org/html/2510.23802v1/edit_str_fig.png": {
+"src": "assets/img/23dc4e72131ac029.webp",
+"w": 800,
+"h": 267
+},
+"loc:https://i.ytimg.com/vi/U7qRotRGr1w/hqdefault.jpg": {
+"src": "assets/img/f306f15bba0fba05.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://arxiv.org/html/2606.09780v1/sound-innovation-engine-2.png": {
+"src": "assets/img/20342d9f70feba1a.webp",
+"w": 800,
+"h": 454
+},
+"loc:https://cdn.ncbi.nlm.nih.gov/pmc/blobs/14cc/10245650/23f9f2358042/nihpp-2023.05.18.541176v1-f0005.jpg": {
+"src": "assets/img/252a4f2453ab8ddb.webp",
+"w": 647,
+"h": 434
+},
+"loc:https://arxiv.org/html/2006.00408v1/figures/interpolate_two_ui_anonymous.jpg": {
+"src": "assets/img/63e14d0f29099b9e.webp",
+"w": 800,
+"h": 509
+},
+"loc:https://genforce.github.io/interfacegan/assets/teaser.jpg": {
+"src": "assets/img/9798ca599c6f1ce7.webp",
+"w": 800,
+"h": 343
+},
+"loc:https://arxiv.org/html/2505.18186v3/pipeline_figure.png": {
+"src": "assets/img/41a8a706ab727373.webp",
+"w": 800,
+"h": 287
+},
+"loc:https://arxiv.org/html/2410.23603v1/figures/figure1.png": {
+"src": "assets/img/132209f08996539b.webp",
+"w": 800,
+"h": 303
+},
+"loc:https://arxiv.org/html/2402.01536v2/HomogenizationAnalysisLessBlurry.png": {
+"src": "assets/img/956b5979e943b379.webp",
+"w": 800,
+"h": 209
+},
+"loc:https://www.artbreeder.com/image/grid_512.jpg": {
+"src": "assets/img/c546312d03dbffbd.webp",
+"w": 800,
+"h": 400
+},
+"loc:https://i.ytimg.com/vi/G5JT16flZwM/maxresdefault.jpg": {
+"src": "assets/img/9d7475ddf2506823.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/y7gKlzvg8xk/hqdefault.jpg": {
+"src": "assets/img/1a5c25e8fa998444.webp",
+"w": 480,
+"h": 360
+},
+"loc:https://arxiv.org/html/2406.04235v1/me.png": {
+"src": "assets/img/341e5aea06ef2b02.webp",
+"w": 787,
+"h": 299
+},
+"loc:https://images.ctfassets.net/kftzwdyauwt9/e4e06b94-2272-464c-64f454546ce9/e24e3da6c5f8222281c2ffd2cf1ea422/image-94.webp?w=1600&h=900&fit=fill": {
+"src": "assets/img/85ad684e0627c77e.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://nime.org/web_archive/2026/assets/submissions/357.webp": {
+"src": "assets/img/31a101d08b131a2b.webp",
+"w": 800,
+"h": 360
+},
+"loc:https://arxiv.org/html/2410.22366v5/fig1_fused.drawio.png": {
+"src": "assets/img/25f108f741de693e.webp",
+"w": 800,
+"h": 433
+},
+"loc:https://pub.sakana.ai/picbreeder-vlm/assets/teaser_hero.png": {
+"src": "assets/img/d2fd1800d568c240.webp",
+"w": 800,
+"h": 420
+},
+"loc:https://emosteer-tts-demo.pages.dev/imgs/figure-framework.png": {
+"src": "assets/img/019f1158d6abf0cf.webp",
+"w": 800,
+"h": 272
+},
+"loc:https://arxiv.org/html/2505.18186v3/examples.png": {
+"src": "assets/img/31f87fd60e1e9d22.webp",
+"w": 800,
+"h": 214
+},
+"loc:https://arxiv.org/html/2612.05377v1/figures/fig01-study-overview-2.jpg": {
+"src": "assets/img/b52178ca81e9814c.webp",
+"w": 800,
+"h": 607
+},
+"loc:https://arxiv.org/html/2610.32007v1/cross_metric_effects.png": {
+"src": "assets/img/26cc59045077feb5.webp",
+"w": 800,
+"h": 464
+},
+"loc:https://arxiv.org/html/2509.22447v1/Experiments/Figures/PLACEHOLDER_Tree_of_life_caterpillar_lenia.png": {
+"src": "assets/img/3c519569e7c55ab5.webp",
+"w": 800,
+"h": 610
+},
+"loc:https://kwonminki.github.io/Asyrp/resrc/celeba_church2.png": {
+"src": "assets/img/a5927b1e0a2fb58b.webp",
+"w": 800,
+"h": 661
+},
+"loc:https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7ba4/8452636/0cf3a09ab9b0/41467_2021_25409_Fig4_HTML.jpg": {
+"src": "assets/img/8321887d05cc1bd2.webp",
+"w": 740,
+"h": 1015
+},
+"loc:https://cdn.ncbi.nlm.nih.gov/pmc/blobs/113a/9873760/1a0bfdd5a049/41467_2022_35654_Fig1_HTML.jpg": {
+"src": "assets/img/6711d567852dca13.webp",
+"w": 800,
+"h": 455
+},
+"loc:https://omni-epic.vercel.app/main.png": {
+"src": "assets/img/f1a299e4d305f228.webp",
+"w": 800,
+"h": 270
+},
+"loc:https://steerers.github.io/static/images/main.png": {
+"src": "assets/img/0034df7a6a78a2ae.webp",
+"w": 800,
+"h": 571
+},
+"loc:https://energy-based-model.github.io/unsupervised-concept-discovery/materials/decomposition/imagenet_decomposition.png": {
+"src": "assets/img/90ccb287da251220.webp",
+"w": 800,
+"h": 455
+},
+"loc:https://repository-images.githubusercontent.com/570696986/acda2706-956b-4ce6-8b94-f9e508d65d49": {
+"src": "assets/img/0d3e510d352d72c8.webp",
+"w": 800,
+"h": 800
+},
+"loc:https://www.helsinki.fi/assets/drupal/s3fs-public/styles/og_images/public/migrated-news/196241-spaperuotsalo3_1184.jpg?itok=vygy1O0-": {
+"src": "assets/img/1744381a94feedb9.webp",
+"w": 800,
+"h": 420
+},
+"loc:https://lh3.googleusercontent.com/B0_jV6HOF6uGYVUF9d0JSkY9HlaUF_mEgazY7WHOVKEoE7WJVR6yg-60aW2RMULiZL6ejQJeE7sdONLJ2wu6PJzrTdw8yD62_-xWQG3Zb4kB9DcLKXo=w1440-h810-n-nu": {
+"src": "assets/img/e3a27fdbe22ad23e.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://i.ytimg.com/vi/jdTICDa_eAI/maxresdefault.jpg": {
+"src": "assets/img/3a2ddeef7a8c3330.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://www.joelsimon.net/imgs/gangrid.jpg": {
+"src": "assets/img/d40bab2ea94c6f35.webp",
+"w": 800,
+"h": 1321
+},
+"loc:https://i.ytimg.com/vi/95raWv_k08c/maxresdefault.jpg": {
+"src": "assets/img/e22c7fc014a05594.webp",
+"w": 800,
+"h": 450
+},
+"loc:https://opengraph.githubassets.com/08957dae9d9ce6d820e79e406b274b46387b5903a671223e0e71981612eea0f6/HiDream-ai/EraseSAE": {
+"src": "assets/img/9d31e39b2604204c.webp",
+"w": 800,
+"h": 400
+},
+"loc:https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8eb5/10906925/5f852ce9b6ef/sciadv.adi9294-f1.jpg": {
+"src": "assets/img/c5bf9f9684822d4e.webp",
+"w": 740,
+"h": 359
+},
+"loc:https://arxiv.org/html/2610.22553v1/figures/Figure_1_main_FROM_SCRATCH_resized.png": {
+"src": "assets/img/027aa890df610b9f.webp",
+"w": 800,
+"h": 671
+},
+"loc:https://magenta.withgoogle.com/assets/gansynth/coherence.png": {
+"src": "assets/img/ec6774c4cab78491.webp",
+"w": 800,
+"h": 424
+},
+"loc:https://arxiv.org/html/2504.04479v1/spectrogram_bright.png": {
+"src": "assets/img/21d4a76df02c776e.webp",
+"w": 800,
+"h": 320
+},
+"loc:https://arxiv.org/html/2406.09413v3/teaser_final.png": {
+"src": "assets/img/614124b88be0f381.webp",
+"w": 800,
+"h": 312
+},
+"loc:https://arxiv.org/html/2510.19127v2/figs/single_dir_metrics.png": {
+"src": "assets/img/a6dac4b763ba8cf5.webp",
+"w": 800,
+"h": 528
+},
+"loc:https://arxiv.org/html/2304.09225v1/workflow1.png": {
+"src": "assets/img/f20abc21d7b1817e.webp",
+"w": 800,
+"h": 404
+},
+"loc:https://magenta.tensorflow.org/assets/music_vae/mel_2bar-b2m.png": {
+"src": "assets/img/2245e9c768f5b832.webp",
+"w": 800,
+"h": 66
+},
+"loc:https://arxiv.org/html/2503.09436v2/graphics/mapp.png": {
+"src": "assets/img/286210125666efeb.webp",
+"w": 800,
+"h": 383
+},
+"loc:https://arxiv.org/html/2502.04320v2/figures/CrownJewelDragon.png": {
+"src": "assets/img/8e81295b15b09968.webp",
+"w": 800,
+"h": 1072
+},
+"loc:https://arxiv.org/html/2012.14283v1/figure2.png": {
+"src": "assets/img/379bd889d56f952e.webp",
+"w": 800,
+"h": 232
 }
 }

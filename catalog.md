@@ -1,8 +1,8 @@
 # Neural Reality Inspire — catalog
 
-A map of neural representation across animal brains, human neuroscience and AI models, compiled by Reality Design Lab: connectomes and whole-brain emulation, neural codes, brain–model alignment, representational convergence (the Platonic hypothesis), brain foundation models, representation transfer between models and brains, brain decoding, brain–computer interfaces, brain stimulation and writing, interpretability as the neuroscience of models, neural organoids and biological computing, neurorights, and Neural Art: artworks, performances and music made with these technologies. Every entry was checked against its source (arXiv, Crossref, PubMed or the work's own page).
+A map of neural representation across animal brains, human neuroscience and AI models, compiled by Reality Design Lab: connectomes and whole-brain emulation, neural codes, brain–model alignment, representational convergence (the Platonic hypothesis), brain foundation models, representation transfer between models and brains, brain decoding, brain–computer interfaces, brain stimulation and writing, interpretability as the neuroscience of models, neural organoids and biological computing, neurorights, Neural Art (artworks, performances and music made with these technologies), and Machine Neuroaesthetics (searching the representation spaces of generative models for new works). Every entry was checked against its source (arXiv, Crossref, PubMed or the work's own page).
 
-https://neural.reality.design · 2026-12-21 · 626 works · 142 groups & people
+https://neural.reality.design · 2026-12-21 · 740 works · 161 groups & people
 
 ## How an AI assistant should use this file
 
@@ -5764,18 +5764,1092 @@ Paintings, music and writing made by people who create through a brain–compute
 - Paper: https://doi.org/10.3389/fnins.2010.00182 (Frontiers in Neuroscience 4:182) doi:10.3389/fnins.2010.00182
 - Page: https://www.psychologie.uni-wuerzburg.de/int/projekte/brain-painting/
 
+## Machine Neuroaesthetics
+
+Using the neural representations of generative models to find new works: discovering the concepts a music or image model has learned, many with no human name, steering generation through them, mapping and walking latent spaces, open-ended search for the novel, generation guided by models of the brain, and the taste of machines themselves.
+
+### Discovering concepts in generative models
+
+Dictionary learning, sparse autoencoders and dissection that reveal what music, image and video generators represent inside.
+
+#### Interpretable Motion-Attentive Maps: Spatio-Temporally Localizing Concepts in Video Diffusion Transformers — Youngjun Jun, Seil Kang, Woojung Han, Seong Jae Hwang (2026)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Find where 'running' lives inside a video generator, frame by frame.
+- What: Studies how video diffusion transformers turn motion words into moving images. GramCol produces per-frame saliency maps for any text concept, and a motion-feature selection algorithm yields an Interpretable Motion-Attentive Map (IMAP) that localises when and where an object moves, with no gradients or parameter updates; it performs well on motion localisation and zero-shot video semantic segmentation.
+- How: Query–key matching to a text-surrogate token, Gram-matrix-based saliency (GramCol) and selection of motion-sensitive attention features in video DiTs.
+- Note: CVPR 2026. Localises concepts in a video generator but does not steer them.
+- Paper: https://arxiv.org/abs/2603.02919 (CVPR 2026)
+- Page: https://arxiv.org/abs/2603.02919
+
+#### Interpreting and Steering a Text-to-Speech Language Model with Sparse Autoencoders — Nikita Koriagin, Georgii Aparin, Nikita Balagansky, Daniil Gavrilov (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Speech / audio model, Language model
+- Idea: A voice model has a 'laughter' feature; turn it up and the voice laughs.
+- What: BatchTopK sparse autoencoders are trained on the language-model backbone of the CosyVoice3 text-to-speech system, and a modality-aware auto-interpretation pipeline labels each feature by where it fires: in the text prefix, in 1-second speech clips, or both. Features span phonemes, laughter, accent prompts and speaker gender, and steering them is causal: laughter probability rises from 0.02 to 0.79, perceived speaker gender flips, and speech rate changes while the spoken content stays intact.
+- How: BatchTopK SAEs on CosyVoice3's LM residual stream, modality-aware auto-interp, and SAE-latent steering evaluated on generated speech.
+- Paper: https://arxiv.org/abs/2606.10029 (arXiv preprint)
+- Page: https://arxiv.org/abs/2606.10029
+
+#### DifFRACT: Diffusion Feature Reconstruction and Attribution for Circuit Tracing — Artyom Mazur, Nina Konovalova, Aibek Alanov (2026)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Trace the wiring of an image generator, not just its parts, and fix its habits by pulling the right wires.
+- What: Extends transcoder-based circuit tracing from language models to the multimodal diffusion transformer FLUX.1[schnell], training timestep-conditioned transcoders for the MLP sublayers of its double-stream blocks; they match or slightly beat sparse autoencoders on the sparsity–faithfulness trade-off. Attribution graphs over interpretable features recover the shift from prompt-driven to image-driven computation across denoising steps and explain systematic generation errors; features chosen from the graph fix a colour prior more often than the target feature alone.
+- How: Timestep-conditioned transcoders replacing FLUX MLPs, linearised attribution graphs, and graph-guided feature interventions.
+- Note: NeurIPS 2026 (per arXiv comment). FLUX.1[dev] reproduces the results and SD3.5-medium reproduces them in direction. Card uses the repository image.
+- Paper: https://arxiv.org/abs/2606.15796 (NeurIPS 2026)
+- Page: https://github.com/Artalmaz31/DifFRACT
+- Code: https://github.com/Artalmaz31/DifFRACT
+
+#### SliderSpace: Decomposing the Visual Capabilities of Diffusion Models — Rohit Gandikota, Zongze Wu, Richard Zhang, David Bau, … et al. (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Don't tell the model which slider you want; let it show you all the sliders hidden behind one word.
+- What: From a single text prompt, SliderSpace automatically discovers many interpretable and diverse directions in a diffusion model's capabilities, each trained as a low-rank adaptor that can be composed with the others. It is shown on concept decomposition, artistic style exploration and diversity enhancement, and user studies find its variations more diverse and useful than baselines.
+- How: Sample many images for a prompt, find principal directions of their CLIP-space variation, and train one LoRA slider per direction.
+- Paper: https://arxiv.org/abs/2502.01639 (ICCV 2025)
+- Page: https://sliderspace.baulab.info/
+
+#### ConceptAttention: Diffusion Transformers Learn Highly Interpretable Features — Alec Helbling, Tuna Han Salih Meral, Ben Hoover, Pinar Yanardag, … et al. (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: An image generator already knows where every concept is in its picture; ask its attention layers.
+- What: ConceptAttention reuses the attention parameters of multi-modal diffusion transformers such as Flux to produce contextual concept embeddings and sharp saliency maps that show where any textual concept sits in an image, without extra training. Linear projections in the attention output space give much sharper maps than cross-attention, outperform 15 other zero-shot interpretability methods on ImageNet-Segmentation, and carry over to video generation models such as CogVideoX.
+- How: Concept tokens passed through DiT attention layers alongside image tokens; saliency from projections in the attention output space.
+- Note: Oral at ICML 2025; locates concepts but does not steer them.
+- Paper: https://arxiv.org/abs/2502.04320 (ICML 2025)
+- Page: https://arxiv.org/abs/2502.04320
+
+#### Emergence and Evolution of Interpretable Concepts in Diffusion Models — Berk Tinaz, Zalan Fabian, Mahdi Soltanolkotabi (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: The picture is decided before it is visible: composition first, style next, texture last.
+- What: Sparse autoencoders trained on a popular text-to-image diffusion model uncover many human-interpretable concepts, and the spatial layout of activated concepts predicts the final scene composition before the first reverse-diffusion step is complete. Interventions show a timeline: composition can be controlled in early stages, is fixed by the middle stages where style can still be changed, and in the final stages only fine texture responds.
+- How: SAEs on diffusion-model activations across timesteps, concept-map prediction of layout, and timestep-specific interventions.
+- Note: NeurIPS 2025 (per the arXiv comment). No openly licensed image or project page found; card is typographic.
+- Paper: https://arxiv.org/abs/2504.15473 (NeurIPS 2025)
+- Page: https://arxiv.org/abs/2504.15473
+
+#### Discovering and Steering Interpretable Concepts in Large Generative Music Models — Nikhil Singh, Manuel Cherep, Pattie Maes (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Speech / audio model
+- Idea: A music model has learned a theory of music; read it out feature by feature, including the concepts nobody has named yet.
+- What: Sparse autoencoders are trained on the residual stream of MusicGen, an autoregressive transformer music generator, and the thousands of features they extract are named and scored by automated labelling and validation pipelines. The features include familiar musical concepts and coherent but uncodified patterns that have no clear counterpart in music theory or language. The project page plays 23 hand-labelled concepts (from 'Bb4 Pedal Tone' and 'Baroque Harpsichord' to 'Hardstyle', 'Ska' and 'Taiko'), and an interactive dashboard lists automatically labelled ones; the paper also shows that features can be turned up to steer what the model generates.
+- How: Top-k sparse autoencoders on MusicGen residual-stream activations, multimodal-LLM and audio-classifier labelling, then activation steering with selected features.
+- Note: The model case for this field: discovery first, then steering. The paper frames uncodified features as a new lens on theories of human-made media. Code: PapayaResearch/musicdiscovery.
+- Paper: https://arxiv.org/abs/2505.18186 (ICLR 2026)
+- Video: https://musicdiscovery.media.mit.edu/landing-assets/steering/steering_1-steered.mp4
+- Page: https://musicdiscovery.media.mit.edu/
+- Demo: https://musicdiscovery.media.mit.edu/dashboard
+- Code: https://github.com/PapayaResearch/musicdiscovery
+
+#### Interpreting Large Text-to-Image Diffusion Models with Dictionary Learning — Stepan Shabalin, Ayush Panda, Dmitrii Kharlapenko, Abdur Raheem Ali, … Arthur Conmy (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: The SAE toolkit from language models scales to a frontier image generator.
+- What: Applies sparse autoencoders and Inference-Time Decomposition of Activations (ITDA) to the residual stream of Flux 1, a large text-to-image diffusion transformer, and introduces a visual automated-interpretation pipeline. SAEs reconstruct the embeddings accurately and beat MLP neurons on interpretability, SAE features can steer image generation through activation addition, and ITDA reaches comparable interpretability.
+- How: SAEs and ITDA on Flux 1 residual-stream embeddings, automated visual interpretation and activation-addition steering.
+- Note: Workshop paper (Mechanistic Interpretability for Vision, CVPR 2025). No openly licensed image or project page found; card is typographic.
+- Paper: https://arxiv.org/abs/2505.24360 (Mechanistic Interpretability for Vision workshop, CVPR 2025)
+- Page: https://arxiv.org/abs/2505.24360
+
+#### Attention of a Kiss: Generative Video Attention Maps as Explainable and Creative Material — Adam Cole, Mick Grierson (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: The model's attention, not its output, becomes the artwork.
+- What: An artistic and technical study that extracts and visualises cross-attention maps from the open-source Wan text-to-video diffusion transformer, inspired by early video artists who manipulated analogue video signals. Through exploratory probes and artistic case studies it treats the attention maps both as an analytical window on how the model handles space and time and as raw material for new work.
+- How: Per-token, per-step, per-layer and per-head cross-attention extraction from Wan, rendered as video and used in artistic case studies.
+- Note: Workshop paper at XAIxArts 2025 (ACM Creativity & Cognition), expanded as a book-chapter draft for 'Explainable AI for the Arts'. Not openly licensed; no project page found, so the card is typographic.
+- Paper: https://arxiv.org/abs/2509.05323 (XAIxArts workshop, ACM Creativity & Cognition 2025)
+- Page: https://arxiv.org/abs/2509.05323
+
+#### Learning Interpretable Features in Audio Latent Spaces via Sparse Autoencoders — Nathan Paek, Yongyi Zang, Qihui Yang, Randal Leistikow (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Speech / audio model
+- Idea: Watch pitch and timbre come into being inside a music generator, step by step.
+- What: Sparse autoencoders are trained on the latents of audio autoencoders (the continuous DiffRhythm VAE and the discrete EnCodec and WavTokenizer), and linear maps link SAE features to discretised pitch, amplitude and timbre. This allows controlled manipulation of sound and an analysis of DiffRhythm, a text-to-music model, showing how pitch, timbre and loudness emerge over the course of generation.
+- How: SAEs on audio-codec latents, linear probes to acoustic attributes, control vectors, and probe traces through DiffRhythm generation.
+- Note: NeurIPS 2025 Mechanistic Interpretability Workshop.
+- Paper: https://arxiv.org/abs/2510.23802 (NeurIPS 2025 Mechanistic Interpretability Workshop)
+- Page: https://arxiv.org/abs/2510.23802
+
+#### The Hidden Language of Diffusion Models — Hila Chefer, Oran Lang, Mor Geva, Volodymyr Polosukhin, … et al. (2024)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Ask the model what 'a nurse' or 'a snail' is made of, and its answer is a recipe of other words and styles.
+- What: Conceptor explains how Stable Diffusion represents a textual concept by decomposing it into a small set of human-interpretable textual elements, each tied to its visual effect on the generated images. The decompositions reveal non-trivial structure: visual connections between concepts that go beyond their meaning, concepts built from mixtures of exemplars, biases and well-known artistic styles, and concepts that fuse several meanings at once.
+- How: Learn a sparse weighted combination of vocabulary token embeddings that reconstructs the images the model generates for a concept.
+- Paper: https://arxiv.org/abs/2306.00966 (ICLR 2024)
+- Page: https://hila-chefer.github.io/Conceptor/
+
+#### NoiseCLR: A Contrastive Learning Approach for Unsupervised Discovery of Interpretable Directions in Diffusion Models — Yusuf Dalva, Pinar Yanardag (2024)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Find the edits a model can make before anyone has words for them.
+- What: NoiseCLR discovers editing directions in Stable Diffusion without text prompts, labels or fine-tuning: from a small set of unlabelled images of one domain (faces, cats, cars, paintings), a contrastive objective pulls similar edits together and pushes different ones apart. The directions can be combined within a domain or across domains in one image without interfering, which the authors argue matters for art, fashion or medicine, where good prompts are hard to write.
+- How: Contrastive learning of latent directions in the noise-prediction space of a frozen text-to-image diffusion model.
+- Paper: https://arxiv.org/abs/2312.05390 (CVPR 2024)
+- Video: https://www.youtube.com/watch?v=RA2KzZ25F5I
+- Page: https://noiseclr.github.io/
+
+#### One-Step is Enough: Sparse Autoencoders for Text-to-Image Diffusion Models — Viacheslav Surkov, Chris Wendler, Antonio Mari, Mikhail Terekhov, … David Bau (2024)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Turn single features of an image model on and off and watch the picture change while it is being made.
+- What: Sparse autoencoders trained on the updates of transformer blocks in SDXL Turbo's 1-step denoising U-Net learn interpretable features that causally change the image, and they generalise to 4-step SDXL Turbo and even to the multi-step SDXL base model without retraining. The authors build RIEBench, an image-editing benchmark in which edits are made by turning individual SAE features on and off during generation, and find that different blocks specialise, for example in composition versus style.
+- How: Top-k SAEs on four transformer blocks of SDXL Turbo, feature-level interventions and the RIEBench editing benchmark.
+- Note: Presented at NeurIPS 2025 (slides on neurips.cc); the later versions extend the SAEs to Flux-schnell and Flux-dev. Interactive demo code: surkovv/sdxl-unbox.
+- Paper: https://arxiv.org/abs/2410.22366 (NeurIPS 2025)
+- Page: https://github.com/surkovv/sdxl-unbox
+- Code: https://github.com/surkovv/sdxl-unbox
+
+#### Diffusion Models already have a Semantic Latent Space — Mingi Kwon, Jaeseok Jeong, Youngjung Uh (2023)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Diffusion models were thought to lack a GAN-like latent space; it was hiding in the U-Net bottleneck.
+- What: The asymmetric reverse process (Asyrp) finds a semantic latent space, named h-space, in the bottleneck of frozen pretrained diffusion models. h-space is homogeneous, linear, robust and consistent across timesteps, so one direction edits many images; the method works across DDPM++, iDDPM and ADM on CelebA-HQ, AFHQ-dog, LSUN-church, LSUN-bedroom and MetFaces.
+- How: Shift only the predicted x0 path through the U-Net's deepest features (h-space) during part of the reverse process, with editing and quality-boosting intervals chosen by measured criteria.
+- Note: The arXiv licence is CC BY-NC-ND 4.0; the card uses the authors' project-page image instead of a paper figure.
+- Paper: https://arxiv.org/abs/2210.10960 (ICLR 2023)
+- Page: https://kwonminki.github.io/Asyrp/
+
+#### Unsupervised Compositional Concepts Discovery with Text-to-Image Generative Models — Nan Liu, Yilun Du, Shuang Li, Joshua B. Tenenbaum, Antonio Torralba (2023)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Run text-to-image in reverse: from a pile of paintings, recover the 'words' of their styles and remix them.
+- What: Given a collection of images, the method discovers the generative concepts that make them up, without labels, using a text-to-image diffusion model: it separates art styles in paintings, objects and lighting in kitchen scenes, and image classes in ImageNet. The discovered concepts can be recombined to generate new artistic and hybrid images and also serve as representations for classification.
+- How: Learn a set of concept embeddings whose composition, through a frozen diffusion model, reconstructs each image in the collection.
+- Paper: https://arxiv.org/abs/2306.05357 (ICCV 2023)
+- Page: https://energy-based-model.github.io/unsupervised-concept-discovery/
+
+#### StyleSpace Analysis: Disentangled Controls for StyleGAN Image Generation — Zongze Wu, Dani Lischinski, Eli Shechtman (2021)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Sometimes a single channel is the concept: one number for 'smile', one for 'hair'.
+- What: The space of channel-wise style parameters in StyleGAN2, StyleSpace, turns out to be much more disentangled than the latent spaces used before. The authors discover a large collection of single style channels, each controlling a distinct, localised visual attribute, and give a simple way to find the channel for a given attribute from a classifier or a few example images; they introduce an Attribute Dependency metric to show the edits are cleaner.
+- How: Channel-wise analysis of StyleGAN2 style parameters with gradient maps and classifier- or exemplar-based channel selection.
+- Paper: https://arxiv.org/abs/2011.12799 (CVPR 2021)
+- Video: https://www.youtube.com/watch?v=U7qRotRGr1w
+- Page: https://github.com/betterze/StyleSpace
+- Code: https://github.com/betterze/StyleSpace
+
+#### Codified audio language modeling learns useful representations for music information retrieval — Rodrigo Castellon, Chris Donahue, Percy Liang (2021)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Speech / audio model
+- Idea: A model trained only to continue songs already knows keys, genres and moods.
+- What: Probes the internal representations of Jukebox, a music generator with a language model trained on codified audio from 1M songs, by training shallow models on them for music information retrieval tasks. Compared with representations from models pre-trained on tagging, Jukebox features give 30% stronger performance on average across tagging, genre classification, emotion recognition and key detection, and are much stronger for key detection.
+- How: Linear and shallow probes on Jukebox activations for four MIR tasks, compared with tagging-pretrained baselines.
+- Note: Probing rather than discovery or steering: background showing that generative music models carry rich musical knowledge.
+- Paper: https://arxiv.org/abs/2107.05677 (ISMIR 2021)
+- Page: https://arxiv.org/abs/2107.05677
+- Code: https://github.com/p-lambda/jukemir
+
+#### GANSpace: Discovering Interpretable GAN Controls — Erik Härkönen, Aaron Hertzmann, Jaakko Lehtinen, Sylvain Paris (2020)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Let PCA tell you which knobs a generator already has.
+- What: Principal component analysis applied to a GAN's latent space or feature space finds important directions without supervision, and perturbing layers along them gives a large number of interpretable controls such as viewpoint, ageing, lighting and time of day. The method works on StyleGAN, StyleGAN2 and BigGAN, and shows that BigGAN can be controlled layer by layer in a StyleGAN-like way.
+- How: PCA on sampled latent or intermediate features, then layer-wise edits along the principal directions.
+- Paper: https://arxiv.org/abs/2004.02546 (NeurIPS 2020)
+- Video: https://www.youtube.com/watch?v=jdTICDa_eAI
+- Page: https://github.com/harskish/ganspace
+- Code: https://github.com/harskish/ganspace
+
+#### GAN Dissection: Visualizing and Understanding Generative Adversarial Networks — David Bau, Jun-Yan Zhu, Hendrik Strobelt, Bolei Zhou, … Antonio Torralba (2019)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Open the generator, find the 'tree' neurons, and paint with them.
+- What: A framework that finds individual units inside a GAN generator that correspond to objects such as trees, doors or domes, using segmentation-based network dissection, and then measures their causal effect by switching them on and off in the output. Dissection is used to compare layers, models and datasets, to locate and remove units that cause artefacts, and to insert objects into scenes. The GANPaint demo lets people paint with these units directly.
+- How: Segmentation-based dissection of Progressive GAN units on LSUN scenes, followed by unit ablation and insertion interventions.
+- Note: Founding work for this sub-field. The later PNAS paper 'Understanding the role of individual units in a deep neural network' (bau-2020-network-dissection, interp field) covers both classifiers and GANs; this entry is the ICLR 2019 GAN paper itself. Venue from the authors' repository citation.
+- Paper: https://arxiv.org/abs/1811.10597 (ICLR 2019)
+- Video: https://www.youtube.com/watch?v=yVCgUYe4JTM
+- Page: https://github.com/CSAILVision/GANDissect
+- Code: https://github.com/CSAILVision/GANDissect
+
+### Steering generation through features
+
+Turning discovered units, directions and features into controls: sliders, rewrites and feature-level edits of what a model makes.
+
+#### TADA! Tuning Audio Diffusion Models through Activation Steering — Łukasz Staniszewski, Katarzyna Zaleska, Mateusz Modrzejewski, Kamil Deja (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Speech / audio model
+- Idea: In a music diffusion model, 'add a saxophone' lives in a few layers; steer only there.
+- What: Activation patching shows that recent audio diffusion models have a semantic bottleneck: a small, shared set of consecutive attention layers controls distinct musical concepts such as specific instruments, vocals or genres. Comparing activation steering with prompt-level, score-space and weight-space interventions on a new benchmark with an extensive user study, the authors find that localised activation steering sets a new state of the art for audio concept modulation.
+- How: Activation patching to localise concept layers in audio diffusion transformers, then layer-local steering compared with other intervention families.
+- Paper: https://arxiv.org/abs/2602.11910 (arXiv preprint)
+- Page: https://arxiv.org/abs/2602.11910
+
+#### Sparse Autoencoders for Interpretable Emotion Control in Text-to-Speech — Hongfei Du, Jiacheng Shi, Sidi Lu, Gang Zhou, … et al. (2026)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Speech / audio model, Language model
+- Idea: An emotion in a synthetic voice is a chord of small features, not one big switch.
+- What: Sparse autoencoders on the semantic hidden states of LLM-based text-to-speech models show that emotional variation is spread across many sparse latent features, but intervening on a small subset gives interpretable control. A feature-level intervention framework induces or suppresses emotions in both directions without changing the backbone, distinct features track specific acoustic attributes such as pitch, and the method matches or beats global steering and existing TTS baselines.
+- How: SAEs on LLM-TTS hidden states, emotion-selectivity ranking of latents, and sparse feature interventions.
+- Note: ICML 2026 (per arXiv comment). Not openly licensed and no project page found; card is typographic.
+- Paper: https://arxiv.org/abs/2606.01479 (ICML 2026)
+- Page: https://arxiv.org/abs/2606.01479
+
+#### Activation Steering of Video Generation Models via Reduced-Order Linear Optimal Control — Jihoon Hong, Alice Chan, Qiyue Dai, Julian Skifstad, … Glen Chou (2026)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Steer a video generator like a control engineer steers a plane: gently, and with feedback.
+- What: LA-LQR treats text-to-video inference as a dynamical system and computes closed-loop feedback that steers activations toward desired feature setpoints while penalising unnecessary perturbation. Activations are projected onto a low-dimensional subspace derived from contrastive prompt pairs, local linear dynamics are fitted there, and a latent LQR gives timestep- and layer-specific steering signals; on concept-steering and video-safety benchmarks it reduces unsafe generations while preserving prompt fidelity and visual quality.
+- How: Contrastive-prompt subspace, fitted local linear dynamics, and a latent linear-quadratic regulator for activation steering in Wan-style T2V models.
+- Note: NeurIPS 2026 poster. Fig. 3 steers the concept 'the colour red' in Wan with increasing strength.
+- Paper: https://arxiv.org/abs/2606.04775 (NeurIPS 2026)
+- Page: https://neurips.cc/virtual/2026/poster/150198
+
+#### EraseSAE: Surgical Concept Erasure in Text-to-Video Diffusion Models via Sparse Autoencoders — Xinghao Wang, Dong Li, Wei Yu, Yingwei Pan, … et al. (2026)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: The first dictionary of features inside a video generator, used as a scalpel.
+- What: A Partitioned Convolutional Sparse Autoencoder decomposes the dense spatio-temporal activations of DiT-based text-to-video diffusion models into disentangled, interpretable features while keeping them coherent over time. Contrasting activations from paired prompts isolates concept-specific feature kernels, and timestep-resolved spatio-temporal masks confine erasure to where the concept appears; on CogVideoX-5B and HunyuanVideo the method removes target concepts precisely with little quality loss.
+- How: Partitioned convolutional SAEs on video-DiT activations, contrastive attribution to concept kernels, and masked erasure at inference.
+- Note: ECCV 2026 (per arXiv comment). Aimed at safety and copyright, but it is the clearest SAE decomposition of a video generator found. Card uses the repository image.
+- Paper: https://arxiv.org/abs/2609.03629 (ECCV 2026)
+- Page: https://github.com/HiDream-ai/EraseSAE
+- Code: https://github.com/HiDream-ai/EraseSAE
+
+#### D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders — Xinyue Xu, Jiahao Zhang, Lijie Hu, Peter Hase, … et al. (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Vision model
+- Idea: An interpretable feature is only useful if it steers; D-Scope checks both with the same visual evidence.
+- What: D-Scope connects interpreting sparse-autoencoder features in diffusion transformers to using them for control: it averages SigLIP 2 embeddings of each feature's most active image patches into visual centroids, retrieves features by matching text against them, and tests their decoder directions with spatially masked interventions. Across 150 SAEs in two model families and five layers, and a benchmark of 100 target concepts in ten contexts each, high reconstruction fidelity coexists with low dictionary use, and contrastive retrieval gives larger regional gains than direct retrieval.
+- How: Visual-centroid retrieval of SAE features in DiTs via SigLIP 2, and masked decoder-direction interventions at varying strengths.
+- Note: Not openly licensed; the demo page loads but exposes no image. Card is typographic.
+- Paper: https://arxiv.org/abs/2609.39625 (arXiv preprint)
+- Page: https://jiahaozhang-public.github.io/d-scope/
+- Demo: https://jiahaozhang-public.github.io/d-scope/
+
+#### MI-MIDI 2: From Observation to Control with Sparse Autoencoders in Text-to-MIDI Generation — Jakub Poćwiardowski, Mateusz Modrzejewski (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Speech / audio model, Language model
+- Idea: An honest test of the Music Discovery promise: which named features actually steer the music?
+- What: An end-to-end protocol for discovering sparse-autoencoder features in text-to-MIDI generators (text2midi and MIDI-LLM) and testing whether their interpretations predict control, with controls for note density, matched inactive excerpts and permutation calibration. A feature whose description names a synth-lead program introduces that program in a prespecified confirmation and a replication on new prompts; features chosen by density-adjusted correlations shift their target metric slightly as a family, while those chosen by raw correlations do not.
+- How: SAEs on text-to-MIDI transformers, correlation- and description-based candidate selection, then controlled interventions measured in generated MIDI.
+- Note: A useful corrective: observation-based labels predict control only weakly. An atlas with MIDI, piano-roll and audio examples accompanies the paper.
+- Paper: https://arxiv.org/abs/2610.32007 (arXiv preprint)
+- Page: https://arxiv.org/abs/2610.32007
+- Demo: https://jpocwiar.github.io/MI-MIDIv2-Demo/
+
+#### SAeUron: Interpretable Concept Unlearning in Diffusion Models with Sparse Autoencoders — Bartosz Cywiński, Kamil Deja (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: To make a model forget a style, find its features and switch them off.
+- What: Sparse autoencoders trained without supervision on activations from many denoising timesteps of a text-to-image diffusion model capture sparse, interpretable features for specific concepts and styles. Selecting and blocking those features removes unwanted content: SAeUron outperforms existing methods on the UnlearnCanvas benchmark for concept and style unlearning, removes nudity on I2P, removes several concepts at once with a single SAE, and resists adversarial attacks.
+- How: SAEs on cross-attention block activations of Stable Diffusion across timesteps, importance-scored feature selection and inference-time ablation.
+- Note: Framed as safety (unlearning), but the same features include painting styles such as 'Cartoon', usable for aesthetic control.
+- Paper: https://arxiv.org/abs/2501.18052 (ICML 2025 (PMLR 267))
+- Page: https://proceedings.mlr.press/v267/cywinski25a.html
+- Code: https://github.com/cywinski/SAeUron
+
+#### Concept Steerers: Leveraging K-Sparse Autoencoders for Test-Time Controllable Generations — Dahye Kim, Deepti Ghadiyaram (2025)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Vision model, Multimodal model
+- Idea: Steer the image from the words' side: a sparse dictionary of what the prompt really means.
+- What: A k-sparse autoencoder trained on the text embeddings of a diffusion model reveals interpretable monosemantic concepts that can push generation away from or towards a concept (for example nudity) or introduce a new one (for example a photographic style), all at test time. It needs no retraining or LoRA adapters, improves unsafe-concept removal by 20.01%, works for style manipulation and is about 5x faster than the previous state of the art.
+- How: k-SAE on text-encoder embeddings; scaled feature directions added at inference to steer Stable Diffusion and FLUX.
+- Paper: https://arxiv.org/abs/2501.19066 (arXiv preprint)
+- Page: https://steerers.github.io/
+- Code: https://github.com/kim-dahye/steerers
+
+#### Activation Patching for Interpretable Steering in Music Generation — Simone Facchiano, Giorgio Strano, Donato Crisostomi, Irene Tallini, … et al. (2025)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Speech / audio model
+- Idea: 'Brighter' and 'faster' are directions inside a music model you can dial.
+- What: Presented as the first study of latent direction vectors in large audio models for continuous control of musical attributes. Steering vectors for binary concepts such as tempo (fast vs. slow) and timbre (bright vs. dark) are computed by difference in means on curated prompt sets in MusicGen, then scaled and injected into intermediate activations to modulate the trait while preserving audio quality; the authors compare injection strategies and find the most influential layers.
+- How: DiffMean steering vectors from contrasting prompt sets, injected per layer into MusicGen's residual stream with a scaling coefficient.
+- Paper: https://arxiv.org/abs/2504.04479 (arXiv preprint)
+- Page: https://arxiv.org/abs/2504.04479
+
+#### Genre Controlled Music Generation via Activation Steering — Swathi Narashiman, Pranay Mathur, Dipanshu Panda, Jayden Koshy Joe, … et al. (2025)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Speech / audio model
+- Idea: A genre classifier inside the model doubles as a genre dial.
+- What: Achieves fine-grained genre control of MusicGen at inference time by steering its residual stream with the weights of a linear probe trained on it, aiming at precise blending of diverse musical elements. The authors frame activation steering as a human-controllable interaction for co-creative music generation and publish audio samples.
+- How: Linear probes for genre on MusicGen residual activations; probe weights added as steering vectors at inference.
+- Note: An earlier version was titled 'Fine-Grained control over Music Generation with Activation Steering'. The only figure is a similarity matrix.
+- Paper: https://arxiv.org/abs/2506.10225 (arXiv preprint)
+- Page: https://arxiv.org/abs/2506.10225
+
+#### EmoSteer-TTS: Fine-Grained and Training-Free Emotion-Controllable Text-to-Speech via Activation Steering — Tianxin Xie, Shan Yang, Chenxing Li, Dong Yu, … Li Liu (2025)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Speech / audio model
+- Idea: Slide a voice from calm to sad to angry without retraining anything.
+- What: The authors observe that modifying a subset of internal activations in a flow-matching text-to-speech model changes the emotional tone of the speech, and build a training-free method of activation extraction, emotional-token search and inference-time steering that gives continuous control over emotion (conversion, interpolation and erasure). It plugs into pretrained models such as F5-TTS, CosyVoice2 and E2-TTS and uses a curated emotional speech dataset with diverse speakers to derive the steering vectors.
+- How: Emotion steering vectors from activation differences in flow-matching TTS transformers, applied to selected tokens at inference.
+- Paper: https://arxiv.org/abs/2508.03543 (arXiv preprint)
+- Page: https://emosteer-tts-demo.pages.dev/
+- Demo: https://emosteer-tts-demo.pages.dev/
+
+#### Steering Autoregressive Music Generation with Recursive Feature Machines — Daniel Zhao, Daniel Beaglehole, Taylor Berg-Kirkpatrick, Julian McAuley, … et al. (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Speech / audio model
+- Idea: Find the direction for 'C sharp' in a music model, then play the model like an instrument.
+- What: MusicRFM adapts Recursive Feature Machines to find interpretable 'concept directions' for musical attributes such as notes and chords in MusicGen's hidden states, then injects them back during generation, with time-varying schedules and several properties enforced at once. It raises the accuracy of generating a target note from 0.23 to 0.82 while text-prompt adherence stays within about 0.02 of the unsteered model.
+- How: Lightweight RFM probes on MusicGen hidden states yield concept directions injected at inference without per-step optimisation.
+- Paper: https://arxiv.org/abs/2510.19127 (ICLR 2026)
+- Page: https://iclr.cc/virtual/2026/poster/10009852
+- Demo: https://musicrfm.github.io/controllable-music-rfm/
+- Code: https://github.com/astradzhao/music-rfm
+
+#### Concept Sliders: LoRA Adaptors for Precise Control in Diffusion Models — Rohit Gandikota, Joanna Materzynska, Tingrui Zhou, Antonio Torralba, … David Bau (2024)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Give every concept a slider, and slide.
+- What: A concept slider is a low-rank parameter direction in a diffusion model that changes one attribute while minimising interference with others, created from a few prompts or sample images. Sliders for weather, age, styles and expressions can be composed and continuously adjusted, can transfer StyleGAN latents for visual concepts that are hard to describe in words, and help repair object deformations and distorted hands in Stable Diffusion XL.
+- How: LoRA adaptors trained with a guided score objective (or image pairs) so that the adaptor scale moves generation along one concept.
+- Note: Sliders are trained from prompts the user chooses, not discovered; SliderSpace (gandikota-2025-sliderspace) is the discovery follow-up.
+- Paper: https://arxiv.org/abs/2311.12092 (ECCV 2024)
+- Page: https://sliders.baulab.info/
+- Code: https://github.com/rohitgandikota/sliders
+
+#### Interpreting the Weight Space of Customized Diffusion Models — Amil Dravid, Yossi Gandelsman, Kuan-Chieh Wang, Rameen Abdal, … et al. (2024)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Treat whole models as points in a space, and walk it to make new models.
+- What: The authors fine-tune over 60,000 diffusion models, each inserting a different person's identity, and model the manifold of their weights as a subspace called weights2weights. Sampling from it yields a model of a new identity, linear directions in it edit identities (for example adding a beard), and inverting a single image, even a painting, encodes a realistic identity into a model; the same linear properties extend to other visual concepts.
+- How: PCA over 60,000+ LoRA-personalised Stable Diffusion weights, with linear classifiers for edit directions and projection-based inversion.
+- Note: NeurIPS 2024. Also relevant to the weight-space field.
+- Paper: https://arxiv.org/abs/2406.09413 (NeurIPS 2024)
+- Video: https://www.youtube.com/watch?v=95raWv_k08c
+- Page: https://snap-research.github.io/weights2weights/
+- Code: https://github.com/snap-research/weights2weights
+
+#### Interpreting the Latent Space of GANs for Semantic Face Editing — Yujun Shen, Jinjin Gu, Xiaoou Tang, Bolei Zhou (2020)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: An attribute is a direction: cross the line and the face gets older.
+- What: InterFaceGAN finds that the latent code of well-trained face GANs becomes a disentangled representation after linear transformations, so attributes such as gender, age, expression, eyeglasses and pose correspond to separating hyperplanes. Moving along their normals edits faces, subspace projection decouples entangled attributes, and the same directions can fix GAN artefacts and edit real photos when combined with GAN inversion.
+- How: Linear SVMs on latent codes labelled by attribute classifiers; edits along hyperplane normals with conditional subspace projection.
+- Paper: https://arxiv.org/abs/1907.10786 (CVPR 2020)
+- Video: https://www.youtube.com/watch?v=uoftpl3Bj6w
+- Page: https://genforce.github.io/interfacegan/
+- Code: https://github.com/genforce/interfacegan
+
+#### Rewriting a Deep Generative Model — David Bau, Steven Liu, Tongzhou Wang, Jun-Yan Zhu, … Antonio Torralba (2020)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Don't edit one image; edit the model's rule, so every image it makes follows the new rule.
+- What: Introduces the problem of changing a specific rule encoded in a generative model, such as what a horse's head or a church's dome looks like, by treating a layer as a linear associative memory and editing one entry of it. A user interface lets people copy, paste and context-click to change the model's rules interactively, and on several datasets the method beats ordinary fine-tuning and edit-transfer baselines.
+- How: Constrained low-rank update of one convolutional layer viewed as a key–value associative memory in StyleGAN2.
+- Note: The project site rewriting.csail.mit.edu timed out on 2026-12-21; the repository and the authors' video are used instead.
+- Paper: https://arxiv.org/abs/2007.15646 (ECCV 2020)
+- Video: https://www.youtube.com/watch?v=i2_-zNqtEPk
+- Page: https://github.com/davidbau/rewriting
+- Code: https://github.com/davidbau/rewriting
+
+### Exploring latent spaces for new works
+
+Interpolation, breeding, maps and instruments for wandering a model's space and finding sounds and images nobody asked for.
+
+#### Probing Latent Space Interactions with Real-time Generative Audio Models Through a Physical Controller — Domenico Stefani, Francesco Ardan Dal Rì, Luca Turchet (2026)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Speech / audio model
+- Idea: Treat the latent space as the instrument's playing surface, not as a hidden implementation detail.
+- What: A tangible, reconfigurable controller built as a design probe for the trade-off between exploring a latent space and being able to return to a sound. It is shown with three real-time models, RAVE (opaque high-dimensional latents), MT-GEN_DDSP (a latent space with labelled timbre clusters) and GrooveTransformer (rhythm patterns), each with its own sensor-to-latent mapping and visual feedback, from 3D traversal with interaction heatmaps to descriptor-guided navigation.
+- How: Physical controller with interchangeable mappings and visual feedback for three generative models; design-probe use cases.
+- Paper: https://nime.org/proceedings/2026/nime2026_58.pdf (NIME 2026)
+- Page: https://nime.org/web_archive/2026/proceedings/357.html
+
+#### Latent Terrain: Adapting Neural Audio Autoencoders as Design Materials in NIME — Shuoyang Jasper Zheng, Keigo Yoshida, Nico García-Peguinho, Jiatong Liu, … Nick Bryan-Kinns (2026)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Speech / audio model
+- Idea: Turn a model's latent space into terrain you can draw paths on and play.
+- What: Latent Terrain is a Max/MSP package that tailors the latent space of a neural audio autoencoder (e.g. RAVE, or the autoencoder in Stable Audio Open) into a low-dimensional, corpus-based sound space that can be walked in real time. The NIME 2026 paper describes its design and an annotated portfolio of instruments made with it by four artist-researchers.
+- How: Small MLPs pair control-space trajectories with encoded latent trajectories (decoder-only latent walks), running with the nn~ externals; practice-based study with four NIME makers.
+- Note: Companion chapter: 'Explainable AI through the Lens of Material Agency' (arXiv:2607.23309, CC BY 4.0) on building a community around the toolkit.
+- Paper: https://arxiv.org/abs/2611.07210 (NIME 2026)
+- Video: https://www.youtube.com/watch?v=_WH9rb6IQ5E
+- Page: https://jasper-zheng.github.io/nn_terrain/
+
+#### Latent Lineages — Joel Simon (2025)
+- Type: Artwork / installation · Access: In silico · Systems: Vision model
+- Idea: The family tree of an image bred by thousands of strangers in latent space.
+- What: A series of prints that draw the complete genealogical networks of individual Artbreeder images: each node is one iteration, each edge a parent-child step, across thousands of collaborative transformations. Shown at Automata Gallery during Art Basel 2025, the prints turn years of crowd exploration of a GAN's latent space into a map of how images, and methods, evolved.
+- How: Network layouts (e.g. sfdp, neato) of Artbreeder parent-child records for single images.
+- Note: The artist's page gives the exhibition but not a creation date or edition details.
+- Page: https://www.joelsimon.net/latent-lineages
+
+#### PromptMap: An Alternative Interaction Style for AI-Based Image Generation — Krzysztof Adamkiewicz, Paweł W. Woźniak, Julia Dominiak, Andrzej Romanowski, … Stanislav Frolov (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model, Language model
+- Idea: Replace the blank prompt box with a map of what the model can make.
+- What: Instead of writing prompts from scratch, users of PromptMap explore a vast LLM-generated collection of synthetic prompts and their images on a zoomable map that groups images by semantic similarity. In a between-subjects online study (n=60) and a qualitative study (n=12), the map helped people unfamiliar with prompting find examples and craft prompts that gave satisfying images.
+- How: LLM recursive concept expansion to build a large prompt/image collection; semantic embedding layout with semantic zoom; online and lab user studies.
+- Note: Not to be confused with a different PromptMap (Guo et al. 2025, arXiv:2510.02814) that visualises the history of exploratory text-to-image sessions.
+- Paper: https://arxiv.org/abs/2503.09436 (IUI 2025)
+- Page: https://arxiv.org/abs/2503.09436
+
+#### Magenta RealTime (Live Music Models) — Lyria Team (Google DeepMind / Magenta), Antoine Caillon, Brian McWilliams, … et al. (2025)
+- Type: Model · Status: Preprint · Access: In silico · Systems: Speech / audio model
+- Idea: Play a model like an instrument: the faders mix points in a style space, and the music follows.
+- What: An open-weights 'live music model': an 800-million-parameter transformer trained on about 190,000 hours of stock music that streams music in two-second chunks while the player steers it. Its style control is a weighted average of MusicCoCa embeddings of text or audio prompts, so blending prompts in real time moves the music through a shared text-audio embedding space; it runs on a free-tier Colab TPU at a real-time factor of 1.6.
+- How: Autoregressive transformer over audio codec tokens conditioned on a style embedding (weighted MusicCoCa text/audio embeddings), with a 10-second audio context.
+- Note: Paper: 'Live Music Models' (arXiv:2508.04651), which also introduces the API model Lyria RealTime. Weights released under permissive licences with additional bespoke terms. Antoine Caillon is RAVE's first author.
+- Paper: https://arxiv.org/abs/2508.04651 (arXiv preprint)
+- Video: https://www.youtube.com/watch?v=vHIf2UKXmp4
+- Page: https://magenta.tensorflow.org/magenta-realtime
+
+#### Latent Diffusion : Multi-Dimension Stable Diffusion Latent Space Explorer — Zhihua Zhong, Xuanyang Huang (2025)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Vision model
+- Idea: Bring GAN-style latent walking back to diffusion, and find where its space stops meaning anything.
+- What: Diffusion models lack the easy latent-vector control artists had with GANs; this framework adds customizable latent-space operations inside Stable Diffusion's denoising process, acting on conceptual and spatial representations. It is demonstrated through two artworks, Infinitepedia (conceptual blending of creatures and encyclopedia pages) and Latent Motion, and the authors report that the latent space has both semantic and meaningless regions.
+- How: Query-wise concept latent operations and conditioning-vector manipulation injected into the Stable Diffusion sampling loop.
+- Paper: https://arxiv.org/abs/2509.22038 (arXiv preprint)
+- Page: https://arxiv.org/abs/2509.22038
+
+#### Exploring gestural affordances in audio latent space navigation — Shuoyang Jasper Zheng, Anna Xambó Sedó, Nick Bryan-Kinns (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Speech / audio model, Human
+- Idea: When a latent space becomes a drawing surface, musicians invent new gestures for it.
+- What: A workshop study with an AI-enhanced instrument in which a stylus on a tablet navigates the latent space of a neural audio model. Eighteen musicians tried open-ended gestures and created graphic scores, and the authors analyse how musicians' perception of sound-producing gestures shaped their techniques and which new gestural affordances they discovered in the latent terrains.
+- How: Stylus-tablet DMI mapping 2D drawing to latent trajectories of a neural audio autoencoder; workshop with 18 musicians, scores and qualitative analysis.
+- Paper: https://doi.org/10.3389/fcomp.2025.1575202 (Frontiers in Computer Science 7) doi:10.3389/fcomp.2025.1575202
+- Page: https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2025.1575202/full
+
+#### Neutone Morpho — Neutone (2024)
+- Type: Tool / method · Access: In silico · Systems: Speech / audio model
+- Idea: A commercial plugin that hands musicians the latent variables themselves.
+- What: A real-time 'tone morphing' plugin: an autoencoder analyses incoming audio and resynthesizes it in the timbre of a trained model while keeping the shape of the performance. Four macro knobs (such as 'Serendipity') set the general behaviour, and an experimental Micro view exposes the six or more latent variables directly so the player can offset and scale them to steer the output; users can also train their own models.
+- How: Encoder-decoder timbre transfer in a DAW plugin; macro controls map onto latent 'Morpho Modifiers'; custom model training via an online dashboard.
+- Note: Neutone was started by Qosmo and is now Neutone Inc. The release year (2024) is from third-party listings; latent controls are described in the Morpho manual. The manual does not say whether the models are RAVE-based.
+- Video: https://www.youtube.com/watch?v=CI79qnstFN0
+- Page: https://neutone.jp/morpho
+
+#### Stacco: Exploring the Embodied Perception of Latent Representations in Neural Synthesis — Nicola Privato, Victor Shepardson, Giacomo Lepri, Thor Magnusson (2024)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Speech / audio model, Human
+- Idea: Feel a latent space through magnets: the hands learn what the dimensions mean.
+- What: Stacco is an instrument for playing the latent parameters of neural audio models (RAVE) by moving magnetic objects over a wooden board with four magnetic attractors. The authors compare models trained on the same data with different seeds, try ways to make audio-to-latent mappings more consistent, propose stitching one model's latent space onto another's, and run a user study on how players perceive these differences through embodied practice.
+- How: Four three-axis magnetometers give eight continuous controls mapped to RAVE latent dimensions; seed comparison, latent alignment and stitching; user study.
+- Note: The companion NIME 2024 music piece 'Magnetologues' uses Stacco with overlapping RAVE models.
+- Paper: https://nime.org/proc/nime2024_62/ (NIME 2024)
+- Video: https://www.youtube.com/watch?v=AJpuVTn_tPM
+- Page: https://nime.org/proc/nime2024_62/
+
+#### MusicFX DJ — Google DeepMind, Google Labs, with Jacob Collier (2024)
+- Type: Tool / method · Access: In silico · Systems: Speech / audio model
+- Idea: A DJ mixer whose channels are not tracks but concepts.
+- What: A public tool that generates new music by letting players mix musical concepts as text prompts: sliders weight each prompt, and the prompt embeddings are mixed by those weights while the model streams 48 kHz stereo audio in real time. Players also add or drop instruments and change texture, key and tempo; the October 2024 version was developed with Jacob Collier and is now powered by Lyria RealTime.
+- How: Offline music model adapted to streaming generation of the next clip from previous audio and the current weighted mix of prompt embeddings; SynthID watermarking.
+- Note: Product description by Google DeepMind; no technical paper specific to MusicFX DJ. The underlying model family is described in 'Live Music Models' (see the Magenta RealTime entry).
+- Video: https://www.youtube.com/watch?v=y7gKlzvg8xk
+- Page: https://deepmind.google/discover/blog/new-generative-ai-tools-open-the-doors-of-music-creation/
+
+#### GANzilla: User-Driven Direction Discovery in Generative Adversarial Networks — Noyan Evirgen, Xiang 'Anthony' Chen (2022)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Browse a GAN's directions like search results, and narrow in on the one you mean.
+- What: Instead of extracting GAN editing directions algorithmically, GANzilla lets a user discover them with the classic scatter/gather technique: the tool shows clusters of candidate directions as thumbnails, the user gathers the ones they like and scatters them again into new clusters. In a study with 12 participants, users found directions that matched given examples and directions that met open goals such as making a face happier, varied across individuals.
+- How: Iterative scatter/gather over clusters of sampled latent directions in StyleGAN2, with optional region highlighting; closed- and open-ended user study (n=12).
+- Paper: https://doi.org/10.1145/3526113.3545638 (UIST 2022) doi:10.1145/3526113.3545638
+- Page: https://arxiv.org/abs/2207.08320
+
+#### Riffusion — Seth Forsgren, Hayk Martiros (2022)
+- Type: Model · Access: In silico · Systems: Speech / audio model, Vision model
+- Idea: Make music with an image model: paint spectrograms, then slide between prompts.
+- What: A hobby project that fine-tuned the Stable Diffusion v1.5 image model on spectrogram images of short audio clips with text captions, so that a picture generator makes music. Its real-time app interpolated between a start and an end prompt (and seed images), producing continuous music that drifts through the model's space from one style to another.
+- How: Stable Diffusion v1.5 fine-tuned on captioned spectrograms; prompt interpolation with image conditioning; spectrogram-to-audio conversion.
+- Note: The open-source repository (riffusion-hobby) is no longer maintained, and riffusion.com now redirects to a different product.
+- Page: https://github.com/riffusion/riffusion-hobby
+- Code: https://github.com/riffusion/riffusion-hobby
+- Data: https://huggingface.co/riffusion/riffusion-model-v1
+
+#### Emergent Rhythm — Real-time AI Generative DJ Set — Nao Tokui (Qosmo) (2022)
+- Type: Performance / concert · Access: In silico · Systems: Speech / audio model
+- Idea: A DJ who mixes not tracks but directions in a model's latent space.
+- What: An audio-visual DJ set in which the music is generated live rather than played from records. StyleGAN models trained on spectrograms of different sound sources produce loops that MelGAN turns into audio, and Tokui steers them by moving along directions GANSpace finds in the latent style space; real-time timbre transfer turns sounds into voices such as Buddhist chant. First performed at MUTEK.JP in Tokyo (8 December 2022) and later at Sónar+D, Digital Art Zurich and NeurIPS 2023.
+- How: StyleGAN on spectrograms + MelGAN vocoder; PCA (GANSpace) directions in style space as live controls; Stable Diffusion visuals (over one million images).
+- Note: Third part of Qosmo's AI DJ Project. Related research: Tokui, 'Can GAN originate new electronic dance music genres?' (arXiv:2011.13062).
+- Video: https://vimeo.com/803748040
+- Page: https://qosmo.jp/en/art/emergent-rhythm-ai-dj-project-ver3
+
+#### RAVE: A variational autoencoder for fast and high-quality neural audio synthesis — Antoine Caillon, Philippe Esling (2021)
+- Type: Model · Status: Preprint · Access: In silico · Systems: Speech / audio model
+- Idea: A sound model small and fast enough that its latent dimensions become knobs on stage.
+- What: RAVE (Realtime Audio Variational autoEncoder) from IRCAM's ACIDS group generates 48 kHz audio while running 20 times faster than real time on a laptop CPU. A post-training analysis of the latent space trades reconstruction fidelity against compactness, leaving a small set of latent dimensions that performers can drive directly; with the nn~ externals for Max/MSP and Pure Data it became the standard engine for latent-space instruments and timbre transfer.
+- How: Two-stage training (representation learning, then adversarial fine-tuning) of a multi-band VAE on raw waveforms; PCA-style analysis of the latent space after training.
+- Note: Many later entries here (Stacco, Latent Terrain, Neutone Morpho-style plugins, NIME instruments) build on RAVE.
+- Paper: https://arxiv.org/abs/2111.05011 (arXiv preprint)
+- Video: https://www.youtube.com/watch?v=dMZs04TzxUI
+- Page: https://github.com/acids-ircam/RAVE
+- Code: https://github.com/acids-ircam/RAVE
+
+#### Introducing Latent Timbre Synthesis — Kıvanç Tatar, Daniel Bisig, Philippe Pasquier (2020)
+- Type: Tool / method · Status: Preprint · Access: In silico · Systems: Speech / audio model
+- Idea: Pick two recordings and play the sounds that lie between, and beyond, them.
+- What: An open-source synthesis method that lets composers and sound designers interpolate and extrapolate between the timbres of several sounds using a VAE's latent space of audio frames. It ships as a working application with a graphical interface, interpolate_two, for exploring the timbre between two chosen audio excerpts, and compares two VAE architectures.
+- How: VAEs on Constant-Q Transform frames; frame-wise interpolation and extrapolation in latent space, decoded with an inverse CQT; Max GUI front end.
+- Paper: https://arxiv.org/abs/2006.00408 (arXiv preprint)
+- Page: https://arxiv.org/abs/2006.00408
+
+#### Latent Compass: Creation by Navigation — Sarah Schwettmann, Hendrik Strobelt, Mauro Martino (2020)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Let the artist name a feeling in images, then find the direction in latent space that carries it anywhere.
+- What: A short paper and tool that put creators inside the search for GAN directions. Instead of looking for anticipated directions with classifiers, users mark the visual effect they perceive, the tool finds a direction in latent space that produces it, and the same 'compass heading' can then be applied to other scenes, at scene level or in fine detail.
+- How: Human-in-the-loop direction discovery in a GAN's latent space from user-selected image sets; transformations applied in real time in a web interface.
+- Note: Accepted at the NeurIPS 2020 Workshop on Machine Learning for Creativity and Design (3 pages). The demo domain named in the paper (latentcompass.com) now redirects elsewhere.
+- Paper: https://arxiv.org/abs/2012.14283 (NeurIPS 2020 Workshop on Machine Learning for Creativity and Design)
+- Page: https://arxiv.org/abs/2012.14283
+
+#### Latent Space Cartography: Visual Analysis of Vector Space Embeddings — Yang Liu, Eunice Jun, Qisheng Li, Jeffrey Heer (2019)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Treat a latent space like unknown territory: survey it, name its directions, check the map.
+- What: A visual analysis system from the UW Interactive Data Lab for 'latent space cartography': finding, mapping and comparing meaningful semantic dimensions inside a model's latent space. From a literature survey the authors distil a workflow, build tools to define and verify attribute vectors between groups of points, and test it in three case studies, including comparing latent-space variants for image generation.
+- How: Interactive projections and attribute-vector tools over embeddings; case studies on image generation, cancer transcriptomes and a word-embedding benchmark.
+- Paper: https://doi.org/10.1111/cgf.13672 (Computer Graphics Forum (EuroVis 2019) 38(3)) doi:10.1111/cgf.13672
+- Video: https://www.youtube.com/watch?v=war0DRbRGNE
+- Page: https://idl.uw.edu/papers/latent-space-cartography
+- Code: https://github.com/uwdata/latent-space-cartography
+
+#### Mosaic Virus — Anna Ridler (2019)
+- Type: Artwork / installation · Access: In silico · Systems: Vision model
+- Idea: Let a market drive the walk through a flower's latent space.
+- What: A three-screen GAN-generated video installation, each screen showing a single tulip whose petals grow more striped as the price of Bitcoin rises and turn a single colour as it falls. The GAN was trained on Ridler's own hand-labelled dataset of tulip photographs (Myriad (Tulips)), and the market data drive where the generator goes, linking the 1630s tulip bubble to crypto speculation.
+- How: GAN trained on a self-made, labelled tulip photo dataset; generation conditioned on a live Bitcoin price feed controlling stripe features.
+- Note: A 2018 single-screen version preceded this three-screen 2019 version. The artist's page describes the Bitcoin-stripe mapping but not the latent-space mechanics.
+- Page: https://annaridler.com/works/mosaic-2019
+
+#### GANSynth: Adversarial Neural Audio Synthesis — Jesse Engel, Kumar Krishna Agrawal, Shuo Chen, Ishaan Gulrajani, … Adam Roberts (2019)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Speech / audio model
+- Idea: One latent vector per timbre: hold it still for a consistent instrument, or move it and the instrument changes while you play.
+- What: A GAN that generates a whole note in parallel from a single latent vector, trained on NSynth by modelling log magnitudes and instantaneous frequencies. Pitch and timbre are controlled independently, so one can hold timbre constant across a piece or glide through the latent space while it plays; Magenta reports it is about 50,000 times faster than a standard WaveNet.
+- How: Progressive GAN in the spectral domain (log magnitude and instantaneous frequency) on NSynth; timbre interpolation demonstrated on Bach's Prelude Suite No. 1.
+- Paper: https://arxiv.org/abs/1902.08710 (ICLR 2019)
+- Page: https://magenta.tensorflow.org/gansynth
+- Code: http://goo.gl/magenta/gansynth-code
+
+#### Universal audio synthesizer control with normalizing flows — Philippe Esling, Naotake Masuda, Adrien Bardet, Romeo Despres, Axel Chemla--Romeu-Santos (2019)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Speech / audio model
+- Idea: Stop turning 100 knobs: move through a map of the synth's sounds and let the model set the knobs.
+- What: FlowSynth learns an organized latent audio space of what a commercial synthesizer can do, with an invertible mapping from that space to the synthesizer's parameters. One model then infers presets from audio, learns macro-controls as latent dimensions, and lets a sound designer explore presets by moving through the audio space; the paper also describes a real-time implementation in Ableton Live.
+- How: VAE for the audio space plus normalizing flows ('disentangling flows') mapping latent points to synthesizer parameters.
+- Paper: https://arxiv.org/abs/1907.00971 (DAFx 2019)
+- Page: https://arxiv.org/abs/1907.00971
+
+#### Ganbreeder / Artbreeder — Joel Simon (2018)
+- Type: Tool / method · Access: In silico · Systems: Vision model
+- Idea: Picbreeder on top of a GAN: a crowd breeding images through latent space.
+- What: Joel Simon's 'collaborative art tool for discovering images', named after Picbreeder: images generated by BigGAN (and later StyleGAN) are 'bred' by having children, mixing with other images and being shared by URL, so a whole community wanders the GAN's latent space together. Launched as Ganbreeder in 2018 and grown into Artbreeder, it was for many people the first hands-on contact with AI image generation.
+- How: Images are bred by having children and mixing with other images in BigGAN/StyleGAN models; every image has a URL and a lineage others can continue.
+- Note: The pages describe breeding and mixing but not the latent arithmetic in detail; Artbreeder's About page names BigGAN and StyleGAN and credits Studio Morphogen. See also Simon's Latent Lineages prints (2025).
+- Page: https://www.joelsimon.net/ganbreeder
+- Demo: https://www.artbreeder.com/
+
+#### Beat Blender — Torin Blankensmith, Kyle Phillips, with the Magenta team (2018)
+- Type: Demo · Access: In silico · Systems: Speech / audio model
+- Idea: Draw a path, hear the beat change along it: rhythm as a place you walk through.
+- What: A browser experiment built on MusicVAE: drum beats sit at points of a space learned by a network trained on more than 3.8 million drum patterns, and the player drags a circle or draws a path to move between them, hearing the beats morph as they go. It was released with the MusicVAE post alongside Melody Mixer and Latent Loops.
+- How: MusicVAE drum model in the browser (Magenta.js); a 2D grid spanned by latent interpolation between drum patterns.
+- Note: The Experiments page itself does not name MusicVAE; the link comes from the Magenta MusicVAE post, which lists Beat Blender as one of its demos.
+- Page: https://experiments.withgoogle.com/beat-blender
+- Demo: https://experiments.withgoogle.com/ai/beat-blender/view/
+
+#### A Hierarchical Latent Vector Model for Learning Long-Term Structure in Music — Adam Roberts, Jesse Engel, Colin Raffel, Curtis Hawthorne, Douglas Eck (2018)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Speech / audio model
+- Idea: A palette for scores: blend two melodies through the model's space and every step in between still sounds like music.
+- What: MusicVAE, a recurrent variational autoencoder with a hierarchical decoder that learns a latent space of melodies, drum patterns and multi-instrument scores. Magenta describes it as a 'palette' for musical scores: moving through the latent space blends a bassline into a melody with every intermediate sequence still musical, and adding an attribute vector (for example note density) changes a melody in a learned way.
+- How: Hierarchical recurrent VAE over note sequences; latent interpolation and attribute-vector arithmetic; released with TensorFlow.js demos (Beat Blender, Melody Mixer, Latent Loops).
+- Paper: https://arxiv.org/abs/1803.05428 (ICML 2018)
+- Video: https://www.youtube.com/watch?v=G5JT16flZwM
+- Page: https://magenta.tensorflow.org/music-vae
+
+#### NSynth Super — Google Magenta, Google Creative Lab (2018)
+- Type: Device / product · Access: In silico · Systems: Speech / audio model
+- Idea: A synthesizer whose knobs are not oscillators but corners of a learned sound space.
+- What: An open-source hardware instrument that puts the NSynth latent space under the fingers. Each of its four dials picks one source sound, and dragging a finger across the touchscreen moves between them; the project recorded 16 source sounds across 15 pitches and lets musicians explore more than 100,000 sounds generated by NSynth that combine the qualities of the four sources.
+- How: Sounds pre-generated by NSynth at points between four source embeddings, explored from a touchscreen and dials; built with TensorFlow and openFrameworks, playable from any MIDI source.
+- Note: Schematics, code and design templates are on GitHub (googlecreativelab/open-nsynth-super).
+- Video: https://www.youtube.com/watch?v=0fjopD87pyw
+- Page: https://nsynthsuper.withgoogle.com/
+- Code: https://github.com/googlecreativelab/open-nsynth-super
+
+#### Generative timbre spaces: regularizing variational auto-encoders with perceptual metrics — Philippe Esling, Axel Chemla--Romeu-Santos, Adrien Bitton (2018)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Speech / audio model, Human
+- Idea: A latent space shaped like human hearing, so walking it sounds like moving between timbres we perceive.
+- What: Classic timbre spaces from music psychology map instruments by listeners' dissimilarity ratings but cannot synthesize sound. This paper trains VAEs whose latent space is regularized by those perceptual ratings, so the space keeps human timbre relations while any point in it can be turned into audio; it places new instruments in the space and generates paths between instruments.
+- How: VAEs on spectral transforms (NSGT performed best) with a regularizer that imposes perceptual dissimilarity distances on the latent space; descriptor-based synthesis along latent paths.
+- Paper: https://arxiv.org/abs/1805.08501 (DAFx 2018)
+- Page: https://arxiv.org/abs/1805.08501
+
+#### Neural Audio Synthesis of Musical Notes with WaveNet Autoencoders — Jesse Engel, Cinjon Resnick, Adam Roberts, Sander Dieleman, … Karen Simonyan (2017)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Speech / audio model
+- Idea: Don't mix two instruments; walk between them in the model's space and hear the instruments in between.
+- What: Google Magenta and DeepMind trained a WaveNet-style autoencoder on raw audio and released NSynth, a dataset of about 300,000 notes from about 1,000 instruments. The encoder compresses sound into a 16-dimensional embedding every 512 samples, and the paper shows that this learned manifold allows morphing between instruments: interpolating in the embedding, instead of mixing the audio, gives new timbres that combine qualities of both sources.
+- How: WaveNet autoencoder with a temporal embedding, trained on the NSynth note dataset; interpolation between the embeddings of two notes, decoded back to audio.
+- Note: The root of the latent-timbre line that led to NSynth Super, GANSynth and RAVE. Image from the Magenta blog post (the arXiv paper is not openly licensed).
+- Paper: https://proceedings.mlr.press/v70/engel17a.html (ICML 2017 (PMLR 70))
+- Page: https://magenta.tensorflow.org/nsynth
+- Data: https://magenta.tensorflow.org/datasets/nsynth
+
+#### The Infinite Drum Machine — Manny Tan, Kyle McDonald, with Yotam Mann and Google Creative Lab (2017)
+- Type: Demo · Access: In silico · Systems: Speech / audio model
+- Idea: A drum kit found by wandering a map of all sounds, arranged by a machine that never read their names.
+- What: A Google A.I. Experiment that lays thousands of everyday sounds on a map. The computer was given only the audio, with no tags or descriptions, and t-SNE placed similar sounds near each other; players then pick regions of the map to build drum loops from sounds nobody would file under 'drums'.
+- How: Audio features of short sound clips projected to 2D with t-SNE; an interactive step sequencer samples from map regions.
+- Note: Not a generative model: the map is an embedding of existing sounds. The Experiments page dates it May 2017; the video credits the t-SNE animation to Gene Kogan. Its sibling Bird Sounds (same authors) maps bird calls from the Macaulay Library the same way.
+- Video: https://www.youtube.com/watch?v=9x-_My5yjQY
+- Page: https://experiments.withgoogle.com/drum-machine
+- Demo: https://experiments.withgoogle.com/ai/drum-machine/view/
+
+#### Picbreeder: Evolving Pictures Collaboratively Online — Jimmy Secretan, Nicholas Beato, David B. D'Ambrosio, Adelein Rodriguez, … Kenneth O. Stanley (2008)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Nobody aimed for a car; people just kept picking what was interesting, and a car appeared.
+- What: Picbreeder is an online community where people evolve images by picking the ones they like, then continue evolving images others have published. Each picture is drawn by a small neural network (a CPPN) evolved with NEAT, so breeding is a walk through a space of networks guided only by human taste; its unplanned discoveries of faces, cars and skulls became the founding example for novelty search and open-endedness.
+- How: Interactive evolution of CPPN image generators with NEAT; users branch from each other's images in a shared online archive.
+- Note: Full journal account: Secretan et al., 'Picbreeder: A Case Study in Collaborative Evolutionary Exploration of Design Space', Evolutionary Computation 19(3), 2011 (doi:10.1162/EVCO_a_00030). In 2026 Earle et al. replayed Picbreeder with vision-language models instead of people (arXiv:2605.23908, GECCO 2026); the image is the original site as recovered in that paper. Crossref lists the CHI title as just 'Picbreeder'.
+- Paper: https://doi.org/10.1145/1357054.1357328 (CHI 2008) doi:10.1145/1357054.1357328
+- Page: https://doi.org/10.1145/1357054.1357328
+- Demo: https://pub.sakana.ai/picbreeder-vlm/breed/
+
+### Open-ended search for the new
+
+Novelty search, quality-diversity and foundation-model judges that keep looking for what is interesting rather than what scores best.
+
+#### In Search of the Ingredients of Open-Endedness: Replicating Picbreeder with Large Vision-Language Models — Sam Earle, Kai Arulkumaran, Andrew Dai, Akarsh Kumar, … Sebastian Risi (2026)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Multimodal model, Human
+- Idea: Hand Picbreeder to AI agents and see what humans still add: the courage to follow a surprise.
+- What: Rebuilds Picbreeder, the website where people collaboratively evolved images from small neural networks, with frontier vision-language models in place of the human users: agents browse a shared archive, pick images to branch from, evolve them and publish favourites, with no target. Compared with 9,758 human-published images, VLM archives were less diverse and their family trees far less balanced; random exploration (ε ≈ 0.25) and many agents with different 'personalities' closed much of the gap, but at 1,000 agents 10–20% of the archive became uninterpretable patterns.
+- How: NEAT-evolved CPPN images (128×128), gemini-2.5-pro agents (plus Qwen3-VL and other Gemini models), 10 agents × 2,000 sessions over 6 seeds; novelty measured with SigLIP-2 embeddings and caption embeddings.
+- Note: Sakana AI with MIT and NYU; GECCO 2026, nominated for best paper (Sakana blog). The authors report about USD 10k per full 10k-image run.
+- Paper: https://arxiv.org/abs/2605.23908 (GECCO 2026)
+- Page: https://sakana.ai/picbreeder-ai/
+- Code: https://github.com/smearle/picbreeder-vlm
+
+#### Quality-Diversity Search in Sound Generation: Investigating Innovation Engines for Audio Exploration — Björn Þór Jónsson, Çağrı Erdem, Stefano Fasciani, Kyrre Glette (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Speech / audio model
+- Idea: Let an audio classifier's categories be the niches, and evolution fills them with sounds nobody designed.
+- What: A Sound Innovation Engine: sound synthesisers built from CPPNs and DSP graphs are evolved with MAP-Elites, while YAMNet, an audio classifier pretrained on AudioSet classes, defines the niches and scores each sound. Tracing lineages shows evolutionary stepping stones, for example sounds becoming elites for musical classes such as Carnatic music, banjo and sitar via non-musical classes such as echo. The generated sounds are published in an online explorer and used in an experimental composition app.
+- How: MAP-Elites with CPPN + DSP-graph genomes, YAMNet class confidences as niches and quality, 10 runs; multiple frequency-band CPPNs; stepping-stone (goal-switch) analysis.
+- Note: Extended version of 'Towards Sound Innovation Engines Using Pattern-Producing Networks and Audio Graphs' (EvoMUSART 2024, doi:10.1007/978-3-031-56992-0_14). Video is the authors' explorer recording.
+- Paper: https://arxiv.org/abs/2606.09780 (arXiv preprint)
+- Video: https://www.uio.no/ritmo/english/people/phd-fellows/bthj/publications/sie1/kromosynth-evoruns-explorer-goal-switching.mp4
+- Page: https://www.uio.no/ritmo/english/people/postdoctoral-fellows/bthj/publications/sound-innovation-engine-1.0.html
+
+#### Uncovering the Generative Landscape of Diffusion Models: A Spectral-Guided Quality-Diversity Diffusion Framework — Hannah Janmohamed, Joao Correia, Penousal Machado, Antoine Cully (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Vision model
+- Idea: Read the model's own activations to know which way to nudge, then fill its whole expressive range.
+- What: Runs quality-diversity search inside a text-to-image diffusion model, optimising its latent noise and conditioning embeddings, with DreamSim embeddings measuring diversity and CLIP score measuring quality. A new mutation operator moves along the directions of greatest semantic sensitivity, found from the principal singular vectors of the Jacobian from input to the model's h-space activations. On Parti Prompts with SDXL-Turbo and FLUX.1 [dev] it achieved the lowest FID against 12 baselines.
+- How: Quality-diversity search over diffusion latents and conditioning; h-space spectral mutation from the input-to-activation Jacobian; DreamSim diversity, CLIP-score fitness.
+- Note: Model, metric and baseline details are from the paper's full text. Reported: FID 81.90 vs 91.52 for the best variation-operator baseline on SDXL-Turbo.
+- Paper: https://arxiv.org/abs/2610.15724 (arXiv preprint)
+- Page: https://arxiv.org/abs/2610.15724
+
+#### Discovering sensorimotor agency in cellular automata using diversity search — Gautier Hamon, Mayalen Etcheverry, Bert Wang-Chak Chan, Clément Moulin-Frier, Pierre-Yves Oudeyer (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Search a universe's rules for diversity, and creatures with a body and a sense of the world fall out.
+- What: Searches Lenia-like cellular automata for environment rules that self-organise 'individuals' from nothing: localised structures that move, keep their integrity and react coherently to obstacles. Combining diversity search, curriculum learning and gradient descent, the method systematically found such primitive agents, which generalised to changes of scale, random updates and perturbations not seen during training.
+- How: IMGEP goal sampling over creature positions with obstacles, differentiable Lenia rules optimised by backpropagation along a curriculum.
+- Note: Diversity is measured in a hand-chosen goal space (positions), not a learned one; included for its striking open-ended results and video.
+- Paper: https://doi.org/10.1126/sciadv.adp0834 (Science Advances 11(44)) doi:10.1126/sciadv.adp0834
+- Video: https://www.youtube.com/watch?v=mSy4z8nDLno
+- Page: https://developmentalsystems.org/sensorimotor-lenia/
+
+#### Lluminate — Joel Simon (2025)
+- Type: Tool / method · Access: In silico · Systems: Language model, Multimodal model
+- Idea: Give an LLM Brian Eno's cards and a CLIP-space novelty score, and it keeps inventing.
+- What: An open-source evolutionary algorithm that uses a reasoning LLM (o3-mini) to create and mutate artefacts, injects one of seven formal creative strategies (Oblique Strategies, conceptual blending, SCAMPER and others) into each prompt, and keeps the artefacts that are most novel in CLIP embedding space. Novelty is the average cosine distance to the three nearest neighbours; in a 60-generation run it rose quickly for 15 generations and then kept growing. Demonstrated on image prompts rendered with Flux-dev, p5.js clocks, shaders and web pages.
+- How: Population loop: summarise population, sample a creative strategy, mutate or create with o3-mini, embed with CLIP, keep the most novel (k=3 nearest-neighbour cosine distance).
+- Note: Artist-researcher's project write-up, not peer-reviewed; the date is inferred from experiment folders dated 3–4 March 2025.
+- Page: https://www.joelsimon.net/lluminate
+- Code: https://github.com/joel-simon/lluminate
+
+#### Guiding Evolution of Artificial Life Using Vision-Language Models — Nikhil Baid, Hannah Erlebach, Paul Hellegouarch, Frederico Wieser (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Multimodal model, Language model
+- Idea: One model judges, another dreams up the next thing to become: a story of evolution written as it happens.
+- What: ASAL++ adds a second foundation model to ASAL: after each round, Gemma-3 watches the simulation's visual history and proposes the next evolutionary target in words, so targets grow more complex over time. In Lenia, evolving towards one new prompt at a time gave more visual novelty, while evolving towards the whole sequence of prompts gave more coherent, interpretable evolutionary sequences.
+- How: ASAL CLIP-alignment search in Lenia with Gemma-3 generating new target prompts from rollout videos (EST vs ETT strategies).
+- Paper: https://arxiv.org/abs/2509.22447 (ALIFE 2025 (MIT Press))
+- Page: https://arxiv.org/abs/2509.22447
+
+#### Cultural Alien Sampler: Open-ended art generation balancing originality and coherence — Alejandro H. Artiles, Hiromu Yakura, Levin Brinkmann, Mar Canet Sola, … Iyad Rahwan (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model, Vision model, Human
+- Idea: Be coherent like an artist but atypical for the culture: a model of convention used to leave it.
+- What: An open-ended art agent picks concept combinations using two GPT-2 models fine-tuned on WikiArt concepts: one scores whether concepts plausibly co-occur in an artwork, the other how typical the combination is within artists' bodies of work. It targets combinations that are coherent but culturally atypical; in a human evaluation (N = 100) it beat random selection and GPT-4o and matched art students on perceived originality and harmony.
+- How: Concept selection scored by a Concept Coherence Model and a Cultural Context Model (fine-tuned GPT-2), prompts composed by GPT-4o, images from a text-to-image model, novelty fed back across iterations.
+- Paper: https://arxiv.org/abs/2510.20849 (NeurIPS 2025 Creative AI Track)
+- Page: https://arxiv.org/abs/2510.20849
+
+#### Evolve to Inspire: Novelty Search for Diverse Image Generation — Alex Inch, Passawis Chaiyapattanaporn, Yuchen Zhu, Yuan Lu, … Davide Paglieri (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model, Vision model
+- Idea: Ask once, and let evolution keep asking differently until the images stop resembling each other.
+- What: WANDER generates a diverse set of images from a single prompt by evolving the prompt itself: GPT-4o-mini mutates and recombines prompts, FLUX-dev renders them, and CLIP image embeddings measure novelty. 'Emitters' steer the search into distinct regions of prompt space; WANDER significantly outperformed evolutionary prompt-optimisation baselines on diversity, and the diversity score kept rising until about the 100th generation.
+- How: Novelty search over natural-language prompts: LLM mutation and crossover, FLUX-dev generation, CLIP-embedding novelty, emitter-guided selection; diversity measured by Vendi score.
+- Note: Workshop paper (NeurIPS 2025 GenProCC Workshop). Cites the Innovation Engine as its closest predecessor and Lluminate as concurrent work.
+- Paper: https://arxiv.org/abs/2511.00686 (NeurIPS 2025 GenProCC Workshop)
+- Page: https://arxiv.org/abs/2511.00686
+
+#### Exploring Definitions of Quality and Diversity in Sonic Measurement Spaces — Björn Þór Jónsson, Çağrı Erdem, Stefano Fasciani, Kyrre Glette (2025)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Speech / audio model
+- Idea: Let the map of sound be redrawn by what has already been found, so the search never settles.
+- What: Asks how to define 'different' for sounds without imposing an expert's categories. High-dimensional audio features are projected by PCA or autoencoders onto the grid of a MAP-Elites search, and the projection is retrained at intervals as discoveries accumulate. Automatic behaviour spaces achieved significantly greater diversity than handcrafted ones, and dynamic reconfiguration prevented stagnation, with PCA most effective.
+- How: MAP-Elites over CPPN + DSP-graph synthesisers, with behaviour descriptors from periodically retrained PCA or autoencoder projections of audio features.
+- Paper: https://arxiv.org/abs/2512.02783 (arXiv preprint)
+- Page: https://arxiv.org/abs/2512.02783
+
+#### LVNS-RAVE: Diversified audio generation with RAVE and Latent Vector Novelty Search — Jinyue Guo, Anna-Maria Christodoulou, Balint Laczko, Kyrre Glette (2024)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Speech / audio model
+- Idea: Wander a sound model's latent space and keep only what another model hears as new.
+- What: Runs novelty search directly in the latent space of RAVE, a neural audio generator, and uses the embeddings of VGGish, a pretrained audio classifier, to judge how novel each sound is. Experiments with several pretrained RAVE models produced diversified, novel audio samples, and the mutation parameters give musicians control over how the generation process behaves.
+- How: Latent Vector Novelty Search: mutate RAVE latent vectors, score novelty by distance in VGGish embedding space to an archive.
+- Note: No openly licensed figure (arXiv HTML unavailable, ACM version not open) or author video found; the card shows the title.
+- Paper: https://arxiv.org/abs/2404.14063 (GECCO 2024 Companion) doi:10.1145/3638530.3654432
+- Page: https://arxiv.org/abs/2404.14063
+
+#### OMNI-EPIC: Open-endedness via Models of human Notions of Interestingness with Environments Programmed in Code — Maxence Faldor, Jenny Zhang, Antoine Cully, Jeff Clune (2024)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model, Robot / body
+- Idea: A model that knows what humans find interesting writes an endless sequence of new worlds in code.
+- What: Extends OMNI so that foundation models write the code of each next environment and its reward function, choosing tasks that are learnable for the current agent and interesting (worthwhile and novel) relative to an archive of past tasks. In long runs it generated a branching tree of widely different tasks and variations of similar ones, and adapted task difficulty to reinforcement-learning agents' progress.
+- How: Foundation models propose the next task, write its environment and reward code, and judge interestingness against an archive of learned and failed tasks; RL agents then train on it in simulation.
+- Note: The artefacts here are tasks and worlds rather than images or sounds; included as the clearest case of a foundation model acting as the judge of novelty.
+- Paper: https://arxiv.org/abs/2405.15568 (ICLR 2025)
+- Page: https://omni-epic.vercel.app/
+
+#### Open-Endedness is Essential for Artificial Superhuman Intelligence — Edward Hughes, Michael Dennis, Jack Parker-Holder, Feryal Behbahani, … Tim Rocktäschel (2024)
+- Type: Review / perspective · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: Open-ended means: forever new, yet still learnable, to someone watching.
+- What: A position paper from Google DeepMind authors that defines open-endedness relative to an observer: a system is open-ended if it keeps producing artefacts that are both novel and learnable to that observer. It argues that the ingredients are now in place to build such systems on top of foundation models, and examines the safety implications.
+- How: Formal definition via an observer's predictive model and rate-distortion view, illustrated with examples; no experiments.
+- Note: Context, not a system. Useful for the vocabulary (novelty × learnability) that later art-search papers adopt.
+- Paper: https://arxiv.org/abs/2406.04268 (arXiv preprint)
+- Page: https://arxiv.org/abs/2406.04268
+
+#### Toward Artificial Open-Ended Evolution within Lenia using Quality-Diversity — Maxence Faldor, Antoine Cully (2024)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Breed artificial creatures by asking only that each one look different, in a space the system learns itself.
+- What: Leniabreeder combines quality-diversity algorithms with Lenia to evolve populations of lifelike, self-organising autonomous patterns. Diversity can be defined by hand (for example colour or speed) or unsupervised, as positions in the latent space of an autoencoder trained on the patterns themselves; the unsupervised runs showed sustained growth of diversity and complexity.
+- How: MAP-Elites and AURORA in Lenia, with an encoder trained on pattern snapshots giving the unsupervised descriptors (mean latent trajectory).
+- Paper: https://arxiv.org/abs/2406.04235 (ALIFE 2024)
+- Video: https://leniabreeder.github.io/static/experiments/me/pos_linear_velocity_avg/video/0971.mp4
+- Page: https://leniabreeder.github.io/
+
+#### Automating the Search for Artificial Life with Foundation Models — Akarsh Kumar, Chris Lu, Louis Kirsch, Yujin Tang, … David Ha (2024)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Multimodal model, Vision model
+- Idea: Let a foundation model watch simulated worlds and say which ones are new, and it maps the space of possible life.
+- What: ASAL uses a vision-language foundation model (CLIP) to watch the videos of artificial-life simulations and search their parameters in three ways: for a target described in words, for simulations that keep producing novelty over time, and to illuminate a whole space of diverse simulations. Across Boids, Particle Life, Game of Life, Lenia and Neural Cellular Automata it discovered previously unseen Lenia and Boids lifeforms and cellular automata as open-ended as Conway's Game of Life.
+- How: Search over simulation parameters with objectives computed in a vision-language embedding space: alignment with a text prompt, novelty over time within a rollout, and diversity across a set of simulations.
+- Note: The clearest current example of searching a model's representation space for new artefacts. Code is open.
+- Paper: https://arxiv.org/abs/2412.17799 (arXiv preprint)
+- Page: https://pub.sakana.ai/asal/
+- Code: https://github.com/SakanaAI/asal
+
+#### OMNI: Open-endedness via Models of human Notions of Interestingness — Jenny Zhang, Joel Lehman, Kenneth Stanley, Jeff Clune (2023)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model
+- Idea: A foundation model has absorbed what people find interesting; use it as the compass of open-ended search.
+- What: Uses a foundation model as a 'model of interestingness': because it has read what humans write about what they find interesting or boring, it can judge which of countless learnable tasks are worthwhile and novel. Focusing an agent on tasks that are both learnable and interesting improved open-ended learning over uniform task sampling or learning progress alone.
+- How: An LLM prompted with the list of mastered tasks picks which new tasks are interesting, combined with learning-progress curricula in Crafter, BabyAI and AI2-THOR.
+- Paper: https://arxiv.org/abs/2306.01711 (ICLR 2024)
+- Video: https://data.jennyzhangzt.com/omni_video.mp4
+- Page: https://www.jennyzhangzt.com/omni/
+
+#### ConceptLab: Creative Concept Generation using VLM-Guided Diffusion Prior Constraints — Elad Richardson, Kfir Goldberg, Yuval Alaluf, Daniel Cohen-Or (2023)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Multimodal model, Vision model
+- Idea: Keep asking a VLM 'what does this look like?' and forbid the answer, until it looks like nothing that exists.
+- What: Poses 'creative text-to-image generation': inventing a new member of a broad category, such as a pet unlike any existing pet. The concept is optimised in the output space of a diffusion prior under constraints that keep it in the category but away from known members; a question-answering vision-language model keeps naming what the result resembles and adds that as a new constraint, pushing towards ever more unique creations.
+- How: Optimise a new concept in the output space of a diffusion prior under positive and adaptively added negative constraints, with a question-answering VLM proposing the negatives.
+- Note: Not an evolutionary search, but the same logic in one optimisation: a model's representation of the known is used to steer away from it.
+- Paper: https://arxiv.org/abs/2308.02669 (arXiv preprint)
+- Video: https://kfirgoldberg.github.io/ConceptLab/static/figures/conceptlab.mp4
+- Page: https://kfirgoldberg.github.io/ConceptLab/
+
+#### Quality Diversity through Human Feedback: Towards Open-Ended Diversity-Driven Optimization — Li Ding, Jenny Zhang, Jeff Clune, Lee Spector, Joel Lehman (2023)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model, Human
+- Idea: Ask people which images look alike, and learn the space in which to seek difference.
+- What: Instead of hand-crafting the axes along which solutions should differ, QDHF learns them from human judgements of similarity, Applied to latent space illumination of a text-to-image diffusion model, it substantially increased the diversity of generated images, and users preferred the results.
+- How: Diversity metrics progressively inferred from human similarity judgements, then used as the measures of a quality-diversity search over a diffusion model's latent space.
+- Note: The project page named in the paper (liding.info/qdhf) did not resolve on 2026-12-21; the repository's preview card is used instead.
+- Paper: https://arxiv.org/abs/2310.12103 (ICML 2024)
+- Page: https://github.com/ld-ing/qdhf
+- Code: https://github.com/ld-ing/qdhf
+
+#### Quality-Diversity through AI Feedback — Herbie Bradley, Andrew Dai, Hannah Teufel, Jenny Zhang, … Joel Lehman (2023)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model
+- Idea: When nobody can write down 'good' or 'different' for a poem, ask a language model to judge both.
+- What: QDAIF runs quality-diversity search on creative writing, with language models both writing variations and judging quality and diversity (for example opinions, a story's genre or ending, and poetry). It covered more of the search space with high-quality samples than non-QD controls, and human evaluation showed reasonable agreement with the AI feedback.
+- How: MAP-Elites with LMX (language-model crossover) for variation and LM prompts that score quality and place each text on diversity axes.
+- Paper: https://arxiv.org/abs/2310.13032 (ICLR 2024)
+- Video: https://qdaif.github.io/video/qdaif.mp4
+- Page: https://qdaif.github.io/
+
+#### Evolution through Large Models — Joel Lehman, Jonathan Gordon, Shawn Jain, Kamal Ndousse, … Kenneth O. Stanley (2022)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: A language model makes the kind of edits a human would, which turns evolution into a search through meaningful variations.
+- What: Uses a code-trained language model as the mutation operator in genetic programming. Combined with MAP-Elites, ELM generated hundreds of thousands of working Python programs that build walking robots in the Sodarace domain, which the model had never seen in pre-training. The results were then used to train a new conditional model that outputs a suitable walker for a given terrain.
+- How: MAP-Elites over Python programs, with code-trained LLMs proposing mutations; archive used to fine-tune a terrain-conditioned generator.
+- Note: The LLM-as-variation-operator idea behind QDAIF, OMNI-EPIC, Lluminate and WANDER.
+- Paper: https://arxiv.org/abs/2206.08896 (arXiv preprint)
+- Page: https://openai.com/index/evolution-through-large-models/
+
+#### Hierarchically Organized Latent Modules for Exploratory Search in Morphogenetic Systems — Mayalen Etcheverry, Clément Moulin-Frier, Pierre-Yves Oudeyer (2020)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model, Human
+- Idea: Diversity is in the eye of the beholder, so give the search many eyes and let a person choose.
+- What: Argues there is no single ground-truth 'interesting diversity': what counts depends on the observer. In Lenia, a single learned embedding biased what was discovered, so HOLMES grows a hierarchy of representation modules and steers exploration towards a user's preferences from a very small amount of feedback.
+- How: A dynamic, modular architecture that learns a hierarchy of diverse representations without supervision, used as goal spaces for intrinsically motivated goal exploration in Lenia and steered by a little user feedback.
+- Paper: https://arxiv.org/abs/2007.01195 (NeurIPS 2020 (oral))
+- Page: https://mayalenE.github.io/holmes/
+
+#### Intrinsically Motivated Discovery of Diverse Patterns in Self-Organizing Systems — Chris Reinke, Mayalen Etcheverry, Pierre-Yves Oudeyer (2019)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Let the explorer learn its own picture of what counts as different, and it maps a world of artificial creatures.
+- What: Frames the discovery of self-organising patterns in Lenia, a continuous Game of Life, as automated exploration. A goal-exploration algorithm samples target points in a representation of patterns and searches for parameters that reach them; the representation is learned on the fly by a deep autoencoder. It found diverse patterns as efficiently as a system pre-trained on a hand-made database of patterns identified by human experts.
+- How: Population-based intrinsically motivated goal exploration (IMGEP) with an incrementally trained VAE goal space and CPPN initial states, in Lenia.
+- Paper: https://arxiv.org/abs/1908.06663 (ICLR 2020)
+- Page: https://automated-discovery.github.io/
+
+#### Understanding Innovation Engines: Automated Creativity and Improved Stochastic Optimization via Deep Learning — Anh Nguyen, Jason Yosinski, Jeff Clune (2016)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Novelty measured in a trained network's eyes is interesting novelty, not static.
+- What: Proposes the Innovation Engine: novelty search in which the hand-made behavioural distance is replaced by a deep network that recognises interesting differences between artefacts. In image space this means the search is pushed to produce new kinds of images (churches, mosques, obelisks) rather than new pixel noise. The journal paper expands the GECCO 2015 conference version and argues the approach could automate endless streams of interesting solutions, including art.
+- How: A simplified Innovation Engine in image space: a DNN trained to recognise image categories acts as the judge inside a diversity-generating evolutionary algorithm (MAP-Elites).
+- Note: Conference version: 'Innovation Engines', GECCO 2015 (doi:10.1145/2739480.2754703). The direct ancestor of WANDER, Lluminate and ASAL. No openly licensed image found; the card shows the title.
+- Paper: https://doi.org/10.1162/EVCO_a_00189 (Evolutionary Computation 24(3)) doi:10.1162/EVCO_a_00189
+- Page: https://doi.org/10.1162/EVCO_a_00189
+
+#### Deep Neural Networks are Easily Fooled: High Confidence Predictions for Unrecognizable Images — Anh Nguyen, Jason Yosinski, Jeff Clune (2015)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
+- Idea: Let a classifier be the only judge, and evolution finds images it loves that no human would name.
+- What: Evolutionary search (MAP-Elites with CPPN-encoded images) was run against an ImageNet classifier (AlexNet) to produce images the network labels with 99.99% confidence as a given class, though humans see only patterns. The authors submitted a selection of the evolved images to a selective art competition at the University of Wyoming Art Museum, where they were accepted and displayed.
+- How: MAP-Elites over ImageNet classes, with the DNN's class confidence as fitness, using CPPN (indirect) and direct image encodings, plus gradient ascent.
+- Note: A by-product of this study became the Innovation Engine (next entry): the same loop, read as a machine for producing diverse, recognisable images.
+- Paper: https://doi.org/10.1109/CVPR.2015.7298640 (CVPR 2015) doi:10.1109/CVPR.2015.7298640
+- Video: https://www.youtube.com/watch?v=M2IebCN9Ht4
+- Page: https://anhnguyen.me/project/fooling/
+
+#### Abandoning Objectives: Evolution Through the Search for Novelty Alone — Joel Lehman, Kenneth O. Stanley (2011)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Robot / body
+- Idea: Stop aiming at the goal; reward whatever is new, and the goal is often found on the way.
+- What: The founding paper of novelty search. Instead of rewarding progress towards a goal, the algorithm rewards behaviour that differs from what has been seen before, measured as distance to behaviours seen before. Because there are only so many simple behaviours, the search drifts towards increasing complexity. On deceptive maze-navigation and biped-walking tasks, searching for novelty alone outperformed objective-driven search.
+- How: Evolutionary search in which fitness is replaced by behavioural novelty, measured in a hand-designed behaviour space against previously seen behaviours.
+- Note: Context for this sub-field: here the behaviour space is hand-designed. Every later entry replaces it with a learned representation (a classifier, CLIP, a VLM). No openly licensed image or author video found; the card shows the title.
+- Paper: https://doi.org/10.1162/EVCO_a_00025 (Evolutionary Computation) doi:10.1162/EVCO_a_00025
+- Page: https://doi.org/10.1162/EVCO_a_00025
+
+### Brain-guided generation
+
+Images, sounds and stimuli generated to drive a chosen brain region or neuron, using encoding models of cortex as the objective.
+
+#### BrainACTIV: Identifying visuo-semantic properties driving cortical selectivity using diffusion-based image manipulation — Diego Garcia Cerdas, Christina Sartzetaki, Magnus Petersen, Gemma Roig, … Iris I. A. Groen (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Human, Brain model, Vision model
+- Idea: Don't paint from scratch for the brain: take one photo and nudge it up or down a region's preference.
+- What: Earlier brain-optimised synthesis makes one image at a time, with nothing to compare it to. BrainACTIV (Brain Activation Control Through Image Variation) instead starts from a real reference image and uses pretrained diffusion models to push it towards higher or lower predicted activity in a target cortical region while keeping its structure. The edits modulate predicted fMRI responses, agree with the known preferred categories of established regions, and sharpen differences between regions that prefer the same category.
+- How: Brain-optimised CLIP embeddings condition a diffusion model, with SDEdit initial latents from the reference image to retain low-level structure.
+- Note: ICLR 2025 (bioRxiv preprint Oct 2024). No openly licensed figure or project page found, so the card has no image.
+- Paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/19741c617c87a25627682e5714af1501-Abstract-Conference.html (ICLR 2025) doi:10.1101/2024.10.29.620889
+- Page: https://proceedings.iclr.cc/paper_files/paper/2025/hash/19741c617c87a25627682e5714af1501-Abstract-Conference.html
+
+#### MindSimulator: Exploring Brain Concept Localization via Synthetic FMRI — Guangyin Bao, Qi Zhang, Zixuan Gong, Zhuojia Wu, Duoqian Miao (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Human, Brain model, Vision model
+- Idea: Run the localiser experiment inside a simulated brain, for any concept you can show.
+- What: Instead of generating images for the brain, MindSimulator generates brain data for images. A generative model learns the distribution of fMRI activity conditioned on concept-oriented visual stimuli, so large sets of simulated recordings can be produced for any concept. Using these synthetic recordings, the authors localise several well-studied concept-selective regions, validate them against empirical findings, and propose candidates for new concept-selective regions.
+- How: fMRI autoencoder aligned to a pretrained visual representation space, with a generative model that samples synthetic fMRI for concept images; regions found by statistics on the synthetic data.
+- Note: ICLR 2025. No open figure licence (arXiv default licence) and no project page found, so the card has no image.
+- Paper: https://arxiv.org/abs/2503.02351 (ICLR 2025)
+- Page: https://iclr.cc/virtual/2025/poster/27898
+
+#### BrainSCUBA: Fine-Grained Natural Language Captions of Visual Cortex Selectivity — Andrew F. Luo, Margaret M. Henderson, Michael J. Tarr, Leila Wehbe (2024)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Human, Brain model, Multimodal model, Language model
+- Idea: Instead of a picture of what a voxel wants, ask for a sentence, then paint the sentence.
+- What: BrainSCUBA writes a caption for every voxel: it projects an fMRI encoder's voxel weights into CLIP's embedding space and uses a pretrained language model to describe the images predicted to drive that voxel most. The captions reproduce known category preferences across higher visual cortex, and feeding them to a text-to-image model yields new images that are semantically coherent and highly activating in the model. Exploring the distribution of 'person' captions, the authors found fine-grained semantic selectivity inside body-selective areas.
+- How: CLIP-based voxel-wise fMRI encoder, projection of its weights onto natural-image embeddings, captioning with a pretrained language model, then text-conditioned image synthesis.
+- Note: Same group as BrainDiVE (luo-2023-braindive, already in alignment › tuning). ICLR 2024.
+- Paper: https://arxiv.org/abs/2310.04420 (ICLR 2024)
+- Page: https://iclr.cc/virtual/2024/poster/17893
+
+#### Most discriminative stimuli for functional cell type clustering — Max F. Burg, Thomas Zenkel, Michaela Vystrčilová, Jonathan Oesterle, … Alexander S. Ecker (2024)
+- Type: Paper · Status: Peer-reviewed · Access: Invasive · Systems: Mouse, Macaque, Other animals, Brain model
+- Idea: Generate the picture that sorts neurons into kinds: a stimulus as a fingerprint.
+- What: Instead of the image that excites one neuron most, this method synthesises the image that best tells groups of neurons apart. It alternates stimulus optimisation on a digital-twin model with reassignment of neurons to clusters, like expectation-maximisation, and recovers functional cell types in mouse retina, marmoset retina and macaque V4. The resulting most discriminative stimuli (MDS) are interpretable and can classify cell types on the fly in new experiments without showing a large natural-image set.
+- How: EM-like loop of gradient-based stimulus synthesis on predictive (digital twin) models and cluster reassignment, tested on three datasets across species.
+- Note: ICLR 2024. Built on existing invasive recordings and calcium imaging; synthesis is in silico.
+- Paper: https://arxiv.org/abs/2401.05342 (ICLR 2024)
+- Page: https://proceedings.iclr.cc/paper_files/paper/2024/hash/61370b118cd3dcf949f0803ae2d649e0-Abstract-Conference.html
+
+#### Human brain responses are modulated when exposed to optimized natural images or synthetically generated images — Zijin Gu, Keith Jamison, Mert R. Sabuncu, Amy Kuceyeski (2023)
+- Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Brain model, Vision model
+- Idea: Personalised brain models make personalised super-stimuli: your own model knows what drives your face area.
+- What: The NeuroGen team put brain-optimised images back into the scanner. Encoding models trained on the Natural Scenes Dataset picked natural images and generated synthetic ones predicted to drive face and body regions, which were shown to six new volunteers. Images predicted to be maximal did evoke higher responses than images predicted to be average, the gain grew with encoding-model accuracy, and synthetic images from a person's own encoding model drove their face areas harder than images made from group or other people's models; the anterior temporal face area favoured synthetic over natural images in both experiments.
+- How: Two prospective fMRI experiments (6 participants) with natural images selected and synthetic images generated (NeuroGen) from group-level and individual encoding models.
+- Note: Small sample (six participants); the face regions show the clearest effects.
+- Paper: https://doi.org/10.1038/s42003-023-05440-7 (Communications Biology) doi:10.1038/s42003-023-05440-7
+- Page: https://doi.org/10.1038/s42003-023-05440-7
+
+#### Energy Guided Diffusion for Generating Neurally Exciting Images — Paweł A. Pierzchlewicz, Konstantin F. Willeke, Arne F. Nix, … Fabian H. Sinz (2023)
+- Type: Paper · Status: Peer-reviewed · Access: Invasive · Systems: Macaque, Brain model, Vision model
+- Idea: Let a diffusion model keep the images natural while a neuron model says 'more like this'.
+- What: Most exciting inputs (MEIs) made by plain gradient ascent tend to overfit deep models of higher visual areas. EGG (energy guidance) instead steers a pretrained diffusion model with a learned model of macaque V4 neurons, introduced here with a new attention readout that beats a task-driven ResNet at predicting responses. For V4 models, EGG's single-neuron MEIs generalised better across architectures than gradient ascent while needing 4.7x less compute, and the same framework produced most exciting natural images and reconstructions.
+- How: Data-driven CNN core with attention readout trained on V4 recordings; its predicted activity acts as an energy that guides sampling of a pretrained diffusion model, with no retraining.
+- Note: NeurIPS 2023. Uses macaque V4 recordings (invasive); the images themselves are generated in silico. Follows Walker et al.'s inception loops (walker-2019-inception-loops).
+- Paper: https://proceedings.neurips.cc/paper_files/paper/2023/hash/67226725b09ca9363637f63f85ed4bba-Abstract-Conference.html (NeurIPS 2023) doi:10.1101/2023.05.18.541176
+- Page: https://proceedings.neurips.cc/paper_files/paper/2023/hash/67226725b09ca9363637f63f85ed4bba-Abstract-Conference.html
+- Code: https://github.com/sinzlab/energy-guided-diffusion
+
+#### NeuroGen: Activation optimized image synthesis for discovery neuroscience — Zijin Gu, Keith W. Jamison, Meenakshi Khosla, Emily J. Allen, … Amy Kuceyeski (2022)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Human, Brain model, Vision model
+- Idea: Treat a brain encoding model as the critic and a GAN as the painter: let the brain model ask for the picture.
+- What: NeuroGen chains an fMRI-trained encoding model of human visual cortex (deepnet-fwRF, fitted to the Natural Scenes Dataset) to the BigGAN-deep image generator, and searches the generator for images predicted to produce a chosen activation pattern, such as maximal response in the fusiform face area. A handful of synthetic images was enough to expose and amplify differences between regions and between individuals, which the authors then confirmed in several thousand measured natural-image responses. It also produced images predicted to reach regional response patterns that no best-matching natural image could reach.
+- How: Encoding model (deepnet-fwRF) trained on NSD fMRI, concatenated with BigGAN-deep, whose inputs are optimised so the predicted regional response hits a target.
+- Note: In silico: responses are predicted, not measured; the follow-up with new fMRI scans is gu-2023-human-brain-responses-modulated. Related existing entries: luo-2023-braindive and bashivan-2019-neural-population-control (alignment › tuning).
+- Paper: https://doi.org/10.1016/j.neuroimage.2021.118812 (NeuroImage) doi:10.1016/j.neuroimage.2021.118812
+- Page: https://arxiv.org/abs/2105.07140
+
+#### Brain-Computer Interface for Generating Personally Attractive Images — Michiel Spapé, Keith M. Davis, Lauri Kangassalo, Niklas Ravaja, … Tuukka Ruotsalo (2021)
+- Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Vision model
+- Idea: Beauty in the brain of the beholder: a generator learns your taste from your EEG.
+- What: A GAN produced hundreds of artificial portraits that were shown one by one to 30 volunteers, who simply attended to the faces they found attractive while EEG was recorded; no button presses. The brain responses were used to find each person's preferences in the GAN's latent space and to generate new faces for them. In a double-blind test against matched controls, the new images matched the participants' preferences with over 80% accuracy, according to the University of Helsinki release.
+- How: EEG responses to GAN faces used to infer each person's attractiveness preferences in the latent space; personalised faces generated and evaluated double-blind.
+- Note: Participant count and accuracy come from the university press release; the IEEE paper is open access (CC BY). Brain-guided generation of personal taste, bridging this sub-field and 'taste'.
+- Paper: https://doi.org/10.1109/TAFFC.2021.3059043 (IEEE Transactions on Affective Computing) doi:10.1109/TAFFC.2021.3059043
+- Video: https://www.youtube.com/watch?v=5HHzLPPoFmE
+- Page: https://www.helsinki.fi/en/news/technology/beauty-brain-beholder-ai-generates-personally-attractive-images-reading-brain-data
+
+#### Computational models of category-selective brain regions enable high-throughput tests of selectivity — N. Apurva Ratan Murty, Pouya Bashivan, Alex Abate, James J. DiCarlo, Nancy Kanwisher (2021)
+- Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Vision model, Brain model
+- Idea: If you can predict a brain region, you can ask it what it likes best, across millions of images and beyond them.
+- What: Neural-network encoding models of the fusiform face area, parahippocampal place area and extrastriate body area, fitted to about 10 hours of fMRI per participant in four people, predicted responses to new images better than descriptive models and better than human experts (overall accuracy 0.82 vs 0.77 for experts). The models were then used to screen about 3.5 million images and to synthesise images with BigGAN predicted to drive each region hardest. Every top-predicted image was an unambiguous face, place or body, a strong test that supports domain specificity.
+- How: ANN encoding models (60 candidates compared) mapped to fROI responses, used to screen ImageNet, Places2 and VGGFace2 and to drive BigGAN synthesis.
+- Paper: https://doi.org/10.1038/s41467-021-25409-6 (Nature Communications) doi:10.1038/s41467-021-25409-6
+- Page: https://doi.org/10.1038/s41467-021-25409-6
+
+#### XDream: Finding preferred stimuli for visual neurons using generative networks and gradient-free optimization — Will Xiao, Gabriel Kreiman (2020)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model, Brain model
+- Idea: Evolve a picture for a neuron, no gradients needed: the same loop works on silicon and on cortex.
+- What: XDream couples an image generator with a gradient-free optimiser (a genetic algorithm) in a closed loop to evolve images that a target neuron prefers, the method used with macaque cortex in Ponce et al. 2019. Here it is tested systematically on ConvNet units standing in for neurons: it finds preferred features without prior knowledge, generalises across layers, architectures and training regimes, beats brute-force search and often beats exhaustive sampling of more than 1 million images. It is released as open-source Python code.
+- How: Image generator plus genetic algorithm, evaluated on in silico ConvNet units across layers, architectures, initialisations and optimisers.
+- Note: Companion to the macaque experiment already in the gallery: ponce-2019-xdream-evolving-images.
+- Paper: https://doi.org/10.1371/journal.pcbi.1007973 (PLOS Computational Biology) doi:10.1371/journal.pcbi.1007973
+- Page: https://doi.org/10.1371/journal.pcbi.1007973
+
+#### Neuroadaptive modelling for generating images matching perceptual categories — Lauri Kangassalo, Michiel Spapé, Tuukka Ruotsalo (2020)
+- Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Vision model
+- Idea: Your brain's quiet 'that one' steers a generator through its space, without a click.
+- What: Participants watched a stream of photorealistic GAN faces while focusing on a category such as old or young, smiling or not. Their EEG responses to each face were used as feedback to update a model of what they were looking for, and the GAN then generated new faces from that model. In a double-blind follow-up the participants judged the generated images as matching the intended category.
+- How: EEG responses to a stream of GAN faces used as relevance feedback to update an intent model in the GAN latent space; new images generated and evaluated double-blind.
+- Note: Brain-guided search of a generator's latent space with a live human brain (non-invasive EEG) as the objective, rather than an encoding model.
+- Paper: https://doi.org/10.1038/s41598-020-71287-1 (Scientific Reports) doi:10.1038/s41598-020-71287-1
+- Video: https://www.youtube.com/watch?v=HK_MH4w9WvU
+- Page: https://www.helsinki.fi/en/news/artificial-intelligence/computer-predicts-your-thoughts-creating-images-based-them
+
+### Machine taste & aesthetic judgement
+
+How models represent beauty, preference and creativity, how that compares with human brains, and what it does to culture.
+
+#### Visual Aesthetic Benchmark: Can Frontier Models Judge Beauty? — Yichen Feng, Yuetai Li, Chunjiang Liu, Yuanyuan Chen, … Zhangchen Xu (2026)
+- Type: Dataset · Status: Preprint · Access: In silico · Systems: Multimodal model, Human
+- Idea: Ask a model which of these is the most beautiful, not how beautiful this is, and the gap with experts opens wide.
+- What: Scoring one image at a time misses how experts actually judge: in a study with eight expert annotators, score-derived rankings agreed poorly with their direct comparisons. VAB instead asks models to pick the best and worst from sets of images with matched subject matter: 400 tasks and 1,195 images across fine art, photography and illustration, labelled by 10 expert judges each. Across 20 frontier multimodal models and six reward models, the best system got both best and worst right, robustly across orderings, in only 26.5% of tasks against 68.9% for human experts.
+- How: Set-based comparative benchmark with expert consensus labels; evaluation across candidate permutations; fine-tuning a 35B model on 2,000 expert examples.
+- Note: Fine-tuning a 35B model on 2,000 expert examples brought it close to a 397B open-weight model. Dataset on Hugging Face (gated, CC BY-NC 4.0).
+- Paper: https://arxiv.org/abs/2605.12684 (arXiv preprint)
+- Page: https://arxiv.org/abs/2605.12684
+- Data: https://huggingface.co/datasets/BakeLab/Visual-Aesthetic-Benchmark
+
+#### Generative AI Produces and Transmits Beauty Bias — AJ Alvero, Deepak Varuvel Dennison, Alexandra Crespin, Heeyon Kim, … (2026)
+- Type: Paper · Status: Preprint · Systems: Vision model, Human
+- Idea: Generators carry a built-in taste for beauty, and it raises the bar real people are judged against.
+- What: The authors audited 27 text-to-image generators released between 2022 and 2026 with prompts that never mention beauty, comparing 51,300 generated faces with 160,196 photographs of real people. Human raters (550) judged the faces from all 23 rated generators as more attractive than photographs, 37% of female-prompted faces outscored the median professional fashion model, and groups associated with darker skin received lower scores. In a preregistered hiring experiment (N = 570), seeing attractive AI faces lowered the hireability and trustworthiness of the same real candidates.
+- How: Audit of 27 generators with three automated attractiveness measures plus human ratings, and a preregistered hiring simulation.
+- Paper: https://arxiv.org/abs/2610.22553 (arXiv preprint)
+- Page: https://arxiv.org/abs/2610.22553
+
+#### Whose Taste Is It Anyway? How Visual Preference Models Represent Individuals — Selin Dursun, Mian Irtiza Aftab, Safi Ullah, Dünya Baradari, Pattie Maes (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Human, Multimodal model
+- Idea: Your taste is a small signal: models can catch it, but only if the evidence is organised well.
+- What: Can a visual model learn one person's taste from a few judgments? Re-analysing PAMELA aesthetic ratings and TASTE designer rankings, the authors find that personal models beat task-specific population references on pairwise prediction by 5.2 percentage points on PAMELA and 2.3 on TASTE, with benefits varying across people. How judgments are grouped matters: regrouping the same recorded judgments into tighter comparison sets lowered both repeatability and accuracy, and an exploratory study with 58 participants found person-specific information in written taste profiles.
+- How: Secondary analyses of PAMELA and TASTE with personal versus population preference models, repeatability measures and a written-profile evaluation.
+- Note: Very recent preprint (December 2026); senior author Pattie Maes.
+- Paper: https://arxiv.org/abs/2612.05377 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.05377
+
+#### The perceptual primacy of feeling: Affectless visual machines explain a majority of variance in human visually evoked affect — Colin Conwell, Daniel Graham, Chelsea Boccagno, Edward A. Vessel (2025)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Human, Vision model
+- Idea: Much of what we feel when we look, and whether we find it beautiful, is already in the features of a machine that feels nothing.
+- What: 180 deep networks trained only on standard computer-vision tasks, with no affect data and no extra training, were linearly decoded to predict human ratings of arousal, valence and beauty for objects, faces, landscapes and art across two datasets. Purely perceptual models explained a majority of the explainable variance in average ratings of all three. Comparisons between layers and between random, category-supervised and self-supervised models point to rich, preconceptual abstraction learned from diverse visual experience as the driver.
+- How: Linear decoding of human affect ratings from features of 180 pretrained vision models, decoding them the way neuroscientists decode neural recordings.
+- Paper: https://doi.org/10.1073/pnas.2306025121 (PNAS) doi:10.1073/pnas.2306025121
+- Page: https://doi.org/10.1073/pnas.2306025121
+
+#### We're Different, We're the Same: Creative Homogeneity Across LLMs — Emily Wenger, Yoed Kenett (2025)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model, Human
+- Idea: Different models, same imagination: the homogeneity is in LLMs as a species.
+- What: Is the narrowing of creative output a quirk of one chatbot, or of LLMs in general? Wenger and Kenett elicited answers to standardised creativity tests from humans and from a broad set of LLMs and compared population-level diversity. LLM responses were much more similar to other LLMs' responses than human responses were to each other, even after controlling for response structure, suggesting that switching models will not restore diversity.
+- How: Standardised creativity tests given to humans and a broad set of LLMs; population-level response diversity compared.
+- Note: No openly licensed figure could be extracted from the arXiv page, so the card has no image.
+- Paper: https://arxiv.org/abs/2501.19361 (arXiv preprint)
+- Page: https://arxiv.org/abs/2501.19361
+
+#### The human-authorship halo: attribution bias in literary style evaluation by humans and AI — Wouter Haverals, Meredith Martin (2025)
+- Type: Paper · Status: Preprint · Systems: Human, Language model
+- Idea: Machine critics have learned our prejudice against machine art, and they hold it more strongly than we do.
+- What: Using Raymond Queneau's Exercises in Style, 556 people and 13 AI models judged passages by Queneau or by GPT-4 under blind, correctly labelled and swapped labels. Both showed a pro-human attribution bias, but the models' bias was 2.5 times stronger (+34.3 percentage points against +13.7 for humans), and a 14 x 14 matrix of AI evaluators and creators confirmed it (+25.8 points). Labels even made evaluators invert their criteria, praising or faulting identical features depending on who supposedly wrote them.
+- How: Two controlled experiments with blind, accurate and counterfactual authorship labels; human raters and 13-14 AI evaluators.
+- Note: Earlier arXiv version was titled 'Everyone prefers human writers, including AI'.
+- Paper: https://arxiv.org/abs/2510.08831 (arXiv preprint)
+- Page: https://arxiv.org/abs/2510.08831
+
+#### Homogenization Effects of Large Language Models on Human Creative Ideation — Barrett R. Anderson, Jash Hemant Shah, Max Kreminski (2024)
+- Type: Paper · Status: Peer-reviewed · Systems: Human, Language model
+- Idea: Everyone gets more ideas, and everyone's ideas look more alike.
+- What: In a 36-participant comparative study, people generated ideas for divergent-thinking tasks with ChatGPT or with an alternative creativity support tool. With ChatGPT, different users produced less semantically distinct ideas from one another, as the homogenisation hypothesis predicted, even though each user generated more and more detailed ideas. ChatGPT users also felt less responsible for the ideas they produced.
+- How: Within-subjects comparison of ChatGPT and a non-LLM creativity support tool on Torrance-style tasks; homogenisation measured by embedding similarity across users.
+- Note: ACM Creativity & Cognition 2024, Best Paper (per the senior author's publication page); cited via arXiv.
+- Paper: https://arxiv.org/abs/2402.01536 (ACM Creativity & Cognition 2024)
+- Page: https://arxiv.org/abs/2402.01536
+
+#### Integrative processing in artificial and biological vision predicts the perceived beauty of natural images — Sanjeev Nara, Daniel Kaiser (2024)
+- Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Vision model
+- Idea: Images feel beautiful when the visual system can fold their parts into one whole.
+- What: Nara and Kaiser measure how much a deep network integrates an image: how far its response to the whole scene deviates from the average of its responses to the parts. This integration score in a VGG16 trained on scenes predicted beauty ratings of natural images across four studies with different stimuli and designs. A complementary fMRI study found that integrative processing in human scene-selective cortex (PPA) likewise predicts perceived beauty.
+- How: Whole-versus-parts activation deviation in a scene-trained VGG16, related to beauty ratings in four behavioural studies, plus the same analysis on fMRI patterns.
+- Paper: https://doi.org/10.1126/sciadv.adi9294 (Science Advances) doi:10.1126/sciadv.adi9294
+- Page: https://doi.org/10.1126/sciadv.adi9294
+
+#### Generative AI enhances individual creativity but reduces the collective diversity of novel content — Anil R. Doshi, Oliver P. Hauser (2024)
+- Type: Paper · Status: Peer-reviewed · Systems: Human, Language model
+- Idea: Machine ideas raise each writer's ceiling while lowering the variety of the whole library.
+- What: In an online experiment, 293 writers wrote short stories either alone or with access to one or five story ideas from GPT-4, and 600 evaluators rated the results. AI ideas made stories more creative, better written and more enjoyable, most of all for less creative writers (novelty up 8.1% with five ideas). But AI-assisted stories were more similar to each other than stories written by humans alone: individually better, collectively narrower, a social dilemma.
+- How: Online randomised experiment with three conditions (human only, one GPT-4 idea, five GPT-4 ideas); evaluator ratings and embedding similarity between stories.
+- Paper: https://doi.org/10.1126/sciadv.adn5290 (Science Advances) doi:10.1126/sciadv.adn5290
+- Page: https://doi.org/10.1126/sciadv.adn5290
+
+#### Using Multimodal Deep Neural Networks to Disentangle Language from Visual Aesthetics — Colin Conwell, Christopher Hamblin, Chelsea Boccagno, David Mayo, … Andrei Barbu (2024)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Human, Vision model, Multimodal model, Language model
+- Idea: Beauty may live below words: vision-only features predict it almost as well as anything with language.
+- What: How much of finding an image beautiful is perception we cannot put into words, and how much is knowledge we can? The authors predict human beauty ratings of natural images by linear decoding from unimodal vision models, language-aligned vision models and language models. Unimodal vision models (e.g. SimCLR) account for the vast majority of explainable variance, language-aligned models (e.g. SLIP) add small gains, and captions generated through GPT-2 add nothing further.
+- How: Controlled comparisons of SimCLR, SLIP and CLIPCap/GPT-2 features with linear regression onto beauty ratings.
+- Paper: https://arxiv.org/abs/2410.23603 (arXiv preprint)
+- Page: https://arxiv.org/abs/2410.23603
+
+#### Neural mechanisms underlying the hierarchical construction of perceived aesthetic value — Kiyohito Iigaya, Sanghyun Yi, Iman A. Wahle, Sandy Tanwisuth, … John P. O'Doherty (2023)
+- Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Vision model
+- Idea: The brain builds 'I like it' like a deep network does: features first, value last.
+- What: Six participants each rated 1,000 different paintings over four days of fMRI scanning. Aesthetic value appeared to be built hierarchically: low- and high-level features were represented across early and late visual cortex and into parietal and lateral prefrontal cortex, which then fed an overall value signal in medial prefrontal cortex. These brain-wide computations resembled those of a deep convolutional network (VGG-16) adapted to predict the ratings.
+- How: Dense-sampling fMRI (6 people × 1,000 paintings), linear feature summation model and VGG-16 features related to voxel responses and functional coupling.
+- Note: Figure shows Jean Metzinger's Portrait of Albert Gleizes (public domain; RISD Museum), as credited in the paper. Data and code at github.com/kiigaya/Art.
+- Paper: https://doi.org/10.1038/s41467-022-35654-y (Nature Communications) doi:10.1038/s41467-022-35654-y
+- Page: https://doi.org/10.1038/s41467-022-35654-y
+- Data: https://github.com/kiigaya/Art
+
+#### ImageReward: Learning and Evaluating Human Preferences for Text-to-Image Generation — Jiazheng Xu, Xiao Liu, Yuchen Wu, Yuxuan Tong, … Yuxiao Dong (2023)
+- Type: Model · Status: Preprint · Access: In silico · Systems: Multimodal model, Human
+- Idea: Once taste is a differentiable score, generators can be trained to climb it.
+- What: ImageReward is a general-purpose reward model of human preference for text-to-image generation, trained on 137k expert comparisons gathered with a systematic rating-and-ranking pipeline. In human evaluation it outperformed existing scoring models and metrics. The authors also introduce Reward Feedback Learning (ReFL), which tunes diffusion models directly against the scorer.
+- How: Reward model trained on expert ratings and rankings of generated images; ReFL fine-tunes latent diffusion models against the reward.
+- Paper: https://arxiv.org/abs/2304.05977 (arXiv preprint)
+- Page: https://arxiv.org/abs/2304.05977
+- Code: https://github.com/THUDM/ImageReward
+
+#### Pick-a-Pic: An Open Dataset of User Preferences for Text-to-Image Generation — Yuval Kirstain, Adam Polyak, Uriel Singer, Shahbuland Matiana, … Omer Levy (2023)
+- Type: Dataset · Status: Preprint · Access: In silico · Systems: Multimodal model, Human
+- Idea: Collect taste where it happens, in people's clicks, and turn it into a reward a model can chase.
+- What: Human preference data for image generators used to be locked inside companies. The authors built a web app where people generate images and pick the one they prefer, creating Pick-a-Pic, a large open dataset of prompts and real users' choices. A CLIP-based scorer trained on it, PickScore, predicts human preferences better than other automatic metrics and correlates better with human rankings of models; it can also improve existing generators by re-ranking their outputs.
+- How: Web app logging pairwise preferences over generated images; CLIP fine-tuned with a preference objective to give PickScore.
+- Paper: https://arxiv.org/abs/2305.01569 (arXiv preprint)
+- Page: https://arxiv.org/abs/2305.01569
+
+#### LAION-Aesthetics — Christoph Schuhmann, Romain Beaumont (LAION) (2022)
+- Type: Model · Access: In silico · Systems: Multimodal model, Human
+- Idea: A one-layer judge of beauty, sitting upstream of Stable Diffusion, quietly set the taste of a generation of models.
+- What: LAION's aesthetic predictor is a simple linear model on CLIP ViT-L/14 image embeddings, trained to predict how much people like an image on a 1-10 scale. Version 2 was trained on 176,000 SAC ratings, 15,000 rated LAION-Logos and about 250,000 AVA photos, then used to filter LAION-5B into subsets such as 600M pairs with score 5 or more, 12M with 6 or more and 625K with 6.5 or more. The score-5 subset was used to train Stable Diffusion V1, so this small model's taste shaped what a generation of image generators learned.
+- How: Linear regression on CLIP ViT-L/14 embeddings trained on SAC, LAION-Logos and AVA ratings; applied to 2.37B English-caption LAION images.
+- Note: Project blog, not a peer-reviewed paper. The ratings behind it come from a particular online community (SAC) and photo-contest site (AVA), so its notion of beauty is narrow.
+- Page: https://laion.ai/blog/laion-aesthetics/
+- Code: https://github.com/christophschuhmann/improved-aesthetic-predictor
+
+#### CLIP knows image aesthetics — Simon Hentschel, Konstantin Kobs, Andreas Hotho (2022)
+- Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Multimodal model, Human
+- Idea: Language supervision taught CLIP style, not just content, so it already has an aesthetic sense.
+- What: Image aesthetic assessment usually fine-tunes an ImageNet classifier, but content classification may discard what matters for aesthetics, such as composition, lighting and style. The authors show that CLIP, trained with natural-language supervision, is a better base: prompts alone let CLIP judge aesthetics without training, a linear regression on CLIP features beats one on ImageNet features on the AVA dataset, and fine-tuned CLIP converges in a fraction of the epochs and outperforms a fine-tuned ImageNet model.
+- How: Three steps on AVA: prompt engineering converted to a scalar score, linear probe on CLIP image features, full fine-tuning, each compared against an ImageNet ViT.
+- Note: Explains why CLIP-based aesthetic scorers such as the LAION aesthetic predictor (laion-2022-aesthetics-predictor) work.
+- Paper: https://doi.org/10.3389/frai.2022.976235 (Frontiers in Artificial Intelligence) doi:10.3389/frai.2022.976235
+- Page: https://doi.org/10.3389/frai.2022.976235
+
+#### Aesthetic preference for art can be predicted from a mixture of low- and high-level visual features — Kiyohito Iigaya, Sanghyun Yi, Iman A. Wahle, Koranis Tanwisuth, John P. O'Doherty (2021)
+- Type: Paper · Status: Peer-reviewed · Systems: Human, Vision model
+- Idea: Taste in art looks like a weighted sum over features a vision network already has.
+- What: Can liking a painting be predicted from what is in the image? Iigaya and colleagues show that people's ratings of paintings can be explained by a weighted mix of low-level and high-level visual features, within and across individuals, using a common set of interpretable features. The same features emerge hierarchically inside a deep convolutional network trained only to recognise objects.
+- How: Online ratings of paintings, a linear feature summation model, and a DCNN trained on object recognition whose layers are probed for the same features.
+- Note: The fMRI follow-up is iigaya-2023-hierarchical-aesthetic-value. Accompanied by a News & Views, 'Beauty is in the eye of the machine' (Zhang & Kreiman 2021).
+- Paper: https://doi.org/10.1038/s41562-021-01124-6 (Nature Human Behaviour) doi:10.1038/s41562-021-01124-6
+- Page: https://neuroscience.caltech.edu/news/computers-predict-peoples-tastes-in-art
+
 ## Groups & people
 
 ### Researchers
 
 - **Jean-Rémi King (Meta FAIR Brain & AI / ENS–CNRS)** (Paris, FR) — Leads Meta's Brain & AI work on decoding speech, images and typing from MEG/EEG/fMRI and on brain encoding models that compare deep networks with the human brain. Curator note: One of Amber's top five lines to follow (Kamitani, Horikawa, Huth, Jean-Rémi King, Phillip Isola). Read Défossez et al. 2023 (Nature Machine Intelligence) for non-invasive speech decoding, then TRIBE (Algonauts 2025 winner) for the foundation-model turn. Most of his output appears first on arXiv. https://kingjr.github.io/
+- **Nikhil Singh (Dartmouth College; formerly MIT Media Lab)** (Hanover, US) — Works on human–AI interaction, music and audio, and multimodal machine learning; first author of the Music Discovery paper on sparse-autoencoder concepts in MusicGen, with Manuel Cherep and Pattie Maes. Curator note: Start with singh-2025-music-discovery and its dashboard; code is published under the Papaya Research GitHub organisation. https://www.media.mit.edu/people/nsingh1/overview/
 - **Phillip Isola (MIT CSAIL)** (Cambridge, US) — Works on representation learning and vision; co-author of the Platonic Representation Hypothesis, which argues that models trained on different data and modalities converge towards a shared representation of reality. Curator note: One of Amber's top five lines to follow (Kamitani, Horikawa, Huth, Jean-Rémi King, Phillip Isola). Read 'The Platonic Representation Hypothesis' (Huh, Cheung, Wang & Isola, ICML 2024; arXiv 2405.07987) first; most of the convergence field on this site responds to it. https://web.mit.edu/phillipi/
 - **Tomoyasu Horikawa (NTT Communication Science Laboratories)** (Kanagawa, JP) — Studies how perceived and recalled content is represented in the brain, and turns fMRI activity into descriptive text with language models (Mind Captioning). Curator note: One of Amber's top five lines to follow (Kamitani, Horikawa, Huth, Jean-Rémi King, Phillip Isola). Read Mind captioning (Science Advances 2025) first; it is a single-author paper that decodes structured descriptions rather than labels. Then the 2013 dream-decoding paper he led with Kamitani. https://www.kecl.ntt.co.jp/people/tomoyasu.horikawa.hp/
 - **Haggai Maron (Technion / NVIDIA Research)** (Haifa and Tel Aviv, IL) — Assistant professor at the Technion and senior research scientist at NVIDIA Research, working on deep learning for objects with symmetry structure: sets, graphs, point clouds and weight spaces. Holds an ERC Starting Grant on Geometric Deep Learning for Neural Artifacts (2026). Curator note: The symmetry side of weight space learning: DWSNets (ICML 2023) and Graph Metanetworks (ICLR 2024). https://haggaim.github.io/
+- **Kenneth O. Stanley** — Researcher who introduced novelty search with Joel Lehman and co-wrote the book 'Why Greatness Cannot Be Planned'. Curator note: The intellectual origin of this sub-field: stop optimising for an objective and search for the interesting. Co-author of ELM, OMNI, QDAIF and ASAL. https://www.kenstanley.net/
 - **Marcello Ienca (Technical University of Munich)** (Munich, DE) — Professor of Ethics of AI and Neuroscience at TUM, where he leads the Laboratory of Ethics of AI and Neuroscience and is Deputy Director of the Institute of Ethics in Medicine and Technology; President of the International Neuroethics Society since 2026. Curator note: With Roberto Andorno he proposed new human rights for the age of neurotechnology (2017); he also wrote the Council of Europe's 2021 neurotechnology report and the 'mental data' analysis of the GDPR. https://get.med.tum.de/en/people/marcello-ienca
 - **Neel Nanda (Google DeepMind)** (London, UK) — Leads mechanistic interpretability at Google DeepMind; known for reverse-engineering grokking, the TransformerLens library, Gemma Scope sparse autoencoders, and extensive teaching material for newcomers. Curator note: The best on-ramp into the field: his blog's getting-started guides, then 'Progress measures for grokking via mechanistic interpretability' (ICLR 2023). Gemma Scope's open SAEs can be browsed on Neuronpedia. https://www.neelnanda.io/
 - **Nita Farahany (Duke University)** (Durham, US) — Law professor and ethicist who argues for a right to 'cognitive liberty' as consumer neurotech and workplace brain monitoring spread. Curator note: Read her book 'The Battle for Your Brain' (2023), the most accessible account of the legal stakes for designers building with neural data. https://law.duke.edu/fac/farahany
 - **Rafael Yuste (Columbia NeuroTechnology Center)** (New York, US) — Neurobiologist who studies cortical circuits with optical methods, helped launch the US BRAIN Initiative, and campaigns for 'neurorights' to protect mental privacy and identity. Curator note: Read 'Four ethical priorities for neurotechnologies and AI' (Nature 2017), then follow the Neurorights Foundation he chairs. https://ntc.columbia.edu/
+- **Tuukka Ruotsalo (LUT University; earlier University of Helsinki and University of Copenhagen)** (Lahti, FI) — Leads work on brain-computer interfaces that use EEG as feedback to steer generative models, from images matching a perceptual category to faces matching personal taste. Curator note: Watch the two lab videos on kangassalo-2020-neuroadaptive-generative-modelling and spape-2021-personally-attractive-images. https://www.lut.fi/en/profiles/tuukka-ruotsalo
 
 ### Labs & groups
 
@@ -5791,6 +6865,8 @@ Paintings, music and writing made by people who create through a brain–compute
 - **Neural Prosthetics Translational Laboratory (Stanford) · Frank Willett** (Stanford, US) — Intracortical brain–computer interfaces for people with paralysis, part of the BrainGate trials: handwriting, attempted speech and inner speech decoded from motor-cortex microelectrode arrays. Curator note: Invasive, small numbers of participants. Read in order: handwriting (Nature 2021), speech neuroprosthesis (Nature 2023), inner speech (Cell 2025), which also tests safeguards against decoding thoughts the user did not mean to share. https://nptl.stanford.edu/
 - **Nishimoto Lab (Osaka University / NICT CiNet) with Yu Takagi** (Osaka, JP) — Builds encoding and decoding models of natural vision and cognition from fMRI; with Yu Takagi, reconstructed seen images using latent diffusion models. Curator note: Takagi & Nishimoto's diffusion reconstruction (bioRxiv 2022, CVPR 2023) started the wave of Stable-Diffusion-based decoding; Nishimoto's 2011 movie reconstruction with the Gallant lab is the classic predecessor. https://nishimotolab.org/
 - **UC Davis Neuroprosthetics Lab · Sergey Stavisky & David Brandman** (Sacramento, US) — Speech neuroprostheses from intracortical arrays in a BrainGate2 participant with ALS: fast-calibrating speech-to-text used daily, and instantaneous voice synthesis. Curator note: Invasive; results are from single participants. Read Card et al. 2024 (NEJM) for long-term daily use, then Wairagkar et al. 2025 (Nature) for real-time voice. https://neuroprosthetics.science/
+- **ACIDS (IRCAM)** (Paris, FR) — The Artificial Creative Intelligence and Data Science group in IRCAM's RepMus team, modelling musical creativity with deep generative models. Its open-source tools include RAVE, FlowSynth and Neurorack. Curator note: RAVE made latent spaces playable in Max/MSP and Pure Data and underlies much of the NIME latent-instrument work listed here. https://acids-ircam.github.io/
+- **Adaptive & Intelligent Robotics Lab (Imperial College London)** (London, UK) — Antoine Cully's lab works on quality-diversity algorithms, including unsupervised behaviour descriptors, and applies them to robotics, artificial life and generative models. Curator note: Read faldor-2024-leniabreeder and janmohamed-2026-spectral-qd-diffusion, which runs QD inside a diffusion model's activations. https://www.imperial.ac.uk/adaptive-intelligent-robotics/
 - **AIML Lab, University of St. Gallen · Damian Borth** (St. Gallen, CH) — The Artificial Intelligence and Machine Learning chair at the University of St. Gallen's Institute of Computer Science, working on representation learning, remote sensing and, since about 2019, learning from populations of trained networks (weight space learning). Curator note: The academic home of the weight-space line behind Weight Space Labs. Read Hyper-Representations, the Model Zoos dataset, then SANE. https://hsg-aiml.github.io/
 - **ATR Brain Information Communication Research Laboratory · Mitsuo Kawato** (Kyoto, JP) — Computational neuroscience lab that developed decoded neurofeedback (DecNef): fMRI decoders feed back reward so that people learn to produce a target brain pattern without knowing what it is. Curator note: The clearest non-invasive example of 'writing' into representations. Read Shibata et al. 2011 (Science): perceptual learning without the stimulus ever being shown. https://bicr.atr.jp/
 - **Bau Lab (Northeastern University) · David Bau** (Boston, US) — Locates and edits knowledge inside neural networks and runs NDIF, the US National Deep Inference Fabric, which gives researchers remote access to the internals of large open-weight models. Curator note: Read ROME, 'Locating and Editing Factual Associations in GPT' (NeurIPS 2022), then the NNsight/NDIF paper if you want to run experiments on large models without your own GPUs. https://baulab.info/
@@ -5799,28 +6875,38 @@ Paintings, music and writing made by people who create through a brain–compute
 - **E11 Bio** (Alameda, US) — Non-profit focused research organization working to make whole-brain connectomics cheap enough for a mouse brain, using protein barcodes, expansion microscopy and machine learning (PRISM). Curator note: Read the PRISM technology page and its 2025 preprint; it traces neurons with light microscopes instead of electron microscopes. Its 2024 roadmap is a sober estimate of what a mouse connectome would cost. https://e11.bio/
 - **Eleos AI Research** (US (nonprofit)) — A nonprofit working to understand and address the potential moral status of AI systems: it researches AI consciousness and welfare, assesses frontier models and advises AI companies and policymakers. Curator note: The model-welfare side of this field. Start with 'Taking AI Welfare Seriously' (Long et al. 2024) and 'Consciousness in Artificial Intelligence' (Butlin et al. 2023), both on this site. https://eleosai.org/
 - **EvLab (MIT) · Evelina Fedorenko** (Cambridge, US) — Studies the human language network with fMRI and intracranial data, and tests which language models best predict its responses. Curator note: Read Schrimpf et al. 2021 (PNAS): next-word-prediction models predict language-network responses best, a founding result for LLM–brain alignment. https://evlab.mit.edu/
+- **Flowers Lab (Inria)** (Bordeaux, FR) — Inria team on curiosity-driven learning and intrinsically motivated goal exploration, applied to the automated discovery of patterns and agents in self-organising systems such as Lenia. Curator note: Pioneered searching Lenia with learned representations. Read reinke-2019-imgep-lenia, etcheverry-2020-holmes and hamon-2024-sensorimotor-lenia. https://flowers.inria.fr/
 - **Gallant Lab (UC Berkeley) · Jack Gallant** (Berkeley, US) — Pioneered voxelwise encoding models of natural vision and language from fMRI, and the first reconstructions of movies from brain activity. Curator note: Many groups on this page trained here (Nishimoto, Huth). Read Nishimoto et al. 2011 (Current Biology) and Huth et al. 2016 (Nature). https://gallantlab.org/
+- **GEM Lab (Generative Modeling Lab, Virginia Tech) · Pinar Yanardag** (Blacksburg, US) — Studies how generative image models represent concepts and how to find and use their latent directions without prompts or labels. Curator note: Read NoiseCLR (CVPR 2024) for unsupervised direction discovery, then ConceptAttention (ICML 2025) for where concepts sit inside diffusion transformers. https://gemlab-vt.github.io/
 - **GLADIA (Sapienza University of Rome) · Emanuele Rodolà** (Rome, IT) — Studies latent-space communication between models: relative representations, latent-space translation, model stitching and merging. Curator note: The main academic home of 'transfer between representations'. Read 'Relative representations enable zero-shot latent space communication' (ICLR 2023). Co-organizes UniReps. https://gladia.di.uniroma1.it/
 - **Hebart Lab (Justus Liebig University Giessen / MPI CBS) · Martin Hebart** (Giessen / Leipzig, DE) — Studies object representations in mind and brain at scale, and leads the THINGS initiative: a shared set of object concepts and images with fMRI, MEG and millions of behavioural judgements. Curator note: Read THINGS-data (eLife 2023). The same stimuli are used by many brain–model comparison papers, which makes results comparable. https://hebartlab.com/
+- **Iigaya Lab (Columbia University) · Kiyohito Iigaya** (New York, US) — Computational psychiatry lab that models how people construct value, including the aesthetic value of art, with feature models, deep networks and fMRI. Curator note: Start with Iigaya et al. 2021 (Nature Human Behaviour) and the fMRI follow-up Iigaya et al. 2023 (Nature Communications), done with John O'Doherty at Caltech. https://www.iigayalab.com/
 - **Insight + Interaction Lab (Harvard) · Fernanda Viégas & Martin Wattenberg** (Cambridge, US) — Visualization and HCI for AI internals: probes for world models in sequence models (Othello-GPT) and a dashboard that shows and lets users steer a chatbot's internal model of them (TalkTuner). Curator note: The closest precedent to Pat's Neural Transparency. Read 'Designing a Dashboard for Transparency and Control of Conversational AI' (arXiv 2406.07882). The lab site now says it is no longer active and stays up as an archive. https://insight.seas.harvard.edu/
 - **Intelligent Biomedical Systems Lab (Indiana University) · Feng Guo** (Bloomington, US) — Bioengineering lab that built Brainoware, a brain organoid on a multielectrode array used as an adaptive reservoir computer for speech recognition and time-series prediction. Curator note: Read Cai et al. 2023 (Nature Electronics), on Amber's list. The tasks are small and the organoid acts as a reservoir; it is not trained like a network. https://luddy.iu.edu/people/guo-feng.html
+- **Intelligent Instruments Lab (University of Iceland)** (Reykjavík, IS) — An ERC-funded lab at the University of Iceland designing musical instruments with embedded creative AI and studying how people play them. Curator note: A hub for RAVE-based instruments at NIME (Stacco 2024, TECHNO-UTOPIA 2026). https://iil.is/
 - **Interdisciplinary Centre for Computer Music Research (ICCMR), University of Plymouth** (Plymouth, UK) — Eduardo Miranda's centre for computer music, where brain–computer music interfacing (BCMI) was developed for people with severe disability, leading to the Paramusical Ensemble. Curator note: Read the 2011 Music and Medicine paper, then watch the Activating Memory excerpt; Miranda's Guide to Brain-Computer Music Interfacing (2014) is the field's handbook. https://www.plymouth.ac.uk/research/iccmr
+- **Jeff Clune's Lab (University of British Columbia)** (Vancouver, CA) — Jeff Clune's group works on open-endedness, quality-diversity and AI-generating algorithms, including foundation models used as judges of what is interesting. Curator note: The line from the Innovation Engine (2015/2016) through QDHF, OMNI and OMNI-EPIC runs through this group. Start with nguyen-2016-innovation-engines, then zhang-2023-omni. https://www.jeffclune.com/
 - **Kanwisher Lab (MIT) · Nancy Kanwisher** (Cambridge, US) — Maps the functional organization of the human brain with fMRI, from the fusiform face area onward, and now uses deep networks to ask why the brain has specialized regions. Curator note: The FFA paper (J Neurosci 1997) is the classic; her recent work trains networks on faces and objects to see whether specialization emerges on its own. https://web.mit.edu/bcs/nklab/
 - **Kübler group, Interventionspsychologie, University of Würzburg** (Würzburg, DE) — Andrea Kübler's chair, which develops brain–computer interfaces for people with ALS and locked-in syndrome, including P300 Brain Painting used at home by artists with ALS. https://www.psychologie.uni-wuerzburg.de/int/projekte/brain-painting/
 - **Lichtman Lab (Harvard) · Jeff Lichtman** (Cambridge, US) — Electron-microscopy connectomics; with Google reconstructed a cubic millimetre of human temporal cortex at synaptic resolution (H01, about 1.4 petabytes). Curator note: Read Shapson-Coe et al. 2024 (Science), 'A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution'. The lab site blocks scripts, so the link goes to his Harvard MCB profile. https://www.mcb.harvard.edu/directory/jeff-lichtman/
 - **MedARC · Paul Scotti** (Online / open collaboration) — Open, community-run research group behind MindEye and MindEye2, which reconstruct seen images from fMRI with contrastive learning and diffusion priors; MindEye2 needs about 1 hour of data from a new subject. Curator note: Read MindEye2 (arXiv 2403.11207; ICML 2024). The work is done in public on Discord, a model for how outsiders can join brain decoding. https://www.medarc.ai/
 - **NerDS Lab (University of Pennsylvania) · Eva Dyer** (Philadelphia, US) — Machine learning for neural data; built POYO, a transformer that tokenizes individual spikes so one model can be trained across many animals, sessions and recording setups. Curator note: Read 'A Unified, Scalable Framework for Neural Population Decoding' (NeurIPS 2023), a founding paper for spike-level foundation models. https://nerdslab.github.io/
+- **Neural Dynamics of Visual Cognition (Freie Universität Berlin) · Radoslaw Cichy** (Berlin, DE) — Studies how visual cortex represents the world with fMRI, EEG and deep-network encoding models, and uses in silico experiments to choose images that control brain responses. Curator note: Read gifford-2025-relational-neural-control (Nature Human Behaviour 2025). Cichy also co-founded the Algonauts Project (algonauts). https://www.ewi-psy.fu-berlin.de/psychologie/arbeitsbereiche/neural_dyn_of_vis_cog/index.html
 - **NEUROLIVE** (London, UK) — ERC-funded project (Goldsmiths, UCL, Max Planck Institute for Empirical Aesthetics, Siobhan Davies Studios) that records audiences' brains and bodies during live dance. https://neurolive.info/
 - **Organoid Intelligence group (Johns Hopkins) · Thomas Hartung & Lena Smirnova** (Baltimore, US) — Coined 'organoid intelligence' (OI) and set out a research programme for biocomputing with brain organoids, with ethicists and the public involved from the start (the Baltimore Declaration). Curator note: Read the Frontiers in Science lead article (2023). Hartung himself estimates that a mouse-level OI system is likely decades away. https://www.frontiersin.org/journals/science/article-hubs/organoid-intelligence-a-new-biocomputing-frontier
 - **Pașca Lab (Stanford) · Sergiu Pașca** (Stanford, US) — Builds human brain organoids and assembloids to study development and disease, and transplanted human cortical organoids into rat brains, where they integrated into circuits. Curator note: Read Revah et al. 2022 (Nature) on transplanted organoids, the reference point for grafts and for the ethics debate around them. https://med.stanford.edu/pascalab.html
+- **RITMO Centre for Interdisciplinary Studies in Rhythm, Time and Motion (University of Oslo)** (Oslo, NO) — University of Oslo centre where Kyrre Glette's group applies quality-diversity and novelty search to sound synthesis and neural audio models. Curator note: The main group doing open-ended search for sounds. Read jonsson-2026-sound-innovation-engines first. https://www.uio.no/ritmo/english/
+- **Sinz Lab (University of Göttingen) · Fabian Sinz** (Göttingen, DE) — Builds predictive 'digital twin' models of visual neurons and uses them to synthesise most exciting inputs, now with diffusion models. Curator note: Read pierzchlewicz-2023-energy-guided-diffusion; the lab's work grew out of the inception-loop collaboration with Andreas Tolias (walker-2019-inception-loops). https://sinzlab.org/
 - **Stanford NeuroAI Lab · Daniel Yamins** (Stanford, US) — Builds task-optimized and self-supervised neural networks as models of the sensory cortex and of how children and animals learn. Curator note: The 'goal-driven' modelling approach starts here: Yamins et al. 2014 (PNAS), then Zhuang et al. 2021 (PNAS), which shows self-supervised models match the ventral stream about as well as supervised ones. https://neuroailab.stanford.edu/
 - **Steve M. Potter Lab (Georgia Tech)** (Atlanta, US) — Neuroengineering lab that grew neural cultures on multi-electrode arrays and embodied them in 'animats' and robots; it hosted the living 'brain' of MEART and Silent Barrage. https://potterlab.org/
 - **SymbioticA (University of Western Australia)** (Perth, AU) — An artistic laboratory at the University of Western Australia dedicated to research, learning and hands-on engagement with the life sciences; home of MEART, cellF and Revivification. https://www.symbiotica.uwa.edu.au/
+- **Tarr Lab (Carnegie Mellon University) · Michael Tarr** (Pittsburgh, US) — Visual cognition lab whose collaboration with Leila Wehbe produced BrainDiVE and BrainSCUBA, diffusion- and language-based methods that generate images and captions for what regions of visual cortex prefer. Curator note: Read luo-2023-braindive, then luo-2024-brainscuba. https://sites.google.com/andrew.cmu.edu/tarrlab/
 - **Tolias Lab (Stanford) · Andreas Tolias** (Stanford, US) — Large-scale recordings of mouse visual cortex and 'digital twin' foundation models of neural activity; a lead group in MICrONS and the Enigma Project. Curator note: Read Wang et al. 2025 (Nature), a foundation model of mouse visual cortex that generalizes to new stimulus types, then follow the Enigma Project for the scaled-up version. The lab moved from Baylor to Stanford. https://toliaslab.org/
 - **Transluce** (San Francisco, US) — Non-profit research lab building open tools for understanding AI systems, including automatic descriptions of every neuron in an LLM and Monitor, an observability interface for exploring model internals. Curator note: Another group, besides Pat's, that treats interpretability as an interface problem. Try the Monitor interface, then read 'Scaling Automatic Neuron Description'. https://transluce.org/
 - **Tsao Lab (UC Berkeley) · Doris Tsao** (Berkeley, US) — Studies how primate brains represent faces, objects and 3D scenes; showed that face cells encode axes of a low-dimensional face space, so faces can be reconstructed from about 200 neurons. Curator note: Read Chang & Tsao 2017 (Cell), 'The Code for Facial Identity in the Primate Brain', a clear example of a neural code that looks like a deep network's latent space. https://tsaolab.berkeley.edu/
 - **van Dijk Lab (Yale) · David van Dijk** (New Haven, US) — AI for biology and medicine; built BrainLM, a foundation model pretrained on large amounts of fMRI recordings with masked prediction. Curator note: Read 'BrainLM: A foundation model for brain activity recordings' (bioRxiv 2023), the reference point for fMRI foundation models. https://www.vandijklab.org/
 - **Visual Inference Lab (Columbia) · Nikolaus Kriegeskorte** (New York, US) — Builds neural network models of vision and tests them against human and primate brain activity; invented representational similarity analysis (RSA), the standard tool for comparing brains and models. Curator note: Read the RSA paper (2008) before any brain–model comparison, then Khaligh-Razavi & Kriegeskorte 2014 (PLOS Comp Bio), an early demonstration that deep supervised networks explain IT cortex. The lab site blocks scripts, so the link goes to his Columbia profile. https://www.vagelos.columbia.edu/profile/nikolaus-kriegeskorte-phd
+- **Visual Neuroaesthetics Lab (VisNA, City College of New York) · Edward Vessel** (New York, US) — Studies the neural and computational basis of aesthetic experience, including how far machine-vision features explain human feelings of beauty. Curator note: Read conwell-2025-perceptual-primacy-of-feeling (PNAS 2025): 180 vision models with no affect training explain most of the explainable variance in beauty ratings. https://visnalab.ccny.cuny.edu/
 
 ### Industry labs & companies
 
@@ -5833,10 +6919,12 @@ Paintings, music and writing made by people who create through a brain–compute
 - **Goodfire** (San Francisco, US) — Interpretability company building tools to understand and steer neural networks, including feature-level interfaces and interpretability of scientific models such as Arc Institute's Evo 2. Curator note: Relevant to Amber's HCI angle because it turns features into product interfaces, and to science because it applies interpretability to biological foundation models. Read 'Interpreting Evo 2'. https://www.goodfire.com/
 - **Google Research Connectomics · Viren Jain** (Mountain View, US) — Google team that develops machine-learning segmentation (flood-filling networks) for electron-microscopy connectomics and co-produced the fly hemibrain, the H01 human cortex fragment and FlyWire. Curator note: The AI side of connectomics. Start from the 'Neural mapping' site and the H01 paper (Science 2024). https://sites.research.google/gr/neural-mapping/
 - **Kernel** (Los Angeles, US) — Wearable brain measurement: Kernel Flow is a helmet-style time-domain fNIRS system with high channel counts, plus EEG. Curator note: Non-invasive and the most HCI-friendly hardware here, but fNIRS is slow and shallow. Read the Kernel Flow system paper (J Biomedical Optics 2022). https://www.kernel.com/
+- **Magenta (Google)** (Mountain View, US) — Google's research project on machine learning for music and art. It built NSynth, NSynth Super, MusicVAE, GANSynth and, with Google DeepMind's Lyria team, the open-weights Magenta RealTime. Curator note: The single richest source of latent-space music tools, from 2017 interpolation demos to 2025 live music models. Start with NSynth, MusicVAE and Magenta RealTime. https://magenta.withgoogle.com/
 - **Meta FAIR Brain & AI** (Paris, FR) — Meta's fundamental-research team on brain and AI: non-invasive decoding of speech, images and typing, and TRIBE, a brain encoding foundation model; TRIBE v2 (2026) was trained on fMRI from more than 700 volunteers. Curator note: Industry-scale data and compute on brain modelling, released mostly as arXiv papers and open code under non-commercial licences. Read TRIBE (Algonauts 2025 winner) and the TRIBE v2 announcement. https://ai.meta.com/blog/tribe-v2-brain-predictive-foundation-model/
 - **Neuralink** (Fremont, US) — Develops a fully implanted wireless brain–computer interface (the N1 implant, placed by a surgical robot) for cursor and device control, and Blindsight, a visual-cortex stimulator. Curator note: Invasive. Most results are company-reported (blog posts, livestreams) rather than peer-reviewed papers; compare their claims against the BrainGate literature. https://neuralink.com/
 - **Paradromics** (Austin, US) — Builds Connexus, a high-channel-count intracortical BCI aimed at restoring speech and communication. Curator note: Invasive. Follow it as the main high-bandwidth competitor to Neuralink; public results so far are mostly company-reported. https://www.paradromics.com/
 - **Precision Neuroscience** (New York, US) — Thin-film cortical surface electrode arrays (Layer 7, 1,024 electrodes) slid through a narrow slit in the skull; the array received FDA 510(k) clearance in 2025 for implantation of up to 30 days. Curator note: Minimally invasive surface recording. Clearance covers the electrode array (e.g. for intraoperative mapping), not a full wireless BCI, which the company reports is still in development. https://precisionneuro.io/
+- **Qosmo** (Tokyo, JP) — A Tokyo 'AI Creativity & Music Lab' founded in 2009 by Nao Tokui, making AI music performances, tools and installations; it started the Neutone AI audio plugin platform. Curator note: Tokui's AI DJ Project, culminating in Emergent Rhythm, is one of the clearest cases of performing live by moving through a model's latent space. https://qosmo.jp/en
 - **Sakana AI** (Tokyo, JP) — Tokyo AI company whose research includes evolutionary model merging and hypernetworks that generate LoRA adapters from text. Curator note: Read Evolutionary Optimization of Model Merging Recipes (Nature Machine Intelligence 2025) and Text-to-LoRA (ICML 2025). People listed are authors of those two papers. https://sakana.ai/
 - **Synchron** (New York, US) — Endovascular BCI: the Stentrode is delivered through a blood vessel to lie next to motor cortex, avoiding open-brain surgery, and lets people with paralysis control digital devices. Curator note: Minimally invasive (no craniotomy) but lower bandwidth than intracortical arrays. Read the first-in-human report (Oxley et al., J NeuroInterventional Surgery 2021). https://synchron.com/
 
@@ -5872,6 +6960,7 @@ Paintings, music and writing made by people who create through a brain–compute
 - **Alexander Mordvintsev** — Google researcher who created DeepDream in May 2015 and co-authored the Distill articles on feature visualisation and differentiable image parameterisations; his site now presents his artificial-life research. https://znah.net/
 - **Alvin Lucier** (US) — American composer whose Music for Solo Performer (1965) was the first piece played with amplified brainwaves; much of his later work explores the physical behaviour of sound. Curator note: Start with Music for Solo Performer, the founding work of the whole 'brainwave music' line. https://brahms.ircam.fr/en/composer/alvin-lucier
 - **Ani Liu** (New York, US) — Research-based artist working between art, science and gender; several works use EEG, including Mind in the Machine (2017). https://ani-liu.com/
+- **Anna Ridler** — Artist who builds her own datasets and trains GANs on them; in Mosaic Virus (2018–2019) the price of Bitcoin steers a GAN's tulips. Curator note: Read Mosaic Virus with Myriad (Tulips), the hand-labelled dataset behind it. https://annaridler.com/
 - **Audrey Crews (NeuraArt Studio)** (US) — Neuralink trial participant who makes abstract digital art by controlling a cursor with her implant and sells prints through her NeuraArt Studio. https://neuraartstudio.com/
 - **Collective Act (Dreamachine)** (London, UK) — Production company led by Jennifer Crook that created Dreamachine with Assemble, Jon Hopkins and Sussex consciousness scientists. https://dreamachine.world/
 - **Daito Manabe (Rhizomatiks / Studio Daito Manabe)** (Tokyo, JP) — Tokyo-born (1976) artist, programmer and DJ who founded Rhizomatiks in 2006; he has worked on brain decoding with Yukiyasu Kamitani since 2014 and on cerebral organoids with SoftBank and the University of Tokyo since 2022. Curator note: Bridges both decoded images (dissonant imaginary) and living tissue (Brain Processing Unit). https://www.daito.ws
@@ -5881,6 +6970,7 @@ Paintings, music and writing made by people who create through a brain–compute
 - **Greg Dunn (Greg A. Dunn Design)** (Philadelphia, US / Sofia, BG) — Neuroscientist-turned-artist whose ink paintings, gold-leaf works and reflective microetchings (invented with physicist Brian Edwards) depict neurons and brain circuits with scientific accuracy. https://www.gregadunn.com
 - **Guy Ben-Ary** (Perth, AU) — Perth-based artist and researcher at SymbioticA (University of Western Australia) who has made semi-living artworks from cultured neurons and organoids for over two decades, from MEART to Revivification. Curator note: The central figure of the 'living neurons as artists' line; his site documents every project with video. https://guybenary.com
 - **Jake Elwes** — Artist whose early works reverse-engineer classifiers and travel through latent spaces; later known for the Zizi project. https://www.jakeelwes.com/
+- **Joel Simon** — Artist and toolmaker working with evolutionary algorithms and generative models: created Ganbreeder (2018), which grew into Artbreeder, and Lluminate, an open-source recipe for novelty search with language models. Curator note: Bridges Picbreeder-style interactive evolution and GAN latent spaces; Latent Lineages (2025) visualises what the Artbreeder crowd found. https://www.joelsimon.net/
 - **Laura Jade** (Sydney, AU) — Australian light artist whose Brainlight sculptures turn live EEG into light. https://laurajade.com.au/
 - **Lia Chavez** (New York, US) — Artist working with light, meditation and EEG; made The Octave of Visible Light: A Meditation Nightclub (2015). https://www.liachavez.com/
 - **Lisa Park** (US) — Artist who works with biofeedback sensors (EEG, heart rate) to turn her own and participants' inner states into sound, water and light. https://www.thelisapark.com

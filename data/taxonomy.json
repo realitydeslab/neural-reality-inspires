@@ -741,6 +741,57 @@
      "desc_zh": "通过脑机接口进行创作的人所完成的绘画、音乐与文字。"
     }
    ]
+  },
+  {
+   "id": "neuroaesthetics",
+   "en": "Machine Neuroaesthetics",
+   "zh": "机器神经美学",
+   "desc_en": "Using the neural representations of generative models to find new works: discovering the concepts a music or image model has learned, many with no human name, steering generation through them, mapping and walking latent spaces, open-ended search for the novel, generation guided by models of the brain, and the taste of machines themselves.",
+   "desc_zh": "利用生成模型的神经表征去寻找新作品：发现音乐或图像模型学到的概念（其中许多没有人类的名字），通过它们引导生成，测绘并漫游潜空间，开放式地搜索新颖之物，由大脑模型引导的生成，以及机器自身的品味。",
+   "subs": [
+    {
+     "id": "concepts",
+     "en": "Discovering concepts in generative models",
+     "zh": "发现生成模型中的概念",
+     "desc_en": "Dictionary learning, sparse autoencoders and dissection that reveal what music, image and video generators represent inside.",
+     "desc_zh": "用字典学习、稀疏自编码器和网络解剖，揭示音乐、图像与视频生成模型内部表征了什么。"
+    },
+    {
+     "id": "steering",
+     "en": "Steering generation through features",
+     "zh": "通过特征引导生成",
+     "desc_en": "Turning discovered units, directions and features into controls: sliders, rewrites and feature-level edits of what a model makes.",
+     "desc_zh": "把发现的单元、方向与特征变成控制手段：滑杆、改写，以及在特征层面编辑模型生成的内容。"
+    },
+    {
+     "id": "explore",
+     "en": "Exploring latent spaces for new works",
+     "zh": "在潜空间中探索新作品",
+     "desc_en": "Interpolation, breeding, maps and instruments for wandering a model's space and finding sounds and images nobody asked for.",
+     "desc_zh": "通过插值、杂交育种、地图与乐器，在模型空间中漫游，找到没人要求过的声音与图像。"
+    },
+    {
+     "id": "novelty",
+     "en": "Open-ended search for the new",
+     "zh": "开放式地搜索新颖",
+     "desc_en": "Novelty search, quality-diversity and foundation-model judges that keep looking for what is interesting rather than what scores best.",
+     "desc_zh": "新颖性搜索、质量多样性，以及用基础模型做评判，持续寻找有趣之物而不是得分最高之物。"
+    },
+    {
+     "id": "brain",
+     "en": "Brain-guided generation",
+     "zh": "由大脑引导的生成",
+     "desc_en": "Images, sounds and stimuli generated to drive a chosen brain region or neuron, using encoding models of cortex as the objective.",
+     "desc_zh": "以皮层编码模型为目标，生成能驱动指定脑区或神经元的图像、声音与刺激。"
+    },
+    {
+     "id": "taste",
+     "en": "Machine taste & aesthetic judgement",
+     "zh": "机器的品味与审美判断",
+     "desc_en": "How models represent beauty, preference and creativity, how that compares with human brains, and what it does to culture.",
+     "desc_zh": "模型如何表征美、偏好与创造力，它们与人脑相比如何，以及这对文化意味着什么。"
+    }
+   ]
   }
  ],
  "field_groups": [
@@ -787,10 +838,11 @@
   },
   {
    "id": "art",
-   "en": "Art made with it",
-   "zh": "用它创作的艺术",
+   "en": "Art and machine aesthetics",
+   "zh": "艺术与机器美学",
    "fields": [
-    "art"
+    "art",
+    "neuroaesthetics"
    ]
   }
  ],

@@ -2,6 +2,24 @@
  "about": "Curated Highlights: works that are fun, that changed what we know, or that are new. Each id must exist in data/entries.json. theme: fun | discovery | new. Order within a theme is the display order.",
  "items": [
   {
+   "id": "magenta-2018-nsynth-super",
+   "theme": "fun",
+   "why_en": "A synthesizer whose touchscreen is a learned space of sounds: drag a finger between instruments.",
+   "why_zh": "一台合成器，触摸屏就是一个学到的声音空间：手指在乐器之间滑动。"
+  },
+  {
+   "id": "tokui-2022-emergent-rhythm",
+   "theme": "fun",
+   "why_en": "A DJ set with no records: Nao Tokui steers loops by moving through a GAN's latent directions.",
+   "why_zh": "没有唱片的 DJ 现场：德井直生沿着 GAN 潜空间里的方向移动来驾驭循环。"
+  },
+  {
+   "id": "spape-2021-personally-attractive-images",
+   "theme": "fun",
+   "why_en": "A GAN learns which faces you find attractive from your EEG alone, with no button presses.",
+   "why_zh": "GAN 只凭你的 EEG 就学会了你觉得哪些脸好看，不用按任何按钮。"
+  },
+  {
    "id": "corticallabs-2026-cl1-doom",
    "theme": "fun",
    "why_en": "Living neurons in a dish playing DOOM: the demo that made biocomputing go viral.",
@@ -74,6 +92,24 @@
    "why_zh": "三个人通过 EEG 与磁刺激，以脑对脑的方式一起玩一个类似俄罗斯方块的游戏。"
   },
   {
+   "id": "singh-2025-music-discovery",
+   "theme": "discovery",
+   "why_en": "Inside a music generator: thousands of concepts, some with no name in music theory, and you can steer with them.",
+   "why_zh": "打开一个音乐生成模型：成千上万个概念，其中一些在乐理中没有名字，而且可以用它们来引导生成。"
+  },
+  {
+   "id": "kumar-2024-asal",
+   "theme": "discovery",
+   "why_en": "A vision-language model watches artificial-life simulations and goes looking for the new.",
+   "why_zh": "一个视觉语言模型观看人工生命模拟，主动去寻找新东西。"
+  },
+  {
+   "id": "conwell-2025-perceptual-primacy-of-feeling",
+   "theme": "discovery",
+   "why_en": "Vision models never trained on feelings still predict most of what people find beautiful.",
+   "why_zh": "从没学过情感的视觉模型，依然能预测人们觉得美的大部分东西。"
+  },
+  {
    "id": "huh-2024-platonic-representation",
    "theme": "discovery",
    "why_en": "As models grow, they seem to converge on one shared picture of reality.",
@@ -144,6 +180,24 @@
    "theme": "discovery",
    "why_en": "The cautionary one: a beautiful reconstruction may be a good guess plus a confident generator.",
    "why_zh": "一则警示：漂亮的重建可能只是好的猜测加上自信的生成器。"
+  },
+  {
+   "id": "earle-2026-picbreeder-vlm",
+   "theme": "new",
+   "why_en": "Picbreeder rebuilt with vision-language agents instead of people, and compared with 9,758 human images.",
+   "why_zh": "用视觉语言智能体代替人重建 Picbreeder，并与 9,758 张人类作品比较。"
+  },
+  {
+   "id": "gandikota-2025-sliderspace",
+   "theme": "new",
+   "why_en": "From one prompt, find the hidden sliders inside an image model and explore styles with them.",
+   "why_zh": "只用一个提示词，就找出图像模型里隐藏的滑杆，并用它们探索风格。"
+  },
+  {
+   "id": "feng-2026-visual-aesthetic-benchmark",
+   "theme": "new",
+   "why_en": "Can frontier models tell the best image from the worst like an expert? Mostly not yet.",
+   "why_zh": "前沿模型能像专家一样分出最好和最差的图像吗？大多还不能。"
   },
   {
    "id": "eon-2026-embodied-fly",

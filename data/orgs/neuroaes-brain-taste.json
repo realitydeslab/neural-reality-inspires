@@ -1,0 +1,151 @@
+{
+ "batch": "neuroaes-brain-taste",
+ "orgs": [
+  {
+   "id": "iigaya-lab",
+   "name": "Iigaya Lab (Columbia University) · Kiyohito Iigaya",
+   "type": "lab",
+   "fields": [
+    "neuroaesthetics",
+    "alignment"
+   ],
+   "people": [
+    "Kiyohito Iigaya"
+   ],
+   "based": "New York, US",
+   "based_zh": "纽约，美国",
+   "description": "Computational psychiatry lab that models how people construct value, including the aesthetic value of art, with feature models, deep networks and fMRI.",
+   "description_zh": "计算精神病学实验室，用特征模型、深度网络和 fMRI 研究人如何构建价值，包括对艺术的审美价值。",
+   "note": "Start with Iigaya et al. 2021 (Nature Human Behaviour) and the fMRI follow-up Iigaya et al. 2023 (Nature Communications), done with John O'Doherty at Caltech.",
+   "note_zh": "先读 Iigaya 等 2021（Nature Human Behaviour），再读与 Caltech 的 John O'Doherty 合作的 fMRI 后续研究 Iigaya 等 2023（Nature Communications）。",
+   "known_for": [
+    "Aesthetic preference for art predicted from visual features (Nature Human Behaviour 2021)",
+    "Hierarchical construction of aesthetic value in the brain (Nature Communications 2023)"
+   ],
+   "url": "https://www.iigayalab.com/"
+  },
+  {
+   "id": "visna-lab",
+   "name": "Visual Neuroaesthetics Lab (VisNA, City College of New York) · Edward Vessel",
+   "type": "lab",
+   "fields": [
+    "neuroaesthetics"
+   ],
+   "people": [
+    "Edward A. Vessel"
+   ],
+   "based": "New York, US",
+   "based_zh": "纽约，美国",
+   "description": "Studies the neural and computational basis of aesthetic experience, including how far machine-vision features explain human feelings of beauty.",
+   "description_zh": "研究审美体验的神经与计算基础，包括机器视觉特征能在多大程度上解释人类的美感。",
+   "note": "Read conwell-2025-perceptual-primacy-of-feeling (PNAS 2025): 180 vision models with no affect training explain most of the explainable variance in beauty ratings.",
+   "note_zh": "先读 conwell-2025-perceptual-primacy-of-feeling（PNAS 2025）：180 个没有任何情感训练的视觉模型，解释了美感评分中大部分可解释方差。",
+   "known_for": [
+    "The perceptual primacy of feeling (PNAS 2025)"
+   ],
+   "url": "https://visnalab.ccny.cuny.edu/"
+  },
+  {
+   "id": "tarr-lab",
+   "name": "Tarr Lab (Carnegie Mellon University) · Michael Tarr",
+   "type": "lab",
+   "fields": [
+    "alignment",
+    "neuroaesthetics"
+   ],
+   "people": [
+    "Michael J. Tarr",
+    "Leila Wehbe"
+   ],
+   "based": "Pittsburgh, US",
+   "based_zh": "匹兹堡，美国",
+   "description": "Visual cognition lab whose collaboration with Leila Wehbe produced BrainDiVE and BrainSCUBA, diffusion- and language-based methods that generate images and captions for what regions of visual cortex prefer.",
+   "description_zh": "视觉认知实验室，与 Leila Wehbe 合作提出了 BrainDiVE 和 BrainSCUBA：用扩散模型和语言模型为视觉皮层各区域的偏好生成图像与文字说明。",
+   "note": "Read luo-2023-braindive, then luo-2024-brainscuba.",
+   "note_zh": "先读 luo-2023-braindive，再读 luo-2024-brainscuba。",
+   "known_for": [
+    "BrainDiVE (NeurIPS 2023)",
+    "BrainSCUBA (ICLR 2024)"
+   ],
+   "url": "https://sites.google.com/andrew.cmu.edu/tarrlab/"
+  },
+  {
+   "id": "sinz-lab",
+   "name": "Sinz Lab (University of Göttingen) · Fabian Sinz",
+   "type": "lab",
+   "fields": [
+    "neuroaesthetics",
+    "foundation"
+   ],
+   "people": [
+    "Fabian H. Sinz"
+   ],
+   "based": "Göttingen, DE",
+   "based_zh": "哥廷根，德国",
+   "description": "Builds predictive 'digital twin' models of visual neurons and uses them to synthesise most exciting inputs, now with diffusion models.",
+   "description_zh": "构建视觉神经元的预测性“数字孪生”模型，并用它们合成“最兴奋输入”，近来也借助扩散模型。",
+   "note": "Read pierzchlewicz-2023-energy-guided-diffusion; the lab's work grew out of the inception-loop collaboration with Andreas Tolias (walker-2019-inception-loops).",
+   "note_zh": "先读 pierzchlewicz-2023-energy-guided-diffusion；该实验室的工作源于与 Andreas Tolias 合作的 inception loops（walker-2019-inception-loops）。",
+   "known_for": [
+    "Energy Guided Diffusion for most exciting images (NeurIPS 2023)",
+    "Inception loops (Nature Neuroscience 2019, co-author)"
+   ],
+   "url": "https://sinzlab.org/",
+   "image": {
+    "url": "https://sinzlab.org/images/people/group3.png",
+    "kind": "lab",
+    "credit": "Sinz Lab",
+    "licence": "© Sinz Lab, from the lab page",
+    "source": "https://sinzlab.org/"
+   }
+  },
+  {
+   "id": "cichy-lab",
+   "name": "Neural Dynamics of Visual Cognition (Freie Universität Berlin) · Radoslaw Cichy",
+   "type": "lab",
+   "fields": [
+    "alignment",
+    "neuroaesthetics"
+   ],
+   "people": [
+    "Radoslaw M. Cichy",
+    "Alessandro T. Gifford"
+   ],
+   "based": "Berlin, DE",
+   "based_zh": "柏林，德国",
+   "description": "Studies how visual cortex represents the world with fMRI, EEG and deep-network encoding models, and uses in silico experiments to choose images that control brain responses.",
+   "description_zh": "用 fMRI、EEG 和深度网络编码模型研究视觉皮层如何表征世界，并用计算机内实验挑选能控制脑响应的图像。",
+   "note": "Read gifford-2025-relational-neural-control (Nature Human Behaviour 2025). Cichy also co-founded the Algonauts Project (algonauts).",
+   "note_zh": "先读 gifford-2025-relational-neural-control（Nature Human Behaviour 2025）。Cichy 也是 Algonauts Project（algonauts）的共同发起人。",
+   "known_for": [
+    "Relational neural control (Nature Human Behaviour 2025)",
+    "The Algonauts Project"
+   ],
+   "url": "https://www.ewi-psy.fu-berlin.de/psychologie/arbeitsbereiche/neural_dyn_of_vis_cog/index.html"
+  },
+  {
+   "id": "ruotsalo-group",
+   "name": "Tuukka Ruotsalo (LUT University; earlier University of Helsinki and University of Copenhagen)",
+   "type": "researcher",
+   "fields": [
+    "neuroaesthetics",
+    "bci"
+   ],
+   "people": [
+    "Tuukka Ruotsalo",
+    "Michiel Spapé"
+   ],
+   "based": "Lahti, FI",
+   "based_zh": "拉赫蒂，芬兰",
+   "description": "Leads work on brain-computer interfaces that use EEG as feedback to steer generative models, from images matching a perceptual category to faces matching personal taste.",
+   "description_zh": "主持一系列脑机接口研究：把 EEG 作为反馈来引导生成模型，从生成符合某个感知类别的图像，到生成符合个人品味的人脸。",
+   "note": "Watch the two lab videos on kangassalo-2020-neuroadaptive-generative-modelling and spape-2021-personally-attractive-images.",
+   "note_zh": "先看 kangassalo-2020-neuroadaptive-generative-modelling 和 spape-2021-personally-attractive-images 两个条目中的实验室视频。",
+   "known_for": [
+    "Neuroadaptive generative modelling (Scientific Reports 2020)",
+    "BCI for generating personally attractive images (IEEE TAFFC)"
+   ],
+   "url": "https://www.lut.fi/en/profiles/tuukka-ruotsalo"
+  }
+ ]
+}

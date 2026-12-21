@@ -1,0 +1,149 @@
+{
+ "batch": "neuroaes-explore",
+ "orgs": [
+  {
+   "id": "google-magenta",
+   "name": "Magenta (Google)",
+   "type": "industry",
+   "fields": [
+    "neuroaesthetics"
+   ],
+   "people": [
+    "Jesse Engel",
+    "Adam Roberts",
+    "Douglas Eck",
+    "Ian Simon"
+   ],
+   "based": "Mountain View, US",
+   "based_zh": "山景城，美国",
+   "description": "Google's research project on machine learning for music and art. It built NSynth, NSynth Super, MusicVAE, GANSynth and, with Google DeepMind's Lyria team, the open-weights Magenta RealTime.",
+   "description_zh": "Google 关于音乐与艺术机器学习的研究项目。做出了 NSynth、NSynth Super、MusicVAE、GANSynth，并与 Google DeepMind 的 Lyria 团队一起发布了开放权重的 Magenta RealTime。",
+   "note": "The single richest source of latent-space music tools, from 2017 interpolation demos to 2025 live music models. Start with NSynth, MusicVAE and Magenta RealTime.",
+   "note_zh": "潜空间音乐工具最集中的来源，从 2017 年的插值演示到 2025 年的现场音乐模型。先看 NSynth、MusicVAE 与 Magenta RealTime。",
+   "known_for": [
+    "NSynth (2017)",
+    "NSynth Super (2018)",
+    "MusicVAE (2018)",
+    "GANSynth (2019)",
+    "Magenta RealTime (2025)"
+   ],
+   "url": "https://magenta.withgoogle.com/"
+  },
+  {
+   "id": "acids-ircam",
+   "name": "ACIDS (IRCAM)",
+   "type": "lab",
+   "fields": [
+    "neuroaesthetics"
+   ],
+   "people": [
+    "Philippe Esling",
+    "Antoine Caillon"
+   ],
+   "based": "Paris, FR",
+   "based_zh": "巴黎，法国",
+   "description": "The Artificial Creative Intelligence and Data Science group in IRCAM's RepMus team, modelling musical creativity with deep generative models. Its open-source tools include RAVE, FlowSynth and Neurorack.",
+   "description_zh": "IRCAM RepMus 团队中的人工创造智能与数据科学（ACIDS）小组，用深度生成模型研究音乐创造力。开源工具包括 RAVE、FlowSynth 和 Neurorack。",
+   "note": "RAVE made latent spaces playable in Max/MSP and Pure Data and underlies much of the NIME latent-instrument work listed here.",
+   "note_zh": "RAVE 让潜空间可以在 Max/MSP 与 Pure Data 中被演奏，本栏许多 NIME 潜空间乐器都建立在它之上。",
+   "known_for": [
+    "RAVE (2021)",
+    "Generative timbre spaces (DAFx 2018)",
+    "FlowSynth (DAFx 2019)"
+   ],
+   "url": "https://acids-ircam.github.io/"
+  },
+  {
+   "id": "qosmo",
+   "name": "Qosmo",
+   "type": "industry",
+   "fields": [
+    "neuroaesthetics"
+   ],
+   "people": [
+    "Nao Tokui"
+   ],
+   "based": "Tokyo, JP",
+   "based_zh": "东京，日本",
+   "description": "A Tokyo 'AI Creativity & Music Lab' founded in 2009 by Nao Tokui, making AI music performances, tools and installations; it started the Neutone AI audio plugin platform.",
+   "description_zh": "东京的“AI 创造力与音乐实验室”，由徳井直生（Nao Tokui）于 2009 年创立，制作 AI 音乐演出、工具与装置；Neutone AI 音频插件平台由它发起。",
+   "note": "Tokui's AI DJ Project, culminating in Emergent Rhythm, is one of the clearest cases of performing live by moving through a model's latent space.",
+   "note_zh": "徳井直生的 AI DJ Project（以 Emergent Rhythm 为代表）是“在模型潜空间中移动来现场演出”最清晰的案例之一。",
+   "known_for": [
+    "Emergent Rhythm (2022)",
+    "Neutone"
+   ],
+   "url": "https://qosmo.jp/en"
+  },
+  {
+   "id": "joel-simon",
+   "name": "Joel Simon",
+   "type": "artist",
+   "fields": [
+    "neuroaesthetics",
+    "art"
+   ],
+   "people": [
+    "Joel Simon"
+   ],
+   "based": "",
+   "based_zh": "",
+   "description": "Artist and toolmaker working with evolutionary algorithms and generative models: created Ganbreeder (2018), which grew into Artbreeder, and Lluminate, an open-source recipe for novelty search with language models.",
+   "description_zh": "使用进化算法与生成模型创作的艺术家与工具制作者：2018 年创建了 Ganbreeder（后来发展为 Artbreeder），也是 Lluminate 的作者——一个用语言模型做新颖性搜索的开源方案。",
+   "note": "Bridges Picbreeder-style interactive evolution and GAN latent spaces; Latent Lineages (2025) visualises what the Artbreeder crowd found.",
+   "note_zh": "把 Picbreeder 式的交互演化与 GAN 潜空间连接起来；Latent Lineages（2025）可视化了 Artbreeder 人群的发现。",
+   "known_for": [
+    "Ganbreeder / Artbreeder (2018)",
+    "Latent Lineages (2025)",
+    "Lluminate (2025)"
+   ],
+   "url": "https://www.joelsimon.net/"
+  },
+  {
+   "id": "intelligent-instruments-lab",
+   "name": "Intelligent Instruments Lab (University of Iceland)",
+   "type": "lab",
+   "fields": [
+    "neuroaesthetics"
+   ],
+   "people": [
+    "Thor Magnusson",
+    "Nicola Privato",
+    "Victor Shepardson"
+   ],
+   "based": "Reykjavík, IS",
+   "based_zh": "雷克雅未克，冰岛",
+   "description": "An ERC-funded lab at the University of Iceland designing musical instruments with embedded creative AI and studying how people play them.",
+   "description_zh": "冰岛大学一个由欧洲研究理事会（ERC）资助的实验室，设计内嵌创造性 AI 的乐器，并研究人们如何演奏它们。",
+   "note": "A hub for RAVE-based instruments at NIME (Stacco 2024, TECHNO-UTOPIA 2026).",
+   "note_zh": "NIME 上基于 RAVE 的乐器的重要据点（Stacco 2024、TECHNO-UTOPIA 2026）。",
+   "known_for": [
+    "Stacco (NIME 2024)",
+    "TECHNO-UTOPIA (NIME 2026)"
+   ],
+   "url": "https://iil.is/"
+  },
+  {
+   "id": "anna-ridler",
+   "name": "Anna Ridler",
+   "type": "artist",
+   "fields": [
+    "neuroaesthetics"
+   ],
+   "people": [
+    "Anna Ridler"
+   ],
+   "based": "",
+   "based_zh": "",
+   "description": "Artist who builds her own datasets and trains GANs on them; in Mosaic Virus (2018–2019) the price of Bitcoin steers a GAN's tulips.",
+   "description_zh": "自建数据集并在其上训练 GAN 的艺术家；在《Mosaic Virus》（2018–2019）中，比特币价格操控着 GAN 生成的郁金香。",
+   "note": "Read Mosaic Virus with Myriad (Tulips), the hand-labelled dataset behind it.",
+   "note_zh": "《Mosaic Virus》宜与其背后手工标注的数据集作品《Myriad (Tulips)》一起看。",
+   "known_for": [
+    "Mosaic Virus (2018–2019)",
+    "Myriad (Tulips) (2018)"
+   ],
+   "url": "https://annaridler.com/"
+  }
+ ]
+}

@@ -14,7 +14,7 @@
   const HL = Object.fromEntries(HIGHLIGHTS.map((h) => [h.id, h]));
   const HL_THEMES = ["fun", "discovery", "new"];
   let ORGS = DATA.orgs || [];
-  const ART = FIELDS.filter((f) => f.id === "art").map((f) => f.id);  // the art column sits up front, next to What's New
+  const ART = ((TAX.field_groups || []).find((g) => g.id === "art") || { fields: [] }).fields.filter((id) => FIELDS.some((f) => f.id === id));  // art & machine aesthetics sit up front, next to What's New
   const VIEWS = ["atlas", ...(HIGHLIGHTS.length ? ["highlights"] : []), ...(UPDATES.length ? ["new"] : []), ...ART, ...FIELDS.map((f) => f.id).filter((id) => !ART.includes(id)), "orgs", "works", "papers", "starred"];
   const FILTERED = ["works", "papers"];
   const ERAS = [["2009", 0, 2009, "≤2009"], ["2010", 2010, 2019, "2010–19"], ["2020", 2020, 2023, "2020–23"], ["2024", 2024, 2025, "2024–25"], ["2026", 2026, 2030, "2026"]];

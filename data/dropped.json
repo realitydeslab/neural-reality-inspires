@@ -23,10 +23,22 @@
    "title": "Natural sounds can be reconstructed from human neuroimaging data using deep neural network representation"
   },
   {
+   "id": "privato-2024-stacco",
+   "what": "doi",
+   "key": "doi:10.5281/zenodo.13904899",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
    "id": "mesgarani-2012-attended-speaker",
    "what": "image",
    "url": "https://www.ucsf.edu/sites/default/files/legacy_files/most-read-image/hearing-most-read-04232012.jpg",
    "error": "ValueError: too small (98, 114)"
+  },
+  {
+   "id": "hamon-2024-sensorimotor-lenia",
+   "what": "image",
+   "url": "https://developmentalsystems.org/sensorimotor-lenia/public/crea1.png",
+   "error": "ValueError: too small (91, 66)"
   }
  ],
  "research_dropped": [
@@ -456,6 +468,167 @@
    "why_dropped": "duplicate of neuralink-2026-telepathy-device-control",
    "from": "search",
    "batch": "latest-2026-12"
+  },
+  {
+   "title": "Driving and suppressing the human language network using large language models (Tuckute et al. 2024)",
+   "url": "https://www.nature.com/articles/s41562-023-01783-7",
+   "why_dropped": "duplicate of tuckute-2024-driving-suppressing-language",
+   "from": "search",
+   "batch": "neuroaes-brain-taste"
+  },
+  {
+   "title": "Brain Diffusion for Visual Exploration: Cortical Discovery using Large Scale Generative Models (BrainDiVE, Luo et al. 2023)",
+   "url": "https://arxiv.org/abs/2306.03089",
+   "why_dropped": "duplicate of luo-2023-braindive",
+   "from": "search",
+   "batch": "neuroaes-brain-taste"
+  },
+  {
+   "title": "Neural population control via deep image synthesis (Bashivan, Kar & DiCarlo 2019)",
+   "url": "https://doi.org/10.1126/science.aav9436",
+   "why_dropped": "duplicate of bashivan-2019-neural-population-control",
+   "from": "search",
+   "batch": "neuroaes-brain-taste"
+  },
+  {
+   "title": "Inception loops discover what excites neurons most using deep predictive models (Walker et al. 2019)",
+   "url": "https://doi.org/10.1038/s41593-019-0517-x",
+   "why_dropped": "duplicate of walker-2019-inception-loops",
+   "from": "search",
+   "batch": "neuroaes-brain-taste"
+  },
+  {
+   "title": "Evolving images for visual neurons using a deep generative network reveals coding principles and neuronal preferences (Ponce et al. 2019)",
+   "url": "https://doi.org/10.1016/j.cell.2019.04.005",
+   "why_dropped": "duplicate of ponce-2019-xdream-evolving-images",
+   "from": "search",
+   "batch": "neuroaes-brain-taste"
+  },
+  {
+   "title": "Brain-optimised music or sound synthesis against an auditory-cortex encoding model",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6292651/",
+   "why_dropped": "could not verify: no 2019-2026 work found that synthesises sounds or music to maximally drive auditory cortex through an encoding model; the closest (Norman-Haignere & McDermott 2018, model-matched sounds) matches responses rather than maximising them",
+   "from": "search",
+   "batch": "neuroaes-brain-taste"
+  },
+  {
+   "title": "In silico discovery of representational relationships across visual cortex",
+   "url": "https://arxiv.org/abs/2411.10872",
+   "why_dropped": "duplicate of gifford-2024-relational-neural-control (listed in neuroaesthetics via also)",
+   "from": "search",
+   "batch": "neuroaes-brain-taste"
+  },
+  {
+   "title": "CleanVideo: Adaptive Concept Erasure for Text-to-Video Diffusion Models",
+   "url": "https://arxiv.org/abs/2609.20267",
+   "why_dropped": "off-topic: safety-only concept erasure without feature discovery; EraseSAE covers the video-SAE case",
+   "from": "search",
+   "batch": "neuroaes-concepts-steering"
+  },
+  {
+   "title": "Paint with Ember (Goodfire)",
+   "url": "",
+   "why_dropped": "duplicate of goodfire-2025-paint-with-ember (art-machine batch)",
+   "from": "search",
+   "batch": "neuroaes-concepts-steering"
+  },
+  {
+   "title": "Golden Gate Claude",
+   "url": "",
+   "why_dropped": "duplicate of anthropic-2024-golden-gate-claude (interp-society batch)",
+   "from": "search",
+   "batch": "neuroaes-concepts-steering"
+  },
+  {
+   "title": "LLM feature steering for creative writing (SAE-SSV, SDCV, GLASS, sparse activation steering)",
+   "url": "https://arxiv.org/abs/2505.16188",
+   "why_dropped": "off-topic: style/personalisation steering, not clearly about aesthetics of generated works; search found no work steering SAE features for creativity itself",
+   "from": "search",
+   "batch": "neuroaes-concepts-steering"
+  },
+  {
+   "title": "Asyrp project-page YouTube links (j20MBc1hWGQ, xhLUOh5PKBA)",
+   "url": "https://www.youtube.com/watch?v=j20MBc1hWGQ",
+   "why_dropped": "wrong video: both are 'Deep Transformation-Invariant Clustering' by Tom Monnier, not Asyrp",
+   "from": "search",
+   "batch": "neuroaes-concepts-steering"
+  },
+  {
+   "title": "Latent Loops (Magenta / Google Creative Lab, 2018)",
+   "url": "https://experiments.withgoogle.com/latent-loops",
+   "why_dropped": "broken link (404); mentioned in the MusicVAE and Beat Blender entries instead",
+   "from": "search",
+   "batch": "neuroaes-explore"
+  },
+  {
+   "title": "Diffusion TV (Sihwa Park, XAIxArts 2026)",
+   "url": "https://arxiv.org/abs/2609.05404",
+   "why_dropped": "off-topic: embodies the denoising process, not navigation of a latent space",
+   "from": "search",
+   "batch": "neuroaes-explore"
+  },
+  {
+   "title": "FXplorer: A Map-Based Interface for Exploratory Audio Effect Design (Chu et al. 2026)",
+   "url": "https://arxiv.org/abs/2606.08286",
+   "why_dropped": "off-topic: maps audio-effect presets, not a generative model's latent space",
+   "from": "search",
+   "batch": "neuroaes-explore"
+  },
+  {
+   "title": "PromptMap: Supporting Exploratory Text-to-Image Generation (Guo et al. 2025)",
+   "url": "https://arxiv.org/abs/2510.02814",
+   "why_dropped": "visualises prompt-exploration history rather than a model's representation; noted in adamkiewicz-2025-promptmap",
+   "from": "search",
+   "batch": "neuroaes-explore"
+  },
+  {
+   "title": "Deep Meditations / Latent space (Akten 2018; Elwes 2017); Klingemann latent works",
+   "url": "",
+   "why_dropped": "duplicate of akten-2018-deep-meditations, elwes-2017-latent-space and klingemann entries in art-machine",
+   "from": "search",
+   "batch": "neuroaes-explore"
+  },
+  {
+   "title": "MAP-Elites: Illuminating search spaces by mapping elites (Mouret & Clune 2015)",
+   "url": "https://arxiv.org/abs/1504.04909",
+   "why_dropped": "off-topic: background algorithm, not itself used for art; its art use is covered by nguyen-2015-fooled and nguyen-2016-innovation-engines",
+   "from": "search",
+   "batch": "neuroaes-novelty"
+  },
+  {
+   "title": "Why Greatness Cannot Be Planned (Stanley & Lehman 2015, book)",
+   "url": "https://www.kenstanley.net/",
+   "why_dropped": "context only; represented by lehman-2011-abandoning-objectives and the kenneth-stanley org record",
+   "from": "search",
+   "batch": "neuroaes-novelty"
+  },
+  {
+   "title": "Foundation Model Self-Play / Darwin Gödel Machine / The AI Scientist",
+   "url": "https://arxiv.org/abs/2505.22954",
+   "why_dropped": "off-topic: open-ended search over agents, code or science, not aesthetic artefacts",
+   "from": "search",
+   "batch": "neuroaes-novelty"
+  },
+  {
+   "title": "ASAL YouTube video p4YirERTVF0",
+   "url": "https://www.youtube.com/watch?v=p4YirERTVF0",
+   "why_dropped": "embedded on the ASAL page but made by a third party (Tom Mohr, Particle Life), not the authors",
+   "from": "search",
+   "batch": "neuroaes-novelty"
+  },
+  {
+   "title": "Parameter-Efficient Neuroevolution for Diverse LLM Generation (Guo, Wu, Yiu 2026)",
+   "url": "https://arxiv.org/abs/2605.09781",
+   "why_dropped": "off-topic: diversity of LLM text outputs via prompt-embedding evolution, no artefact or aesthetic focus",
+   "from": "search",
+   "batch": "neuroaes-novelty"
+  },
+  {
+   "title": "Training-Free Generation of Diverse and High-Fidelity Images via Prompt Semantic Space Optimization (2025)",
+   "url": "https://arxiv.org/abs/2511.19811",
+   "why_dropped": "could not verify in time; diversity sampling rather than open-ended search",
+   "from": "search",
+   "batch": "neuroaes-novelty"
   },
   {
    "title": "Ethics of brain emulations (Sandberg 2014)",

@@ -897,6 +897,272 @@
   "batch": "latest-2026-12"
  },
  {
+  "title": "Beauty is in the ELBO of the Beholder: A Variational Account of Processing Fluency in Face Perception (López & Triesch 2026)",
+  "url": "https://arxiv.org/abs/2608.24219",
+  "why": "VAEs trained without attractiveness labels: human attractiveness ratings align with the ELBO direction (597 Chicago Face Database faces). Verified on arXiv (CC BY) but its figures are uncaptioned in the HTML, so no reliable figure credit yet.",
+  "status": "open",
+  "batch": "neuroaes-brain-taste"
+ },
+ {
+  "title": "Can Vision Language Models Assess Graphic Design Aesthetics? A Benchmark, Evaluation, and Dataset Perspective (AesEval-Bench, 2026)",
+  "url": "https://arxiv.org/abs/2603.01083",
+  "why": "VLMs as judges of graphic-design aesthetics; verified, CC BY figures. Left out to keep the batch to 28; add if the taste sub needs a design-specific benchmark.",
+  "status": "open",
+  "batch": "neuroaes-brain-taste"
+ },
+ {
+  "title": "Macaques recognize features in synthetic images derived from ventral stream neurons (PNAS 2023)",
+  "url": "https://www.pnas.org/doi/10.1073/pnas.2213034120",
+  "why": "Closed-loop evolved images from V1/V4/PIT neurons tested behaviourally in monkeys; extends Ponce et al. 2019. Not yet verified via Crossref.",
+  "status": "open",
+  "batch": "neuroaes-brain-taste"
+ },
+ {
+  "title": "Deep learning-driven characterization of single cell tuning in primate visual area V4 (Willeke et al., bioRxiv 2023)",
+  "url": "https://www.biorxiv.org/content/10.1101/2023.05.12.540591v1",
+  "why": "MEIs for over a thousand V4 neurons with closed-loop verification; Sinz/Tolias line. Not yet verified.",
+  "status": "open",
+  "batch": "neuroaes-brain-taste"
+ },
+ {
+  "title": "Brain-Supervised Image Editing (Davis, de la Torre-Ortiz & Ruotsalo, CVPR 2022)",
+  "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Davis_Brain-Supervised_Image_Editing_CVPR_2022_paper.pdf",
+  "why": "EEG-derived semantic directions in a GAN latent space used to edit new images; third paper in the Helsinki brain-guided GAN line. Not yet verified; CVF licence is not CC.",
+  "status": "open",
+  "batch": "neuroaes-brain-taste"
+ },
+ {
+  "title": "Latent neural architecture organising shared aesthetic evaluations of visual artworks (Nature Communications 2026)",
+  "url": "https://www.nature.com/articles/s41467-026-73153-6",
+  "why": "7T fMRI model of artwork appeal along meaning and value; check whether it uses DNN features before adding to taste.",
+  "status": "open",
+  "batch": "neuroaes-brain-taste"
+ },
+ {
+  "title": "Distinct Spatiotemporal Representations of Image Beauty and Image Quality (bioRxiv 2026)",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.08.20.745789v1",
+  "why": "EEG-fMRI fusion separating beauty from image quality; possible DNN comparison. Not yet verified.",
+  "status": "open",
+  "batch": "neuroaes-brain-taste"
+ },
+ {
+  "title": "Do Multimodal Large Language Models Have 'Good Taste'? An Evaluation of MLLMs via the Visual Aesthetic Sensitivity Test (PACLIC 2025)",
+  "url": "https://aclanthology.org/2025.paclic-1.37",
+  "why": "Gives five MLLMs the classic VAST test of aesthetic sensitivity; findings not yet read.",
+  "status": "open",
+  "batch": "neuroaes-brain-taste"
+ },
+ {
+  "title": "AesBiasBench: Evaluating Bias and Alignment in Multimodal Language Models for Personalized Image Aesthetic Assessment (EMNLP 2025)",
+  "url": "https://arxiv.org/abs/2509.11620",
+  "why": "Demographic bias and human alignment of MLLM aesthetic judges. Not yet verified.",
+  "status": "open",
+  "batch": "neuroaes-brain-taste"
+ },
+ {
+  "title": "Sparsity in an artificial neural network predicts beauty (Dibot et al., PLOS Computational Biology 2023)",
+  "url": "https://www.biorxiv.org/content/10.1101/2022.09.27.508760v1.full.pdf",
+  "why": "DNN neuronal sparsity explains up to 28% of beauty-score variance (47% with a feature model) for faces and paintings; processing-fluency account like nara-2024. Not yet verified.",
+  "status": "open",
+  "batch": "neuroaes-brain-taste"
+ },
+ {
+  "title": "TIDE: Temporal-Aware Sparse Autoencoders for Interpretable Diffusion Transformers in Image Generation",
+  "url": "https://arxiv.org/abs/2503.07050",
+  "why": "Timestep-aware SAEs on DiTs with style-transfer and editing uses (music-discovery type); verified on arXiv but not openly licensed and no project page found, so left out to keep cards illustrated.",
+  "status": "open",
+  "batch": "neuroaes-concepts-steering"
+ },
+ {
+  "title": "Unsupervised Discovery of Interpretable Directions in h-space of Pre-trained Diffusion Models",
+  "url": "https://arxiv.org/abs/2310.09912",
+  "why": "Unsupervised direction discovery in diffusion h-space (music-discovery type); verified on arXiv, no open image or project page.",
+  "status": "open",
+  "batch": "neuroaes-concepts-steering"
+ },
+ {
+  "title": "From Isolated Feature to Orbits: Discovering Music Concepts via Multi-SAE Alignment",
+  "url": "https://arxiv.org/abs/2610.01864",
+  "why": "Multi-SAE alignment recovers chord, key and melody orbits in two music foundation models (CC BY). Did not confirm whether these are generative models; check before adding to concepts.",
+  "status": "open",
+  "batch": "neuroaes-concepts-steering"
+ },
+ {
+  "title": "Steering dense music retrieval with open-vocabulary concept discovery",
+  "url": "https://arxiv.org/abs/2608.08757",
+  "why": "Concept discovery for music retrieval rather than generation; possible fit for 'explore'.",
+  "status": "open",
+  "batch": "neuroaes-concepts-steering"
+ },
+ {
+  "title": "Interpreting Video Representations with Spatio-Temporal Sparse Autoencoders",
+  "url": "https://arxiv.org/abs/2604.03919",
+  "why": "SAEs on video understanding models (VideoMAE etc., ACM MM 2026), not generators; possible interp entry.",
+  "status": "open",
+  "batch": "neuroaes-concepts-steering"
+ },
+ {
+  "title": "Probing the Representational Power of Sparse Autoencoders in Vision Models",
+  "url": "https://arxiv.org/abs/2508.11277",
+  "why": "ICCV 2025 Findings; includes SAE steering of Stable Diffusion via the text encoder and an automated attribute-discovery pipeline, but mostly about vision encoders.",
+  "status": "open",
+  "batch": "neuroaes-concepts-steering"
+ },
+ {
+  "title": "Controlling Speaking Rate in Autoregressive TTS via Activation Steering",
+  "url": "https://arxiv.org/abs/2609.33810",
+  "why": "Seen in search only; not verified.",
+  "status": "open",
+  "batch": "neuroaes-concepts-steering"
+ },
+ {
+  "title": "GANPaint demo",
+  "url": "http://gandissect.res.ibm.com/ganpaint.html?project=churchoutdoor&layer=layer4",
+  "why": "The interactive demo linked from the GANDissect repository timed out on 2026-12-21 (ganpaint.io returned 502); recheck and add as demo_url or a separate demo entry if it comes back.",
+  "status": "open",
+  "batch": "neuroaes-concepts-steering"
+ },
+ {
+  "title": "In Search of the Ingredients of Open-Endedness: Replicating Picbreeder with Large Vision-Language Models (Earle et al., GECCO 2026)",
+  "url": "https://arxiv.org/abs/2605.23908",
+  "why": "Picbreeder replayed with VLM agents instead of people (Sakana AI, NYU, MIT; arXiv CC BY, project page smearle.github.io/picbreeder-vlm-06b0d76d, live site pub.sakana.ai/picbreeder-vlm). Belongs in neuroaesthetics/novelty; verified here but left for that batch to avoid a duplicate.",
+  "status": "open",
+  "batch": "neuroaes-explore"
+ },
+ {
+  "title": "PolyGandr: Steering Generative Models via Spatial Navigation through Latent Space (Li et al. 2026)",
+  "url": "https://arxiv.org/abs/2610.37446",
+  "why": "2026 map-and-mixing-palette interface for latent navigation (StyleGAN2 faces, Stable Diffusion chairs, kirigami). Verified on arXiv but non-open licence and no project page/video found, so no media.",
+  "status": "open",
+  "batch": "neuroaes-explore"
+ },
+ {
+  "title": "LatentGandr: Visual Exploration of Generative AI Latent Space via Local Embeddings (Li et al. 2026)",
+  "url": "https://arxiv.org/abs/2604.19953",
+  "why": "Local-PCA image grids for latent exploration, compared against GANSlider. Same group as PolyGandr; no open media.",
+  "status": "open",
+  "batch": "neuroaes-explore"
+ },
+ {
+  "title": "A Design Space for Visual Interfaces for Generative Image Models (Li, Li & Chang 2026)",
+  "url": "https://arxiv.org/abs/2609.18065",
+  "why": "Survey of 51 systems/tools (UI, model objects, mapping); CC BY. Good review entry for this sub-field.",
+  "status": "open",
+  "batch": "neuroaes-explore"
+ },
+ {
+  "title": "OnomaCompass: A Texture Exploration Interface that Shuttles between Words and Images (Okamura et al. 2026)",
+  "url": "https://arxiv.org/abs/2601.04915",
+  "why": "Two coordinated latent-space maps (onomatopoeia and Stable Diffusion textures), n=11 study. Non-open licence, no media found.",
+  "status": "open",
+  "batch": "neuroaes-explore"
+ },
+ {
+  "title": "TECHNO-UTOPIA (Laidlow, Privato, Shepardson, NIME 2026)",
+  "url": "https://nime.org/proceedings/2026/nime2026_26.html",
+  "why": "Orchestral work with five RAVE models trained on radio-orchestra archives; reports 'unexpected latent space characteristics discovered through sustained interaction'. No image/video found yet.",
+  "status": "open",
+  "batch": "neuroaes-explore"
+ },
+ {
+  "title": "Latent Gloves (Jimena Arruti, 2025)",
+  "url": "https://sites.google.com/view/latent-gloves",
+  "why": "Glove DMI for exploring RAVE's latent space with hand gestures; first performed 9 Dec 2025. Student project page, no video.",
+  "status": "open",
+  "batch": "neuroaes-explore"
+ },
+ {
+  "title": "Designing Neural Synthesizers for Low-Latency Interaction (BRAVE, Caspe et al., JAES)",
+  "url": "https://arxiv.org/abs/2503.11562",
+  "why": "Low-latency redesign of RAVE for playable instruments; about latency rather than exploration.",
+  "status": "open",
+  "batch": "neuroaes-explore"
+ },
+ {
+  "title": "Bird Sounds (Manny Tan & Kyle McDonald, 2017)",
+  "url": "https://experiments.withgoogle.com/bird-sounds",
+  "why": "Sibling of the Infinite Drum Machine: t-SNE map of Macaulay Library bird calls. Mentioned in that entry's note.",
+  "status": "open",
+  "batch": "neuroaes-explore"
+ },
+ {
+  "title": "Explainability-in-Action: bending diffusion models in ComfyUI (Abuzuraiq & Pasquier, XAIxArts 2025)",
+  "url": "https://arxiv.org/abs/2508.07183",
+  "why": "Model-bending plugin for artists; better placed in neuroaesthetics/steering.",
+  "status": "open",
+  "batch": "neuroaes-explore"
+ },
+ {
+  "title": "NEBULA: A PCA-Based Method to Explore RAVE-Encoded Audio Representations (Horta Valenzuela, SMC 2025) / SEMILLA.AI",
+  "url": "https://1beat.org/people/hexorcismos/",
+  "why": "Hexorcismos' latent-space neural synth and PCA exploration of RAVE; primary sources not yet loaded.",
+  "status": "open",
+  "batch": "neuroaes-explore"
+ },
+ {
+  "title": "A Neural Representation of Sketch Drawings (sketch-rnn, Ha & Eck 2017)",
+  "url": "https://arxiv.org/abs/1704.03477",
+  "why": "Latent interpolation of drawings in Magenta demos; abstract does not mention latent exploration, so needs the blog/demo as source.",
+  "status": "open",
+  "batch": "neuroaes-explore"
+ },
+ {
+  "title": "Language Model Crossover: Variation through Few-Shot Prompting (Meyerson et al. 2023)",
+  "url": "https://arxiv.org/abs/2302.12170",
+  "why": "LMX, the LLM variation operator used by QDAIF; evolves text-to-image prompts among other genomes. Verified on arXiv; not open-licence, no project page.",
+  "status": "open",
+  "batch": "neuroaes-novelty"
+ },
+ {
+  "title": "Differentiable Quality Diversity (Fontaine & Nikolaidis 2021)",
+  "url": "https://arxiv.org/abs/2106.03894",
+  "why": "MEGA; latent space illumination of StyleGAN with CLIP-based objective and measures. Verified on arXiv; no allowed image found.",
+  "status": "open",
+  "batch": "neuroaes-novelty"
+ },
+ {
+  "title": "CAN: Creative Adversarial Networks (Elgammal et al. 2017)",
+  "url": "https://arxiv.org/abs/1706.07068",
+  "why": "Novelty as deviation from a learned style classifier; maybe better in 'taste' or 'explore'. Verified on arXiv; no allowed image.",
+  "status": "open",
+  "batch": "neuroaes-novelty"
+ },
+ {
+  "title": "MAP-Elites with Transverse Assessment for Multimodal Problems in Creative Domains (Zammit, Liapis, Yannakakis 2024)",
+  "url": "https://arxiv.org/abs/2403.07182",
+  "why": "QD over multimodal creative artefacts (image + text) judged by models; verified on arXiv, not read in full.",
+  "status": "open",
+  "batch": "neuroaes-novelty"
+ },
+ {
+  "title": "Large Language Models as In-context AI Generators for Quality-Diversity (Lim, Flageat, Cully 2024)",
+  "url": "https://arxiv.org/abs/2404.15794",
+  "why": "LLM as QD generator; domains are BBO and policy search, not artefacts. Background only.",
+  "status": "open",
+  "batch": "neuroaes-novelty"
+ },
+ {
+  "title": "Towards Sound Innovation Engines Using Pattern-Producing Networks and Audio Graphs (EvoMUSART 2024)",
+  "url": "https://doi.org/10.1007/978-3-031-56992-0_14",
+  "why": "Conference version of jonsson-2026-sound-innovation-engines; folded into that entry's note.",
+  "status": "open",
+  "batch": "neuroaes-novelty"
+ },
+ {
+  "title": "Flow-Lenia (Plantec et al.)",
+  "url": "https://arxiv.org/abs/2212.07906",
+  "why": "Mass-conserving Lenia used as a substrate for open-ended evolution; not itself a representation-guided search. Not verified in this batch.",
+  "status": "open",
+  "batch": "neuroaes-novelty"
+ },
+ {
+  "title": "Picbreeder (Secretan et al. 2008/2011)",
+  "url": "https://picbreeder.org/",
+  "why": "Human-driven interactive evolution, the baseline for earle-2026-picbreeder-vlm; probably belongs in 'explore'. Not verified in this batch.",
+  "status": "open",
+  "batch": "neuroaes-novelty"
+ },
+ {
   "title": "Ethics of brain emulations (Sandberg 2014, J Exp Theor Artif Intell 26(3):439–457)",
   "url": "https://doi.org/10.1080/0952813X.2014.895113",
   "why": "Key text on the moral status of emulations; metadata verified via Crossref but the abstract could not be read (publisher blocks scripts), so no entry was written.",

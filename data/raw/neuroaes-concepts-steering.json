@@ -1,0 +1,2177 @@
+{
+ "batch": "neuroaes-concepts-steering",
+ "works": [
+  {
+   "also": [],
+   "groups": [
+    "fluid-interfaces",
+    "nikhil-singh"
+   ],
+   "code_url": "https://github.com/PapayaResearch/musicdiscovery",
+   "demo_url": "https://musicdiscovery.media.mit.edu/dashboard",
+   "data_url": "",
+   "collections": [
+    "amber"
+   ],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2505.18186v3/examples.png",
+     "kind": "figure",
+     "credit": "Singh et al. 2025, arXiv:2505.18186, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2505.18186"
+    },
+    {
+     "url": "https://arxiv.org/html/2505.18186v3/pipeline_figure.png",
+     "kind": "figure",
+     "credit": "Singh et al. 2025, arXiv:2505.18186, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2505.18186"
+    }
+   ],
+   "access": "in-silico",
+   "id": "singh-2025-music-discovery",
+   "title": "Discovering and Steering Interpretable Concepts in Large Generative Music Models",
+   "year": 2025,
+   "date": "2025-05-18",
+   "authors": "Nikhil Singh, Manuel Cherep, Pattie Maes",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "audio-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Sparse autoencoders are trained on the residual stream of MusicGen, an autoregressive transformer music generator, and the thousands of features they extract are named and scored by automated labelling and validation pipelines. The features include familiar musical concepts and coherent but uncodified patterns that have no clear counterpart in music theory or language. The project page plays 23 hand-labelled concepts (from 'Bb4 Pedal Tone' and 'Baroque Harpsichord' to 'Hardstyle', 'Ska' and 'Taiko'), and an interactive dashboard lists automatically labelled ones; the paper also shows that features can be turned up to steer what the model generates.",
+   "description_zh": "作者在自回归 Transformer 音乐生成模型 MusicGen 的残差流上训练稀疏自编码器，并用自动标注与验证流程为提取出的数千个特征命名、打分。这些特征既有熟悉的音乐概念，也有连贯却从未被命名、在乐理和语言中都找不到对应物的模式。项目页面可以试听 23 个人工标注的概念（从“Bb4 持续音”“巴洛克羽管键琴”到 Hardstyle、Ska 和太鼓），交互式仪表板里还有自动标注的概念；论文还展示了调高某个特征即可引导模型的生成。",
+   "idea_en": "A music model has learned a theory of music; read it out feature by feature, including the concepts nobody has named yet.",
+   "idea_zh": "音乐模型已经学会了一套音乐理论；把它逐个特征读出来，包括那些还没有人命名过的概念。",
+   "method": "Top-k sparse autoencoders on MusicGen residual-stream activations, multimodal-LLM and audio-classifier labelling, then activation steering with selected features.",
+   "method_zh": "在 MusicGen 残差流激活上训练 top-k 稀疏自编码器，用多模态大模型和音频分类器自动标注，再用选出的特征做激活引导。",
+   "note": "The model case for this field: discovery first, then steering. The paper frames uncodified features as a new lens on theories of human-made media. Code: PapayaResearch/musicdiscovery.",
+   "note_zh": "本领域的范本：先发现，后引导。论文把这些未被命名的特征视为重新审视人类媒介理论的新视角。代码见 PapayaResearch/musicdiscovery。",
+   "keywords": [
+    "music-discovery-type",
+    "sparse autoencoders",
+    "MusicGen",
+    "music concepts",
+    "activation steering",
+    "automated interpretability"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2505.18186",
+    "arxiv": "2505.18186",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2026",
+    "title": "Discovering and Steering Interpretable Concepts in Large Generative Music Models"
+   },
+   "source_url": "https://musicdiscovery.media.mit.edu/",
+   "video": {
+    "url": "https://musicdiscovery.media.mit.edu/landing-assets/steering/steering_1-steered.mp4",
+    "credit": "Singh, Cherep & Maes, project page (steered example)"
+   },
+   "verified": "arxiv abs page + arXiv API 2026-12-21; ICLR 2026 poster page; project page"
+  },
+  {
+   "also": [
+    "interp"
+   ],
+   "groups": [
+    "bau-lab"
+   ],
+   "code_url": "https://github.com/CSAILVision/GANDissect",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://github.com/CSAILVision/gandissect/raw/master/doc/ganpaint.gif",
+     "kind": "og",
+     "credit": "Bau et al. (CSAILVision), project page",
+     "licence": "© Bau et al. (CSAILVision), from the project page",
+     "source": "https://github.com/CSAILVision/GANDissect"
+    }
+   ],
+   "access": "in-silico",
+   "id": "bau-2019-gan-dissection",
+   "title": "GAN Dissection: Visualizing and Understanding Generative Adversarial Networks",
+   "year": 2019,
+   "date": "2018-11-26",
+   "authors": "David Bau, Jun-Yan Zhu, Hendrik Strobelt, Bolei Zhou, … Antonio Torralba",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A framework that finds individual units inside a GAN generator that correspond to objects such as trees, doors or domes, using segmentation-based network dissection, and then measures their causal effect by switching them on and off in the output. Dissection is used to compare layers, models and datasets, to locate and remove units that cause artefacts, and to insert objects into scenes. The GANPaint demo lets people paint with these units directly.",
+   "description_zh": "这套框架用基于分割的网络解剖，在 GAN 生成器内部找到对应树、门、穹顶等物体的单个单元，再通过开关这些单元来测量它们对输出的因果作用。作者用它比较不同层、模型和数据集，定位并移除造成瑕疵的单元，并把物体插入场景中。配套的 GANPaint 演示让人直接用这些单元“作画”。",
+   "idea_en": "Open the generator, find the 'tree' neurons, and paint with them.",
+   "idea_zh": "打开生成器，找到“树”神经元，然后用它们作画。",
+   "method": "Segmentation-based dissection of Progressive GAN units on LSUN scenes, followed by unit ablation and insertion interventions.",
+   "method_zh": "在 LSUN 场景上对 Progressive GAN 的单元做基于分割的解剖，再做单元消融与插入干预。",
+   "note": "Founding work for this sub-field. The later PNAS paper 'Understanding the role of individual units in a deep neural network' (bau-2020-network-dissection, interp field) covers both classifiers and GANs; this entry is the ICLR 2019 GAN paper itself. Venue from the authors' repository citation.",
+   "note_zh": "本子领域的奠基之作。后来的 PNAS 论文《Understanding the role of individual units in a deep neural network》（interp 领域的 bau-2020-network-dissection）同时讨论分类器与 GAN；本条是 ICLR 2019 的 GAN 论文本身。会议信息来自作者代码库中的引用。",
+   "keywords": [
+    "music-discovery-type",
+    "GAN Dissection",
+    "GANPaint",
+    "network dissection",
+    "unit intervention"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/1811.10597",
+    "arxiv": "1811.10597",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2019",
+    "title": "GAN Dissection: Visualizing and Understanding Generative Adversarial Networks"
+   },
+   "source_url": "https://github.com/CSAILVision/GANDissect",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=yVCgUYe4JTM",
+    "credit": "Net Dissection (authors)"
+   },
+   "verified": "arxiv abs page + arXiv API 2026-12-21; venue from GANDissect repository bibtex"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "https://github.com/harskish/ganspace",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://github.com/harskish/ganspace/raw/master/teaser.jpg",
+     "kind": "og",
+     "credit": "Härkönen et al., project page",
+     "licence": "© Härkönen et al., from the project page",
+     "source": "https://github.com/harskish/ganspace"
+    }
+   ],
+   "access": "in-silico",
+   "id": "harkonen-2020-ganspace",
+   "title": "GANSpace: Discovering Interpretable GAN Controls",
+   "year": 2020,
+   "date": "2020-04-06",
+   "authors": "Erik Härkönen, Aaron Hertzmann, Jaakko Lehtinen, Sylvain Paris",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Principal component analysis applied to a GAN's latent space or feature space finds important directions without supervision, and perturbing layers along them gives a large number of interpretable controls such as viewpoint, ageing, lighting and time of day. The method works on StyleGAN, StyleGAN2 and BigGAN, and shows that BigGAN can be controlled layer by layer in a StyleGAN-like way.",
+   "description_zh": "对 GAN 的潜空间或特征空间做主成分分析，就能在无监督的情况下找到重要方向；沿这些方向逐层扰动，可以得到大量可解释的控制，例如视角、年龄、光照和一天中的时间。该方法适用于 StyleGAN、StyleGAN2 和 BigGAN，并表明 BigGAN 也能像 StyleGAN 那样逐层控制。",
+   "idea_en": "Let PCA tell you which knobs a generator already has.",
+   "idea_zh": "让主成分分析告诉你，生成器本来就有哪些旋钮。",
+   "method": "PCA on sampled latent or intermediate features, then layer-wise edits along the principal directions.",
+   "method_zh": "对采样得到的潜变量或中间特征做 PCA，再沿主方向逐层编辑。",
+   "keywords": [
+    "music-discovery-type",
+    "GANSpace",
+    "PCA",
+    "StyleGAN",
+    "BigGAN",
+    "unsupervised controls"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2004.02546",
+    "arxiv": "2004.02546",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2020",
+    "title": "GANSpace: Discovering Interpretable GAN Controls"
+   },
+   "source_url": "https://github.com/harskish/ganspace",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=jdTICDa_eAI",
+    "credit": "Erik Härkönen"
+   },
+   "verified": "arxiv abs page + arXiv API 2026-12-21 (journal_ref NeurIPS 2020)"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "https://github.com/betterze/StyleSpace",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://github.com/betterze/StyleSpace/raw/main/imgs/stylespace_short.gif",
+     "kind": "og",
+     "credit": "Wu, Lischinski & Shechtman, project page",
+     "licence": "© Wu, Lischinski & Shechtman, from the project page",
+     "source": "https://github.com/betterze/StyleSpace"
+    }
+   ],
+   "access": "in-silico",
+   "id": "wu-2021-stylespace",
+   "title": "StyleSpace Analysis: Disentangled Controls for StyleGAN Image Generation",
+   "year": 2021,
+   "date": "2020-11-25",
+   "authors": "Zongze Wu, Dani Lischinski, Eli Shechtman",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "The space of channel-wise style parameters in StyleGAN2, StyleSpace, turns out to be much more disentangled than the latent spaces used before. The authors discover a large collection of single style channels, each controlling a distinct, localised visual attribute, and give a simple way to find the channel for a given attribute from a classifier or a few example images; they introduce an Attribute Dependency metric to show the edits are cleaner.",
+   "description_zh": "StyleGAN2 中按通道排列的风格参数空间 StyleSpace，比此前研究过的潜空间解耦得多。作者发现了大批单个风格通道，每个通道控制一种独立、局部的视觉属性，并给出用分类器或少量示例图像找到对应通道的简单方法；他们还提出了 Attribute Dependency 指标，证明这种编辑更干净。",
+   "idea_en": "Sometimes a single channel is the concept: one number for 'smile', one for 'hair'.",
+   "idea_zh": "有时一个通道就是一个概念：一个数管“微笑”，一个数管“头发”。",
+   "method": "Channel-wise analysis of StyleGAN2 style parameters with gradient maps and classifier- or exemplar-based channel selection.",
+   "method_zh": "对 StyleGAN2 的风格参数逐通道分析，结合梯度图与基于分类器或示例图像的通道选择。",
+   "keywords": [
+    "music-discovery-type",
+    "StyleSpace",
+    "StyleGAN2",
+    "disentanglement",
+    "style channels"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2011.12799",
+    "arxiv": "2011.12799",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "CVPR 2021",
+    "title": "StyleSpace Analysis: Disentangled Controls for StyleGAN Image Generation"
+   },
+   "source_url": "https://github.com/betterze/StyleSpace",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=U7qRotRGr1w",
+    "credit": "Zongze Wu"
+   },
+   "verified": "arxiv abs page + arXiv API 2026-12-21; CVF open access page 2026-12-21"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://kwonminki.github.io/Asyrp/resrc/celeba_church2.png",
+     "kind": "og",
+     "credit": "Kwon, Jeong & Uh, project page",
+     "licence": "© Kwon, Jeong & Uh, from the project page",
+     "source": "https://kwonminki.github.io/Asyrp/"
+    }
+   ],
+   "access": "in-silico",
+   "id": "kwon-2023-asyrp-h-space",
+   "title": "Diffusion Models already have a Semantic Latent Space",
+   "year": 2023,
+   "date": "2022-10-20",
+   "authors": "Mingi Kwon, Jaeseok Jeong, Youngjung Uh",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "The asymmetric reverse process (Asyrp) finds a semantic latent space, named h-space, in the bottleneck of frozen pretrained diffusion models. h-space is homogeneous, linear, robust and consistent across timesteps, so one direction edits many images; the method works across DDPM++, iDDPM and ADM on CelebA-HQ, AFHQ-dog, LSUN-church, LSUN-bedroom and MetFaces.",
+   "description_zh": "非对称反向过程（Asyrp）在冻结的预训练扩散模型的瓶颈层里找到一个语义潜空间，称为 h-space。h-space 具有同质性、线性、鲁棒性，并且在各时间步之间一致，因此同一个方向可以编辑许多图像；该方法适用于 DDPM++、iDDPM 和 ADM，覆盖 CelebA-HQ、AFHQ-dog、LSUN-church、LSUN-bedroom 和 MetFaces。",
+   "idea_en": "Diffusion models were thought to lack a GAN-like latent space; it was hiding in the U-Net bottleneck.",
+   "idea_zh": "人们以为扩散模型没有 GAN 那样的潜空间；其实它藏在 U-Net 的瓶颈层里。",
+   "method": "Shift only the predicted x0 path through the U-Net's deepest features (h-space) during part of the reverse process, with editing and quality-boosting intervals chosen by measured criteria.",
+   "method_zh": "在部分反向过程中只沿 U-Net 最深层特征（h-space）改变预测的 x0 路径，编辑区间和质量增强区间按可量化的指标选定。",
+   "keywords": [
+    "music-discovery-type",
+    "h-space",
+    "Asyrp",
+    "diffusion latent space",
+    "semantic editing"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2210.10960",
+    "arxiv": "2210.10960",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2023",
+    "title": "Diffusion Models already have a Semantic Latent Space"
+   },
+   "source_url": "https://kwonminki.github.io/Asyrp/",
+   "note": "The arXiv licence is CC BY-NC-ND 4.0; the card uses the authors' project-page image instead of a paper figure.",
+   "note_zh": "arXiv 版本采用 CC BY-NC-ND 4.0 许可；卡片使用作者项目页面的图片，而不是论文插图。",
+   "verified": "arxiv abs page + arXiv API 2026-12-21 (comment: ICLR 2023 notable top 25%)"
+  },
+  {
+   "also": [],
+   "groups": [
+    "gem-lab-vt"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://noiseclr.github.io/static/images/Teaser.png",
+     "kind": "og",
+     "credit": "Dalva & Yanardag, project page",
+     "licence": "© Dalva & Yanardag, from the project page",
+     "source": "https://noiseclr.github.io/"
+    }
+   ],
+   "access": "in-silico",
+   "id": "dalva-2024-noiseclr",
+   "title": "NoiseCLR: A Contrastive Learning Approach for Unsupervised Discovery of Interpretable Directions in Diffusion Models",
+   "year": 2024,
+   "date": "2023-12-08",
+   "authors": "Yusuf Dalva, Pinar Yanardag",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "NoiseCLR discovers editing directions in Stable Diffusion without text prompts, labels or fine-tuning: from a small set of unlabelled images of one domain (faces, cats, cars, paintings), a contrastive objective pulls similar edits together and pushes different ones apart. The directions can be combined within a domain or across domains in one image without interfering, which the authors argue matters for art, fashion or medicine, where good prompts are hard to write.",
+   "description_zh": "NoiseCLR 在不需要文本提示、标注或微调的情况下，从 Stable Diffusion 中发现编辑方向：只需某一领域（人脸、猫、汽车、绘画）的少量无标注图像，对比学习目标会把相似的编辑拉近、把不同的编辑推开。这些方向可以在同一领域内或跨领域地在一张图里叠加而互不干扰。作者认为这对艺术、时尚或医学尤其重要，因为这些领域很难写出合适的提示词。",
+   "idea_en": "Find the edits a model can make before anyone has words for them.",
+   "idea_zh": "在人们找到合适的词之前，先找到模型能做的编辑。",
+   "method": "Contrastive learning of latent directions in the noise-prediction space of a frozen text-to-image diffusion model.",
+   "method_zh": "在冻结的文生图扩散模型的噪声预测空间里，用对比学习学出潜在方向。",
+   "keywords": [
+    "music-discovery-type",
+    "NoiseCLR",
+    "unsupervised direction discovery",
+    "Stable Diffusion",
+    "contrastive learning"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2312.05390",
+    "arxiv": "2312.05390",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "CVPR 2024",
+    "title": "NoiseCLR: A Contrastive Learning Approach for Unsupervised Discovery of Interpretable Directions in Diffusion Models"
+   },
+   "source_url": "https://noiseclr.github.io/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RA2KzZ25F5I",
+    "credit": "Yusuf Dalva"
+   },
+   "verified": "arxiv abs page + arXiv API 2026-12-21; CVPR 2024 open access listing"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://hila-chefer.github.io/Conceptor/static/figures/teaser.gif",
+     "kind": "og",
+     "credit": "Chefer et al., project page",
+     "licence": "© Chefer et al., from the project page",
+     "source": "https://hila-chefer.github.io/Conceptor/"
+    }
+   ],
+   "access": "in-silico",
+   "id": "chefer-2024-conceptor",
+   "title": "The Hidden Language of Diffusion Models",
+   "year": 2024,
+   "date": "2023-06-01",
+   "authors": "Hila Chefer, Oran Lang, Mor Geva, Volodymyr Polosukhin, … et al.",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Conceptor explains how Stable Diffusion represents a textual concept by decomposing it into a small set of human-interpretable textual elements, each tied to its visual effect on the generated images. The decompositions reveal non-trivial structure: visual connections between concepts that go beyond their meaning, concepts built from mixtures of exemplars, biases and well-known artistic styles, and concepts that fuse several meanings at once.",
+   "description_zh": "Conceptor 通过把一个文本概念分解成一小组人类可理解的文本元素，来解释 Stable Diffusion 如何表征这个概念，并把每个元素与它在生成图像中的视觉效果对应起来。这些分解揭示出不平凡的结构：概念之间超越语义的视觉联系，由范例、偏见和著名艺术风格混合而成的概念，以及同时融合多种含义的概念。",
+   "idea_en": "Ask the model what 'a nurse' or 'a snail' is made of, and its answer is a recipe of other words and styles.",
+   "idea_zh": "问模型“护士”或“蜗牛”由什么构成，它的答案是一份由其他词和风格组成的配方。",
+   "method": "Learn a sparse weighted combination of vocabulary token embeddings that reconstructs the images the model generates for a concept.",
+   "method_zh": "学习词表中词元嵌入的稀疏加权组合，使之能重建模型为某个概念生成的图像。",
+   "keywords": [
+    "music-discovery-type",
+    "Conceptor",
+    "concept decomposition",
+    "Stable Diffusion",
+    "artistic styles"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2306.00966",
+    "arxiv": "2306.00966",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2024",
+    "title": "The Hidden Language of Diffusion Models"
+   },
+   "source_url": "https://hila-chefer.github.io/Conceptor/",
+   "verified": "arxiv abs page + arXiv API 2026-12-21; venue from project page"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://energy-based-model.github.io/unsupervised-concept-discovery/materials/decomposition/imagenet_decomposition.png",
+     "kind": "og",
+     "credit": "Liu et al., project page",
+     "licence": "© Liu et al., from the project page",
+     "source": "https://energy-based-model.github.io/unsupervised-concept-discovery/"
+    }
+   ],
+   "access": "in-silico",
+   "id": "liu-2023-unsupervised-concept-discovery",
+   "title": "Unsupervised Compositional Concepts Discovery with Text-to-Image Generative Models",
+   "year": 2023,
+   "date": "2023-06-08",
+   "authors": "Nan Liu, Yilun Du, Shuang Li, Joshua B. Tenenbaum, Antonio Torralba",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Given a collection of images, the method discovers the generative concepts that make them up, without labels, using a text-to-image diffusion model: it separates art styles in paintings, objects and lighting in kitchen scenes, and image classes in ImageNet. The discovered concepts can be recombined to generate new artistic and hybrid images and also serve as representations for classification.",
+   "description_zh": "给定一组图像，该方法借助文生图扩散模型，在无标注的情况下发现构成这些图像的生成概念：它能从绘画中分离出不同的艺术风格，从厨房场景中分离出物体与光照，从 ImageNet 中发现图像类别。这些概念可以重新组合，生成新的艺术图像和混合图像，也可以作为分类任务的表征。",
+   "idea_en": "Run text-to-image in reverse: from a pile of paintings, recover the 'words' of their styles and remix them.",
+   "idea_zh": "把文生图倒过来用：从一堆画里找回描述其风格的“词”，再重新混合。",
+   "method": "Learn a set of concept embeddings whose composition, through a frozen diffusion model, reconstructs each image in the collection.",
+   "method_zh": "学习一组概念嵌入，使它们经冻结的扩散模型组合后能重建集合中的每张图像。",
+   "keywords": [
+    "music-discovery-type",
+    "compositional concepts",
+    "unsupervised discovery",
+    "art styles",
+    "Stable Diffusion"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2306.05357",
+    "arxiv": "2306.05357",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICCV 2023",
+    "title": "Unsupervised Compositional Concepts Discovery with Text-to-Image Generative Models"
+   },
+   "source_url": "https://energy-based-model.github.io/unsupervised-concept-discovery/",
+   "verified": "arxiv abs page + arXiv API 2026-12-21 (comment: ICCV 2023)"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "https://github.com/p-lambda/jukemir",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2107.05677v1/fig1.png",
+     "kind": "figure",
+     "credit": "Castellon et al. 2021, arXiv:2107.05677, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2107.05677"
+    }
+   ],
+   "access": "in-silico",
+   "id": "castellon-2021-jukebox-representations",
+   "title": "Codified audio language modeling learns useful representations for music information retrieval",
+   "year": 2021,
+   "date": "2021-07-12",
+   "authors": "Rodrigo Castellon, Chris Donahue, Percy Liang",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "audio-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Probes the internal representations of Jukebox, a music generator with a language model trained on codified audio from 1M songs, by training shallow models on them for music information retrieval tasks. Compared with representations from models pre-trained on tagging, Jukebox features give 30% stronger performance on average across tagging, genre classification, emotion recognition and key detection, and are much stronger for key detection.",
+   "description_zh": "这项研究探测了音乐生成系统 Jukebox 的内部表征（其语言模型在 100 万首歌曲的编码音频上训练），在这些表征上训练浅层模型来完成音乐信息检索任务。与在标签数据上预训练的模型相比，Jukebox 的表征在标注、流派分类、情绪识别和调性检测四项任务上平均提升 30%，在调性检测上的优势尤其明显。",
+   "idea_en": "A model trained only to continue songs already knows keys, genres and moods.",
+   "idea_zh": "一个只学着把歌接着唱下去的模型，已经懂得调性、流派和情绪。",
+   "method": "Linear and shallow probes on Jukebox activations for four MIR tasks, compared with tagging-pretrained baselines.",
+   "method_zh": "在 Jukebox 激活上训练线性与浅层探针完成四项 MIR 任务，并与基于标签预训练的基线比较。",
+   "note": "Probing rather than discovery or steering: background showing that generative music models carry rich musical knowledge.",
+   "note_zh": "这是探针研究，而非概念发现或引导：作为背景，说明生成式音乐模型内部蕴含丰富的音乐知识。",
+   "keywords": [
+    "Jukebox",
+    "probing",
+    "music information retrieval",
+    "JukeMIR"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2107.05677",
+    "arxiv": "2107.05677",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ISMIR 2021",
+    "title": "Codified audio language modeling learns useful representations for music information retrieval"
+   },
+   "source_url": "https://arxiv.org/abs/2107.05677",
+   "verified": "arxiv abs page + arXiv API 2026-12-21 (comment: ISMIR 2021)"
+  },
+  {
+   "also": [],
+   "groups": [
+    "bau-lab"
+   ],
+   "code_url": "https://github.com/surkovv/sdxl-unbox",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2410.22366v5/fig1_fused.drawio.png",
+     "kind": "figure",
+     "credit": "Surkov et al. 2024, arXiv:2410.22366, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2410.22366"
+    }
+   ],
+   "access": "in-silico",
+   "id": "surkov-2024-one-step-sae",
+   "title": "One-Step is Enough: Sparse Autoencoders for Text-to-Image Diffusion Models",
+   "year": 2024,
+   "date": "2024-10-28",
+   "authors": "Viacheslav Surkov, Chris Wendler, Antonio Mari, Mikhail Terekhov, … David Bau",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Sparse autoencoders trained on the updates of transformer blocks in SDXL Turbo's 1-step denoising U-Net learn interpretable features that causally change the image, and they generalise to 4-step SDXL Turbo and even to the multi-step SDXL base model without retraining. The authors build RIEBench, an image-editing benchmark in which edits are made by turning individual SAE features on and off during generation, and find that different blocks specialise, for example in composition versus style.",
+   "description_zh": "在 SDXL Turbo 单步去噪 U-Net 的 Transformer 块更新量上训练稀疏自编码器，得到的特征可解释，并能因果地改变图像；而且无需重新训练就能推广到 4 步的 SDXL Turbo，乃至多步的 SDXL 基础模型。作者构建了 RIEBench 图像编辑基准，在生成过程中开关单个 SAE 特征来完成编辑，并发现不同的块各有分工。",
+   "idea_en": "Turn single features of an image model on and off and watch the picture change while it is being made.",
+   "idea_zh": "在图像生成的过程中开关模型的单个特征，看画面随之改变。",
+   "method": "Top-k SAEs on four transformer blocks of SDXL Turbo, feature-level interventions and the RIEBench editing benchmark.",
+   "method_zh": "在 SDXL Turbo 的四个 Transformer 块上训练 top-k SAE，做特征级干预，并用 RIEBench 编辑基准评估。",
+   "note": "Presented at NeurIPS 2025 (slides on neurips.cc); the later versions extend the SAEs to Flux-schnell and Flux-dev. Interactive demo code: surkovv/sdxl-unbox.",
+   "note_zh": "在 NeurIPS 2025 上报告（neurips.cc 上有幻灯片）；后续版本把 SAE 扩展到 Flux-schnell 和 Flux-dev。交互演示代码见 surkovv/sdxl-unbox。",
+   "keywords": [
+    "music-discovery-type",
+    "sparse autoencoders",
+    "SDXL Turbo",
+    "FLUX",
+    "RIEBench",
+    "feature editing"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2410.22366",
+    "arxiv": "2410.22366",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2025",
+    "title": "One-Step is Enough: Sparse Autoencoders for Text-to-Image Diffusion Models"
+   },
+   "source_url": "https://github.com/surkovv/sdxl-unbox",
+   "verified": "arxiv abs page + arXiv API 2026-12-21; NeurIPS 2025 slides (neurips.cc/media/neurips-2025/Slides/118488.pdf)"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "access": "in-silico",
+   "id": "shabalin-2025-flux-dictionary-learning",
+   "title": "Interpreting Large Text-to-Image Diffusion Models with Dictionary Learning",
+   "year": 2025,
+   "date": "2025-05-30",
+   "authors": "Stepan Shabalin, Ayush Panda, Dmitrii Kharlapenko, Abdur Raheem Ali, … Arthur Conmy",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Applies sparse autoencoders and Inference-Time Decomposition of Activations (ITDA) to the residual stream of Flux 1, a large text-to-image diffusion transformer, and introduces a visual automated-interpretation pipeline. SAEs reconstruct the embeddings accurately and beat MLP neurons on interpretability, SAE features can steer image generation through activation addition, and ITDA reaches comparable interpretability.",
+   "description_zh": "作者把稀疏自编码器和推理时激活分解（ITDA）用于大型文生图扩散 Transformer Flux 1 的残差流，并提出一套视觉化的自动解释流程。SAE 能准确重建嵌入，可解释性优于 MLP 神经元；SAE 特征可以通过激活相加来引导图像生成；ITDA 的可解释性与 SAE 相当。",
+   "idea_en": "The SAE toolkit from language models scales to a frontier image generator.",
+   "idea_zh": "源自语言模型的 SAE 工具箱，也能用在前沿图像生成模型上。",
+   "method": "SAEs and ITDA on Flux 1 residual-stream embeddings, automated visual interpretation and activation-addition steering.",
+   "method_zh": "在 Flux 1 残差流嵌入上训练 SAE 和 ITDA，自动化视觉解释，并用激活相加做引导。",
+   "note": "Workshop paper (Mechanistic Interpretability for Vision, CVPR 2025). No openly licensed image or project page found; card is typographic.",
+   "note_zh": "研讨会论文（CVPR 2025 Mechanistic Interpretability for Vision）。未找到开放许可的图片或项目页面，卡片以文字呈现。",
+   "keywords": [
+    "music-discovery-type",
+    "sparse autoencoders",
+    "FLUX",
+    "ITDA",
+    "activation addition"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2505.24360",
+    "arxiv": "2505.24360",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Mechanistic Interpretability for Vision workshop, CVPR 2025",
+    "title": "Interpreting Large Text-to-Image Diffusion Models with Dictionary Learning"
+   },
+   "source_url": "https://arxiv.org/abs/2505.24360",
+   "verified": "arxiv abs page + arXiv API 2026-12-21"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "access": "in-silico",
+   "id": "tinaz-2025-emergence-concepts",
+   "title": "Emergence and Evolution of Interpretable Concepts in Diffusion Models",
+   "year": 2025,
+   "date": "2025-04-21",
+   "authors": "Berk Tinaz, Zalan Fabian, Mahdi Soltanolkotabi",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Sparse autoencoders trained on a popular text-to-image diffusion model uncover many human-interpretable concepts, and the spatial layout of activated concepts predicts the final scene composition before the first reverse-diffusion step is complete. Interventions show a timeline: composition can be controlled in early stages, is fixed by the middle stages where style can still be changed, and in the final stages only fine texture responds.",
+   "description_zh": "在一个流行的文生图扩散模型上训练稀疏自编码器，发现了大量人类可理解的概念；而且在第一次反向扩散步骤完成之前，激活概念的空间分布就能相当准确地预测最终画面构图。干预实验揭示出一条时间线：早期可以控制构图，中期构图已定但风格仍可改变，末期只剩细微纹理还能被改动。",
+   "idea_en": "The picture is decided before it is visible: composition first, style next, texture last.",
+   "idea_zh": "画面在可见之前就已决定：先定构图，再定风格，最后是纹理。",
+   "method": "SAEs on diffusion-model activations across timesteps, concept-map prediction of layout, and timestep-specific interventions.",
+   "method_zh": "在不同时间步的扩散模型激活上训练 SAE，用概念图预测布局，并做特定时间步的干预。",
+   "note": "NeurIPS 2025 (per the arXiv comment). No openly licensed image or project page found; card is typographic.",
+   "note_zh": "NeurIPS 2025（据 arXiv 备注）。未找到开放许可的图片或项目页面，卡片以文字呈现。",
+   "keywords": [
+    "music-discovery-type",
+    "sparse autoencoders",
+    "Stable Diffusion",
+    "composition",
+    "style intervention"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2504.15473",
+    "arxiv": "2504.15473",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2025",
+    "title": "Emergence and Evolution of Interpretable Concepts in Diffusion Models"
+   },
+   "source_url": "https://arxiv.org/abs/2504.15473",
+   "verified": "arxiv abs page + arXiv API 2026-12-21 (comment: NeurIPS 2025)"
+  },
+  {
+   "also": [],
+   "groups": [
+    "gem-lab-vt"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2502.04320v2/figures/CrownJewelDragon.png",
+     "kind": "figure",
+     "credit": "Helbling et al. 2025, arXiv:2502.04320, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2502.04320"
+    }
+   ],
+   "access": "in-silico",
+   "id": "helbling-2025-conceptattention",
+   "title": "ConceptAttention: Diffusion Transformers Learn Highly Interpretable Features",
+   "year": 2025,
+   "date": "2025-02-06",
+   "authors": "Alec Helbling, Tuna Han Salih Meral, Ben Hoover, Pinar Yanardag, … et al.",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "ConceptAttention reuses the attention parameters of multi-modal diffusion transformers such as Flux to produce contextual concept embeddings and sharp saliency maps that show where any textual concept sits in an image, without extra training. Linear projections in the attention output space give much sharper maps than cross-attention, outperform 15 other zero-shot interpretability methods on ImageNet-Segmentation, and carry over to video generation models such as CogVideoX.",
+   "description_zh": "ConceptAttention 复用 Flux 等多模态扩散 Transformer 的注意力参数，生成带上下文的概念嵌入和清晰的显著性图，无需额外训练就能显示任意文本概念在图中的位置。在注意力输出空间做线性投影，得到的图比交叉注意力图清晰得多，在 ImageNet-Segmentation 上超过另外 15 种零样本可解释性方法，并能推广到 CogVideoX 等视频生成模型。",
+   "idea_en": "An image generator already knows where every concept is in its picture; ask its attention layers.",
+   "idea_zh": "图像生成模型早已知道每个概念在画面中的位置；去问它的注意力层就行。",
+   "method": "Concept tokens passed through DiT attention layers alongside image tokens; saliency from projections in the attention output space.",
+   "method_zh": "让概念词元与图像词元一同经过 DiT 注意力层，在注意力输出空间做投影得到显著性图。",
+   "note": "Oral at ICML 2025; locates concepts but does not steer them.",
+   "note_zh": "ICML 2025 口头报告；它定位概念，但不做引导。",
+   "keywords": [
+    "ConceptAttention",
+    "diffusion transformers",
+    "Flux",
+    "saliency maps",
+    "CogVideoX"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2502.04320",
+    "arxiv": "2502.04320",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2025",
+    "title": "ConceptAttention: Diffusion Transformers Learn Highly Interpretable Features"
+   },
+   "source_url": "https://arxiv.org/abs/2502.04320",
+   "verified": "arxiv abs page + arXiv API 2026-12-21 (comment: ICML 2025 oral)"
+  },
+  {
+   "also": [],
+   "groups": [
+    "bau-lab"
+   ],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://sliderspace.baulab.info/images/paper/intro.png",
+     "kind": "og",
+     "credit": "Gandikota et al. (Bau Lab), project page",
+     "licence": "© Gandikota et al. (Bau Lab), from the project page",
+     "source": "https://sliderspace.baulab.info/"
+    }
+   ],
+   "access": "in-silico",
+   "id": "gandikota-2025-sliderspace",
+   "title": "SliderSpace: Decomposing the Visual Capabilities of Diffusion Models",
+   "year": 2025,
+   "date": "2025-02-03",
+   "authors": "Rohit Gandikota, Zongze Wu, Richard Zhang, David Bau, … et al.",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "description": "From a single text prompt, SliderSpace automatically discovers many interpretable and diverse directions in a diffusion model's capabilities, each trained as a low-rank adaptor that can be composed with the others. It is shown on concept decomposition, artistic style exploration and diversity enhancement, and user studies find its variations more diverse and useful than baselines.",
+   "description_zh": "只需一个文本提示，SliderSpace 就能自动发现扩散模型能力中许多可解释且多样的方向，每个方向都训练成一个可相互组合的低秩适配器。作者展示了它在概念分解、艺术风格探索和多样性增强上的应用；用户研究表明，它产生的变体比基线更多样、更有用。",
+   "idea_en": "Don't tell the model which slider you want; let it show you all the sliders hidden behind one word.",
+   "idea_zh": "不必告诉模型你想要哪个滑杆；让它把一个词背后藏着的所有滑杆都展示给你。",
+   "method": "Sample many images for a prompt, find principal directions of their CLIP-space variation, and train one LoRA slider per direction.",
+   "method_zh": "为一个提示词采样大量图像，找到它们在 CLIP 空间中变化的主方向，再为每个方向训练一个 LoRA 滑杆。",
+   "keywords": [
+    "music-discovery-type",
+    "SliderSpace",
+    "concept decomposition",
+    "LoRA",
+    "artistic style exploration"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2502.01639",
+    "arxiv": "2502.01639",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICCV 2025",
+    "title": "SliderSpace: Decomposing the Visual Capabilities of Diffusion Models"
+   },
+   "source_url": "https://sliderspace.baulab.info/",
+   "verified": "arxiv abs page + arXiv API 2026-12-21; ICCV 2025 CVF open access page 2026-12-21"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2510.23802v1/figur1.png",
+     "kind": "figure",
+     "credit": "Paek et al. 2025, arXiv:2510.23802, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2510.23802"
+    },
+    {
+     "url": "https://arxiv.org/html/2510.23802v1/edit_str_fig.png",
+     "kind": "figure",
+     "credit": "Paek et al. 2025, arXiv:2510.23802, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2510.23802"
+    }
+   ],
+   "access": "in-silico",
+   "id": "paek-2025-audio-latent-saes",
+   "title": "Learning Interpretable Features in Audio Latent Spaces via Sparse Autoencoders",
+   "year": 2025,
+   "date": "2025-10-27",
+   "authors": "Nathan Paek, Yongyi Zang, Qihui Yang, Randal Leistikow",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "audio-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Sparse autoencoders are trained on the latents of audio autoencoders (the continuous DiffRhythm VAE and the discrete EnCodec and WavTokenizer), and linear maps link SAE features to discretised pitch, amplitude and timbre. This allows controlled manipulation of sound and an analysis of DiffRhythm, a text-to-music model, showing how pitch, timbre and loudness emerge over the course of generation.",
+   "description_zh": "作者在音频自编码器的潜变量上训练稀疏自编码器（连续的 DiffRhythm VAE，以及离散的 EnCodec 和 WavTokenizer），再用线性映射把 SAE 特征与离散化的音高、响度和音色联系起来。由此可以有控制地操纵声音，并分析文本生成音乐模型 DiffRhythm，展示音高、音色和响度在生成过程中如何逐步出现。",
+   "idea_en": "Watch pitch and timbre come into being inside a music generator, step by step.",
+   "idea_zh": "一步步看着音高和音色在音乐生成模型内部成形。",
+   "method": "SAEs on audio-codec latents, linear probes to acoustic attributes, control vectors, and probe traces through DiffRhythm generation.",
+   "method_zh": "在音频编解码器潜变量上训练 SAE，用线性探针对应声学属性，构造控制向量，并追踪 DiffRhythm 生成过程中的探针变化。",
+   "note": "NeurIPS 2025 Mechanistic Interpretability Workshop.",
+   "note_zh": "NeurIPS 2025 机制可解释性研讨会论文。",
+   "keywords": [
+    "music-discovery-type",
+    "sparse autoencoders",
+    "audio latents",
+    "DiffRhythm",
+    "EnCodec",
+    "timbre"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2510.23802",
+    "arxiv": "2510.23802",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2025 Mechanistic Interpretability Workshop",
+    "title": "Learning Interpretable Features in Audio Latent Spaces via Sparse Autoencoders"
+   },
+   "source_url": "https://arxiv.org/abs/2510.23802",
+   "verified": "arxiv abs page + arXiv API 2026-12-21"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2606.10029v1/figures/layer_sweep.png",
+     "kind": "figure",
+     "credit": "Koriagin et al. 2026, arXiv:2606.10029, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2606.10029"
+    }
+   ],
+   "access": "in-silico",
+   "id": "koriagin-2026-tts-sae",
+   "title": "Interpreting and Steering a Text-to-Speech Language Model with Sparse Autoencoders",
+   "year": 2026,
+   "date": "2026-06-08",
+   "authors": "Nikita Koriagin, Georgii Aparin, Nikita Balagansky, Daniil Gavrilov",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "audio-model",
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "BatchTopK sparse autoencoders are trained on the language-model backbone of the CosyVoice3 text-to-speech system, and a modality-aware auto-interpretation pipeline labels each feature by where it fires: in the text prefix, in 1-second speech clips, or both. Features span phonemes, laughter, accent prompts and speaker gender, and steering them is causal: laughter probability rises from 0.02 to 0.79, perceived speaker gender flips, and speech rate changes while the spoken content stays intact.",
+   "description_zh": "作者在文本转语音系统 CosyVoice3 的语言模型主干上训练 BatchTopK 稀疏自编码器，并用一套区分模态的自动解释流程，按特征在哪里被激活（文本前缀、1 秒语音片段或两者）为其打标签。特征涵盖音素、笑声、口音提示和说话人性别；对它们的引导具有因果效力：笑声概率从 0.02 升到 0.79，听感上的说话人性别被翻转，语速改变而说话内容保持不变。",
+   "idea_en": "A voice model has a 'laughter' feature; turn it up and the voice laughs.",
+   "idea_zh": "语音模型里有一个“笑声”特征；把它调高，声音就笑了。",
+   "method": "BatchTopK SAEs on CosyVoice3's LM residual stream, modality-aware auto-interp, and SAE-latent steering evaluated on generated speech.",
+   "method_zh": "在 CosyVoice3 语言模型残差流上训练 BatchTopK SAE，做区分模态的自动解释，并在生成语音上评估 SAE 潜变量引导。",
+   "keywords": [
+    "music-discovery-type",
+    "sparse autoencoders",
+    "text-to-speech",
+    "CosyVoice3",
+    "voice steering"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2606.10029",
+    "arxiv": "2606.10029",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Interpreting and Steering a Text-to-Speech Language Model with Sparse Autoencoders"
+   },
+   "source_url": "https://arxiv.org/abs/2606.10029",
+   "verified": "arxiv abs page + arXiv API 2026-12-21"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2603.02919v2/fig2.png",
+     "kind": "figure",
+     "credit": "Jun et al. 2026, arXiv:2603.02919, Fig. 2",
+     "licence": "CC BY-NC-ND 4.0",
+     "source": "https://arxiv.org/html/2603.02919"
+    }
+   ],
+   "access": "in-silico",
+   "id": "jun-2026-motion-attentive-maps",
+   "title": "Interpretable Motion-Attentive Maps: Spatio-Temporally Localizing Concepts in Video Diffusion Transformers",
+   "year": 2026,
+   "date": "2026-03-03",
+   "authors": "Youngjun Jun, Seil Kang, Woojung Han, Seong Jae Hwang",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Studies how video diffusion transformers turn motion words into moving images. GramCol produces per-frame saliency maps for any text concept, and a motion-feature selection algorithm yields an Interpretable Motion-Attentive Map (IMAP) that localises when and where an object moves, with no gradients or parameter updates; it performs well on motion localisation and zero-shot video semantic segmentation.",
+   "description_zh": "研究视频扩散 Transformer 如何把描述运动的词变成动态画面。GramCol 能为任意文本概念生成逐帧显著性图，运动特征选择算法则得到可解释的运动注意力图（IMAP），在不计算梯度、不更新参数的情况下定位物体何时、何处在运动；该方法在运动定位和零样本视频语义分割上表现出色。",
+   "idea_en": "Find where 'running' lives inside a video generator, frame by frame.",
+   "idea_zh": "在视频生成模型里逐帧找到“奔跑”住在哪里。",
+   "method": "Query–key matching to a text-surrogate token, Gram-matrix-based saliency (GramCol) and selection of motion-sensitive attention features in video DiTs.",
+   "method_zh": "通过查询–键匹配得到文本代理词元，用基于 Gram 矩阵的显著性（GramCol），并在视频 DiT 中挑选对运动敏感的注意力特征。",
+   "note": "CVPR 2026. Localises concepts in a video generator but does not steer them.",
+   "note_zh": "CVPR 2026。在视频生成模型中定位概念，但不做引导。",
+   "keywords": [
+    "video diffusion transformers",
+    "motion concepts",
+    "saliency",
+    "GramCol",
+    "IMAP"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2603.02919",
+    "arxiv": "2603.02919",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "CVPR 2026",
+    "title": "Interpretable Motion-Attentive Maps: Spatio-Temporally Localizing Concepts in Video Diffusion Transformers"
+   },
+   "source_url": "https://arxiv.org/abs/2603.02919",
+   "verified": "arxiv abs page + arXiv API 2026-12-21 (comment: CVPR 2026)"
+  },
+  {
+   "also": [
+    "art"
+   ],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "access": "in-silico",
+   "id": "cole-2025-attention-of-a-kiss",
+   "title": "Attention of a Kiss: Generative Video Attention Maps as Explainable and Creative Material",
+   "year": 2025,
+   "date": "2025-08-30",
+   "authors": "Adam Cole, Mick Grierson",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "An artistic and technical study that extracts and visualises cross-attention maps from the open-source Wan text-to-video diffusion transformer, inspired by early video artists who manipulated analogue video signals. Through exploratory probes and artistic case studies it treats the attention maps both as an analytical window on how the model handles space and time and as raw material for new work.",
+   "description_zh": "这是一项兼具艺术与技术的研究：受早期操纵模拟视频信号的录像艺术家启发，作者从开源文生视频扩散 Transformer Wan 中提取并可视化交叉注意力图。通过探索性实验和艺术案例，他们把注意力图既当作观察模型如何处理时间与空间的分析窗口，也当作创作的原材料。",
+   "idea_en": "The model's attention, not its output, becomes the artwork.",
+   "idea_zh": "成为作品的不是模型的输出，而是它的注意力。",
+   "method": "Per-token, per-step, per-layer and per-head cross-attention extraction from Wan, rendered as video and used in artistic case studies.",
+   "method_zh": "从 Wan 中按词元、步数、层和注意力头提取交叉注意力，渲染成视频并用于艺术案例。",
+   "note": "Workshop paper at XAIxArts 2025 (ACM Creativity & Cognition), expanded as a book-chapter draft for 'Explainable AI for the Arts'. Not openly licensed; no project page found, so the card is typographic.",
+   "note_zh": "XAIxArts 2025（ACM Creativity & Cognition）研讨会论文，后扩写为《Explainable AI for the Arts》一书的章节草稿。非开放许可，未找到项目页面，卡片以文字呈现。",
+   "keywords": [
+    "Wan",
+    "video diffusion",
+    "attention maps",
+    "XAIxArts",
+    "video art"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2509.05323",
+    "arxiv": "2509.05323",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "XAIxArts workshop, ACM Creativity & Cognition 2025",
+    "title": "Attention of a Kiss: Generative Video Attention Maps as Explainable and Creative Material"
+   },
+   "source_url": "https://arxiv.org/abs/2509.05323",
+   "verified": "arxiv abs page + arXiv API 2026-12-21"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "https://github.com/Artalmaz31/DifFRACT",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://opengraph.githubassets.com/fb472cc12e1d748c10011ce8f6441689df071a396345f455d487b2851c4e8c11/Artalmaz31/DifFRACT",
+     "kind": "og",
+     "credit": "Mazur et al., project page",
+     "licence": "© Mazur et al., from the project page",
+     "source": "https://github.com/Artalmaz31/DifFRACT"
+    }
+   ],
+   "access": "in-silico",
+   "id": "mazur-2026-diffract",
+   "title": "DifFRACT: Diffusion Feature Reconstruction and Attribution for Circuit Tracing",
+   "year": 2026,
+   "date": "2026-06-14",
+   "authors": "Artyom Mazur, Nina Konovalova, Aibek Alanov",
+   "field": "neuroaesthetics",
+   "sub": "concepts",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Extends transcoder-based circuit tracing from language models to the multimodal diffusion transformer FLUX.1[schnell], training timestep-conditioned transcoders for the MLP sublayers of its double-stream blocks; they match or slightly beat sparse autoencoders on the sparsity–faithfulness trade-off. Attribution graphs over interpretable features recover the shift from prompt-driven to image-driven computation across denoising steps and explain systematic generation errors; features chosen from the graph fix a colour prior more often than the target feature alone.",
+   "description_zh": "把基于转码器的回路追踪从语言模型扩展到多模态扩散 Transformer FLUX.1[schnell]，为其双流块的 MLP 子层训练以时间步为条件的转码器；在稀疏度与保真度的权衡上，它们与稀疏自编码器持平或略优。基于可解释特征的归因图再现了去噪过程中从“由提示驱动”到“由图像驱动”的转变，并解释了系统性的生成错误；从图中选出的特征比单独的目标特征更常修正颜色先验。",
+   "idea_en": "Trace the wiring of an image generator, not just its parts, and fix its habits by pulling the right wires.",
+   "idea_zh": "不只看图像生成模型的零件，还要追踪它的线路，并拉对线来纠正它的习惯。",
+   "method": "Timestep-conditioned transcoders replacing FLUX MLPs, linearised attribution graphs, and graph-guided feature interventions.",
+   "method_zh": "用以时间步为条件的转码器替换 FLUX 的 MLP，构建线性化归因图，并按图选择特征做干预。",
+   "note": "NeurIPS 2026 (per arXiv comment). FLUX.1[dev] reproduces the results and SD3.5-medium reproduces them in direction. Card uses the repository image.",
+   "note_zh": "NeurIPS 2026（据 arXiv 备注）。FLUX.1[dev] 复现了结果，SD3.5-medium 在方向上复现。卡片使用代码库图片。",
+   "keywords": [
+    "music-discovery-type",
+    "circuit tracing",
+    "transcoders",
+    "FLUX",
+    "attribution graphs"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2606.15796",
+    "arxiv": "2606.15796",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2026",
+    "title": "DifFRACT: Diffusion Feature Reconstruction and Attribution for Circuit Tracing"
+   },
+   "source_url": "https://github.com/Artalmaz31/DifFRACT",
+   "verified": "arxiv abs page + arXiv API 2026-12-21 (comment: NeurIPS 2026 main track)"
+  },
+  {
+   "also": [],
+   "groups": [
+    "bau-lab"
+   ],
+   "code_url": "https://github.com/davidbau/rewriting",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://github.com/davidbau/rewriting/raw/master/images/horse-hat-edit.gif",
+     "kind": "og",
+     "credit": "Bau et al., project page",
+     "licence": "© Bau et al., from the project page",
+     "source": "https://github.com/davidbau/rewriting"
+    }
+   ],
+   "access": "in-silico",
+   "id": "bau-2020-rewriting",
+   "title": "Rewriting a Deep Generative Model",
+   "year": 2020,
+   "date": "2020-07-30",
+   "authors": "David Bau, Steven Liu, Tongzhou Wang, Jun-Yan Zhu, … Antonio Torralba",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "description": "Introduces the problem of changing a specific rule encoded in a generative model, such as what a horse's head or a church's dome looks like, by treating a layer as a linear associative memory and editing one entry of it. A user interface lets people copy, paste and context-click to change the model's rules interactively, and on several datasets the method beats ordinary fine-tuning and edit-transfer baselines.",
+   "description_zh": "提出一个新问题：改写生成模型中编码的某条具体规则，例如马头或教堂穹顶长什么样。作者把网络中的一层看作线性联想记忆，只修改其中一个条目。配套界面让用户以复制、粘贴、点选上下文的方式交互式地改写模型规则；在多个数据集上，该方法优于普通微调和编辑迁移基线。",
+   "idea_en": "Don't edit one image; edit the model's rule, so every image it makes follows the new rule.",
+   "idea_zh": "不是编辑一张图，而是改写模型的规则，让它此后生成的每张图都遵循新规则。",
+   "method": "Constrained low-rank update of one convolutional layer viewed as a key–value associative memory in StyleGAN2.",
+   "method_zh": "把 StyleGAN2 的一个卷积层视为键–值联想记忆，对其做受约束的低秩更新。",
+   "keywords": [
+    "music-discovery-type",
+    "model rewriting",
+    "associative memory",
+    "StyleGAN2",
+    "model editing"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2007.15646",
+    "arxiv": "2007.15646",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ECCV 2020",
+    "title": "Rewriting a Deep Generative Model"
+   },
+   "source_url": "https://github.com/davidbau/rewriting",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=i2_-zNqtEPk",
+    "credit": "David Bau"
+   },
+   "note": "The project site rewriting.csail.mit.edu timed out on 2026-12-21; the repository and the authors' video are used instead.",
+   "note_zh": "项目网站 rewriting.csail.mit.edu 在 2026-12-21 访问超时，因此改用代码库和作者视频。",
+   "verified": "arxiv abs page + arXiv API 2026-12-21 (comment: ECCV 2020 oral)"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "https://github.com/genforce/interfacegan",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://genforce.github.io/interfacegan/assets/teaser.jpg",
+     "kind": "og",
+     "credit": "GenForce (Shen et al.), project page",
+     "licence": "© GenForce (Shen et al.), from the project page",
+     "source": "https://genforce.github.io/interfacegan/"
+    }
+   ],
+   "access": "in-silico",
+   "id": "shen-2020-interfacegan",
+   "title": "Interpreting the Latent Space of GANs for Semantic Face Editing",
+   "year": 2020,
+   "date": "2019-07-25",
+   "authors": "Yujun Shen, Jinjin Gu, Xiaoou Tang, Bolei Zhou",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "InterFaceGAN finds that the latent code of well-trained face GANs becomes a disentangled representation after linear transformations, so attributes such as gender, age, expression, eyeglasses and pose correspond to separating hyperplanes. Moving along their normals edits faces, subspace projection decouples entangled attributes, and the same directions can fix GAN artefacts and edit real photos when combined with GAN inversion.",
+   "description_zh": "InterFaceGAN 发现，训练良好的人脸 GAN 的潜码在线性变换后就是解耦的表征，性别、年龄、表情、眼镜和姿态等属性各自对应一个分隔超平面。沿超平面的法向移动即可编辑人脸，子空间投影能把纠缠的属性分开；这些方向还能修复 GAN 的瑕疵，并结合 GAN 反演来编辑真实照片。",
+   "idea_en": "An attribute is a direction: cross the line and the face gets older.",
+   "idea_zh": "属性就是一个方向：越过那条线，脸就变老了。",
+   "method": "Linear SVMs on latent codes labelled by attribute classifiers; edits along hyperplane normals with conditional subspace projection.",
+   "method_zh": "在由属性分类器标注的潜码上训练线性 SVM，沿超平面法向编辑，并用条件子空间投影去耦。",
+   "keywords": [
+    "music-discovery-type",
+    "InterFaceGAN",
+    "latent directions",
+    "face editing",
+    "PGGAN",
+    "StyleGAN"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/1907.10786",
+    "arxiv": "1907.10786",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "CVPR 2020",
+    "title": "Interpreting the Latent Space of GANs for Semantic Face Editing"
+   },
+   "source_url": "https://genforce.github.io/interfacegan/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=uoftpl3Bj6w",
+    "credit": "Damon Shen (Yujun Shen)"
+   },
+   "verified": "arxiv abs page + arXiv API 2026-12-21 (comment: CVPR 2020 camera-ready)"
+  },
+  {
+   "also": [],
+   "groups": [
+    "bau-lab"
+   ],
+   "code_url": "https://github.com/rohitgandikota/sliders",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://sliders.baulab.info/images/paper/main.png",
+     "kind": "og",
+     "credit": "Gandikota et al. (Bau Lab), project page",
+     "licence": "© Gandikota et al. (Bau Lab), from the project page",
+     "source": "https://sliders.baulab.info/"
+    }
+   ],
+   "access": "in-silico",
+   "id": "gandikota-2023-concept-sliders",
+   "title": "Concept Sliders: LoRA Adaptors for Precise Control in Diffusion Models",
+   "year": 2024,
+   "date": "2023-11-20",
+   "authors": "Rohit Gandikota, Joanna Materzynska, Tingrui Zhou, Antonio Torralba, … David Bau",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "description": "A concept slider is a low-rank parameter direction in a diffusion model that changes one attribute while minimising interference with others, created from a few prompts or sample images. Sliders for weather, age, styles and expressions can be composed and continuously adjusted, can transfer StyleGAN latents for visual concepts that are hard to describe in words, and help repair object deformations and distorted hands in Stable Diffusion XL.",
+   "description_zh": "概念滑杆是扩散模型中的一个低秩参数方向，只改变一种属性，同时尽量不干扰其他属性；只需几条提示词或几张示例图就能创建。天气、年龄、风格、表情等滑杆可以组合并连续调节，可以把 StyleGAN 的潜变量迁移过来以表达难以用语言描述的视觉概念，还能帮助修复 Stable Diffusion XL 中的物体变形和畸形的手。",
+   "idea_en": "Give every concept a slider, and slide.",
+   "idea_zh": "给每个概念一个滑杆，然后滑动它。",
+   "method": "LoRA adaptors trained with a guided score objective (or image pairs) so that the adaptor scale moves generation along one concept.",
+   "method_zh": "用引导式得分目标（或图像对）训练 LoRA 适配器，使适配器强度沿某一概念推动生成。",
+   "note": "Sliders are trained from prompts the user chooses, not discovered; SliderSpace (gandikota-2025-sliderspace) is the discovery follow-up.",
+   "note_zh": "滑杆是根据用户选定的提示词训练出来的，而不是自动发现的；后续的 SliderSpace（gandikota-2025-sliderspace）才是“发现”版本。",
+   "keywords": [
+    "Concept Sliders",
+    "LoRA",
+    "Stable Diffusion XL",
+    "controllable generation"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2311.12092",
+    "arxiv": "2311.12092",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ECCV 2024",
+    "title": "Concept Sliders: LoRA Adaptors for Precise Control in Diffusion Models"
+   },
+   "source_url": "https://sliders.baulab.info/",
+   "verified": "arxiv abs page + arXiv API 2026-12-21; venue from project page"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "https://github.com/cywinski/SAeUron",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2501.18052v3/teaser.png",
+     "kind": "figure",
+     "credit": "Cywiński & Deja 2025, arXiv:2501.18052, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2501.18052"
+    }
+   ],
+   "access": "in-silico",
+   "id": "cywinski-2025-saeuron",
+   "title": "SAeUron: Interpretable Concept Unlearning in Diffusion Models with Sparse Autoencoders",
+   "year": 2025,
+   "date": "2025-01-29",
+   "authors": "Bartosz Cywiński, Kamil Deja",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Sparse autoencoders trained without supervision on activations from many denoising timesteps of a text-to-image diffusion model capture sparse, interpretable features for specific concepts and styles. Selecting and blocking those features removes unwanted content: SAeUron outperforms existing methods on the UnlearnCanvas benchmark for concept and style unlearning, removes nudity on I2P, removes several concepts at once with a single SAE, and resists adversarial attacks.",
+   "description_zh": "在文生图扩散模型多个去噪时间步的激活上无监督地训练稀疏自编码器，可以得到对应具体概念与风格的稀疏、可解释特征。选中并屏蔽这些特征即可去除不想要的内容：SAeUron 在 UnlearnCanvas 的概念与风格遗忘基准上超过现有方法，在 I2P 上有效去除裸露内容，一个 SAE 就能同时去除多个概念，并能抵御对抗攻击。",
+   "idea_en": "To make a model forget a style, find its features and switch them off.",
+   "idea_zh": "想让模型忘掉一种风格，就找到对应的特征并把它关掉。",
+   "method": "SAEs on cross-attention block activations of Stable Diffusion across timesteps, importance-scored feature selection and inference-time ablation.",
+   "method_zh": "在 Stable Diffusion 各时间步的交叉注意力块激活上训练 SAE，按重要性评分选择特征，并在推理时消融。",
+   "note": "Framed as safety (unlearning), but the same features include painting styles such as 'Cartoon', usable for aesthetic control.",
+   "note_zh": "论文以安全（遗忘）为目标，但同一批特征里也有“卡通”之类的绘画风格，可用于美学控制。",
+   "keywords": [
+    "music-discovery-type",
+    "sparse autoencoders",
+    "concept unlearning",
+    "style",
+    "UnlearnCanvas"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2501.18052",
+    "arxiv": "2501.18052",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2025 (PMLR 267)",
+    "title": "SAeUron: Interpretable Concept Unlearning in Diffusion Models with Sparse Autoencoders"
+   },
+   "source_url": "https://proceedings.mlr.press/v267/cywinski25a.html",
+   "verified": "arxiv abs page + arXiv API 2026-12-21; PMLR v267 page 2026-12-21"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "https://github.com/kim-dahye/steerers",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://steerers.github.io/static/images/main.png",
+     "kind": "og",
+     "credit": "Kim & Ghadiyaram, project page",
+     "licence": "© Kim & Ghadiyaram, from the project page",
+     "source": "https://steerers.github.io/"
+    }
+   ],
+   "access": "in-silico",
+   "id": "kim-2025-concept-steerers",
+   "title": "Concept Steerers: Leveraging K-Sparse Autoencoders for Test-Time Controllable Generations",
+   "year": 2025,
+   "date": "2025-01-31",
+   "authors": "Dahye Kim, Deepti Ghadiyaram",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model",
+    "multimodal-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A k-sparse autoencoder trained on the text embeddings of a diffusion model reveals interpretable monosemantic concepts that can push generation away from or towards a concept (for example nudity) or introduce a new one (for example a photographic style), all at test time. It needs no retraining or LoRA adapters, improves unsafe-concept removal by 20.01%, works for style manipulation and is about 5x faster than the previous state of the art.",
+   "description_zh": "在扩散模型的文本嵌入上训练 k-稀疏自编码器，可以找到可解释的单义概念，并在测试时用它们把生成推离或推向某个概念（例如裸露），或者加入新的概念（例如某种摄影风格）。该方法无需重新训练，也不需要 LoRA 适配器，不安全概念去除效果提升 20.01%，能够操纵风格，速度约为此前最佳方法的 5 倍。",
+   "idea_en": "Steer the image from the words' side: a sparse dictionary of what the prompt really means.",
+   "idea_zh": "从文字那一侧引导图像：为提示词的真实含义建一本稀疏词典。",
+   "method": "k-SAE on text-encoder embeddings; scaled feature directions added at inference to steer Stable Diffusion and FLUX.",
+   "method_zh": "在文本编码器嵌入上训练 k-SAE，推理时加上按比例缩放的特征方向来引导 Stable Diffusion 和 FLUX。",
+   "keywords": [
+    "music-discovery-type",
+    "k-sparse autoencoders",
+    "test-time steering",
+    "style manipulation",
+    "FLUX"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2501.19066",
+    "arxiv": "2501.19066",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Concept Steerers: Leveraging K-Sparse Autoencoders for Test-Time Controllable Generations"
+   },
+   "source_url": "https://steerers.github.io/",
+   "verified": "arxiv abs page + arXiv API 2026-12-21; project page"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2504.04479v1/spectrogram_bright.png",
+     "kind": "figure",
+     "credit": "Facchiano et al. 2025, arXiv:2504.04479, Fig. 9c",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2504.04479"
+    }
+   ],
+   "access": "in-silico",
+   "id": "facchiano-2025-activation-patching-music",
+   "title": "Activation Patching for Interpretable Steering in Music Generation",
+   "year": 2025,
+   "date": "2025-04-06",
+   "authors": "Simone Facchiano, Giorgio Strano, Donato Crisostomi, Irene Tallini, … et al.",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "audio-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Presented as the first study of latent direction vectors in large audio models for continuous control of musical attributes. Steering vectors for binary concepts such as tempo (fast vs. slow) and timbre (bright vs. dark) are computed by difference in means on curated prompt sets in MusicGen, then scaled and injected into intermediate activations to modulate the trait while preserving audio quality; the authors compare injection strategies and find the most influential layers.",
+   "description_zh": "作者称这是首个在大型音频模型中研究潜在方向向量、用以连续控制音乐属性的工作。他们在 MusicGen 上用精选提示集的均值差，为速度（快/慢）和音色（明亮/暗淡）等二元概念计算引导向量，再按比例注入中间激活，在保持音质的同时调节这些特征；论文比较了不同的注入策略，并找出影响最大的层。",
+   "idea_en": "'Brighter' and 'faster' are directions inside a music model you can dial.",
+   "idea_zh": "“更明亮”和“更快”是音乐模型内部可以拧动的方向。",
+   "method": "DiffMean steering vectors from contrasting prompt sets, injected per layer into MusicGen's residual stream with a scaling coefficient.",
+   "method_zh": "用对比提示集的均值差得到引导向量，按系数逐层注入 MusicGen 残差流。",
+   "keywords": [
+    "music-discovery-type",
+    "MusicGen",
+    "steering vectors",
+    "tempo",
+    "timbre",
+    "difference in means"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2504.04479",
+    "arxiv": "2504.04479",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Activation Patching for Interpretable Steering in Music Generation"
+   },
+   "source_url": "https://arxiv.org/abs/2504.04479",
+   "verified": "arxiv abs page + arXiv API 2026-12-21"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2506.10225v2/Jaccard.png",
+     "kind": "figure",
+     "credit": "Narashiman et al. 2025, arXiv:2506.10225, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2506.10225"
+    }
+   ],
+   "access": "in-silico",
+   "id": "narashiman-2025-genre-steering",
+   "title": "Genre Controlled Music Generation via Activation Steering",
+   "year": 2025,
+   "date": "2025-06-11",
+   "authors": "Swathi Narashiman, Pranay Mathur, Dipanshu Panda, Jayden Koshy Joe, … et al.",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "audio-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Achieves fine-grained genre control of MusicGen at inference time by steering its residual stream with the weights of a linear probe trained on it, aiming at precise blending of diverse musical elements. The authors frame activation steering as a human-controllable interaction for co-creative music generation and publish audio samples.",
+   "description_zh": "作者在 MusicGen 的残差流上训练线性探针，再用探针权重在推理时引导残差流，实现对流派的细粒度控制，目标是精确地融合多种音乐元素。他们把激活引导看作一种人可以掌控的交互方式，用于人机共创的音乐生成，并公开了音频样例。",
+   "idea_en": "A genre classifier inside the model doubles as a genre dial.",
+   "idea_zh": "模型内部的流派分类器，同时也是一个流派旋钮。",
+   "method": "Linear probes for genre on MusicGen residual activations; probe weights added as steering vectors at inference.",
+   "method_zh": "在 MusicGen 残差激活上训练流派线性探针，推理时把探针权重作为引导向量加入。",
+   "note": "An earlier version was titled 'Fine-Grained control over Music Generation with Activation Steering'. The only figure is a similarity matrix.",
+   "note_zh": "早期版本题为《Fine-Grained control over Music Generation with Activation Steering》。论文唯一的插图是相似度矩阵。",
+   "keywords": [
+    "music-discovery-type",
+    "MusicGen",
+    "genre control",
+    "linear probes",
+    "co-creative music"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2506.10225",
+    "arxiv": "2506.10225",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Genre Controlled Music Generation via Activation Steering"
+   },
+   "source_url": "https://arxiv.org/abs/2506.10225",
+   "verified": "arxiv abs page + arXiv API 2026-12-21"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "https://github.com/astradzhao/music-rfm",
+   "demo_url": "https://musicrfm.github.io/controllable-music-rfm/",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2510.19127v2/figs/single_dir_metrics.png",
+     "kind": "figure",
+     "credit": "Zhao et al. 2025, arXiv:2510.19127, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2510.19127"
+    }
+   ],
+   "access": "in-silico",
+   "id": "zhao-2025-musicrfm",
+   "title": "Steering Autoregressive Music Generation with Recursive Feature Machines",
+   "year": 2025,
+   "date": "2025-10-21",
+   "authors": "Daniel Zhao, Daniel Beaglehole, Taylor Berg-Kirkpatrick, Julian McAuley, … et al.",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "audio-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "MusicRFM adapts Recursive Feature Machines to find interpretable 'concept directions' for musical attributes such as notes and chords in MusicGen's hidden states, then injects them back during generation, with time-varying schedules and several properties enforced at once. It raises the accuracy of generating a target note from 0.23 to 0.82 while text-prompt adherence stays within about 0.02 of the unsteered model.",
+   "description_zh": "MusicRFM 借助递归特征机（Recursive Feature Machines）在 MusicGen 的隐藏状态中找到对应音符、和弦等音乐属性的可解释“概念方向”，并在生成时把它们注入回去，支持随时间变化的调度和同时施加多个属性。它把生成目标音符的准确率从 0.23 提高到 0.82，而对文本提示的遵从度与未引导时相差约 0.02 以内。",
+   "idea_en": "Find the direction for 'C sharp' in a music model, then play the model like an instrument.",
+   "idea_zh": "在音乐模型里找到“升 C”的方向，然后像演奏乐器一样演奏这个模型。",
+   "method": "Lightweight RFM probes on MusicGen hidden states yield concept directions injected at inference without per-step optimisation.",
+   "method_zh": "在 MusicGen 隐藏状态上训练轻量 RFM 探针得到概念方向，推理时直接注入，无需逐步优化。",
+   "keywords": [
+    "music-discovery-type",
+    "MusicRFM",
+    "Recursive Feature Machines",
+    "MusicGen",
+    "note control"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2510.19127",
+    "arxiv": "2510.19127",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICLR 2026",
+    "title": "Steering Autoregressive Music Generation with Recursive Feature Machines"
+   },
+   "source_url": "https://iclr.cc/virtual/2026/poster/10009852",
+   "verified": "arxiv abs page + arXiv API 2026-12-21; ICLR 2026 poster page 2026-12-21"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2602.11910v3/teaser11.png",
+     "kind": "figure",
+     "credit": "Staniszewski et al. 2026, arXiv:2602.11910, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2602.11910"
+    }
+   ],
+   "access": "in-silico",
+   "id": "staniszewski-2026-tada",
+   "title": "TADA! Tuning Audio Diffusion Models through Activation Steering",
+   "year": 2026,
+   "date": "2026-02-12",
+   "authors": "Łukasz Staniszewski, Katarzyna Zaleska, Mateusz Modrzejewski, Kamil Deja",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "audio-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Activation patching shows that recent audio diffusion models have a semantic bottleneck: a small, shared set of consecutive attention layers controls distinct musical concepts such as specific instruments, vocals or genres. Comparing activation steering with prompt-level, score-space and weight-space interventions on a new benchmark with an extensive user study, the authors find that localised activation steering sets a new state of the art for audio concept modulation.",
+   "description_zh": "激活修补实验表明，近期的音频扩散模型存在语义瓶颈：少数几层相邻的共享注意力层控制着不同的音乐概念，例如特定乐器、人声或流派。作者在新基准上比较了激活引导与提示词层面、得分空间和权重空间的干预，并做了大规模用户研究，发现局部化的激活引导在音频概念调节上达到新的最佳水平。",
+   "idea_en": "In a music diffusion model, 'add a saxophone' lives in a few layers; steer only there.",
+   "idea_zh": "在音乐扩散模型中，“加一支萨克斯”只住在几层里；只在那里引导就够了。",
+   "method": "Activation patching to localise concept layers in audio diffusion transformers, then layer-local steering compared with other intervention families.",
+   "method_zh": "用激活修补定位音频扩散 Transformer 中的概念层，再做局部层引导，并与其他干预方式比较。",
+   "keywords": [
+    "music-discovery-type",
+    "audio diffusion",
+    "activation patching",
+    "activation steering",
+    "instruments",
+    "genre"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2602.11910",
+    "arxiv": "2602.11910",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "TADA! Tuning Audio Diffusion Models through Activation Steering"
+   },
+   "source_url": "https://arxiv.org/abs/2602.11910",
+   "verified": "arxiv abs page + arXiv API 2026-12-21"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "https://jpocwiar.github.io/MI-MIDIv2-Demo/",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2610.32007v1/cross_metric_effects.png",
+     "kind": "figure",
+     "credit": "Poćwiardowski & Modrzejewski 2026, arXiv:2610.32007, Fig. 5",
+     "licence": "CC BY-NC-SA 4.0",
+     "source": "https://arxiv.org/html/2610.32007"
+    }
+   ],
+   "access": "in-silico",
+   "id": "pocwiardowski-2026-mi-midi-2",
+   "title": "MI-MIDI 2: From Observation to Control with Sparse Autoencoders in Text-to-MIDI Generation",
+   "year": 2026,
+   "date": "2026-10-23",
+   "authors": "Jakub Poćwiardowski, Mateusz Modrzejewski",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "audio-model",
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "An end-to-end protocol for discovering sparse-autoencoder features in text-to-MIDI generators (text2midi and MIDI-LLM) and testing whether their interpretations predict control, with controls for note density, matched inactive excerpts and permutation calibration. A feature whose description names a synth-lead program introduces that program in a prespecified confirmation and a replication on new prompts; features chosen by density-adjusted correlations shift their target metric slightly as a family, while those chosen by raw correlations do not.",
+   "description_zh": "这是一套端到端的流程：在文本生成 MIDI 的模型（text2midi 和 MIDI-LLM）中发现稀疏自编码器特征，并检验对特征的解释能否预测控制效果，同时设置了音符密度校正、匹配的未激活片段和置换校准等对照。一个描述为“合成器主音”音色的特征，在预先设定的确认实验和新提示的复现实验中都引入了该音色；按密度校正相关性选出的特征整体上让目标指标略有偏移，而按原始相关性选出的特征则没有。",
+   "idea_en": "An honest test of the Music Discovery promise: which named features actually steer the music?",
+   "idea_zh": "对“音乐发现”这一承诺的严格检验：哪些被命名的特征真的能引导音乐？",
+   "method": "SAEs on text-to-MIDI transformers, correlation- and description-based candidate selection, then controlled interventions measured in generated MIDI.",
+   "method_zh": "在文本生成 MIDI 的 Transformer 上训练 SAE，基于相关性和描述筛选候选特征，再做受控干预并在生成的 MIDI 中测量效果。",
+   "note": "A useful corrective: observation-based labels predict control only weakly. An atlas with MIDI, piano-roll and audio examples accompanies the paper.",
+   "note_zh": "一个有益的纠偏：基于观察的标签对控制效果的预测力很弱。论文附有包含 MIDI、钢琴卷帘和音频示例的特征图集。",
+   "keywords": [
+    "music-discovery-type",
+    "sparse autoencoders",
+    "text-to-MIDI",
+    "symbolic music",
+    "steering evaluation"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2610.32007",
+    "arxiv": "2610.32007",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "MI-MIDI 2: From Observation to Control with Sparse Autoencoders in Text-to-MIDI Generation"
+   },
+   "source_url": "https://arxiv.org/abs/2610.32007",
+   "verified": "arxiv abs page + arXiv API 2026-12-21"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "https://jiahaozhang-public.github.io/d-scope/",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "access": "in-silico",
+   "id": "xu-2026-d-scope",
+   "title": "D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders",
+   "year": 2026,
+   "date": "2026-09-30",
+   "authors": "Xinyue Xu, Jiahao Zhang, Lijie Hu, Peter Hase, … et al.",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "D-Scope connects interpreting sparse-autoencoder features in diffusion transformers to using them for control: it averages SigLIP 2 embeddings of each feature's most active image patches into visual centroids, retrieves features by matching text against them, and tests their decoder directions with spatially masked interventions. Across 150 SAEs in two model families and five layers, and a benchmark of 100 target concepts in ten contexts each, high reconstruction fidelity coexists with low dictionary use, and contrastive retrieval gives larger regional gains than direct retrieval.",
+   "description_zh": "D-Scope 把“解释扩散 Transformer 中的稀疏自编码器特征”与“用它们来控制生成”连接起来：它把每个特征最强激活图像块的 SigLIP 2 嵌入平均成视觉质心，用文本与质心匹配来检索特征，再用空间掩码干预检验其解码方向。在两个模型家族、五个层位的 150 个 SAE，以及包含 100 个目标概念（各有十种语境）的基准上，高重建保真度与低字典利用率可以同时存在；对比检索比直接检索带来更大的区域增益。",
+   "idea_en": "An interpretable feature is only useful if it steers; D-Scope checks both with the same visual evidence.",
+   "idea_zh": "可解释的特征只有能用来引导才有用；D-Scope 用同一份视觉证据同时检验两者。",
+   "method": "Visual-centroid retrieval of SAE features in DiTs via SigLIP 2, and masked decoder-direction interventions at varying strengths.",
+   "method_zh": "用 SigLIP 2 视觉质心检索 DiT 中的 SAE 特征，并以不同强度做掩码解码方向干预。",
+   "note": "Not openly licensed; the demo page loads but exposes no image. Card is typographic.",
+   "note_zh": "非开放许可；演示页面可以访问，但没有可用图片。卡片以文字呈现。",
+   "keywords": [
+    "music-discovery-type",
+    "sparse autoencoders",
+    "diffusion transformers",
+    "SigLIP 2",
+    "feature retrieval"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2609.39625",
+    "arxiv": "2609.39625",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders"
+   },
+   "source_url": "https://jiahaozhang-public.github.io/d-scope/",
+   "verified": "arxiv abs page + arXiv API 2026-12-21; demo page 2026-12-21"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [],
+   "access": "in-silico",
+   "id": "du-2026-tts-emotion-sae",
+   "title": "Sparse Autoencoders for Interpretable Emotion Control in Text-to-Speech",
+   "year": 2026,
+   "date": "2026-05-31",
+   "authors": "Hongfei Du, Jiacheng Shi, Sidi Lu, Gang Zhou, … et al.",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "audio-model",
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "Sparse autoencoders on the semantic hidden states of LLM-based text-to-speech models show that emotional variation is spread across many sparse latent features, but intervening on a small subset gives interpretable control. A feature-level intervention framework induces or suppresses emotions in both directions without changing the backbone, distinct features track specific acoustic attributes such as pitch, and the method matches or beats global steering and existing TTS baselines.",
+   "description_zh": "在基于大语言模型的文本转语音模型的语义隐藏状态上训练稀疏自编码器后发现，情绪变化分布在许多稀疏潜在特征上，但只干预其中一小部分就能实现可解释的控制。作者提出特征级干预框架，在不改动主干参数的情况下双向地诱发或抑制情绪；不同特征分别对应音高等具体声学属性；该方法与全局引导和现有 TTS 基线相当或更好。",
+   "idea_en": "An emotion in a synthetic voice is a chord of small features, not one big switch.",
+   "idea_zh": "合成语音中的情绪是由许多小特征组成的和弦，而不是一个大开关。",
+   "method": "SAEs on LLM-TTS hidden states, emotion-selectivity ranking of latents, and sparse feature interventions.",
+   "method_zh": "在 LLM-TTS 隐藏状态上训练 SAE，按情绪选择性给潜变量排序，并做稀疏特征干预。",
+   "note": "ICML 2026 (per arXiv comment). Not openly licensed and no project page found; card is typographic.",
+   "note_zh": "ICML 2026（据 arXiv 备注）。非开放许可，也未找到项目页面，卡片以文字呈现。",
+   "keywords": [
+    "music-discovery-type",
+    "sparse autoencoders",
+    "text-to-speech",
+    "emotion control",
+    "voice"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2606.01479",
+    "arxiv": "2606.01479",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ICML 2026",
+    "title": "Sparse Autoencoders for Interpretable Emotion Control in Text-to-Speech"
+   },
+   "source_url": "https://arxiv.org/abs/2606.01479",
+   "verified": "arxiv abs page + arXiv API 2026-12-21 (comment: ICML 2026)"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "https://emosteer-tts-demo.pages.dev/",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://emosteer-tts-demo.pages.dev/imgs/figure-framework.png",
+     "kind": "og",
+     "credit": "Xie et al., project page",
+     "licence": "© Xie et al., from the project page",
+     "source": "https://emosteer-tts-demo.pages.dev/"
+    }
+   ],
+   "access": "in-silico",
+   "id": "xie-2025-emosteer-tts",
+   "title": "EmoSteer-TTS: Fine-Grained and Training-Free Emotion-Controllable Text-to-Speech via Activation Steering",
+   "year": 2025,
+   "date": "2025-08-05",
+   "authors": "Tianxin Xie, Shan Yang, Chenxing Li, Dong Yu, … Li Liu",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "audio-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "The authors observe that modifying a subset of internal activations in a flow-matching text-to-speech model changes the emotional tone of the speech, and build a training-free method of activation extraction, emotional-token search and inference-time steering that gives continuous control over emotion (conversion, interpolation and erasure). It plugs into pretrained models such as F5-TTS, CosyVoice2 and E2-TTS and uses a curated emotional speech dataset with diverse speakers to derive the steering vectors.",
+   "description_zh": "作者发现，修改流匹配文本转语音模型中的一部分内部激活，就能改变语音的情绪色彩。他们据此构建了一种无需训练的方法，包括激活提取、情绪词元搜索和推理时引导，实现对情绪的连续控制（转换、插值和消除）。该方法可接入 F5-TTS、CosyVoice2、E2-TTS 等预训练模型，并用一个说话人多样的情绪语音数据集来推导引导向量。",
+   "idea_en": "Slide a voice from calm to sad to angry without retraining anything.",
+   "idea_zh": "不重新训练任何东西，就能把一个声音从平静滑向悲伤再滑向愤怒。",
+   "method": "Emotion steering vectors from activation differences in flow-matching TTS transformers, applied to selected tokens at inference.",
+   "method_zh": "从流匹配 TTS Transformer 的激活差中得到情绪引导向量，在推理时作用于选中的词元。",
+   "keywords": [
+    "music-discovery-type",
+    "text-to-speech",
+    "activation steering",
+    "emotion",
+    "F5-TTS",
+    "CosyVoice2"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2508.03543",
+    "arxiv": "2508.03543",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "EmoSteer-TTS: Fine-Grained and Training-Free Emotion-Controllable Text-to-Speech via Activation Steering"
+   },
+   "source_url": "https://emosteer-tts-demo.pages.dev/",
+   "verified": "arxiv abs page + arXiv API 2026-12-21; demo page 2026-12-21"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "https://github.com/HiDream-ai/EraseSAE",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://opengraph.githubassets.com/08957dae9d9ce6d820e79e406b274b46387b5903a671223e0e71981612eea0f6/HiDream-ai/EraseSAE",
+     "kind": "og",
+     "credit": "Wang et al. (HiDream-ai), project page",
+     "licence": "© Wang et al. (HiDream-ai), from the project page",
+     "source": "https://github.com/HiDream-ai/EraseSAE"
+    }
+   ],
+   "access": "in-silico",
+   "id": "wang-2026-erasesae",
+   "title": "EraseSAE: Surgical Concept Erasure in Text-to-Video Diffusion Models via Sparse Autoencoders",
+   "year": 2026,
+   "date": "2026-09-03",
+   "authors": "Xinghao Wang, Dong Li, Wei Yu, Yingwei Pan, … et al.",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "A Partitioned Convolutional Sparse Autoencoder decomposes the dense spatio-temporal activations of DiT-based text-to-video diffusion models into disentangled, interpretable features while keeping them coherent over time. Contrasting activations from paired prompts isolates concept-specific feature kernels, and timestep-resolved spatio-temporal masks confine erasure to where the concept appears; on CogVideoX-5B and HunyuanVideo the method removes target concepts precisely with little quality loss.",
+   "description_zh": "分区卷积稀疏自编码器把基于 DiT 的文生视频扩散模型中稠密的时空激活分解为解耦、可解释的特征，同时保持其时间上的连贯性。通过对比成对提示的激活，可以分离出特定概念的特征核；再用随时间步变化的时空掩码把擦除限制在概念出现的区域。在 CogVideoX-5B 和 HunyuanVideo 上，该方法能精确去除目标概念，画质损失很小。",
+   "idea_en": "The first dictionary of features inside a video generator, used as a scalpel.",
+   "idea_zh": "视频生成模型内部的第一本特征词典，被用作手术刀。",
+   "method": "Partitioned convolutional SAEs on video-DiT activations, contrastive attribution to concept kernels, and masked erasure at inference.",
+   "method_zh": "在视频 DiT 激活上训练分区卷积 SAE，用对比归因找到概念特征核，并在推理时做掩码擦除。",
+   "note": "ECCV 2026 (per arXiv comment). Aimed at safety and copyright, but it is the clearest SAE decomposition of a video generator found. Card uses the repository image.",
+   "note_zh": "ECCV 2026（据 arXiv 备注）。目标是安全与版权，但这是目前找到的对视频生成模型最清晰的 SAE 分解。卡片使用代码库图片。",
+   "keywords": [
+    "music-discovery-type",
+    "sparse autoencoders",
+    "text-to-video",
+    "CogVideoX",
+    "HunyuanVideo",
+    "concept erasure"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2609.03629",
+    "arxiv": "2609.03629",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "ECCV 2026",
+    "title": "EraseSAE: Surgical Concept Erasure in Text-to-Video Diffusion Models via Sparse Autoencoders"
+   },
+   "source_url": "https://github.com/HiDream-ai/EraseSAE",
+   "verified": "arxiv abs page + arXiv API 2026-12-21 (comment: ECCV 2026)"
+  },
+  {
+   "also": [],
+   "groups": [],
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2606.04775v1/fig_concept.png",
+     "kind": "figure",
+     "credit": "Hong et al. 2026, arXiv:2606.04775, Fig. 3",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2606.04775"
+    },
+    {
+     "url": "https://arxiv.org/html/2606.04775v1/front_fig_v2.png",
+     "kind": "figure",
+     "credit": "Hong et al. 2026, arXiv:2606.04775, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2606.04775"
+    }
+   ],
+   "access": "in-silico",
+   "id": "hong-2026-la-lqr",
+   "title": "Activation Steering of Video Generation Models via Reduced-Order Linear Optimal Control",
+   "year": 2026,
+   "date": "2026-06-03",
+   "authors": "Jihoon Hong, Alice Chan, Qiyue Dai, Julian Skifstad, … Glen Chou",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "description": "LA-LQR treats text-to-video inference as a dynamical system and computes closed-loop feedback that steers activations toward desired feature setpoints while penalising unnecessary perturbation. Activations are projected onto a low-dimensional subspace derived from contrastive prompt pairs, local linear dynamics are fitted there, and a latent LQR gives timestep- and layer-specific steering signals; on concept-steering and video-safety benchmarks it reduces unsafe generations while preserving prompt fidelity and visual quality.",
+   "description_zh": "LA-LQR 把文生视频推理看作一个动力系统，计算闭环反馈，把激活引向期望的特征设定点，同时惩罚不必要的扰动。激活被投影到由对比提示对得到的低维子空间，在其中拟合局部线性动力学，再求解潜空间 LQR，得到按时间步和层区分的引导信号；在概念引导和视频安全基准上，它减少了不安全的生成，同时保持提示遵从度和画质。",
+   "idea_en": "Steer a video generator like a control engineer steers a plane: gently, and with feedback.",
+   "idea_zh": "像控制工程师驾驶飞机那样引导视频生成模型：轻柔，而且带反馈。",
+   "method": "Contrastive-prompt subspace, fitted local linear dynamics, and a latent linear-quadratic regulator for activation steering in Wan-style T2V models.",
+   "method_zh": "基于对比提示的子空间、拟合的局部线性动力学，以及用于 Wan 类文生视频模型激活引导的潜空间线性二次调节器。",
+   "note": "NeurIPS 2026 poster. Fig. 3 steers the concept 'the colour red' in Wan with increasing strength.",
+   "note_zh": "NeurIPS 2026 海报论文。图 3 展示了在 Wan 中以递增强度引导“红色”这一概念。",
+   "keywords": [
+    "music-discovery-type",
+    "activation steering",
+    "text-to-video",
+    "Wan",
+    "optimal control",
+    "LQR"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2606.04775",
+    "arxiv": "2606.04775",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2026",
+    "title": "Activation Steering of Video Generation Models via Reduced-Order Linear Optimal Control"
+   },
+   "source_url": "https://neurips.cc/virtual/2026/poster/150198",
+   "verified": "arxiv abs page + arXiv API 2026-12-21; NeurIPS 2026 poster page 2026-12-21"
+  },
+  {
+   "also": [
+    "weights"
+   ],
+   "groups": [],
+   "code_url": "https://github.com/snap-research/weights2weights",
+   "demo_url": "",
+   "data_url": "",
+   "collections": [],
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2406.09413v3/teaser_final.png",
+     "kind": "figure",
+     "credit": "Dravid et al. 2024, arXiv:2406.09413, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2406.09413"
+    }
+   ],
+   "access": "in-silico",
+   "id": "dravid-2024-weights2weights",
+   "title": "Interpreting the Weight Space of Customized Diffusion Models",
+   "year": 2024,
+   "date": "2024-06-13",
+   "authors": "Amil Dravid, Yossi Gandelsman, Kuan-Chieh Wang, Rameen Abdal, … et al.",
+   "field": "neuroaesthetics",
+   "sub": "steering",
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "description": "The authors fine-tune over 60,000 diffusion models, each inserting a different person's identity, and model the manifold of their weights as a subspace called weights2weights. Sampling from it yields a model of a new identity, linear directions in it edit identities (for example adding a beard), and inverting a single image, even a painting, encodes a realistic identity into a model; the same linear properties extend to other visual concepts.",
+   "description_zh": "作者微调了 6 万多个扩散模型，每个模型都植入了一个不同人物的身份，并把这些权重所在的流形建模为一个子空间，称为 weights2weights。从中采样会得到一个编码全新身份的模型；其中的线性方向可以编辑身份（例如加上胡子）；把单张图像（哪怕是一幅画）反演到这个空间，就能把一个逼真的身份编码进模型。这些线性性质也适用于其他视觉概念。",
+   "idea_en": "Treat whole models as points in a space, and walk it to make new models.",
+   "idea_zh": "把整个模型当作一个空间里的点，在其中行走，就能得到新的模型。",
+   "method": "PCA over 60,000+ LoRA-personalised Stable Diffusion weights, with linear classifiers for edit directions and projection-based inversion.",
+   "method_zh": "对 6 万多个经 LoRA 个性化的 Stable Diffusion 权重做 PCA，用线性分类器找编辑方向，并用投影做反演。",
+   "note": "NeurIPS 2024. Also relevant to the weight-space field.",
+   "note_zh": "NeurIPS 2024。同样与权重空间领域相关。",
+   "keywords": [
+    "music-discovery-type",
+    "weights2weights",
+    "weight space",
+    "meta-latent space",
+    "LoRA",
+    "identity editing"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2406.09413",
+    "arxiv": "2406.09413",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "NeurIPS 2024",
+    "title": "Interpreting the Weight Space of Customized Diffusion Models"
+   },
+   "source_url": "https://snap-research.github.io/weights2weights/",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=95raWv_k08c",
+    "credit": "Amil Dravid"
+   },
+   "verified": "arxiv abs page + arXiv API 2026-12-21; venue from project page"
+  }
+ ],
+ "leads": [
+  {
+   "title": "TIDE: Temporal-Aware Sparse Autoencoders for Interpretable Diffusion Transformers in Image Generation",
+   "url": "https://arxiv.org/abs/2503.07050",
+   "why": "Timestep-aware SAEs on DiTs with style-transfer and editing uses (music-discovery type); verified on arXiv but not openly licensed and no project page found, so left out to keep cards illustrated.",
+   "status": "open"
+  },
+  {
+   "title": "Unsupervised Discovery of Interpretable Directions in h-space of Pre-trained Diffusion Models",
+   "url": "https://arxiv.org/abs/2310.09912",
+   "why": "Unsupervised direction discovery in diffusion h-space (music-discovery type); verified on arXiv, no open image or project page.",
+   "status": "open"
+  },
+  {
+   "title": "From Isolated Feature to Orbits: Discovering Music Concepts via Multi-SAE Alignment",
+   "url": "https://arxiv.org/abs/2610.01864",
+   "why": "Multi-SAE alignment recovers chord, key and melody orbits in two music foundation models (CC BY). Did not confirm whether these are generative models; check before adding to concepts.",
+   "status": "open"
+  },
+  {
+   "title": "Steering dense music retrieval with open-vocabulary concept discovery",
+   "url": "https://arxiv.org/abs/2608.08757",
+   "why": "Concept discovery for music retrieval rather than generation; possible fit for 'explore'.",
+   "status": "open"
+  },
+  {
+   "title": "Interpreting Video Representations with Spatio-Temporal Sparse Autoencoders",
+   "url": "https://arxiv.org/abs/2604.03919",
+   "why": "SAEs on video understanding models (VideoMAE etc., ACM MM 2026), not generators; possible interp entry.",
+   "status": "open"
+  },
+  {
+   "title": "Probing the Representational Power of Sparse Autoencoders in Vision Models",
+   "url": "https://arxiv.org/abs/2508.11277",
+   "why": "ICCV 2025 Findings; includes SAE steering of Stable Diffusion via the text encoder and an automated attribute-discovery pipeline, but mostly about vision encoders.",
+   "status": "open"
+  },
+  {
+   "title": "Controlling Speaking Rate in Autoregressive TTS via Activation Steering",
+   "url": "https://arxiv.org/abs/2609.33810",
+   "why": "Seen in search only; not verified.",
+   "status": "open"
+  },
+  {
+   "title": "GANPaint demo",
+   "url": "http://gandissect.res.ibm.com/ganpaint.html?project=churchoutdoor&layer=layer4",
+   "why": "The interactive demo linked from the GANDissect repository timed out on 2026-12-21 (ganpaint.io returned 502); recheck and add as demo_url or a separate demo entry if it comes back.",
+   "status": "open"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "CleanVideo: Adaptive Concept Erasure for Text-to-Video Diffusion Models",
+   "url": "https://arxiv.org/abs/2609.20267",
+   "why_dropped": "off-topic: safety-only concept erasure without feature discovery; EraseSAE covers the video-SAE case",
+   "from": "search"
+  },
+  {
+   "title": "Paint with Ember (Goodfire)",
+   "url": "",
+   "why_dropped": "duplicate of goodfire-2025-paint-with-ember (art-machine batch)",
+   "from": "search"
+  },
+  {
+   "title": "Golden Gate Claude",
+   "url": "",
+   "why_dropped": "duplicate of anthropic-2024-golden-gate-claude (interp-society batch)",
+   "from": "search"
+  },
+  {
+   "title": "LLM feature steering for creative writing (SAE-SSV, SDCV, GLASS, sparse activation steering)",
+   "url": "https://arxiv.org/abs/2505.16188",
+   "why_dropped": "off-topic: style/personalisation steering, not clearly about aesthetics of generated works; search found no work steering SAE features for creativity itself",
+   "from": "search"
+  },
+  {
+   "title": "Asyrp project-page YouTube links (j20MBc1hWGQ, xhLUOh5PKBA)",
+   "url": "https://www.youtube.com/watch?v=j20MBc1hWGQ",
+   "why_dropped": "wrong video: both are 'Deep Transformation-Invariant Clustering' by Tom Monnier, not Asyrp",
+   "from": "search"
+  }
+ ]
+}
