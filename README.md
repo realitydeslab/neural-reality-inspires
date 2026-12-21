@@ -45,6 +45,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `python3 tools/validate.py data/raw/<file>.json` (or `--all`) | Check a batch: bilingual fields, taxonomy ids, image credits and licences, duplicates |
 | `python3 tools/build_data.py [--recheck]` | Merge batches, verify ids and videos, download and compress images to `assets/img/` (WebP, ≤ 800 px), write `data/entries.*`, catalogs and `llms.txt` |
 | `python3 tools/prerender.py` | Rewrite the static catalogue and SEO metadata in `index.html`, `sitemap.xml`, `robots.txt`, `llms-full.txt` from `data/entries.json` (run by `build_data.py`) |
+| `python3 tools/indexnow.py` | Optional, after publishing: send the live sitemap's URLs to IndexNow (Bing, Yandex, Seznam, Naver); key file `3270cca7e9ed6df965bbdca2cbdec689.txt` at the root |
 | `python3 tools/mktax.py` | Regenerate `data/taxonomy.json` (fields, sub-fields, vocabularies) |
 | `tools/publish.sh "<message>"` | Validate all, rebuild, refuse on errors or unexpected removals, commit and push |
 
