@@ -2,14 +2,39 @@
 
 > A map of neural representation across animal brains, human neuroscience and AI models, compiled by Reality Design Lab: connectomes and whole-brain emulation, neural codes, brain–model alignment, representational convergence (the Platonic hypothesis), brain foundation models, representation transfer between models and brains, brain decoding, brain–computer interfaces, brain stimulation and writing, interpretability as the neuroscience of models, neural organoids and biological computing, neurorights, Neural Art (artworks, performances and music made with these technologies), and Machine Neuroaesthetics (searching the representation spaces of generative models for new works). Every entry was checked against its source (arXiv, Crossref, PubMed or the work's own page).
 
-740 works (Connectomes & Whole-Brain Emulation (46), Neural Codes in Brains (39), Brain–Model Alignment (38), Representational Convergence (25), Brain Foundation Models (31), Representation Transfer (38), Brain Decoding (57), Brain–Computer Interfaces (37), Brain Stimulation & Writing (42), Interpretability as Model Neuroscience (56), Weight Space Learning (44), Neural Organoids & Biological Computing (46), Neuroethics (43), Neural Art (84), Machine Neuroaesthetics (114)); 609 with papers (153 preprints), 161 groups, people, resources and venues; updated 2026-12-21. Bilingual (English / Simplified Chinese).
+740 works (Connectomes & Whole-Brain Emulation (46), Neural Codes in Brains (39), Brain–Model Alignment (38), Representational Convergence (25), Brain Foundation Models (31), Representation Transfer (38), Brain Decoding (57), Brain–Computer Interfaces (37), Brain Stimulation & Writing (42), Interpretability as Model Neuroscience (56), Weight Space Learning (44), Neural Organoids & Biological Computing (46), Neuroethics (43), Neural Art (84), Machine Neuroaesthetics (114)); 609 with papers (153 preprints), 161 groups, people, resources and venues; updated 2026-12-21. Bilingual (English / Simplified Chinese). Compiled by Reality Design Lab (https://reality.design).
+
+How to cite: Reality Design Lab. Neural Reality Inspire: a map of neural representation in brains and AI models. https://neural.reality.design (updated 2026-12-21).
 
 ## Full catalog
 
-- [English catalog](https://neural.reality.design/catalog.md): every field and sub-field with all works, then groups & people
+- [Full catalog, English (llms-full.txt)](https://neural.reality.design/llms-full.txt): the same text as catalog.md, every field and sub-field with all works, then groups & people
+- [English catalog](https://neural.reality.design/catalog.md): every field and sub-field with all works (title, authors, year, idea, what, how, caveats, paper / page links), then groups & people
 - [Chinese catalog](https://neural.reality.design/catalog.zh.md): 中文版完整目录
-- [Raw data (JSON)](https://neural.reality.design/data/entries.json)
+
+## Fields
+
+- [Connectomes & Whole-Brain Emulation](https://neural.reality.design/#view=connectome): 46 works. Wiring diagrams of whole nervous systems, and the simulations that try to run them: from the fly connectome to embodied emulated animals and the roadmaps for emulating a human brain.
+- [Neural Codes in Brains](https://neural.reality.design/#view=codes): 39 works. How biological brains represent the world: maps of space, object spaces, population dynamics, language networks and the large-scale recordings that reveal them, across species.
+- [Brain–Model Alignment](https://neural.reality.design/#view=alignment): 38 works. Encoding models that predict brain activity from the internal states of deep networks: vision models and the ventral stream, language models and the language network, and the datasets and benchmarks that score them.
+- [Representational Convergence](https://neural.reality.design/#view=convergence): 25 works. Do different networks, brains and species arrive at the same representation of reality? The Platonic Representation Hypothesis, universal dimensions, privileged axes, and its first tests in human brains and brain models.
+- [Brain Foundation Models](https://neural.reality.design/#view=foundation): 31 works. Large models pre-trained on brain recordings: EEG and fMRI foundation models, spiking population models, universal multimodal brain models and digital twins for in-silico experiments.
+- [Representation Transfer](https://neural.reality.design/#view=transfer): 38 works. Moving a representation from one system to another: model to model, large model to small model, brain to brain, person to person and species to species, and how much survives the trip.
+- [Brain Decoding](https://neural.reality.design/#view=decoding): 57 works. Reading out what a brain sees, hears, imagines, dreams, feels and intends: image and video reconstruction, language and music decoding, imagery and illusions, emotion, pain, memory, attention and consciousness.
+- [Brain–Computer Interfaces](https://neural.reality.design/#view=bci): 37 works. Interfaces that turn neural activity into action: cursor and robot-arm control, speech and handwriting neuroprostheses, brain–spine bridges, non-invasive BCIs, and the companies and clinical trials taking them out of the lab.
+- [Brain Stimulation & Writing](https://neural.reality.design/#view=writing): 42 works. The other half of the two-way interface: writing into the brain. Visual and auditory prostheses, touch feedback, adaptive deep brain stimulation, decoded neurofeedback, memory and dream engineering, TMS, focused ultrasound and optogenetic writing.
+- [Interpretability as Model Neuroscience](https://neural.reality.design/#view=interp): 56 works. Treating a neural network as an organism to be studied: features and dictionaries, circuits and attribution graphs, probes and linear representations, steering, and the internal states of language models.
+- [Weight Space Learning](https://neural.reality.design/#view=weights): 44 works. The whole set of a model's weights as the object of study, as a connectome is for a brain: networks that read other networks' weights, models that generate or program weights, direct edits and merges in weight space, circuits read from the weights themselves, and the symmetries and geometry of weight space.
+- [Neural Organoids & Biological Computing](https://neural.reality.design/#view=organoid): 46 works. Living neural tissue as a computer: brain organoids and cultured networks that learn tasks, reservoir computing in tissue, foundation models of organoid activity, grafts into animal brains, and the platforms renting out wetware.
+- [Neuroethics](https://neural.reality.design/#view=society): 43 works. What reading, writing and copying minds does to people, law and the minds themselves: neurorights and mental privacy, the first neural-data laws and court rulings, how neural data is actually handled, the ethics of decoding and BCIs, of organoids and emulations, and the mirror question for AI: the welfare of models whose internals we probe, edit and preserve.
+- [Neural Art](https://neural.reality.design/#view=art): 84 works. Art made with these technologies, not only about them: brainwave music since Alvin Lucier's 1965 alpha-wave concert, installations and performances driven by EEG, artworks built on fMRI decoding of mental images, living neurons and organoids that draw and play, art read out of neural networks treated as brains, connectomes turned into images, and works made by people who use a brain–computer interface.
+- [Machine Neuroaesthetics](https://neural.reality.design/#view=neuroaesthetics): 114 works. Using the neural representations of generative models to find new works: discovering the concepts a music or image model has learned, many with no human name, steering generation through them, mapping and walking latent spaces, open-ended search for the novel, generation guided by models of the brain, and the taste of machines themselves.
 
 ## Website
 
-- [https://neural.reality.design](https://neural.reality.design): images and videos, paper links, filters by field, system, signal, invasive / non-invasive, type and status; starring and SKILL.md export
+- [https://neural.reality.design](https://neural.reality.design/): images and videos, paper links, filters by field, system, signal, invasive / non-invasive, type and status; starring and SKILL.md export. Link to one work with https://neural.reality.design/#w=<work id> (ids are in the JSON).
+
+## Optional
+
+- [Raw data (JSON)](https://neural.reality.design/data/entries.json): every work and group with all fields, both languages
+- [Sitemap](https://neural.reality.design/sitemap.xml)

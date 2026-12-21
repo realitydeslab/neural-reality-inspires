@@ -21,7 +21,10 @@ Representations, in neurons and in weights. A bilingual (English / 中文), illu
 
 - [`llms.txt`](llms.txt): index
 - [`catalog.md`](catalog.md) / [`catalog.zh.md`](catalog.zh.md): full catalog in English / Chinese
+- [`llms-full.txt`](llms-full.txt): the English catalog as one plain-text file
 - [`data/entries.json`](data/entries.json): raw data
+
+The page itself also works without JavaScript: `tools/prerender.py` writes every field, sub-field, work and group into `index.html` as static HTML (hidden once the app starts), plus the search metadata (canonical, Open Graph and Twitter card with `assets/og.png`, JSON-LD WebSite / CollectionPage with an ItemList of all works / Dataset), `sitemap.xml`, `robots.txt` (search and AI crawlers allowed) and `llms-full.txt`. `build_data.py` runs it on every build; to regenerate from the current data alone run `python3 tools/prerender.py`. Each work can be linked as `https://neural.reality.design/#w=<id>` and each field as `#view=<field id>`; both work with and without JavaScript. The share image's source is `assets/og.svg`.
 
 ## Maintain it with AI
 
@@ -41,6 +44,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `tools/screenshot.sh <url> <name>` | Screenshot a public demo page |
 | `python3 tools/validate.py data/raw/<file>.json` (or `--all`) | Check a batch: bilingual fields, taxonomy ids, image credits and licences, duplicates |
 | `python3 tools/build_data.py [--recheck]` | Merge batches, verify ids and videos, download and compress images to `assets/img/` (WebP, ≤ 800 px), write `data/entries.*`, catalogs and `llms.txt` |
+| `python3 tools/prerender.py` | Rewrite the static catalogue and SEO metadata in `index.html`, `sitemap.xml`, `robots.txt`, `llms-full.txt` from `data/entries.json` (run by `build_data.py`) |
 | `python3 tools/mktax.py` | Regenerate `data/taxonomy.json` (fields, sub-fields, vocabularies) |
 | `tools/publish.sh "<message>"` | Validate all, rebuild, refuse on errors or unexpected removals, commit and push |
 

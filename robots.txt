@@ -1,0 +1,23 @@
+# Neural Reality Inspire: search engines and AI crawlers are welcome.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://neural.reality.design/sitemap.xml
+# For language models: https://neural.reality.design/llms.txt and https://neural.reality.design/llms-full.txt

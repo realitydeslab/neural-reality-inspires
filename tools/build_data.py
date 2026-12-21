@@ -6,7 +6,7 @@
 - Downloads every allowed image and video poster, resizes it to at most 800 px wide and stores it as
   assets/img/<hash>.webp, so the site never hotlinks and works from any base path. Dead images are dropped.
 - Writes data/entries.json (full), data/entries.js (window.NRI, what the first screen needs), data/details.json,
-  catalog.md, catalog.zh.md, llms.txt, data/dropped.json, data/leads.json; busts cache keys in index.html.
+  catalog.md, catalog.zh.md, llms.txt, llms-full.txt, sitemap.xml, robots.txt, data/dropped.json, data/leads.json; busts cache keys in index.html.
 
 Usage: python3 tools/build_data.py [--recheck] [--offline]
 """
@@ -393,6 +393,8 @@ def main() -> None:
     if index.exists():
         stamp = str(int(time.time()))
         index.write_text(re.sub(r'(assets/(?:app|i18n|export)\.(?:js|css)|data/entries\.js)(\?v=\d+)?"', rf'\1?v={stamp}"', index.read_text()))
+        import prerender  # noqa: PLC0415  (static catalogue, SEO head, sitemap, robots, llms-full.txt)
+        prerender.main()
     # prune images no longer referenced
     used = {w["video"]["poster"] for w in kept if w.get("video", {}).get("poster")} | {i["src"] for w in kept for i in w["images"]} \
         | {o["image"]["src"] for o in orgs if o.get("image")}

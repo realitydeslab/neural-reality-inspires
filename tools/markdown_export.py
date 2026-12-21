@@ -115,24 +115,37 @@ def catalog_md(data: dict, lang: str) -> str:
 
 def llms_txt(data: dict) -> str:
     works = data["works"]
-    fields = ", ".join(f"{f['en']} ({sum(w['field'] == f['id'] for w in works)})" for f in data["taxonomy"]["fields"])
+    fields = [f for f in data["taxonomy"]["fields"] if any(w["field"] == f["id"] for w in works)]
+    n_f = lambda f: sum(w["field"] == f["id"] for w in works)  # noqa: E731
+    counts = ", ".join(f"{f['en']} ({n_f(f)})" for f in fields)
     return "\n".join([
         "# Neural Reality Inspire",
         "",
         f"> {T['en']['intro']}",
         "",
-        f"{len(works)} works ({fields}); {sum(bool(w.get('paper')) for w in works)} with papers "
+        f"{len(works)} works ({counts}); {sum(bool(w.get('paper')) for w in works)} with papers "
         f"({sum(w.get('status') == 'preprint' for w in works)} preprints), {len(data['orgs'])} groups, people, resources and venues; updated {data['generated']}. "
-        "Bilingual (English / Simplified Chinese).",
+        "Bilingual (English / Simplified Chinese). Compiled by Reality Design Lab (https://reality.design).",
+        "",
+        f"How to cite: Reality Design Lab. Neural Reality Inspire: a map of neural representation in brains and AI models. {SITE} (updated {data['generated']}).",
         "",
         "## Full catalog",
         "",
-        f"- [English catalog]({SITE}/catalog.md): every field and sub-field with all works, then groups & people",
+        f"- [Full catalog, English (llms-full.txt)]({SITE}/llms-full.txt): the same text as catalog.md, every field and sub-field with all works, then groups & people",
+        f"- [English catalog]({SITE}/catalog.md): every field and sub-field with all works (title, authors, year, idea, what, how, caveats, paper / page links), then groups & people",
         f"- [Chinese catalog]({SITE}/catalog.zh.md): 中文版完整目录",
-        f"- [Raw data (JSON)]({SITE}/data/entries.json)",
+        "",
+        "## Fields",
+        "",
+        *[f"- [{f['en']}]({SITE}/#view={f['id']}): {n_f(f)} works. {f['desc_en']}" for f in fields],
         "",
         "## Website",
         "",
-        f"- [{SITE}]({SITE}): images and videos, paper links, filters by field, system, signal, invasive / non-invasive, type and status; starring and SKILL.md export",
+        f"- [{SITE}]({SITE}/): images and videos, paper links, filters by field, system, signal, invasive / non-invasive, type and status; starring and SKILL.md export. Link to one work with {SITE}/#w=<work id> (ids are in the JSON).",
+        "",
+        "## Optional",
+        "",
+        f"- [Raw data (JSON)]({SITE}/data/entries.json): every work and group with all fields, both languages",
+        f"- [Sitemap]({SITE}/sitemap.xml)",
         "",
     ])
