@@ -463,6 +463,13 @@
    "batch": "interp-society"
   },
   {
+   "title": "Universal Brain Model: scaling a single architecture across recording devices (arXiv:2612.34411)",
+   "url": "https://arxiv.org/abs/2612.34411",
+   "why_dropped": "duplicate of banville-2026-universal-brain-model (arXiv version of the same work)",
+   "from": "search",
+   "batch": "latest-2026-12-26"
+  },
+  {
    "title": "Neuralink Receives FDA Approval to Launch LINK Pivotal Study (Neuralink, 25 Nov 2026)",
    "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
    "why_dropped": "duplicate of neuralink-2026-telepathy-device-control",

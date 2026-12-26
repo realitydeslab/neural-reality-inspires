@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-26",
+  "en": "Latest research, late December 2026: 27 new works",
+  "zh": "2026 年 12 月下旬最新研究：新增 27 项",
+  "note_en": "New since 21 December: Dehaene's group tests a language model's 'J-space' against the brain's global workspace with fMRI, with a commentary by Dehaene and Naccache; Plato's Key hands facts from one language model to another with a rotation and a scale, and the Platonic hypothesis is tested on models of life histories; BrainOmni2, EPI-250K and an audit showing that EEG foundation models learn who you are; the Jacobian lens applied to a brain model; why good brain predictors can be bad brain controllers; and a check on how much of a brain-decoded video comes from the brain. In BCIs: CorticAll, Whisper-NEURAL, two-cursor control, Neuralink's seven-degree-of-freedom arm and the first surgery of its pivotal study. Also birth-year neurons, deception probes, reading the weights of DNA models, sparse features of musical interpretation, creative feedback from model features, a robot painter used by a person with ALS, a robotic extra finger in the body map, and two bioRxiv papers on the fly connectome and on how grid and head direction codes develop.",
+  "note_zh": "12 月 21 日以来的新增：Dehaene 团队用 fMRI 检验语言模型的“J-space”与大脑全局工作空间的对应，并有 Dehaene 与 Naccache 的评论；Plato's Key 只用旋转和缩放就把事实从一个语言模型传给另一个，柏拉图假说也在人生事件模型上接受了检验；BrainOmni2、EPI-250K，以及一项表明 EEG 基础模型学到的是“你是谁”的审查；用雅可比透镜解读脑模型；为什么好的大脑预测模型可能是差的控制模型；以及从大脑解码的视频究竟有多少来自大脑。脑机接口方面有 CorticAll、Whisper-NEURAL、双光标控制、Neuralink 的七自由度机械臂及其关键性试验的首例手术。此外还有出生年份神经元、欺骗探针、读取 DNA 模型的权重、音乐演绎的稀疏特征、来自模型特征的创意反馈、由 ALS 患者使用的绘画机器人、进入身体地图的机器手指，以及两篇 bioRxiv 论文：果蝇连接组，以及网格与头朝向编码的发育。"
+ },
+ {
   "date": "2026-12-21",
   "en": "New: Neural Art (84 works) and Machine Neuroaesthetics (114 works)",
   "zh": "新增：神经艺术（84 件）与机器神经美学（114 项）",

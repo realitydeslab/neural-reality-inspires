@@ -705,6 +705,76 @@
   "batch": "interp-society"
  },
  {
+  "title": "CLSAE: Measuring and Improving Sparse Autoencoder Monosemanticity",
+  "url": "https://arxiv.org/abs/2612.36745",
+  "why": "Monosemanticity metric and contrastive SAE; arXiv default licence. Field: interp/features.",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
+  "title": "The geometry of behavioural invariance in representational alignment and drift (Miralles)",
+  "url": "https://arxiv.org/abs/2612.40896",
+  "why": "When aligned representations still give different behaviour; theory, no figures. Field: convergence/methods.",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
+  "title": "Transferring EEG-Aligned Visual Geometry to Unseen Concepts (Lee, Jo, Kim)",
+  "url": "https://arxiv.org/abs/2612.33841",
+  "why": "EEG-guided adapters for CLIP, SigLIP and DINOv3; CC BY. Field: alignment/tuning.",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
+  "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings (Hosseini … Shanechi)",
+  "url": "https://arxiv.org/abs/2612.39699",
+  "why": "iEEG foundation model from the Shanechi lab; CC BY. Field: foundation.",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
+  "title": "Context-induced functional states configure flexible computation in large language models (Xu, Huang, Qiu)",
+  "url": "https://arxiv.org/abs/2612.38319",
+  "why": "A task state in an LLM that can be manipulated; default licence. Field: interp/states.",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
+  "title": "What the logit lens shows about continuous thoughts, and what it misses (Merzouk, Oberman)",
+  "url": "https://arxiv.org/abs/2612.38452",
+  "why": "Causal check of logit-lens readouts in latent reasoning models. Field: interp/probing.",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
+  "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+  "url": "https://arxiv.org/abs/2612.41035",
+  "why": "LLM-written weight edits for robot policies; CC BY. Field: weights/edit.",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
+  "title": "Human gaze-based attention during natural reading enhances language model-brain alignment of sentence-level semantic representations (Nature Communications 2026)",
+  "url": "https://doi.org/10.1038/s41467-026-80672-9",
+  "why": "nature.com returned 503 on 26 Dec; abstract not read. Field: alignment/language.",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
+  "title": "Cell-class-specific coding of task-relevant information in prefrontal cortex during working memory (Communications Biology 2026)",
+  "url": "https://doi.org/10.1038/s42003-026-11663-1",
+  "why": "nature.com returned 503 on 26 Dec; abstract not read. Field: codes/memory.",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
+  "title": "Modeling human interregional brain connections in vitro (Communications Biology 2026)",
+  "url": "https://doi.org/10.1038/s42003-026-11651-5",
+  "why": "Search describes multi-organoid loops by Duenki & Ikeuchi, but Europe PMC lists B. Bessières as author; may be a highlight article. Locate the primary paper. Field: organoid.",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
   "title": "Electrotonic structure and synapse arrangement across Drosophila visual neurons (Matsliah & Borst, bioRxiv 2026)",
   "url": "https://doi.org/10.64898/2026.12.16.774666",
   "why": "CC BY preprint posted in the week of 16 Dec 2026; full text and figures were not online yet when checked on 20 Dec. Field: connectome/fly.",

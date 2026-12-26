@@ -2,7 +2,7 @@
 
 A map of neural representation across animal brains, human neuroscience and AI models, compiled by Reality Design Lab: connectomes and whole-brain emulation, neural codes, brain–model alignment, representational convergence (the Platonic hypothesis), brain foundation models, representation transfer between models and brains, brain decoding, brain–computer interfaces, brain stimulation and writing, interpretability as the neuroscience of models, neural organoids and biological computing, neurorights, Neural Art (artworks, performances and music made with these technologies), and Machine Neuroaesthetics (searching the representation spaces of generative models for new works). Every entry was checked against its source (arXiv, Crossref, PubMed or the work's own page).
 
-https://neural.reality.design · 2026-12-21 · 740 works · 161 groups & people
+https://neural.reality.design · 2026-12-26 · 767 works · 161 groups & people
 
 ## How an AI assistant should use this file
 
@@ -18,6 +18,15 @@ Wiring diagrams of whole nervous systems, and the simulations that try to run th
 ### Fly connectome & models
 
 The complete adult and larval Drosophila connectomes and the models built directly on them.
+
+#### Electrotonic structure and synapse arrangement across Drosophila visual neurons — Arie Matsliah, Alexander Borst (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Fruit fly
+- Idea: One neuron in the wiring diagram is not always one unit of computation.
+- What: Connectome models usually treat each neuron as a single unit. Using the FlyWire connectome, the authors modelled how far a local voltage spreads in 228 cell types of the fly's optic lobe and in the tangential cells of the lobula plate. Small columnar neurons are mostly compact, but giant amacrine-like cells such as CT1, with up to about 100 mm of thin neurite, act as many local compartments. By a lenient criterion, 18% of the types need more than one node in a network model.
+- How: Passive cable models of reconstructed neurons, with a compartmentalisation index and an input–output mixing length.
+- Note: Passive model; the share of types needing several nodes rises to about half at a lower assumed membrane resistance.
+- Paper: https://doi.org/10.64898/2026.12.16.774666 (bioRxiv preprint) doi:10.64898/2026.12.16.774666
+- Page: https://www.biorxiv.org/content/10.64898/2026.12.16.774666v1
 
 #### Distributed control circuits across a brain-and-cord connectome — Alexander Shakeel Bates, Jasper S Phelps, Minsu Kim, … Wei-Chung Allen Lee (2025)
 - Type: Paper · Status: Preprint · Access: In vitro · Systems: Fruit fly
@@ -443,6 +452,15 @@ How biological brains represent the world: maps of space, object spaces, populat
 
 Place, grid and head-direction cells and the cognitive maps they form.
 
+#### One rule to wire them all: head direction rings and grid tori — Caswell Barry, William de Cothi, Sarah Shipley (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Mouse
+- Idea: The brain's compass and its map may grow from the same waves.
+- What: Head direction cells form a ring of activity and grid cells a torus, and hallmarks of both appear before young animals explore. This model shows how one developmental rule could build both. Spontaneous activity in a sheet of neurons forms travelling waves, and Hebbian plasticity learns from them: bands produce a ring attractor, and a hexagonal lattice moving obliquely produces a torus. The model predicts a repeating map of phase across the tissue, which published mouse entorhinal recordings favour.
+- How: A simulated developing neural sheet with lateral interactions and Hebbian learning, compared with published recordings.
+- Note: A modelling study: the prediction is compared with published recordings, not tested in developing animals.
+- Paper: https://doi.org/10.64898/2026.12.18.775151 (bioRxiv preprint) doi:10.64898/2026.12.18.775151
+- Page: https://www.biorxiv.org/content/10.64898/2026.12.18.775151v1
+
 #### Toroidal topology of population activity in grid cells — Richard J. Gardner, Erik Hermansen, Marius Pachitariu, … Edvard I. Moser (2022)
 - Type: Paper · Status: Peer-reviewed · Access: Invasive · Systems: Rat
 - Idea: The grid code lives on a doughnut.
@@ -818,6 +836,14 @@ Encoding models that predict brain activity from the internal states of deep net
 
 Task-optimised networks as models of the primate ventral stream.
 
+#### Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area Structured Visual Expert Routing — Yifei Jiang, Mingliang Xu, Shaocheng Ma, … Fei He (2026)
+- Type: Paper · Status: Preprint · Access: Invasive · Systems: Macaque, Vision model
+- Idea: Model the variability of a cortical response, not just its mean.
+- What: Image2MUA generates, rather than averages, the response of macaque visual cortex to an image: a rectified flow model that samples joint multi-unit activity in V1, V4 and IT, trained on one response per image. In two macaques the samples captured trial-to-trial distributions and shared fluctuations between channels, and their averages beat the deterministic encoding baselines tested. Distinct visual feature preferences for V1, V4 and IT emerged and persisted after area labels were removed.
+- How: Conditional rectified flow with population self-attention and per-channel routing over several visual encoders.
+- Paper: https://arxiv.org/abs/2612.30364 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.30364
+
 #### Human-like object concept representations emerge naturally in multimodal large language models — Changde Du, Kaicheng Fu, Bin Wen, Yi Sun et al. (13 authors) (2025)
 - Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Language model, Multimodal model
 - Idea: Ask a model the same odd-one-out questions as people, and a human-like concept space falls out.
@@ -902,6 +928,15 @@ Next-word prediction, LLM embeddings and human language cortex.
 - How: Electrode-wise encoding models from layer-wise LLM embeddings to word-level ECoG.
 - Paper: https://doi.org/10.7554/eLife.101204 (eLife) doi:10.7554/eLife.101204
 - Page: https://elifesciences.org/articles/101204
+
+#### Assessing consciousness during text processing: Neural correlates of the J-space in large language models — Pierre Orhan, Laurent Bonnasse-Gahot, Lina Jeantin, … Stanislas Dehaene (2026)
+- Type: Paper · Status: Preprint · Access: Non-invasive · Systems: Human, Language model
+- Idea: The part of an LLM that can be put into words maps onto the brain network linked to conscious access.
+- What: The J-space is the small part of a language model's activity that the model can report on. In fMRI recorded while people heard or read natural stories, J-space activity predicted a broad associative network (angular gyrus, intraparietal cortex, prefrontal cortex, precuneus), the regions expected at the core of the global neuronal workspace. It explained variance beyond auditory, visual, phonological, lexical, syntactic and semantic predictors, and across 24 recent models, more capable ones showed a larger J-space-to-brain correlation.
+- How: Encoding models predict story fMRI from J-space activity, with controls for sensory and linguistic predictors, across 24 language models.
+- Note: Correlational: a shared functional profile, not evidence that a model is conscious. Follows gurnee-2026-global-workspace; read it with the commentary dehaene-2026-claude-global-workspace. The arXiv HTML has no figure files, so there is no image.
+- Paper: https://arxiv.org/abs/2612.38943 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.38943
 
 #### Increasing alignment of large language models with language processing in the human brain — Changjiang Gao, Zhengwu Ma, Jiajun Chen, Ping Li, Shujian Huang, Jixing Li (2025)
 - Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Language model
@@ -1158,6 +1193,15 @@ What alignment scores can and cannot show.
 - Paper: https://doi.org/10.1016/j.tics.2026.06.011 (Trends in Cognitive Sciences) doi:10.1016/j.tics.2026.06.011
 - Page: https://doi.org/10.1016/j.tics.2026.06.011
 
+#### When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction-Control Dissociation — Binxu Wang, Jacob S. Prince, Margaret S. Livingstone, … Cengiz Pehlevan (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Macaque, Vision model
+- Idea: Predicting a neuron and steering it are different tests; passing the first does not mean passing the second.
+- What: Deep networks that predict visual neurons equally well can differ sharply when they are used to synthesise images that drive those neurons. This paper explains why with a linear teacher–student model: optimising a stimulus creates its own distribution shift, and the regularisation that is best for prediction is not the best for control. Control is most fragile when feature directions feed back into low-variance, high-spatial-frequency image directions.
+- How: Analysis with deterministic equivalents for ridge regression, extended to fixed feature maps and compared with recent in vivo control experiments.
+- Note: Theory paper; the neural recordings shown in Fig. 1 come from the authors' earlier closed-loop study. A caution for every work that generates images to drive the brain.
+- Paper: https://arxiv.org/abs/2612.36122 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.36122
+
 #### From Language to Cognition: How LLMs Outgrow the Human Language Network — Badr AlKhamissi, Greta Tuckute, Yingtian Tang, Taha Binhuraib, Antoine Bosselut, Martin Schrimpf (2025)
 - Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Language model
 - Idea: LLMs match the language network early in training, then keep growing past it.
@@ -1218,6 +1262,15 @@ Models converge as they scale: the hypothesis and its follow-ups.
 - Note: Recent preprint from Meta/NYU authors, not yet peer-reviewed; the theorem covers JEPAs, not all networks, and says nothing yet about brains.
 - Paper: https://arxiv.org/abs/2610.39302 (arXiv preprint)
 - Page: https://arxiv.org/abs/2610.39302
+
+#### Testing the Platonic Representation Hypothesis with Life-Event Models — Louis Boucherie, Sune Lehmann (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model, Human
+- Idea: Models of lives and models of language agree on neighbourhoods, not on the whole map.
+- What: A test of the Platonic Representation Hypothesis on a modality far from images and text: models trained on life-event histories from Danish national registries and US hospital records, compared with language models given descriptions of the same events. Agreement about which events are neighbours rose at every increase in life-model size. Agreement about the overall geometry stayed above chance but stopped growing beyond a few million parameters.
+- How: Local and global alignment measures calibrated for chance agreement and layer selection, across model sizes.
+- Note: Follows the calibration argued for in groger-2026-aristotelian-view.
+- Paper: https://arxiv.org/abs/2612.30490 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.30490
 
 #### The Platonic Universe: Do Foundation Models See the Same Sky? — UniverseTBD: Trinidad Borrell, Steven Dillmann, Kshitij Duraphe, Furkan Eris et al. (2025)
 - Type: Paper · Status: Preprint · Access: In silico · Systems: Vision model, Multimodal model
@@ -1457,6 +1510,24 @@ Self-supervised models of scalp and magnetic recordings.
 - Paper: https://arxiv.org/abs/2612.24072 (arXiv preprint)
 - Page: https://mind.eeg.fm
 
+#### Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models — Ziyuan Zhang, Xu Zhang, Yang Zheng, … Jimin Liang (2026)
+- Type: Paper · Status: Preprint · Access: Non-invasive · Systems: Brain model, Human
+- Idea: EEG foundation models may be learning who you are rather than what you are doing.
+- What: An audit of five released EEG foundation models on five standard BCI benchmarks. Pretraining strengthened information about who the subject is without a comparable gain in information about the task, which the authors call a subject identity shortcut. Linear probes on the frozen models matched or outperformed fully trained EEG baselines at identifying people across sessions, and the fixes tried reduced the shortcut without reliable gains on the task.
+- How: Linear probing, variance decomposition, t-SNE and representational similarity analysis, plus masked and contrastive models pretrained to isolate the cause.
+- Note: Also a privacy finding: the same representations work as a biometric. arXiv default licence, so no figure is shown.
+- Paper: https://arxiv.org/abs/2612.32939 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.32939
+
+#### An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center — Maximilian Kalcher, Mario Tachikawa, Murezi Capaul, … Tena Dubcek (2026)
+- Type: Paper · Status: Preprint · Access: Non-invasive · Systems: Human, Brain model
+- Idea: A generic vision model and one hospital's archive can rival EEG-specific designs.
+- What: EPI-250K is a generic hierarchical vision transformer pretrained on about 250,000 hours of clinical EEG from 8,352 patients at one epilepsy center; EPI-300K adds 50,000 hours of generated paroxysmal EEG. Tested frozen on 21 public tasks, both edged past the strongest comparator, REVE, in mean balanced accuracy (0.531 and 0.533 vs 0.528). EPI-250K kept 93% of full-montage accuracy with a single electrode, and both models encoded less patient identity than REVE (0.59 and 0.62 vs 0.92).
+- How: Joint-embedding prediction on EEG reduced to six regional averages, each located by scalp coordinates; frozen evaluation against five open models.
+- Note: The margin over REVE is small. Generated data helped seizure discrimination only as much as oversampling the real events did.
+- Paper: https://arxiv.org/abs/2612.38557 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.38557
+
 #### BrainOmni: A Brain Foundation Model for Unified EEG and MEG Signals — Qinfan Xiao, Ziyun Cui, Chi Zhang, Siqi Chen, et al. (2025)
 - Type: Model · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Brain model
 - Idea: Electric and magnetic views of the same currents, one tokenizer.
@@ -1674,6 +1745,24 @@ One model for many modalities, tasks and subjects: TRIBE, the Universal Brain Mo
 - Code: https://github.com/facebookresearch/universal-brain
 - Data: https://huggingface.co/facebook/universal-brain-base
 
+#### Calibrating a brain foundation model to individual viewers — Raphael Hauser, Emre Kavak, Young-Eun Lee, Manish Saggar (2026)
+- Type: Paper · Status: Preprint · Access: Non-invasive · Systems: Human, Brain model
+- Idea: Personalising a brain model helps nearly everyone, but only a little; the shared response still holds most of the unexplained signal.
+- What: How much does a brain foundation model gain from knowing the individual? On top of the frozen TRIBE v2 model, a small participant-specific ridge correction improved predicted cortical responses to movies in 169 of 174 HCP viewers and 77 of 79 Spacetop viewers. The gains were small (mean 0.0064 and 0.0061), and simply averaging other viewers' responses to the same movie did better by roughly an order of magnitude more than calibration did.
+- How: Zero-shot, shared readout, ridge personalisation and fine-tuning compared on frozen TRIBE v2 features with held-out movies.
+- Note: Builds on dascoli-2026-tribe-v2.
+- Paper: https://doi.org/10.64898/2026.12.10.772790 (bioRxiv preprint) doi:10.64898/2026.12.10.772790
+- Page: https://www.biorxiv.org/content/10.64898/2026.12.10.772790v1
+
+#### A generalisable foundation model of human electrophysiology with a shared cortical representation — Qinfan Xiao, Zheqi Yuan, Jimin Zhuang, … Chao Zhang (2026)
+- Type: Paper · Status: Preprint · Systems: Human, Brain model
+- Idea: Three ways of listening to the cortex, one latent space, with no anatomy required.
+- What: BrainOmni2 is a self-supervised foundation model for human electrophysiology, pretrained on over 35,000 hours of EEG, MEG and intracranial EEG from 33,611 participants. Without individual anatomy or forward models, it learns a shared latent representation consistent with known cortical organisation. The authors report that it matches or outperforms specialist and foundation models across decoding tasks, and keeps its advantage with little training data or few channels.
+- How: Query-based spatial attention maps each device's sensors to a shared set of latent queries, trained by self-supervision on pooled recordings.
+- Note: Successor to xiao-2025-brainomni, which covered EEG and MEG only. Pools non-invasive and invasive recordings. Compare banville-2026-universal-brain-model.
+- Paper: https://arxiv.org/abs/2612.34320 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.34320
+
 #### TRIBE: TRImodal Brain Encoder for whole-brain fMRI response prediction — Stéphane d'Ascoli, Jérémy Rapin, Yohann Benchetrit, Hubert Banville, Jean-Rémi King (2025)
 - Type: Model · Status: Preprint · Access: Non-invasive · Systems: Human, Multimodal model, Brain model
 - Idea: Feed the brain model what the brain gets: picture, sound and words together.
@@ -1744,6 +1833,15 @@ Joining the layers of different networks and finding a shared latent space.
 - What: Are heterogeneous vision foundation models such as CLIP, DINOv2 and SigLIP 2 stitchable? With conventional training of the stitch layer they lose accuracy, especially at shallow stitch points, but a simple feature-matching loss at the target model's penultimate layer makes them reliably stitchable, and at deep stitch points the stitched model can beat either parent. The authors turn this into a VFM Stitch Tree that shares early layers across models for multimodal LLMs.
 - How: Systematic protocol over stitch points, stitch-layer families, losses and tasks; penultimate-layer feature matching.
 - Paper: https://arxiv.org/abs/2603.12433 (CVPR 2026)
+
+#### Plato's Key: The Shared Geometry of Language Models — Vivien Cheng, Jerry Liu, Stuart H. Sul, … Christopher Ré (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: A rotation and a scale are enough to hand a fact from one language model to another.
+- What: If language models converge on one representation, can one use another's hidden state as its own? Plato's Key is a closed-form map made only of centering, orthogonal alignment and uniform scaling. Across 12 base models from eight families (1.5B–27B parameters) it transferred held-out facts at a median 72.5% of within-model accuracy, on par with ridge regression and multilayer perceptrons, and it composed across three models at 97.9% of the direct map's accuracy.
+- How: Closed-form affine alignment between donor and recipient hidden states, tested by patching during inference.
+- Note: A functional test of the Platonic hypothesis (huh-2024-platonic-representation), and a counterpoint to zeng-2026-lossless-but-meaningless. It covers factual recall only. arXiv default licence, so no figure is shown.
+- Paper: https://arxiv.org/abs/2612.33762 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.33762
 
 #### Latent Space Translation via Inverse Relative Projection — Valentino Maiorca, Luca Moschella, Marco Fumero, Francesco Locatello, Emanuele Rodolà (2024)
 - Type: Paper · Status: Preprint · Access: In silico · Systems: Vision model, Language model, Multimodal model
@@ -2073,6 +2171,15 @@ Reconstructing what a person is looking at from fMRI, MEG or EEG.
 - Demo: https://aidemos.atmeta.com/brain-perception-decoder/
 - Code: https://github.com/facebookresearch/brain-perception-decoder
 
+#### Does the Video Come from the Brain? Evaluating and Preserving Brain Information in Brain-to-Video Reconstruction — Erfan Baghaei Potraghloo, Parsa Razmara, Saeid Shokoufa, … Massoud Pedram (2026)
+- Type: Paper · Status: Preprint · Access: Non-invasive · Systems: Human, Brain model
+- Idea: Ask of every mind-reading video: what would the score be with no brain at all?
+- What: How much of a video 'reconstructed from the brain' really comes from the brain? Returning one fixed training clip for every test matched or beat every published two-way video score the authors read, because chance under the shared protocol is 0.75, not 0.5. Two decoders carried only 26–29% as much identifying information as a linear readout of the same fMRI, and four of six released CineSync checkpoints showed no measurable gain from brain input.
+- How: Brain-free baselines, time-shift tests and an information bound in bits, applied to released outputs on the CC2017 and CineBrain datasets.
+- Note: A critique of the evaluation, not proof that fMRI lacks the information: a linear readout finds it.
+- Paper: https://arxiv.org/abs/2612.34589 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.34589
+
 #### Spurious reconstruction from brain activity — Ken Shirakawa, Yoshihiro Nagano, Misato Tanaka, Shuntaro C. Aoki, … Yukiyasu Kamitani (2025)
 - Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Vision model
 - Idea: A beautiful reconstruction may be a good guess plus a confident generator.
@@ -2250,6 +2357,14 @@ Continuous language, captions and semantics from non-invasive recordings.
 - How: Rapid serial visual presentation with randomised typography; convolutional EEG encoder plus causal transformer trained with a CLIP-style loss against LLM hidden states.
 - Note: Preprint, single participant, consumer-grade dry EEG; word retrieval rather than sentence generation.
 - Paper: https://arxiv.org/abs/2608.20186 (arXiv preprint)
+
+#### Making Sense of Soft Tokens: Brain Captioning with Causally Testable Semantic Channels — Zixiang Yin, Jiarui Li, Ramgopal R. Mettu, … Zhengming Ding (2026)
+- Type: Paper · Status: Preprint · Access: Non-invasive · Systems: Human, Language model
+- Idea: Give the hidden tokens between brain and language model names that can be tested.
+- What: Brain captioning turns fMRI into soft tokens that a frozen language model reads, but nobody can say what each token means. MindLens gives some of these tokens names: each channel is tied to a group of human-readable concepts, scored in the language model's own embedding space with two extra scalar parameters. On the Natural Scenes Dataset it reached a concept mAP of .410 without a trained probe (a trained probe reached .420), and changing one channel changed its concepts in the caption.
+- How: Concept groups assigned to soft tokens in the LLM's embedding space, with targeted interventions during generation.
+- Paper: https://arxiv.org/abs/2612.31691 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.31691
 
 #### Semantic language decoding across participants and stimulus modalities — Jerry Tang, Alexander G. Huth (2025)
 - Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Language model
@@ -2584,6 +2699,23 @@ Intracortical control of cursors, robot arms and hands.
 - Paper: https://doi.org/10.1038/s41591-026-04530-3 (Nature Medicine) doi:10.1038/s41591-026-04530-3
 - Page: https://pubmed.ncbi.nlm.nih.gov/43099185/
 
+#### Robotic Arm Embodiment to Restore Physical Autonomy — Neuralink (2026)
+- Type: Project / programme · Access: Invasive · Systems: Human, Robot / body
+- Idea: Reaching while turning the wrist is its own neural pattern, so the decoder must be trained on it.
+- What: Neuralink's engineering account of controlling a seven-degree-of-freedom robotic arm and gripper from motor cortex without switching modes. The team found that activity during a combined movement was not the sum of its parts, so they added compound movements to calibration and report eating cycle times more than 40% shorter. The company also reports the first FDA approval to study independent use of a robotic arm with an implantable BCI.
+- How: Open-loop imagery and closed-loop calibration with a virtual hand, compound movement cues, nonlinear velocity mapping and continuous learning from independent use.
+- Note: Company-reported, not peer-reviewed. Continues neuralink-2025-convoy-robotic-arm.
+- Page: https://neuralink.com/updates/robotic-arm-embodiment/
+
+#### Encoding differences between left and right precentral gyrus in an individual with tetraplegia revealed by simultaneous neural control of two cursors — Maarten C. Ottenhoff, Ruixiang Li, Tsam Kiu Pun, Hadar Levi-Aharoni, et al. (2026)
+- Type: Paper · Status: Preprint · Access: Invasive · Systems: Human
+- Idea: For two-handed control, the 'non-dominant' hemisphere may carry more of the code.
+- What: A person with a cervical spinal cord injury controlled two cursors at once by attempting movements with both hands, while arrays recorded from both precentral gyri. Decoders calibrated on the non-dominant motor hemisphere alone succeeded as often as decoders using both, whereas the dominant hemisphere alone did significantly worse. Offline, recording from both sides still improved bimanual control.
+- How: Closed-loop control of two cursors with bilateral intracortical arrays, comparing decoders built on each hemisphere and on both.
+- Note: One participant. The licence (CC BY-NC-ND) is not on the gallery's list for figures, so no image is shown.
+- Paper: https://doi.org/10.64898/2026.12.09.769710 (bioRxiv preprint) doi:10.64898/2026.12.09.769710
+- Page: https://www.biorxiv.org/content/10.64898/2026.12.09.769710v1
+
 #### A high-performance brain-computer interface for finger decoding and quadcopter game control in an individual with paralysis — Matthew S. Willsey, Nishal P. Shah, Donald T. Avansino, Nick V. Hahn … Jaimie M. Henderson (2025)
 - Type: Paper · Status: Peer-reviewed · Access: Invasive · Systems: Human
 - Idea: Decode fingers, not cursors, and let people play games with their friends again.
@@ -2665,6 +2797,24 @@ Neuroprostheses that restore speech, inner speech and writing.
 - Note: CC BY 4.0; the arXiv comment says it is accepted at NeurIPS 2026. One participant and one task, as the authors state. It addresses the day-to-day drift that the handwriting BCI (willett-2021-handwriting-bci) has to be recalibrated for.
 - Paper: https://arxiv.org/abs/2612.25948 (NeurIPS 2026)
 - Code: https://github.com/CIBR-Okubo-Lab/FALCON_H2
+
+#### CorticAll: A Universal Intracortical Decoder For Communication BCIs — Michal Olak, Margarida Sousa, Tommaso Boccato, … Matteo Ferrante (2026)
+- Type: Paper · Status: Preprint · Access: Invasive · Systems: Human, Brain model
+- Idea: Pool the scarce implant recordings of different people and tasks into a single decoder.
+- What: CorticAll is one decoder for four ways of communicating through an implant: speech, handwriting, typing and cursor control. It accepts any number and placement of electrodes and was trained with supervision on 11 datasets from 7 participants, covering four cortical regions and 173 hours. After fine-tuning it had lower error than published results on 7 of the 8 datasets with a comparator; a new participant still needed calibration.
+- How: A shared channel tokeniser, channel identity embeddings and a cross-attention mixer map heterogeneous arrays to a fixed-size representation.
+- Note: Handling all four modalities in one model costs some accuracy. Seven participants in total.
+- Paper: https://arxiv.org/abs/2612.30820 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.30820
+
+#### Adapting Pretrained ASR Models for Brain-to-Text Decoding — Joseph T. Costello, Prateeksunder C. Pinchi, Matthew S. Willsey (2026)
+- Type: Paper · Status: Preprint · Access: Invasive · Systems: Human, Speech / audio model
+- Idea: A model that learned to hear can be taught to listen to motor cortex.
+- What: Whisper-NEURAL adapts Whisper, a speech recogniser pretrained on 680,000 hours of audio and text, to read attempted speech from intracortical recordings. Instead of decoding phonemes and then applying a language model, it goes from neural activity to words end to end. On two public datasets (participants T15 and T12) it performed comparably to earlier high-performing cascaded systems, and it could also re-rank candidate sentences to lower word error.
+- How: Domain adaptation and auxiliary objectives applied to a pretrained encoder–decoder speech model.
+- Note: The authors call these results preliminary. arXiv default licence, so no figure is shown.
+- Paper: https://arxiv.org/abs/2612.37829 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.37829
 
 #### A streaming brain-to-voice neuroprosthesis to restore naturalistic communication — Kaylo T. Littlejohn, Cheol Jun Cho, Jessie R. Liu, Alexander B. Silva … Gopala K. Anumanchipalli (2025)
 - Type: Paper · Status: Peer-reviewed · Access: Invasive · Systems: Human, Speech / audio model
@@ -2872,6 +3022,14 @@ Implants, platforms and the clinical studies testing them.
 - Note: News report citing Beijing Daily and an academician's talk; not peer-reviewed; no open image.
 - Page: https://english.casad.cas.cn/newsroom/ma/202607/t20260706_1176268.html
 
+#### Neuralink Completes First Surgery of LINK Pivotal Study — Neuralink (2026)
+- Type: Clinical trial · Access: Invasive · Systems: Human
+- Idea: An implanted BCI moves from feasibility studies to the kind of trial that can support approval.
+- What: Neuralink reports that the first participant in its LINK Pivotal Study (NCT07990801) has received an implant. The study enrols people with ALS and examines computer control by thought. The operation was done by surgeons of The Miami Project to Cure Paralysis and the University of Miami Miller School of Medicine, a site with 10 earlier Neuralink implantations in feasibility studies.
+- How: Company announcement of the first surgery in a registered pivotal trial.
+- Note: Company-reported; no outcome data yet. The device is described in neuralink-2026-telepathy-device-control.
+- Page: https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/
+
 #### Layer 7-T cortical interface: FDA 510(k) clearance — Precision Neuroscience (2025)
 - Type: Device / product · Access: Invasive · Systems: Human
 - Idea: A brain interface that slides onto the cortex like a film, cleared for temporary use.
@@ -2974,6 +3132,15 @@ Evoking points of light, shapes and letters in visual cortex.
 ### Touch & sensory feedback
 
 Letting prosthetic and robotic hands feel.
+
+#### Developing a sensory representation of an artificial body part — Lucy Dowdall, Maria Molina-Sanchez, Giulia Dominijanni, … Tamar R. Makin (2026)
+- Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Robot / body
+- Idea: The body map has room for a finger you were not born with.
+- What: Can the brain feel through a robotic extra finger that has no sensors of its own? Participants wearing the device could tell haptic properties apart from the indirect touch it passes to the body. fMRI showed a distinct, topographically organised representation of the robotic digit, and after seven days of training it became more similar to that of the biological fingers.
+- How: Haptic discrimination tests and representational similarity analysis of fMRI before and after seven days of training.
+- Note: The touch is indirect, carried by the device pressing on the body; nothing is stimulated in the brain.
+- Paper: https://doi.org/10.1038/s41467-026-79436-2 (Nature Communications) doi:10.1038/s41467-026-79436-2
+- Page: https://pmc.ncbi.nlm.nih.gov/articles/PMC13895299/
 
 #### Tactile edges and motion via patterned microstimulation of the human somatosensory cortex — Giacomo Valle, Ali H. Alamri, John E. Downey, Robin Lienkämper … Sliman J. Bensmaia (2025)
 - Type: Paper · Status: Peer-reviewed · Access: Invasive · Systems: Human
@@ -3364,6 +3531,15 @@ Sparse autoencoders and the features they find.
 - Paper: https://arxiv.org/abs/2612.29416 (arXiv preprint (accepted at ICLR 2027))
 - Code: https://github.com/ansingh1214/feature-dissection
 
+#### How many neurons does a model use to store someone’s birthday? — Adam Pearce, Joshua Batson (2026)
+- Type: Paper · Access: In silico · Systems: Language model
+- Idea: Fame gets you your own neuron; everyone else is stored in a cloud.
+- What: Anthropic's interpretability team measured how many neurons Nemotron 3 Ultra, a 550B-parameter model, needs to recall a birth year, for more than 700,000 people it knows. They switched off the relevant late-layer expert neurons and restored them one by one. For about half of the most famous people a single, usually interpretable neuron was enough; for most people it took dozens or hundreds, each serving many unrelated roles.
+- How: Ablation of routed experts in layers 34–42, then restoration of top-activating neurons until 80% of the damage is undone; probes and patching locate the lookup.
+- Note: Research post on the Transformer Circuits Thread, not peer-reviewed. A caution against generalising from single clean neurons; compare 'concept cells' in the brain.
+- Paper: https://transformer-circuits.pub/2026/birthyears/index.html (Transformer Circuits Thread)
+- Page: https://transformer-circuits.pub/2026/birthyears/index.html
+
 #### Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet — Adly Templeton, Tom Conerly, Jonathan Marcus, Jack Lindsey, … Tom Henighan (2024)
 - Type: Paper · Status: Preprint · Access: In silico · Systems: Language model, Multimodal model
 - Idea: Dictionary learning works on a frontier model: concepts inside Claude are multilingual, multimodal and steerable.
@@ -3524,6 +3700,14 @@ What is linearly readable from activations, and world models inside.
 - What: Jack Lindsey sets out how Anthropic's interpretability team has moved from a long-term agenda of fully decomposing models into interpretable components towards work meant to help AI safety now or within 6 to 18 months. The reasons given: black-box monitoring weakens as more reasoning goes unverbalised, alignment incidents call for forensic root-cause analysis, alignment training often generalises poorly, and decoding activations into text (natural language autoencoders and the Jacobian, template and oracle lenses) is proving tractable and already feeds white-box monitors run in production. Global mechanistic understanding has proven difficult, while locating the mechanisms behind specific misaligned behaviours is tractable.
 - Note: A direction-setting post published 3 Dec 2026, not a research result. It says white-box monitors are not yet reliable enough to be a primary line of defence. The page has no image, so the card shows the title only. Read with fraser-taliente-2026-natural-language-autoencoders and ostrow-2026-jacobian-lens-theory.
 - Page: https://transformer-circuits.pub/2026/priorities-update/index.html
+
+#### What Do Linear Deception Probes Actually Detect? — Bo Ni, Ngoc N. Tran, Ryan A. Rossi, … Tyler Derr (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: A lie detector for models may be detecting the costume, not the lie.
+- What: Linear probes are used to catch language models being deceptive. This study shows that a widely used recipe mostly detects that the model was instructed to play a persona: probe scores responded far more to how the instruction was framed than to whether the output was true, and benign role-play explained much of the shift. Contrasting true and false continuations under the same instruction gave a better probe on four of five Liars' Bench tasks, across 12 models from four families.
+- How: Counterfactual interventions separate instruction framing from output truthfulness; new probes are trained on matched differences.
+- Paper: https://arxiv.org/abs/2612.36358 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.36358
 
 #### Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers — Adam Karvonen, James Chua, Clément Dumas, Kit Fraser-Taliente, … Samuel Marks (2025)
 - Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
@@ -3754,6 +3938,15 @@ Neuroscience methods applied to models, and interpretability tools applied to br
 - How: Band-removal edits on EEG inputs, distortion-matched controls, an evidence-to-claim map.
 - Note: No open figure available; card is typographic.
 - Paper: https://arxiv.org/abs/2609.34091 (arXiv preprint)
+
+#### Interpreting a multi-device brain foundation model with the Jacobian lens — Sabrina Henry, Matthew J. Brookes, Jonathan Leach (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Brain model, Human
+- Idea: Use an LLM interpretability tool to ask whether a brain model learned one brain or five devices.
+- What: The Jacobian lens, built to interpret language models, is adapted to the Universal Brain Model so that each layer can be read as a recorded brain signal. The lens tracks the signal decoded from the model's output at every layer (correlation 0.93–0.99) and isolates a small set of directions the signal depends on. These directions are partly shared between EEG and both MEG and intracranial EEG, with no evidence of sharing for fNIRS; the sharing largely disappears when the weights are randomised.
+- How: Jacobian-lens readouts at each layer, matching of directions across devices, and a randomised-weights control.
+- Note: Analyses banville-2026-universal-brain-model; for the method see ostrow-2026-jacobian-lens-theory. The arXiv HTML has no figure files, so there is no image.
+- Paper: https://arxiv.org/abs/2612.39959 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.39959
 
 #### The LLM Language Network: A Neuroscientific Approach for Identifying Causally Task-Relevant Units — Badr AlKhamissi, Greta Tuckute, Antoine Bosselut, Martin Schrimpf (2025)
 - Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model, Human
@@ -4100,6 +4293,15 @@ Interpretability from the parameters themselves: weight-sparse models, parameter
 - How: The LLM receives only the weights and activation functions of small networks trained on scientific data; its interpretations are compared with human symbolic-gradient analyses.
 - Note: Preprint (CC BY 4.0), posted 15 Dec 2026. The networks read here are small scientific models, far from the scale of the weight-space foundation models elsewhere in this field.
 - Paper: https://arxiv.org/abs/2612.24624 (arXiv preprint)
+
+#### What Language Model Agents Can Infer from the Weights of DNA and Protein Models — Charalampos Koilakos, Alexandros Tzanakakis, Ilias Georgakopoulos-Soares (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model, Other animals
+- Idea: Weights reveal structure readily; naming what it means still takes a labelled example.
+- What: Can a language model tell what a DNA or protein model learned by reading its weights alone? Five LLM agents worked in a sandbox where running the target model was prohibited and its weights had been scrambled without changing its function. From weights alone, Opus 5.5 put training checkpoints in order in all 54 attempts but named the clade a DNA model was trained on in only 13 of 36, even with eight unlabelled references. One labelled reference per clade raised accuracy across the five LLMs to 92–100%.
+- How: LLM agents with a Python sandbox, no forward passes, function-preserving weight scrambling, and graded amounts of reference information.
+- Note: Compare kabra-2026-weight-oracles and wetzel-2026-symbolic-features-from-weights. The arXiv HTML has no figure files, so there is no image.
+- Paper: https://arxiv.org/abs/2612.39780 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.39780
 
 #### Bilinear MLPs enable weight-based mechanistic interpretability — Michael T. Pearce, Thomas Dooms, Alice Rigg, Jose M. Oramas, Lee Sharkey (2025)
 - Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model, Vision model
@@ -4910,6 +5112,15 @@ Consent, agency and responsibility when brains are decoded, implanted or transla
 
 Moral status and research ethics for brain tissue in a dish and brains copied into software.
 
+#### Does Claude possess a conscious global workspace? A commentary on "Verbalizable Representations Form a Global Workspace in Language Models" (Gurnee et al., Anthropic) — Stanislas Dehaene, Lionel Naccache (2026)
+- Type: Review / perspective · Status: Preprint · Access: In silico · Systems: Language model, Human
+- Idea: The machine approximates the functional architecture of conscious processing, but the parallel has limits that can be tested.
+- What: Two architects of the global neuronal workspace theory respond to Anthropic's report of a reportable 'J-space' in the middle layers of a language model. They describe its close parallels with the human workspace, discuss the limits of those parallels and propose further tests drawn from cognitive neuroscience. They stress remaining differences: the anatomy, the sense of self, and the lack of a body and of enduring episodic memory.
+- How: Commentary comparing the published J-space findings with experimental signatures of conscious access in humans.
+- Note: A commentary, not new data. Dehaene is also senior author of the fMRI test, orphan-2026-j-space-brain. No image.
+- Paper: https://arxiv.org/abs/2612.30393 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.30393
+
 #### The Edge of Sentience — Jonathan Birch (2024)
 - Type: Book / fiction · Status: Peer-reviewed · Access: In silico · Systems: Human, Organoid, Language model, Other animals
 - Idea: One precautionary framework for animals, organoids and AI.
@@ -5712,6 +5923,15 @@ Paintings, music and writing made by people who create through a brain–compute
 - Video: https://www.youtube.com/watch?v=T6E5hAdhgUQ
 - Page: https://www.vice.com/en/article/a-quadriplegic-punk-rocker-got-brain-implants-that-let-him-make-music-well-have-a-complete-dj-booth-coming-out-of-my-head/
 
+#### Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities — Justin Baird, Jackie Tan, Richard Savery (2026)
+- Type: Artwork / installation · Status: Preprint · Access: Non-invasive · Systems: Human, Robot / body
+- Idea: When the body cannot perform, let small signals steer a robot that paints with you.
+- What: A robotic painting system for people with severe motor impairments, shown in use by a participant with ALS. A consumer Muse 2 headband supplies four EEG channels plus jaw clench, eye blink and head movement, and these signals modulate a robot arm that paints under shared autonomy with generative AI. It continues the artists' earlier work, in which a live violin performance drove the robot's brush.
+- How: Muse 2 signals mapped to painting parameters; the robot handles the low-level motion.
+- Note: The authors say plainly that this is not high-bandwidth decoding of intent: jaw, blink and motion signals do part of the work.
+- Paper: https://arxiv.org/abs/2612.31897 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.31897
+
 #### The BCI Exhibit — AAAS and Blackrock Neurotech; artists Nathan Copeland, James Johnson and others (2023)
 - Type: Artwork / installation · Access: Invasive · Systems: Human
 - Idea: A gallery wall where every picture was drawn by an implant user's motor cortex.
@@ -5798,6 +6018,15 @@ Dictionary learning, sparse autoencoders and dissection that reveal what music, 
 - Paper: https://arxiv.org/abs/2606.15796 (NeurIPS 2026)
 - Page: https://github.com/Artalmaz31/DifFRACT
 - Code: https://github.com/Artalmaz31/DifFRACT
+
+#### Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation — Jan Chen, Manuel Cherep, Pattie Maes, Nikhil Singh (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Speech / audio model
+- Idea: Music generators hold a separable code for interpretation, and it can be steered.
+- What: What belongs to a piece of music and what to its performance? A dual-contrastive sparse autoencoder splits the activity of a frozen music generator into a work-identity part and a performance-variation part. It was trained on jazz standards, classical works and pop covers, with MusicGen and Magenta RealTime 2. The variation part predicts performer labels without being told who plays, and steering single features shifts the generated music in ways listeners rated as fitting the features' descriptions better than alternatives.
+- How: Two-branch sparse autoencoder on the residual stream, trained with coarse work-level metadata; probes, a feature gallery and listening tests.
+- Note: The authors caution that performer labels are entangled with instrumentation, venue and production.
+- Paper: https://arxiv.org/abs/2612.41246 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.41246
 
 #### SliderSpace: Decomposing the Visual Capabilities of Diffusion Models — Rohit Gandikota, Zongze Wu, Richard Zhang, David Bau, … et al. (2025)
 - Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Vision model
@@ -6721,6 +6950,15 @@ How models represent beauty, preference and creativity, how that compares with h
 - Note: Very recent preprint (December 2026); senior author Pattie Maes.
 - Paper: https://arxiv.org/abs/2612.05377 (arXiv preprint)
 - Page: https://arxiv.org/abs/2612.05377
+
+#### SPARK: From foundation-model representations to controllable feedback for creative ideation — Jung Han Shin, Sang Ah Lee, Soyeon Jun (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model, Human
+- Idea: Read a model's sense of originality, then use it to suggest where a person has not looked yet.
+- What: SPARK turns a language model's internal judgement of creative ideas into feedback. It scores a person's ideas from the model's representations, maps the score onto sparse-autoencoder features, and retrieves example cues linked to features the person has not used yet. In the Alternative Uses Task it predicted human originality; across three human experiments real-time scoring raised originality, and people shifted their next ideas toward the cues they were shown.
+- How: Linear readout projected onto frozen SAE features and a coactivation graph; three human experiments, with extensions to word association and short stories.
+- Note: The cues steer people as well as help them: ideas moved toward what was shown. arXiv default licence, so no figure is shown.
+- Paper: https://arxiv.org/abs/2612.36348 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.36348
 
 #### The perceptual primacy of feeling: Affectless visual machines explain a majority of variance in human visually evoked affect — Colin Conwell, Daniel Graham, Chelsea Boccagno, Edward A. Vessel (2025)
 - Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Human, Vision model

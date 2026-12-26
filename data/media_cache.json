@@ -25116,5 +25116,596 @@
 "src": "assets/img/379bd889d56f952e.webp",
 "w": 800,
 "h": 232
+},
+"doi:10.64898/2026.12.10.772790": {
+"doi": "10.64898/2026.12.10.772790",
+"ok": true,
+"type": "doi",
+"title": "Calibrating a brain foundation model to individual viewers",
+"authors": [
+"Raphael Hauser",
+"Emre Kavak",
+"Young-Eun Lee",
+"Manish Saggar"
+],
+"n_authors": 4,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.10.772790"
+},
+"doi:10.64898/2026.12.09.769710": {
+"doi": "10.64898/2026.12.09.769710",
+"ok": true,
+"type": "doi",
+"title": "Encoding differences between left and right precentral gyrus in an individual with tetraplegia revealed by simultaneous neural control of two cursors.",
+"authors": [
+"Maarten C. Ottenhoff",
+"Ruixiang Li",
+"Tsam Kiu Pun",
+"Hadar Levi-Aharoni",
+"Justin J. Jude",
+"Shane Allcroft",
+"…"
+],
+"n_authors": 14,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.09.769710"
+},
+"doi:10.1038/s41467-026-79436-2": {
+"doi": "10.1038/s41467-026-79436-2",
+"ok": true,
+"type": "doi",
+"title": "Developing a sensory representation of an artificial body part",
+"authors": [
+"Lucy Dowdall",
+"Maria Molina-Sanchez",
+"Giulia Dominijanni",
+"Edmund da Silva",
+"Viktorija Pavalkyte",
+"Ema Jugovic",
+"…"
+],
+"n_authors": 10,
+"year": 2026,
+"venue": "Nature Communications",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.1038/s41467-026-79436-2"
+},
+"doi:10.64898/2026.12.16.774666": {
+"doi": "10.64898/2026.12.16.774666",
+"ok": true,
+"type": "doi",
+"title": "Electrotonic structure and synapse arrangement across Drosophila visual neurons",
+"authors": [
+"Arie Matsliah",
+"Alexander Borst"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.16.774666"
+},
+"doi:10.64898/2026.12.18.775151": {
+"doi": "10.64898/2026.12.18.775151",
+"ok": true,
+"type": "doi",
+"title": "One rule to wire them all: head direction rings and grid tori",
+"authors": [
+"Caswell Barry",
+"William de Cothi",
+"Sarah Shipley"
+],
+"n_authors": 3,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.18.775151"
+},
+"arxiv:2612.38943": {
+"arxiv": "2612.38943",
+"ok": true,
+"type": "arxiv",
+"title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
+"authors": [
+"Orhan, Pierre",
+"Bonnasse-Gahot, Laurent",
+"Jeantin, Lina",
+"Thual, Alexis",
+"Thirion, Bertrand",
+"Cohen, Laurent",
+"…"
+],
+"n_authors": 8,
+"year": 2026,
+"date": "2026-12-23",
+"licence": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.38943"
+},
+"arxiv:2612.30393": {
+"arxiv": "2612.30393",
+"ok": true,
+"type": "arxiv",
+"title": "Does Claude possess a conscious global workspace? A commentary on \"Verbalizable Representations Form a Global Workspace in Language Models\" (Gurnee et al., Anthropic)",
+"authors": [
+"Dehaene, Stanislas",
+"Naccache, Lionel"
+],
+"n_authors": 2,
+"year": 2026,
+"date": "2026-12-18",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.30393"
+},
+"arxiv:2612.34320": {
+"arxiv": "2612.34320",
+"ok": true,
+"type": "arxiv",
+"title": "A generalisable foundation model of human electrophysiology with a shared cortical representation",
+"authors": [
+"Xiao, Qinfan",
+"Yuan, Zheqi",
+"Zhuang, Jimin",
+"Zhai, Zhonghao",
+"Zhang, Chao",
+"Wu, Wen",
+"…"
+],
+"n_authors": 13,
+"year": 2026,
+"date": "2026-12-21",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.34320"
+},
+"arxiv:2612.38557": {
+"arxiv": "2612.38557",
+"ok": true,
+"type": "arxiv",
+"title": "An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center",
+"authors": [
+"Kalcher, Maximilian",
+"Tachikawa, Mario",
+"Capaul, Murezi",
+"Koenig, Kristina",
+"Ledergerber, Debora",
+"Yanik, Mehmet Fatih",
+"…"
+],
+"n_authors": 8,
+"year": 2026,
+"date": "2026-12-23",
+"licence": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.38557"
+},
+"arxiv:2612.39959": {
+"arxiv": "2612.39959",
+"ok": true,
+"type": "arxiv",
+"title": "Interpreting a multi-device brain foundation model with the Jacobian lens",
+"authors": [
+"Henry, Sabrina",
+"Brookes, Matthew J.",
+"Leach, Jonathan"
+],
+"n_authors": 3,
+"year": 2026,
+"date": "2026-12-23",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.39959"
+},
+"arxiv:2612.32939": {
+"arxiv": "2612.32939",
+"ok": true,
+"type": "arxiv",
+"title": "Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models",
+"authors": [
+"Zhang, Ziyuan",
+"Zhang, Xu",
+"Zheng, Yang",
+"Guo, Kaitai",
+"Dong, Minghao",
+"Liang, Jimin"
+],
+"n_authors": 6,
+"year": 2026,
+"date": "2026-12-20",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.32939"
+},
+"arxiv:2612.36122": {
+"arxiv": "2612.36122",
+"ok": true,
+"type": "arxiv",
+"title": "When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction-Control Dissociation",
+"authors": [
+"Wang, Binxu",
+"Prince, Jacob S.",
+"Livingstone, Margaret S.",
+"Konkle, Talia",
+"Pehlevan, Cengiz"
+],
+"n_authors": 5,
+"year": 2026,
+"date": "2026-12-22",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.36122"
+},
+"arxiv:2612.30364": {
+"arxiv": "2612.30364",
+"ok": true,
+"type": "arxiv",
+"title": "Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area Structured Visual Expert Routing",
+"authors": [
+"Jiang, Yifei",
+"Xu, Mingliang",
+"Ma, Shaocheng",
+"Zhang, Guoxin",
+"He, Fei"
+],
+"n_authors": 5,
+"year": 2026,
+"date": "2026-12-18",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.30364"
+},
+"arxiv:2612.33762": {
+"arxiv": "2612.33762",
+"ok": true,
+"type": "arxiv",
+"title": "Plato's Key: The Shared Geometry of Language Models",
+"authors": [
+"Cheng, Vivien",
+"Liu, Jerry",
+"Sul, Stuart H.",
+"Baig, Yasa",
+"Yau, Morris",
+"Ré, Christopher"
+],
+"n_authors": 6,
+"year": 2026,
+"date": "2026-12-21",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.33762"
+},
+"arxiv:2612.30490": {
+"arxiv": "2612.30490",
+"ok": true,
+"type": "arxiv",
+"title": "Testing the Platonic Representation Hypothesis with Life-Event Models",
+"authors": [
+"Boucherie, Louis",
+"Lehmann, Sune"
+],
+"n_authors": 2,
+"year": 2026,
+"date": "2026-12-18",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.30490"
+},
+"arxiv:2612.41246": {
+"arxiv": "2612.41246",
+"ok": true,
+"type": "arxiv",
+"title": "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation",
+"authors": [
+"Chen, Jan",
+"Cherep, Manuel",
+"Maes, Pattie",
+"Singh, Nikhil"
+],
+"n_authors": 4,
+"year": 2026,
+"date": "2026-12-24",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.41246"
+},
+"arxiv:2612.36348": {
+"arxiv": "2612.36348",
+"ok": true,
+"type": "arxiv",
+"title": "SPARK: From foundation-model representations to controllable feedback for creative ideation",
+"authors": [
+"Shin, Jung Han",
+"Lee, Sang Ah",
+"Jun, Soyeon"
+],
+"n_authors": 3,
+"year": 2026,
+"date": "2026-12-22",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.36348"
+},
+"arxiv:2612.36358": {
+"arxiv": "2612.36358",
+"ok": true,
+"type": "arxiv",
+"title": "What Do Linear Deception Probes Actually~Detect?",
+"authors": [
+"Ni, Bo",
+"Tran, Ngoc N.",
+"Rossi, Ryan A.",
+"Dernoncourt, Franck",
+"Derr, Tyler"
+],
+"n_authors": 5,
+"year": 2026,
+"date": "2026-12-22",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.36358"
+},
+"arxiv:2612.39780": {
+"arxiv": "2612.39780",
+"ok": true,
+"type": "arxiv",
+"title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+"authors": [
+"Koilakos, Charalampos",
+"Tzanakakis, Alexandros",
+"Georgakopoulos-Soares, Ilias"
+],
+"n_authors": 3,
+"year": 2026,
+"date": "2026-12-23",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.39780"
+},
+"arxiv:2612.37829": {
+"arxiv": "2612.37829",
+"ok": true,
+"type": "arxiv",
+"title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
+"authors": [
+"Costello, Joseph T.",
+"Pinchi, Prateeksunder C.",
+"Willsey, Matthew S."
+],
+"n_authors": 3,
+"year": 2026,
+"date": "2026-12-22",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.37829"
+},
+"arxiv:2612.30820": {
+"arxiv": "2612.30820",
+"ok": true,
+"type": "arxiv",
+"title": "CorticAll: A Universal Intracortical Decoder For Communication BCIs",
+"authors": [
+"Olak, Michal",
+"Sousa, Margarida",
+"Boccato, Tommaso",
+"Habibollahi, Forough",
+"Khajehnejad, Moein",
+"Sheiban, Francesco Jamal",
+"…"
+],
+"n_authors": 7,
+"year": 2026,
+"date": "2026-12-18",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.30820"
+},
+"arxiv:2612.34589": {
+"arxiv": "2612.34589",
+"ok": true,
+"type": "arxiv",
+"title": "Does the Video Come from the Brain? Evaluating and Preserving Brain Information in Brain-to-Video Reconstruction",
+"authors": [
+"Potraghloo, Erfan Baghaei",
+"Razmara, Parsa",
+"Shokoufa, Saeid",
+"Fayyazi, Arya",
+"Azizi, Seyedarmin",
+"Kundu, Souvik",
+"…"
+],
+"n_authors": 7,
+"year": 2026,
+"date": "2026-12-21",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.34589"
+},
+"arxiv:2612.31691": {
+"arxiv": "2612.31691",
+"ok": true,
+"type": "arxiv",
+"title": "Making Sense of Soft Tokens: Brain Captioning with Causally Testable Semantic Channels",
+"authors": [
+"Yin, Zixiang",
+"Li, Jiarui",
+"Mettu, Ramgopal R.",
+"Wang, Yu-Ping",
+"Ding, Zhengming"
+],
+"n_authors": 5,
+"year": 2026,
+"date": "2026-12-18",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.31691"
+},
+"arxiv:2612.31897": {
+"arxiv": "2612.31897",
+"ok": true,
+"type": "arxiv",
+"title": "Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities",
+"authors": [
+"Baird, Justin",
+"Tan, Jackie",
+"Savery, Richard"
+],
+"n_authors": 3,
+"year": 2026,
+"date": "2026-12-19",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.31897"
+},
+"pmid:43223912": {
+"pmid": "43223912",
+"ok": true,
+"type": "pmid",
+"title": "Developing a sensory representation of an artificial body part",
+"authors": [
+"Dowdall L",
+"Molina-Sanchez M",
+"Dominijanni G",
+"da Silva E",
+"Pavalkyte V",
+"Jugovic E"
+],
+"journal": "Nature communications",
+"year": 2026,
+"pubtype": [
+"Journal Article",
+"Research Support, Non-U.S. Gov't"
+],
+"doi": "10.1038/s41467-026-79436-2",
+"pmcid": "PMC13895299",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43223912/"
+},
+"loc:https://www.biorxiv.org/content/biorxiv/early/2026/12/19/2026.12.18.775151/F1.large.jpg": {
+"src": "assets/img/047728a163f77cb0.webp",
+"w": 800,
+"h": 843
+},
+"loc:https://arxiv.org/html/2612.30820v1/corticall_overview.png": {
+"src": "assets/img/d9e3e793b30a1827.webp",
+"w": 800,
+"h": 393
+},
+"loc:https://arxiv.org/html/2612.31691v1/arch.png": {
+"src": "assets/img/b611390c5f851147.webp",
+"w": 800,
+"h": 273
+},
+"loc:https://arxiv.org/html/2612.30490v1/event_umap.png": {
+"src": "assets/img/eff0ae20a3c5dfcb.webp",
+"w": 800,
+"h": 279
+},
+"loc:https://arxiv.org/html/2612.34320v1/intro_study_overview.png": {
+"src": "assets/img/6f71ba42c27ba64c.webp",
+"w": 800,
+"h": 1079
+},
+"loc:https://arxiv.org/html/2612.36358v1/images/fig2_layer_task_heatmap.png": {
+"src": "assets/img/92218d8432116aad.webp",
+"w": 800,
+"h": 298
+},
+"loc:https://arxiv.org/html/2612.34589v1/m_framework.png": {
+"src": "assets/img/2168f044882c51e6.webp",
+"w": 800,
+"h": 221
+},
+"loc:https://cdn.ncbi.nlm.nih.gov/pmc/blobs/14df/13895299/66f8de99b25e/41467_2026_79436_Fig1_HTML.webp": {
+"src": "assets/img/3b8724564de91db0.webp",
+"w": 800,
+"h": 1173
+},
+"loc:https://arxiv.org/html/2612.41246v1/figure1.png": {
+"src": "assets/img/c31e775b342f0ff3.webp",
+"w": 800,
+"h": 305
+},
+"loc:https://arxiv.org/html/2612.31897v1/NeurIPS_2026/Jasmine.jpg": {
+"src": "assets/img/7a5f67496c963ab1.webp",
+"w": 800,
+"h": 446
+},
+"loc:https://content.neuralink.com/images/updates/neuralink-completes-first-surgery-of-link-pivotal-study/preview.jpg": {
+"src": "assets/img/8cf70efdce3516c1.webp",
+"w": 800,
+"h": 420
+},
+"loc:https://content.neuralink.com/images/updates/robotic-arm-embodiment/robotic-arm-embodiment-preview.jpg": {
+"src": "assets/img/74c2fe93c3bbc6f8.webp",
+"w": 800,
+"h": 420
+},
+"loc:https://transformer-circuits.pub/2026/birthyears/share.png": {
+"src": "assets/img/b9e157f12a6420c4.webp",
+"w": 800,
+"h": 420
+},
+"loc:https://www.biorxiv.org/content/biorxiv/early/2026/12/17/2026.12.16.774666/F1.large.jpg": {
+"src": "assets/img/efb80e47f366d11e.webp",
+"w": 800,
+"h": 906
+},
+"loc:https://arxiv.org/html/2612.38557v1/figure1hero.png": {
+"src": "assets/img/ca8756426ef053c5.webp",
+"w": 800,
+"h": 1130
+},
+"loc:https://www.biorxiv.org/content/biorxiv/early/2026/12/16/2026.12.10.772790/F1.large.jpg": {
+"src": "assets/img/2465e2f4bd64800b.webp",
+"w": 800,
+"h": 456
+},
+"loc:https://arxiv.org/html/2612.30364v1/fig1_model_overview.png": {
+"src": "assets/img/c082f2a417bc27df.webp",
+"w": 800,
+"h": 482
+},
+"loc:https://arxiv.org/html/2612.36122v1/figures/Figure_NeuroCtrl_results_refactor.png": {
+"src": "assets/img/08c3b75a16124f49.webp",
+"w": 800,
+"h": 759
 }
 }
