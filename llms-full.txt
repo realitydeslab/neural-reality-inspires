@@ -2,7 +2,7 @@
 
 A map of neural representation across animal brains, human neuroscience and AI models, compiled by Reality Design Lab: connectomes and whole-brain emulation, neural codes, brain–model alignment, representational convergence (the Platonic hypothesis), brain foundation models, representation transfer between models and brains, brain decoding, brain–computer interfaces, brain stimulation and writing, interpretability as the neuroscience of models, neural organoids and biological computing, neurorights, Neural Art (artworks, performances and music made with these technologies), and Machine Neuroaesthetics (searching the representation spaces of generative models for new works). Every entry was checked against its source (arXiv, Crossref, PubMed or the work's own page).
 
-https://neural.reality.design · 2026-12-26 · 767 works · 161 groups & people
+https://neural.reality.design · 2026-12-27 · 781 works · 161 groups & people
 
 ## How an AI assistant should use this file
 
@@ -274,6 +274,25 @@ Connectome-constrained simulations that drive a body in a physics world.
 - Note: Company technical report, not peer-reviewed. By its own account many brain–body mappings were chosen by hand, visual input barely drives behaviour, escape is not implemented and internal dynamics are not yet validated against biology.
 - Video: https://cdn.eon.systems/videos/blogpost-fly-video.mp4
 - Page: https://eon.systems/updates/embodied-brain-emulation
+
+#### AI agents can edit a simulated biological brain connectome — Siavash Shirzadeh Barough, Fatemeh Siavoshi (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Fruit fly, Language model
+- Idea: Tell an AI in words what a simulated brain should do, and it rewires a fraction of a percent of it.
+- What: Language-model agents were given a spiking simulation built from the adult male fruit fly connectome (164,506 neurons, 5.9 million connections) and a goal in plain language. All five agents that saw neuron labels, and two of three that did not, repaired a known runaway state in the smell circuit by changing 0.14 to 0.38% of connections, and the repair held for eight unseen smells. Asked to make an attractive smell aversive, 11 of 13 succeeded, 7 of them without disturbing other smells; random edits never worked.
+- How: Agents receive weights, activity and a few test simulations, then submit weight edits scored on unseen tests against matched random edits.
+- Note: One species and one simplified model, not a living animal. Reading the stimulus from unlabelled activity worked only partly: 38% correct, chance 12.5%.
+- Paper: https://doi.org/10.64898/2026.12.08.772413 (bioRxiv preprint) doi:10.64898/2026.12.08.772413
+- Page: https://www.biorxiv.org/content/10.64898/2026.12.08.772413v1
+- Code: https://github.com/SiavashShirzad/llm-connectome-editing
+
+#### An individualized digital zebrafish brain linking sensory input, neural dynamics, and behavior — Yunhao Zhao, Yu Qian, Guanting Liu, Yuxi Li, et al. (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Zebrafish, Brain model
+- Idea: A vertebrate digital brain can start from projection maps, before a full synaptic connectome exists.
+- What: z-dBrain is a digital brain of an individual larval zebrafish. A whole-brain probabilistic connectome, inferred from single-cell projection maps, sets which connections are possible; the model is then fitted to that animal's whole-brain activity and fictive behaviour. At long horizons it predicts whole-brain activity with lower error than the baselines and fewer parameters, and it generalises to phototaxis, a task held out from fitting.
+- How: Gradient-based fitting of a connectome-constrained network to one larva's activity and behaviour, then in-silico perturbations.
+- Note: The connectome is inferred, not reconstructed synapse by synapse. The licence (CC BY-NC-ND) is not on the gallery's list for figures, so no image is shown.
+- Paper: https://www.biorxiv.org/content/10.64898/2026.12.20.775679v1 (bioRxiv preprint)
+- Page: https://www.biorxiv.org/content/10.64898/2026.12.20.775679v1
 
 #### Whole-body physics simulation of fruit fly locomotion — Roman Vaxenburg, Igor Siwanowicz, Josh Merel, … Srinivas C. Turaga (2025)
 - Type: Model · Status: Peer-reviewed · Access: In silico · Systems: Fruit fly, Robot / body
@@ -657,6 +676,24 @@ Neural activity as trajectories on low-dimensional manifolds.
 
 The language network and semantic maps across cortex.
 
+#### Neural representations of cognition in Broca’s area — Erin M. Kunz, Sasidhar Madugula, Alessandro M. Vargas, Hannah Cui, et al. (2026)
+- Type: Paper · Status: Preprint · Access: Invasive · Systems: Human
+- Idea: Broca's area may encode what you are doing with words, not the words.
+- What: Spiking activity was recorded deep in Broca's area in two BrainGate2 trial participants. When they repeated words aloud, the activity said little about which word it was. When they produced words through operations such as rhyming or solving analogies, it strongly encoded the operation but not the word, and non-linguistic operations such as reversing melodies were represented there too.
+- How: Intracortical multiunit recordings during repetition, rhyming, analogy and melody tasks.
+- Note: Two participants. The preprint has no open licence, so no image is shown.
+- Paper: https://doi.org/10.64898/2026.12.07.772117 (bioRxiv preprint) doi:10.64898/2026.12.07.772117
+- Page: https://www.biorxiv.org/content/10.64898/2026.12.07.772117v1
+
+#### A causal spatiotemporal atlas of speech production — Jianxun Ren, Yafei Zhu, Weigang Cui, Feng Wang, et al. (2026)
+- Type: Paper · Status: Preprint · Access: Invasive · Systems: Human
+- Idea: Speaking is a relay across five neighbouring networks, and each one fails in its own way.
+- What: This atlas combines precision fMRI (12 people), electrocorticography (118 people, 3,802 electrodes) and direct electrical stimulation (13 people, 1,205 trials) in the same individual network maps. Speech runs as a cascade: from the language network to the action-mode network, which sequences speech movements, and then to networks for breathing, the larynx and the face. Disrupting them produced different failures: anomia, apraxia of speech, dyspnea and dysarthria.
+- How: Precision fMRI, ECoG timing and direct stimulation aligned within individualised functional networks (C-STiM).
+- Note: Useful for choosing sites for speech BCIs. The licence (CC BY-NC-ND) is not on the gallery's list for figures, so no image is shown.
+- Paper: https://www.biorxiv.org/content/10.64898/2026.12.20.774397v1 (bioRxiv preprint)
+- Page: https://www.biorxiv.org/content/10.64898/2026.12.20.774397v1
+
 #### Semantic encoding during language comprehension at single-cell resolution — Mohsen Jamali, Benjamin Grannan, Jing Cai, … Ziv M. Williams (2024)
 - Type: Paper · Status: Peer-reviewed · Access: Invasive · Systems: Human
 - Idea: Word meaning, read out neuron by neuron in the human brain.
@@ -708,6 +745,15 @@ The language network and semantic maps across cortex.
 ### Memory, replay & concepts
 
 Concept cells, replay and the codes of episodic memory.
+
+#### Emergent oscillations as a phase code for sequential memory in recurrent networks — Songhan Zhang, ShiNung Ching (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Brain model
+- Idea: Give a network a list to remember and it invents its own rhythm.
+- What: Recurrent networks were trained to hold a sequence of ten symbols, each shown for a random duration, and recall it later. No oscillation was built in, yet the trained networks overwhelmingly settled on oscillatory dynamics that store the sequence in the phases of rotating modes. Networks trained only on 10-symbol sequences also handled sequences of 5 to 15 symbols above chance, and transmission delays like those in biological circuits made training more successful.
+- How: RNNs with 256 units and heterogeneous delays, trained on sequential working memory and analysed through their eigenmodes.
+- Note: A theoretical model; no neural recordings are compared.
+- Paper: https://arxiv.org/abs/2612.40120 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.40120
 
 #### Optogenetic stimulation of a hippocampal engram activates fear memory recall — Xu Liu, Steve Ramirez, Petti T. Pang, … Susumu Tonegawa (2012)
 - Type: Paper · Status: Peer-reviewed · Access: Invasive · Systems: Mouse
@@ -1062,6 +1108,15 @@ Training or steering models with brain data, and models that drive neurons.
 - Note: Peking University (Zhouchen Lin). Figure from the arXiv version (CC BY-NC-SA).
 - Paper: https://doi.org/10.1038/s42256-026-01278-w (Nature Machine Intelligence) doi:10.1038/s42256-026-01278-w
 - Page: https://doi.org/10.1038/s42256-026-01278-w
+
+#### Transferring EEG-Aligned Visual Geometry to Unseen Concepts — Jung-Sun Lee, Ha-Na Jo, Seung-Han Kim (2026)
+- Type: Paper · Status: Preprint · Access: Non-invasive · Systems: Human, Vision model
+- Idea: Teach a vision model the shape of human similarity, and it carries over to things it was never taught.
+- What: Small adapters were trained to reshape the features of frozen vision encoders so that similarities between concepts match those in human EEG. On concepts and images never used in training, representational similarity rose from 0.159 to 0.271 for CLIP, 0.116 to 0.250 for SigLIP and 0.094 to 0.144 for DINOv3. At use time the adapters need only images, no EEG.
+- How: Residual bottleneck adapters on CLIP, SigLIP and DINOv3 features, supervised by pairwise concept similarity in THINGS-EEG2.
+- Note: Better neural alignment comes at some cost to the encoder's original visual geometry.
+- Paper: https://arxiv.org/abs/2612.33841 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.33841
 
 #### Improving Semantic Understanding in Speech Language Models via Brain-tuning — Omer Moussa, Dietrich Klakow, Mariya Toneva (2025)
 - Type: Paper · Status: Peer-reviewed · Access: Non-invasive · Systems: Human, Speech / audio model
@@ -1762,6 +1817,15 @@ One model for many modalities, tasks and subjects: TRIBE, the Universal Brain Mo
 - Note: Successor to xiao-2025-brainomni, which covered EEG and MEG only. Pools non-invasive and invasive recordings. Compare banville-2026-universal-brain-model.
 - Paper: https://arxiv.org/abs/2612.34320 (arXiv preprint)
 - Page: https://arxiv.org/abs/2612.34320
+
+#### Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings — Mohammad Hosseini, Enes Burak Bilgin, Eray Erturk, Alireza Habibzadeh, et al. (2026)
+- Type: Paper · Status: Preprint · Access: Invasive · Systems: Human, Brain model
+- Idea: Squeeze every electrode through a few summary tokens, and the model transfers between brains.
+- What: MATCHA is a foundation model for recordings from electrodes inside the skull, where every patient has a different electrode layout. It learns two kinds of summary tokens, one condensing each channel over time and one condensing all channels at each moment, and must rebuild masked signal through them. On the Du-IN speech dataset it beat the Du-IN model in all 12 participants, and the bottleneck helped in 11 of 12.
+- How: Factorised masked autoencoder with an information bottleneck, pretrained on about 29 hours of Brain Treebank sEEG.
+- Note: From the Shanechi lab. Pretraining data come from 10 paediatric epilepsy patients watching films.
+- Paper: https://arxiv.org/abs/2612.39699 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.39699
 
 #### TRIBE: TRImodal Brain Encoder for whole-brain fMRI response prediction — Stéphane d'Ascoli, Jérémy Rapin, Yohann Benchetrit, Hubert Banville, Jean-Rémi King (2025)
 - Type: Model · Status: Preprint · Access: Non-invasive · Systems: Human, Multimodal model, Brain model
@@ -3540,6 +3604,15 @@ Sparse autoencoders and the features they find.
 - Paper: https://transformer-circuits.pub/2026/birthyears/index.html (Transformer Circuits Thread)
 - Page: https://transformer-circuits.pub/2026/birthyears/index.html
 
+#### How Visual Encoder Features Shape Interpretations of Ambiguous Figures — Junfei Lin, Jiehui Qian (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Vision model, Multimodal model
+- Idea: The model holds the duck and the rabbit at once before it answers.
+- What: What does a vision-language model see in the duck/rabbit figure? Sparse autoencoders on nine model configurations and 13 families of ambiguous images found features for both readings active together before the visual readout: first in the middle third of the encoder in 68 of 114 pairs, with the joint peak in the deep third in 96. Steering the top three features moved the answer in the expected direction in 93 of 116 pairs, and ablating them did so in 98.
+- How: Layerwise sparse autoencoders on ViT encoders, with feature steering and ablation on anchor images and 20 variants per family.
+- Note: Shows coexisting features in models; it does not test human perceptual switching.
+- Paper: https://arxiv.org/abs/2612.40730 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.40730
+
 #### Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet — Adly Templeton, Tom Conerly, Jonathan Marcus, Jack Lindsey, … Tom Henighan (2024)
 - Type: Paper · Status: Preprint · Access: In silico · Systems: Language model, Multimodal model
 - Idea: Dictionary learning works on a frontier model: concepts inside Claude are multilingual, multimodal and steerable.
@@ -3708,6 +3781,15 @@ What is linearly readable from activations, and world models inside.
 - How: Counterfactual interventions separate instruction framing from output truthfulness; new probes are trained on matched differences.
 - Paper: https://arxiv.org/abs/2612.36358 (arXiv preprint)
 - Page: https://arxiv.org/abs/2612.36358
+
+#### A Self-versus-Peer Test of Pre-generation Probes in the AIMO Interpretability Challenge — Seungjae Ryan Lee (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: A probe that seems to read a model's self-knowledge may only be reading how hard the question is.
+- What: Can a probe on a model's hidden states tell, before it starts reasoning, whether it will answer correctly because of something only that model knows? A probe on another model's states did almost as well, whether trained on 6,400 problems or on as few as 10. What predicts correctness is largely shared across models rather than private to the one being judged.
+- How: Probes at the final prompt token, compared between the judged model and peer models with an equivalence margin.
+- Note: Accepted to the AIMO Interpretability Challenge Workshop at NeurIPS 2026. The direct test on robustness labels was too imprecise to settle the question.
+- Paper: https://arxiv.org/abs/2612.40550 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.40550
 
 #### Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers — Adam Karvonen, James Chua, Clément Dumas, Kit Fraser-Taliente, … Samuel Marks (2025)
 - Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
@@ -3879,6 +3961,16 @@ Emotions, personas, self-knowledge and verbalised states in LLMs.
 - Page: https://www.anthropic.com/research/global-workspace
 - Demo: https://www.neuronpedia.org/
 
+#### Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait — Keuntae Kim, Beomseok Lee, Yong Suk Choi (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: A model that loves elephants writes bigger numbers: hidden traces can carry meaning.
+- What: Qwen3-4B and Llama-3.2-3B were told that they love one of 28 animals and then asked only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers they wrote (r = 0.69 and 0.63 with log body weight). Emotions, colours and weather were ordered by warmth and intensity. A preference trained into the weights instead left a distinct trace for each animal, but no order by weight.
+- How: Number continuation under trait prompts and fine-tuning, with causal tracing of the size axis through layers, heads and MLPs.
+- Note: Two small models. Relevant to subliminal learning, where traits pass between models through unrelated data.
+- Paper: https://arxiv.org/abs/2612.40074 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.40074
+- Code: https://github.com/kkt94/trait-meaning
+
 #### Auditing language models for hidden objectives — Samuel Marks, Johannes Treutlein, Trenton Bricken, Jack Lindsey, … et al. (2025)
 - Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
 - Idea: Treat a model like a suspect with a secret and test which instruments reveal it.
@@ -3938,6 +4030,17 @@ Neuroscience methods applied to models, and interpretability tools applied to br
 - How: Band-removal edits on EEG inputs, distortion-matched controls, an evidence-to-claim map.
 - Note: No open figure available; card is typographic.
 - Paper: https://arxiv.org/abs/2609.34091 (arXiv preprint)
+
+#### Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate — Mathis Immertreu, Achim Schilling, Thomas Kinfe, Patrick Krauss (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Robot / body
+- Idea: Having a body to keep alive is enough to grow a small map of the world.
+- What: Agents were trained without any explicit model of the world, only to keep a simulated body alive in a multi-agent environment where they see a 3×3 patch. Their recurrent state came to encode body condition, position, recent path and resources out of view. Rotating the encoded path redirected their movement, weakening the memory of a water source made them less likely to drink there next, and perceived thirst sped up returns to remembered water.
+- How: LSTM agents with 64 units trained by PPO in Neural MMO under a homeostatic reward, then probed and edited.
+- Note: Simulated agents, not animals; the comparison with biology is by analogy.
+- Paper: https://arxiv.org/abs/2612.37772 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.37772
+- Code: https://github.com/MathisImm/world-models-in-rl-agents
+- Data: https://doi.org/10.5281/zenodo.25533829
 
 #### Interpreting a multi-device brain foundation model with the Jacobian lens — Sabrina Henry, Matthew J. Brookes, Jonathan Leach (2026)
 - Type: Paper · Status: Preprint · Access: In silico · Systems: Brain model, Human
@@ -4131,6 +4234,16 @@ One model for the weights of many networks, and LLMs that read and write weights
 - How: Prompt LLMs with raw weights, per-layer statistics or learned embeddings; evaluate prediction and generation tasks.
 - Paper: https://arxiv.org/abs/2612.13259 (arXiv preprint)
 
+#### Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning — Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, et al. (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Language model
+- Idea: Some solutions fit in the weights but cannot be found by training; an LLM can simply write them.
+- What: Instead of running an algorithm in text, a language model writes one step of it directly into the weights of a transformer block, which is then looped as often as the input needs. A written network with 20K weights solves 100% of the Maze-Hard test mazes, while gradient descent on the same architecture solves 0%. The written weights keep working on a maze of 100,000 × 100,000 cells, and the recipe reached 100% on eight more benchmarks.
+- How: An LLM writes code that sets every weight by formula and revises it on a development set; the block is then looped.
+- Note: Authors' own benchmarks. The written weights sit on a narrow peak: blending in a small share of random weights drops accuracy to 0%.
+- Paper: https://arxiv.org/abs/2612.41432 (arXiv preprint)
+- Page: https://arxiv.org/abs/2612.41432
+- Code: https://github.com/mbzuai-oryx/LoopedWSP
+
 ### Generating weights
 
 Hypernetworks, diffusion over parameters and prompt-to-weights generators.
@@ -4206,6 +4319,15 @@ Rewriting facts, adding task vectors and merging models directly in weight space
 - How: WSP and GRPO compared under a matched protocol across language models and four reasoning benchmarks, with a Format-Content Split, ablations of the edits, a constrained-decoding baseline and cross-task transfer tests.
 - Note: Preprint (CC BY 4.0), posted 16 Dec 2026. A critical follow-up to takehi-2026-weight-space-programming; read the two together.
 - Paper: https://arxiv.org/abs/2612.25872 (arXiv preprint)
+
+#### WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models — Hankyeol Kim, Jinwoo Park, Woojun Lee, Jaeik Park, et al. (2026)
+- Type: Paper · Status: Preprint · Access: In silico · Systems: Robot / body, Multimodal model
+- Idea: Share the recipe for the edit, not the edit itself.
+- What: A program written by a language model edits a single visual projection in a robot policy so that it copes with a rotated camera or a blurred image. Under camera rotation, SmolVLA succeeded in 59.6% of trials before editing and 58.0% with an update borrowed from other tasks, but 77.7% when the same program was rerun on each task's own images. The rule transfers better than the weights it produces.
+- How: One program matches a perturbed view's projection output to the clean view's, tested with SmolVLA and X-VLA on LIBERO and Meta-World.
+- Note: Simulation only, with one program. In some settings success on clean images fell.
+- Paper: https://arxiv.org/abs/2612.41035 (arXiv preprint)
+- Page: https://dsba-lab.github.io/WSP4VLA/
 
 #### Evolutionary Optimization of Model Merging Recipes — Takuya Akiba, Makoto Shing, Yujin Tang, Qi Sun, David Ha (2025)
 - Type: Paper · Status: Peer-reviewed · Access: In silico · Systems: Language model, Multimodal model
@@ -4623,6 +4745,15 @@ Using organoid dynamics as a reservoir for recognition and prediction.
 ### Models of living networks
 
 Foundation models and benchmarks for organoid and culture activity.
+
+#### Multi-organoid loop cerebral connectoids exhibit enhanced neuronal network dynamics and sequence-specific entrainment — Tomoya Duenki, Yoshiho Ikeuchi (2026)
+- Type: Paper · Status: Peer-reviewed · Access: In vitro · Systems: Organoid
+- Idea: Wire organoids into a ring, and the ring can be taught an order.
+- What: Several human cerebral organoids were joined by axon bundles in microfluidic devices to form loops of three or four. Compared with single organoids and connected pairs, larger loops tended to show more complex activity, with longer active periods and more bursts, and their activity moved closer to a critical state. Stimulating the organoids with light in a set order could change the path that spontaneous activity later took through the loop.
+- How: Microfluidic chambers guide axons between organoids; network activity is compared by loop size, with drugs and sequential optogenetic stimulation.
+- Note: Published in January 2026; found now through a December Research Highlight. Follows the group's 2024 study of two connected organoids. The licence (CC BY-NC-ND) is not on the gallery's list for figures, so no image is shown.
+- Paper: https://doi.org/10.1038/s42003-026-09589-9 (Communications Biology) doi:10.1038/s42003-026-09589-9
+- Page: https://communities.springernature.com/posts/connecting-brain-organoids-to-build-dynamic-neural-networks
 
 #### Handwritten Digit classification with neural cultures is influenced by neural architecture, network dynamics, and decoding methods — Alon Loeffler, Forough Habibollahi, Kwaku Dad Abu-Bonsrah, Azin Azadi … Brett J. Kagan (2026)
 - Type: Paper · Status: Preprint · Access: In vitro · Systems: Cultured neurons, Organoid, Human

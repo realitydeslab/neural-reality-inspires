@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-27",
+  "en": "Latest research, 27 December 2026: 14 new works",
+  "zh": "2026 年 12 月 27 日最新研究：新增 14 项",
+  "note_en": "A small update, one day after the last one. AI agents rewire a simulated fly brain from instructions in plain language; z-dBrain models one larval zebrafish from its senses to its behaviour; an atlas follows speech across five brain networks, and recordings in Broca's area find operations on words, not the words. In models: a language model told to love elephants writes larger numbers; vision-language models hold both the duck and the rabbit; agents that must keep a body alive grow a minimal world model; networks invent oscillations to remember a list; and probes of a model's 'self-knowledge' work almost as well on another model. Also transformers whose weights are written by an LLM, weight edits for robot policies, vision models aligned to EEG, and MATCHA, a foundation model for intracranial recordings. One earlier paper is added too: human brain organoids wired into loops of three and four (January 2026).",
+  "note_zh": "距上次更新仅一天，这次规模较小。AI 智能体按自然语言指令改写模拟果蝇大脑的连线；z-dBrain 为一条斑马鱼幼鱼建立从感觉到行为的模型；一份图谱追踪言语如何经过五个脑网络，而布罗卡区的记录显示，它编码的是对词语的操作，而不是词语本身。模型方面：被告知喜欢大象的语言模型会写出更大的数字；视觉语言模型同时保留鸭子和兔子两种解读；需要维持身体的智能体长出了最小的世界模型；网络为记住一串符号自发产生振荡；读取模型“自知”的探针，换到另一个模型上几乎同样有效。此外还有由 LLM 写出权重的 Transformer、机器人策略的权重编辑、与 EEG 对齐的视觉模型，以及颅内记录基础模型 MATCHA。另补入一篇较早的论文：把人类大脑类器官连成三元和四元环路（2026 年 1 月）。"
+ },
+ {
   "date": "2026-12-26",
   "en": "Latest research, late December 2026: 27 new works",
   "zh": "2026 年 12 月下旬最新研究：新增 27 项",

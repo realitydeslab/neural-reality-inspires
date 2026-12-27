@@ -25707,5 +25707,326 @@
 "src": "assets/img/08c3b75a16124f49.webp",
 "w": 800,
 "h": 759
+},
+"doi:10.64898/2026.12.08.772413": {
+"doi": "10.64898/2026.12.08.772413",
+"ok": true,
+"type": "doi",
+"title": "AI agents can edit a simulated biological brain connectome",
+"authors": [
+"Siavash Shirzadeh Barough",
+"Fatemeh Siavoshi"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.08.772413"
+},
+"doi:10.64898/2026.12.20.775679": {
+"doi": "10.64898/2026.12.20.775679",
+"ok": false,
+"type": "doi",
+"error": "HTTPError: HTTP Error 404: Not Found"
+},
+"doi:10.64898/2026.12.20.774397": {
+"doi": "10.64898/2026.12.20.774397",
+"ok": false,
+"type": "doi",
+"error": "HTTPError: HTTP Error 404: Not Found"
+},
+"doi:10.64898/2026.12.07.772117": {
+"doi": "10.64898/2026.12.07.772117",
+"ok": true,
+"type": "doi",
+"title": "Neural representations of cognition in Broca’s area",
+"authors": [
+"Erin M. Kunz",
+"Sasidhar Madugula",
+"Alessandro M. Vargas",
+"Hannah Cui",
+"Alisa D. Levin",
+"Donald T. Avansino",
+"…"
+],
+"n_authors": 17,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "https://www.biorxiv.org/about/FAQ#license",
+"is_cc": false,
+"url": "https://doi.org/10.64898/2026.12.07.772117"
+},
+"arxiv:2612.40120": {
+"arxiv": "2612.40120",
+"ok": true,
+"type": "arxiv",
+"title": "Emergent oscillations as a phase code for sequential memory in recurrent networks",
+"authors": [
+"Zhang, Songhan",
+"Ching, ShiNung"
+],
+"n_authors": 2,
+"year": 2026,
+"date": "2026-12-24",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.40120"
+},
+"arxiv:2612.40074": {
+"arxiv": "2612.40074",
+"ok": true,
+"type": "arxiv",
+"title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+"authors": [
+"Kim, Keuntae",
+"Lee, Beomseok",
+"Choi, Yong Suk"
+],
+"n_authors": 3,
+"year": 2026,
+"date": "2026-12-23",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.40074"
+},
+"arxiv:2612.40730": {
+"arxiv": "2612.40730",
+"ok": true,
+"type": "arxiv",
+"title": "How Visual Encoder Features Shape Interpretations of Ambiguous Figures",
+"authors": [
+"Lin, Junfei",
+"Qian, Jiehui"
+],
+"n_authors": 2,
+"year": 2026,
+"date": "2026-12-24",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.40730"
+},
+"arxiv:2612.37772": {
+"arxiv": "2612.37772",
+"ok": true,
+"type": "arxiv",
+"title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+"authors": [
+"Immertreu, Mathis",
+"Schilling, Achim",
+"Kinfe, Thomas",
+"Krauss, Patrick"
+],
+"n_authors": 4,
+"year": 2026,
+"date": "2026-12-22",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.37772"
+},
+"arxiv:2612.40550": {
+"arxiv": "2612.40550",
+"ok": true,
+"type": "arxiv",
+"title": "A Self-versus-Peer Test of Pre-generation Probes in the AIMO Interpretability Challenge",
+"authors": [
+"Lee, Seungjae Ryan"
+],
+"n_authors": 1,
+"year": 2026,
+"date": "2026-12-24",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.40550"
+},
+"arxiv:2612.41432": {
+"arxiv": "2612.41432",
+"ok": true,
+"type": "arxiv",
+"title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+"authors": [
+"Elsayed, Abdelrahman",
+"Heakl, Ahmed",
+"Shaker, Abdelrahman",
+"Khan, Fahad",
+"Khan, Salman"
+],
+"n_authors": 5,
+"year": 2026,
+"date": "2026-12-24",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.41432"
+},
+"arxiv:2612.41035": {
+"arxiv": "2612.41035",
+"ok": true,
+"type": "arxiv",
+"title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+"authors": [
+"Kim, Hankyeol",
+"Park, Jinwoo",
+"Lee, Woojun",
+"Park, Jaeik",
+"Kang, Pilsung"
+],
+"n_authors": 5,
+"year": 2026,
+"date": "2026-12-24",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.41035"
+},
+"arxiv:2612.33841": {
+"arxiv": "2612.33841",
+"ok": true,
+"type": "arxiv",
+"title": "Transferring EEG-Aligned Visual Geometry to Unseen Concepts",
+"authors": [
+"Lee, Jung-Sun",
+"Jo, Ha-Na",
+"Kim, Seung-Han"
+],
+"n_authors": 3,
+"year": 2026,
+"date": "2026-12-21",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.33841"
+},
+"arxiv:2612.39699": {
+"arxiv": "2612.39699",
+"ok": true,
+"type": "arxiv",
+"title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+"authors": [
+"Hosseini, Mohammad",
+"Bilgin, Enes Burak",
+"Erturk, Eray",
+"Habibzadeh, Alireza",
+"Ozdemir, Alper",
+"Hashemi, Saba",
+"…"
+],
+"n_authors": 10,
+"year": 2026,
+"date": "2026-12-23",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "ICLR 2027",
+"url": "https://arxiv.org/abs/2612.39699"
+},
+"loc:https://arxiv.org/html/2612.41432v1/maze_scale.png": {
+"src": "assets/img/15fcabda50211ab1.webp",
+"w": 390,
+"h": 206
+},
+"loc:https://www.biorxiv.org/content/biorxiv/early/2026/12/14/2026.12.08.772413/F3.large.jpg": {
+"src": "assets/img/2a0ce0fb9adcaf04.webp",
+"w": 800,
+"h": 865
+},
+"loc:https://arxiv.org/html/2612.40730v1/figures/image1.png": {
+"src": "assets/img/56283e98f2c01b22.webp",
+"w": 800,
+"h": 266
+},
+"loc:https://arxiv.org/html/2612.39699v1/electrode_coverage.png": {
+"src": "assets/img/5b9b333364e46994.webp",
+"w": 800,
+"h": 504
+},
+"loc:https://arxiv.org/html/2612.37772v1/fig1_setup.png": {
+"src": "assets/img/c8aa510274a65836.webp",
+"w": 800,
+"h": 760
+},
+"loc:https://arxiv.org/html/2612.39699v1/pretraining_v4.png": {
+"src": "assets/img/673bd9c421111ec0.webp",
+"w": 800,
+"h": 190
+},
+"loc:https://arxiv.org/html/2612.33841v1/figure1_v4.png": {
+"src": "assets/img/f31763b270ebc359.webp",
+"w": 520,
+"h": 459
+},
+"loc:local:data/shots/lee-2026-self-versus-peer-fig1.png": {
+"src": "assets/img/4fb586ce8cf5229b.webp",
+"w": 800,
+"h": 301
+},
+"loc:local:data/shots/kim-2026-subliminal-meaning-fig1.png": {
+"src": "assets/img/c00b5589cef08d6d.webp",
+"w": 800,
+"h": 932
+},
+"loc:local:data/shots/kim-2026-subliminal-meaning-fig2.png": {
+"src": "assets/img/367f93e064af923a.webp",
+"w": 800,
+"h": 621
+},
+"loc:https://dsba-lab.github.io/WSP4VLA/assets/preview.png": {
+"src": "assets/img/1e5bfb578f0fce81.webp",
+"w": 800,
+"h": 420
+},
+"loc:https://arxiv.org/html/2612.40120v1/task_figure_2col.png": {
+"src": "assets/img/da8101c79f0f58d4.webp",
+"w": 800,
+"h": 357
+},
+"loc:local:data/shots/elsayed-2026-looped-wsp-fig5.png": {
+"src": "assets/img/e2031b33d67d6a79.webp",
+"w": 800,
+"h": 219
+},
+"doi:10.1038/s42003-026-09589-9": {
+"doi": "10.1038/s42003-026-09589-9",
+"ok": true,
+"type": "doi",
+"title": "Multi-organoid loop cerebral connectoids exhibit enhanced neuronal network dynamics and sequence-specific entrainment",
+"authors": [
+"Tomoya Duenki",
+"Yoshiho Ikeuchi"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "Communications Biology",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.1038/s42003-026-09589-9"
+},
+"pmid:41571923": {
+"pmid": "41571923",
+"ok": true,
+"type": "pmid",
+"title": "Multi-organoid loop cerebral connectoids exhibit enhanced neuronal network dynamics and sequence-specific entrainment",
+"authors": [
+"Duenki T",
+"Ikeuchi Y"
+],
+"journal": "Communications biology",
+"year": 2026,
+"pubtype": [
+"Journal Article"
+],
+"doi": "10.1038/s42003-026-09589-9",
+"pmcid": "PMC12929631",
+"url": "https://pubmed.ncbi.nlm.nih.gov/41571923/"
 }
 }

@@ -775,6 +775,62 @@
   "batch": "latest-2026-12-26"
  },
  {
+  "title": "Inhibitory mechanism for generating hippocampal memory signals in food-caching birds (Wakhloo … Abbott, Aronov, bioRxiv 2026)",
+  "url": "https://doi.org/10.64898/2026.12.20.775507",
+  "why": "CC BY; how chickadees generate memory barcodes. Full text and figures not online on 27 Dec. Field: codes/memory.",
+  "status": "open",
+  "batch": "latest-2026-12-27"
+ },
+ {
+  "title": "The operation of the Drosophila central complex during inverted locomotion (Mussells Pires … Abbott, Maimon, bioRxiv 2026)",
+  "url": "https://doi.org/10.64898/2026.12.20.775616",
+  "why": "CC BY; challenges the reading of EPG neurons as a compass. Full text and figures not online on 27 Dec. Field: codes/space.",
+  "status": "open",
+  "batch": "latest-2026-12-27"
+ },
+ {
+  "title": "Dissociation of correlative and causal brain-wide interactions with a multiscale read-write system (Li … Steinmetz, bioRxiv 2026)",
+  "url": "https://doi.org/10.64898/2026.12.21.775867",
+  "why": "CC BY-NC; cortex-wide optogenetics with imaging. Full text and figures not online on 27 Dec. Field: writing/optical or codes/recording.",
+  "status": "open",
+  "batch": "latest-2026-12-27"
+ },
+ {
+  "title": "A generative neocortical-hippocampal network model of memory replay (Fontaine & Alexandre, bioRxiv 2026)",
+  "url": "https://doi.org/10.64898/2026.12.22.776030",
+  "why": "CC BY; posted 27 Dec, abstract only read. Field: codes/memory.",
+  "status": "open",
+  "batch": "latest-2026-12-27"
+ },
+ {
+  "title": "Rethinking EEG-to-Image Decoding: From Fine-Grained Temporal Encoding to Hierarchy-Consistent Design (Wang et al., arXiv 2026)",
+  "url": "https://arxiv.org/abs/2612.39051",
+  "why": "TRACE; a minimal MLP beats larger encoders on THINGS-EEG. arXiv default licence. Field: decoding/vision.",
+  "status": "open",
+  "batch": "latest-2026-12-27"
+ },
+ {
+  "title": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters (Huang et al., arXiv 2026)",
+  "url": "https://arxiv.org/abs/2612.40432",
+  "why": "Open dataset, 30 people, OpenNeuro ds008465; arXiv default licence. Field: bci/noninvasive.",
+  "status": "open",
+  "batch": "latest-2026-12-27"
+ },
+ {
+  "title": "DECANT What You Distill (Gupta et al., arXiv 2026)",
+  "url": "https://arxiv.org/abs/2612.40394",
+  "why": "Removes subliminal traits during distillation; CC BY-SA, marked work in progress. Field: transfer/small.",
+  "status": "open",
+  "batch": "latest-2026-12-27"
+ },
+ {
+  "title": "NIFS: Neuro-Inspired Interpretable Image-to-fMRI Synthesis via Semantic Probes (Sun et al., arXiv 2026)",
+  "url": "https://arxiv.org/abs/2612.39262",
+  "why": "Named semantic probes as an encoding model; arXiv default licence. Field: alignment/vision.",
+  "status": "open",
+  "batch": "latest-2026-12-27"
+ },
+ {
   "title": "Electrotonic structure and synapse arrangement across Drosophila visual neurons (Matsliah & Borst, bioRxiv 2026)",
   "url": "https://doi.org/10.64898/2026.12.16.774666",
   "why": "CC BY preprint posted in the week of 16 Dec 2026; full text and figures were not online yet when checked on 20 Dec. Field: connectome/fly.",

@@ -1,0 +1,899 @@
+{
+ "batch": "latest-2026-12-27",
+ "works": [
+  {
+   "id": "shirzadeh-barough-2026-agents-edit-connectome",
+   "title": "AI agents can edit a simulated biological brain connectome",
+   "year": 2026,
+   "date": "2026-12-14",
+   "authors": "Siavash Shirzadeh Barough, Fatemeh Siavoshi",
+   "groups": [],
+   "field": "connectome",
+   "sub": "emulation",
+   "also": [
+    "weights"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "fly",
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "description": "Language-model agents were given a spiking simulation built from the adult male fruit fly connectome (164,506 neurons, 5.9 million connections) and a goal in plain language. All five agents that saw neuron labels, and two of three that did not, repaired a known runaway state in the smell circuit by changing 0.14 to 0.38% of connections, and the repair held for eight unseen smells. Asked to make an attractive smell aversive, 11 of 13 succeeded, 7 of them without disturbing other smells; random edits never worked.",
+   "description_zh": "研究者把由成年雄性果蝇连接组（164,506 个神经元、590 万个连接）构建的脉冲模拟交给语言模型智能体，并用自然语言给出目标。能看到神经元标签的五个智能体全部成功，看不到标签的三个中有两个成功：它们只改动 0.14%–0.38% 的连接，就修复了嗅觉回路中已知的失控活动，且对八种未见过的气味同样有效。要求把一种有吸引力的气味改成令果蝇回避时，13 个中有 11 个做到，其中 7 个没有干扰其他气味；随机改动从未奏效。",
+   "idea_en": "Tell an AI in words what a simulated brain should do, and it rewires a fraction of a percent of it.",
+   "idea_zh": "用一句话告诉 AI 模拟大脑该做什么，它只需改动千分之几的连线。",
+   "method": "Agents receive weights, activity and a few test simulations, then submit weight edits scored on unseen tests against matched random edits.",
+   "method_zh": "智能体获得权重、神经活动和少量测试模拟，提交连接修改，再用未见过的测试评分，并与匹配的随机修改比较。",
+   "note": "One species and one simplified model, not a living animal. Reading the stimulus from unlabelled activity worked only partly: 38% correct, chance 12.5%.",
+   "note_zh": "只涉及一个物种和一个简化模型，并非活体动物。从无标签活动中读出刺激只部分成功：正确率 38%，随机水平为 12.5%。",
+   "keywords": [
+    "connectome editing",
+    "AI agents",
+    "male fly CNS",
+    "weight-space programming"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.12.08.772413",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.08.772413",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv preprint",
+    "title": "AI agents can edit a simulated biological brain connectome"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772413v1",
+   "code_url": "https://github.com/SiavashShirzad/llm-connectome-editing",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/14/2026.12.08.772413/F3.large.jpg",
+     "kind": "figure",
+     "credit": "Shirzadeh Barough & Siavoshi 2026, bioRxiv, Fig. 3",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.12.08.772413v1.full"
+    }
+   ],
+   "collections": [],
+   "verified": "biorxiv page 2026-12-27"
+  },
+  {
+   "id": "zhao-2026-z-dbrain",
+   "title": "An individualized digital zebrafish brain linking sensory input, neural dynamics, and behavior",
+   "year": 2026,
+   "date": "2026-12-22",
+   "authors": "Yunhao Zhao, Yu Qian, Guanting Liu, Yuxi Li, et al.",
+   "groups": [],
+   "field": "connectome",
+   "sub": "emulation",
+   "also": [
+    "foundation"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "fish",
+    "brain-model"
+   ],
+   "signals": [
+    "imaging",
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "description": "z-dBrain is a digital brain of an individual larval zebrafish. A whole-brain probabilistic connectome, inferred from single-cell projection maps, sets which connections are possible; the model is then fitted to that animal's whole-brain activity and fictive behaviour. At long horizons it predicts whole-brain activity with lower error than the baselines and fewer parameters, and it generalises to phototaxis, a task held out from fitting.",
+   "description_zh": "z-dBrain 是单条斑马鱼幼鱼的数字大脑。研究者先由单细胞投射图谱推断出全脑概率连接组，用来限定可能存在的连接，再用这条鱼的全脑活动和虚拟游动行为来拟合模型。在长时程预测中，它预测全脑活动的误差低于各基线，参数也更少，并能泛化到拟合时未使用的趋光任务。",
+   "idea_en": "A vertebrate digital brain can start from projection maps, before a full synaptic connectome exists.",
+   "idea_zh": "不必等到完整的突触级连接组，用投射图谱也能着手构建脊椎动物的数字大脑。",
+   "method": "Gradient-based fitting of a connectome-constrained network to one larva's activity and behaviour, then in-silico perturbations.",
+   "method_zh": "以连接组为约束，用梯度方法把网络拟合到单条幼鱼的活动与行为，再做计算机内扰动实验。",
+   "note": "The connectome is inferred, not reconstructed synapse by synapse. The licence (CC BY-NC-ND) is not on the gallery's list for figures, so no image is shown.",
+   "note_zh": "这里的连接组是推断得出的，并非逐个突触重建。论文许可（CC BY-NC-ND）不在本站图片许可范围内，故不展示图片。",
+   "keywords": [
+    "digital brain",
+    "zebrafish",
+    "probabilistic connectome",
+    "in-silico perturbation"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775679v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.20.775679",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv preprint",
+    "title": "An individualized digital zebrafish brain linking sensory input, neural dynamics, and behavior"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775679v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "biorxiv page 2026-12-27"
+  },
+  {
+   "id": "ren-2026-causal-speech-atlas",
+   "title": "A causal spatiotemporal atlas of speech production",
+   "year": 2026,
+   "date": "2026-12-26",
+   "authors": "Jianxun Ren, Yafei Zhu, Weigang Cui, Feng Wang, et al.",
+   "groups": [],
+   "field": "codes",
+   "sub": "language",
+   "also": [
+    "bci"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri",
+    "ecog",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "description": "This atlas combines precision fMRI (12 people), electrocorticography (118 people, 3,802 electrodes) and direct electrical stimulation (13 people, 1,205 trials) in the same individual network maps. Speech runs as a cascade: from the language network to the action-mode network, which sequences speech movements, and then to networks for breathing, the larynx and the face. Disrupting them produced different failures: anomia, apraxia of speech, dyspnea and dysarthria.",
+   "description_zh": "这一图谱在同一套个体化网络框架内结合了精准 fMRI（12 人）、皮层脑电（118 人，3,802 个电极）和直接电刺激（13 人，1,205 次试验）。言语产生呈级联过程：先是语言网络，再到负责言语动作排序的行动模式网络，然后是控制呼吸、喉部和面部的网络。干扰不同网络会造成不同的障碍：命名不能、言语失用、呼吸困难和构音障碍。",
+   "idea_en": "Speaking is a relay across five neighbouring networks, and each one fails in its own way.",
+   "idea_zh": "说话是五个相邻网络之间的接力，每个网络出错的方式各不相同。",
+   "method": "Precision fMRI, ECoG timing and direct stimulation aligned within individualised functional networks (C-STiM).",
+   "method_zh": "在个体化功能网络中对齐精准 fMRI、ECoG 时序与直接电刺激（C-STiM）。",
+   "note": "Useful for choosing sites for speech BCIs. The licence (CC BY-NC-ND) is not on the gallery's list for figures, so no image is shown.",
+   "note_zh": "对言语脑机接口的植入选址有参考价值。论文许可（CC BY-NC-ND）不在本站图片许可范围内，故不展示图片。",
+   "keywords": [
+    "speech production",
+    "ECoG",
+    "direct electrical stimulation",
+    "somato-cognitive action network"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.774397v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.20.774397",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv preprint",
+    "title": "A causal spatiotemporal atlas of speech production"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.774397v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "biorxiv page 2026-12-27"
+  },
+  {
+   "id": "kunz-2026-broca-cognition",
+   "title": "Neural representations of cognition in Broca’s area",
+   "year": 2026,
+   "date": "2026-12-15",
+   "authors": "Erin M. Kunz, Sasidhar Madugula, Alessandro M. Vargas, Hannah Cui, et al.",
+   "groups": [
+    "braingate"
+   ],
+   "field": "codes",
+   "sub": "language",
+   "also": [
+    "bci"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "description": "Spiking activity was recorded deep in Broca's area in two BrainGate2 trial participants. When they repeated words aloud, the activity said little about which word it was. When they produced words through operations such as rhyming or solving analogies, it strongly encoded the operation but not the word, and non-linguistic operations such as reversing melodies were represented there too.",
+   "description_zh": "研究者在两名 BrainGate2 试验参与者的布罗卡区记录神经元放电。参与者大声复述单词时，活动几乎不反映具体是哪个词；而当他们通过押韵、解类比等操作来产生单词时，活动强烈编码的是操作本身，而不是单词。把旋律倒过来这类非语言操作，在同一区域也有表征。",
+   "idea_en": "Broca's area may encode what you are doing with words, not the words.",
+   "idea_zh": "布罗卡区编码的也许是你在对词语做什么，而不是词语本身。",
+   "method": "Intracortical multiunit recordings during repetition, rhyming, analogy and melody tasks.",
+   "method_zh": "在复述、押韵、类比和旋律任务中做皮层内多单元记录。",
+   "note": "Two participants. The preprint has no open licence, so no image is shown.",
+   "note_zh": "只有两名参与者。该预印本没有开放许可，故不展示图片。",
+   "keywords": [
+    "Broca's area",
+    "BrainGate2",
+    "cognitive operations",
+    "speech BCI"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.12.07.772117",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.07.772117",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv preprint",
+    "title": "Neural representations of cognition in Broca’s area"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772117v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "biorxiv page 2026-12-27"
+  },
+  {
+   "id": "zhang-2026-emergent-oscillations-phase-code",
+   "title": "Emergent oscillations as a phase code for sequential memory in recurrent networks",
+   "year": 2026,
+   "date": "2026-12-24",
+   "authors": "Songhan Zhang, ShiNung Ching",
+   "groups": [],
+   "field": "codes",
+   "sub": "memory",
+   "also": [],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "brain-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "Recurrent networks were trained to hold a sequence of ten symbols, each shown for a random duration, and recall it later. No oscillation was built in, yet the trained networks overwhelmingly settled on oscillatory dynamics that store the sequence in the phases of rotating modes. Networks trained only on 10-symbol sequences also handled sequences of 5 to 15 symbols above chance, and transmission delays like those in biological circuits made training more successful.",
+   "description_zh": "研究者训练循环网络记住十个符号组成的序列（每个符号呈现时长随机），稍后再复述。模型中没有预设振荡，但训练后的网络绝大多数都形成了振荡动力学，把序列存储在旋转模态的相位中。只用 10 个符号的序列训练的网络，在 5 到 15 个符号的序列上仍高于随机水平；加入类似生物回路的传导延迟，也有助于网络学会任务。",
+   "idea_en": "Give a network a list to remember and it invents its own rhythm.",
+   "idea_zh": "让网络记住一串东西，它会自己长出节律。",
+   "method": "RNNs with 256 units and heterogeneous delays, trained on sequential working memory and analysed through their eigenmodes.",
+   "method_zh": "用 256 个单元、带异质延迟的 RNN 学习序列工作记忆任务，并通过本征模态进行分析。",
+   "note": "A theoretical model; no neural recordings are compared.",
+   "note_zh": "这是理论模型，没有与神经记录对比。",
+   "keywords": [
+    "oscillations",
+    "working memory",
+    "phase code",
+    "recurrent neural networks"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.40120",
+    "arxiv": "2612.40120",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Emergent oscillations as a phase code for sequential memory in recurrent networks"
+   },
+   "source_url": "https://arxiv.org/abs/2612.40120",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.40120v1/task_figure_2col.png",
+     "kind": "figure",
+     "credit": "Zhang & Ching 2026, arXiv:2612.40120, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.40120"
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-27"
+  },
+  {
+   "id": "kim-2026-subliminal-traces-meaning",
+   "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+   "year": 2026,
+   "date": "2026-12-23",
+   "authors": "Keuntae Kim, Beomseok Lee, Yong Suk Choi",
+   "groups": [],
+   "field": "interp",
+   "sub": "states",
+   "also": [
+    "transfer"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "Qwen3-4B and Llama-3.2-3B were told that they love one of 28 animals and then asked only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers they wrote (r = 0.69 and 0.63 with log body weight). Emotions, colours and weather were ordered by warmth and intensity. A preference trained into the weights instead left a distinct trace for each animal, but no order by weight.",
+   "description_zh": "研究者告诉 Qwen3-4B 和 Llama-3.2-3B 它们喜欢 28 种动物中的某一种，然后只让它们续写三位数列表。动物越重，写出的数字越大（与体重对数的相关为 r = 0.69 和 0.63）。情绪、颜色和天气则按冷暖与强度排序。如果把偏好训练进权重，每种动物会留下各自的痕迹，但不再按体重排序。",
+   "idea_en": "A model that loves elephants writes bigger numbers: hidden traces can carry meaning.",
+   "idea_zh": "喜欢大象的模型会写出更大的数字：隐藏的痕迹也带有含义。",
+   "method": "Number continuation under trait prompts and fine-tuning, with causal tracing of the size axis through layers, heads and MLPs.",
+   "method_zh": "在特质提示和微调两种条件下续写数字，并沿层、注意力头和 MLP 对“大小”轴做因果追踪。",
+   "note": "Two small models. Relevant to subliminal learning, where traits pass between models through unrelated data.",
+   "note_zh": "只测试了两个小模型。与“潜意识学习”（特质通过无关数据在模型间传递）直接相关。",
+   "keywords": [
+    "subliminal learning",
+    "hidden traits",
+    "number semantics",
+    "causal tracing"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.40074",
+    "arxiv": "2612.40074",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait"
+   },
+   "source_url": "https://arxiv.org/abs/2612.40074",
+   "code_url": "https://github.com/kkt94/trait-meaning",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/kim-2026-subliminal-meaning-fig2.png",
+     "kind": "figure",
+     "credit": "Kim et al. 2026, arXiv:2612.40074, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.40074"
+    },
+    {
+     "url": "local:data/shots/kim-2026-subliminal-meaning-fig1.png",
+     "kind": "figure",
+     "credit": "Kim et al. 2026, arXiv:2612.40074, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.40074"
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-27"
+  },
+  {
+   "id": "lin-2026-ambiguous-figures-sae",
+   "title": "How Visual Encoder Features Shape Interpretations of Ambiguous Figures",
+   "year": 2026,
+   "date": "2026-12-24",
+   "authors": "Junfei Lin, Jiehui Qian",
+   "groups": [],
+   "field": "interp",
+   "sub": "features",
+   "also": [
+    "neuroaesthetics"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "vision-model",
+    "multimodal-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "What does a vision-language model see in the duck/rabbit figure? Sparse autoencoders on nine model configurations and 13 families of ambiguous images found features for both readings active together before the visual readout: first in the middle third of the encoder in 68 of 114 pairs, with the joint peak in the deep third in 96. Steering the top three features moved the answer in the expected direction in 93 of 116 pairs, and ablating them did so in 98.",
+   "description_zh": "面对鸭兔图，视觉语言模型看到了什么？研究者对九种模型配置和 13 类歧义图像使用稀疏自编码器，发现在视觉读出之前，两种解读的特征会同时激活：114 对中有 68 对首次共同激活出现在编码器的中间三分之一，96 对的联合峰值出现在深层三分之一。操控排名前三的特征，116 对中有 93 对的回答按预期方向改变；消融这些特征则有 98 对符合预期。",
+   "idea_en": "The model holds the duck and the rabbit at once before it answers.",
+   "idea_zh": "在回答之前，模型同时保留着鸭子和兔子。",
+   "method": "Layerwise sparse autoencoders on ViT encoders, with feature steering and ablation on anchor images and 20 variants per family.",
+   "method_zh": "在 ViT 编码器逐层训练稀疏自编码器，并在锚定图像及每类 20 个变体上做特征操控与消融。",
+   "note": "Shows coexisting features in models; it does not test human perceptual switching.",
+   "note_zh": "展示的是模型中并存的特征，并未检验人类的知觉切换。",
+   "keywords": [
+    "ambiguous figures",
+    "duck-rabbit",
+    "sparse autoencoders",
+    "vision-language models"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.40730",
+    "arxiv": "2612.40730",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "How Visual Encoder Features Shape Interpretations of Ambiguous Figures"
+   },
+   "source_url": "https://arxiv.org/abs/2612.40730",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.40730v1/figures/image1.png",
+     "kind": "figure",
+     "credit": "Lin & Qian 2026, arXiv:2612.40730, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.40730"
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-27"
+  },
+  {
+   "id": "immertreu-2026-minimal-world-model",
+   "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+   "year": 2026,
+   "date": "2026-12-22",
+   "authors": "Mathis Immertreu, Achim Schilling, Thomas Kinfe, Patrick Krauss",
+   "groups": [],
+   "field": "interp",
+   "sub": "neuro",
+   "also": [
+    "codes"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "robot"
+   ],
+   "signals": [
+    "activations",
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "description": "Agents were trained without any explicit model of the world, only to keep a simulated body alive in a multi-agent environment where they see a 3×3 patch. Their recurrent state came to encode body condition, position, recent path and resources out of view. Rotating the encoded path redirected their movement, weakening the memory of a water source made them less likely to drink there next, and perceived thirst sped up returns to remembered water.",
+   "description_zh": "这些智能体没有显式的世界模型，只在多智能体环境中学习让一个模拟身体活下去，每次只能看到 3×3 的范围。训练后，它们的循环状态编码了身体状况、位置、近期路径和视野外的资源。旋转所编码的路径会改变行进方向；削弱对某处水源的记忆，下次去那里喝水的可能性就降低；感到口渴则会加快返回记忆中的水源。",
+   "idea_en": "Having a body to keep alive is enough to grow a small map of the world.",
+   "idea_zh": "只要有一个需要维持的身体，就足以长出一张小小的世界地图。",
+   "method": "LSTM agents with 64 units trained by PPO in Neural MMO under a homeostatic reward, then probed and edited.",
+   "method_zh": "在 Neural MMO 中用稳态奖励和 PPO 训练 64 单元的 LSTM 智能体，再做探针分析与状态编辑。",
+   "note": "Simulated agents, not animals; the comparison with biology is by analogy.",
+   "note_zh": "研究对象是模拟智能体而非动物，与生物的对应只是类比。",
+   "keywords": [
+    "world models",
+    "homeostasis",
+    "reinforcement learning",
+    "cognitive map"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.37772",
+    "arxiv": "2612.37772",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate"
+   },
+   "source_url": "https://arxiv.org/abs/2612.37772",
+   "code_url": "https://github.com/MathisImm/world-models-in-rl-agents",
+   "demo_url": "",
+   "data_url": "https://doi.org/10.5281/zenodo.25533829",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.37772v1/fig1_setup.png",
+     "kind": "figure",
+     "credit": "Immertreu et al. 2026, arXiv:2612.37772, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.37772"
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-27"
+  },
+  {
+   "id": "lee-2026-self-versus-peer-probes",
+   "title": "A Self-versus-Peer Test of Pre-generation Probes in the AIMO Interpretability Challenge",
+   "year": 2026,
+   "date": "2026-12-24",
+   "authors": "Seungjae Ryan Lee",
+   "groups": [],
+   "field": "interp",
+   "sub": "probing",
+   "also": [
+    "convergence"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "Can a probe on a model's hidden states tell, before it starts reasoning, whether it will answer correctly because of something only that model knows? A probe on another model's states did almost as well, whether trained on 6,400 problems or on as few as 10. What predicts correctness is largely shared across models rather than private to the one being judged.",
+   "description_zh": "在模型开始推理之前，用隐藏状态上的探针预测它能否答对，依靠的是只有它自己才有的信息吗？结果显示，换用另一个模型的隐藏状态，探针几乎同样有效，无论用 6,400 道题还是只用 10 道题训练。能预测正确与否的信息大多由各模型共享，而不是被评判模型所独有。",
+   "idea_en": "A probe that seems to read a model's self-knowledge may only be reading how hard the question is.",
+   "idea_zh": "看似读出模型“自知”的探针，读到的可能只是题目有多难。",
+   "method": "Probes at the final prompt token, compared between the judged model and peer models with an equivalence margin.",
+   "method_zh": "在提示末尾的词元上训练探针，在被评判模型与同类模型之间做等价性检验。",
+   "note": "Accepted to the AIMO Interpretability Challenge Workshop at NeurIPS 2026. The direct test on robustness labels was too imprecise to settle the question.",
+   "note_zh": "已被 NeurIPS 2026 的 AIMO 可解释性挑战研讨会接收。直接针对稳健性标签的检验精度不足，尚无定论。",
+   "keywords": [
+    "linear probes",
+    "self-knowledge",
+    "peer control",
+    "AIMO"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.40550",
+    "arxiv": "2612.40550",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "A Self-versus-Peer Test of Pre-generation Probes in the AIMO Interpretability Challenge"
+   },
+   "source_url": "https://arxiv.org/abs/2612.40550",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/lee-2026-self-versus-peer-fig1.png",
+     "kind": "figure",
+     "credit": "Lee 2026, arXiv:2612.40550, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.40550"
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-27"
+  },
+  {
+   "id": "elsayed-2026-looped-weight-space-programming",
+   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+   "year": 2026,
+   "date": "2026-12-24",
+   "authors": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, et al.",
+   "groups": [],
+   "field": "weights",
+   "sub": "foundation",
+   "also": [
+    "interp"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "description": "Instead of running an algorithm in text, a language model writes one step of it directly into the weights of a transformer block, which is then looped as often as the input needs. A written network with 20K weights solves 100% of the Maze-Hard test mazes, while gradient descent on the same architecture solves 0%. The written weights keep working on a maze of 100,000 × 100,000 cells, and the recipe reached 100% on eight more benchmarks.",
+   "description_zh": "语言模型不再用文字一步步执行算法，而是把算法的一步直接写进 Transformer 模块的权重，再按输入需要循环执行。一个只有 2 万个权重、由模型“写”出的网络，能解出 Maze-Hard 测试集中 100% 的迷宫；同样的架构用梯度下降训练，结果是 0%。这些写出的权重在 100,000 × 100,000 的迷宫上依然有效，同一方法在另外八个基准上也达到 100%。",
+   "idea_en": "Some solutions fit in the weights but cannot be found by training; an LLM can simply write them.",
+   "idea_zh": "有些解装得进权重，却训练不出来；语言模型可以直接把它写出来。",
+   "method": "An LLM writes code that sets every weight by formula and revises it on a development set; the block is then looped.",
+   "method_zh": "由 LLM 编写用公式设定每个权重的代码，在开发集上修订，然后循环执行该模块。",
+   "note": "Authors' own benchmarks. The written weights sit on a narrow peak: blending in a small share of random weights drops accuracy to 0%.",
+   "note_zh": "结果来自作者自己的评测。写出的权重处在很窄的峰上：混入少量随机权重，准确率就降到 0%。",
+   "keywords": [
+    "weight-space programming",
+    "looped transformer",
+    "maze solving",
+    "written weights"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.41432",
+    "arxiv": "2612.41432",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
+   },
+   "source_url": "https://arxiv.org/abs/2612.41432",
+   "code_url": "https://github.com/mbzuai-oryx/LoopedWSP",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/elsayed-2026-looped-wsp-fig5.png",
+     "kind": "figure",
+     "credit": "Elsayed et al. 2026, arXiv:2612.41432, Fig. 5",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.41432"
+    },
+    {
+     "url": "https://arxiv.org/html/2612.41432v1/maze_scale.png",
+     "kind": "figure",
+     "credit": "Elsayed et al. 2026, arXiv:2612.41432, Fig. 9",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.41432"
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-27"
+  },
+  {
+   "id": "kim-2026-wsp4vla",
+   "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+   "year": 2026,
+   "date": "2026-12-24",
+   "authors": "Hankyeol Kim, Jinwoo Park, Woojun Lee, Jaeik Park, et al.",
+   "groups": [],
+   "field": "weights",
+   "sub": "edit",
+   "also": [],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "robot",
+    "multimodal-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "description": "A program written by a language model edits a single visual projection in a robot policy so that it copes with a rotated camera or a blurred image. Under camera rotation, SmolVLA succeeded in 59.6% of trials before editing and 58.0% with an update borrowed from other tasks, but 77.7% when the same program was rerun on each task's own images. The rule transfers better than the weights it produces.",
+   "description_zh": "语言模型编写的程序只修改机器人策略中的一个视觉投影层，使其适应旋转的相机或模糊的图像。相机旋转时，SmolVLA 编辑前的成功率为 59.6%，直接套用其他任务的更新为 58.0%，而在每个任务自己的图像上重新运行同一程序则升至 77.7%。可见，规则比它产生的权重更容易迁移。",
+   "idea_en": "Share the recipe for the edit, not the edit itself.",
+   "idea_zh": "可以共享的是修改的方法，而不是修改的结果。",
+   "method": "One program matches a perturbed view's projection output to the clean view's, tested with SmolVLA and X-VLA on LIBERO and Meta-World.",
+   "method_zh": "用同一程序让受扰图像的投影输出逼近清晰图像的输出，在 LIBERO 与 Meta-World 上测试 SmolVLA 和 X-VLA。",
+   "note": "Simulation only, with one program. In some settings success on clean images fell.",
+   "note_zh": "只在仿真中测试了一个程序；部分设置下，清晰图像上的成功率有所下降。",
+   "keywords": [
+    "weight-space programming",
+    "vision-language-action",
+    "robot policy",
+    "model editing"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.41035",
+    "arxiv": "2612.41035",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models"
+   },
+   "source_url": "https://dsba-lab.github.io/WSP4VLA/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://dsba-lab.github.io/WSP4VLA/assets/preview.png",
+     "kind": "og",
+     "credit": "Kim et al. 2026, project page",
+     "licence": "© the authors, from the project page",
+     "source": "https://dsba-lab.github.io/WSP4VLA/"
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-27"
+  },
+  {
+   "id": "lee-2026-eeg-aligned-visual-geometry",
+   "title": "Transferring EEG-Aligned Visual Geometry to Unseen Concepts",
+   "year": 2026,
+   "date": "2026-12-21",
+   "authors": "Jung-Sun Lee, Ha-Na Jo, Seung-Han Kim",
+   "groups": [],
+   "field": "alignment",
+   "sub": "tuning",
+   "also": [
+    "convergence"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "eeg",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Small adapters were trained to reshape the features of frozen vision encoders so that similarities between concepts match those in human EEG. On concepts and images never used in training, representational similarity rose from 0.159 to 0.271 for CLIP, 0.116 to 0.250 for SigLIP and 0.094 to 0.144 for DINOv3. At use time the adapters need only images, no EEG.",
+   "description_zh": "研究者训练小型适配器，重塑冻结视觉编码器的特征，使概念之间的相似关系更接近人类 EEG。在训练中从未出现的概念和图像上，表征相似度由 0.159 升至 0.271（CLIP）、由 0.116 升至 0.250（SigLIP）、由 0.094 升至 0.144（DINOv3）。使用时只需图像，不需要 EEG。",
+   "idea_en": "Teach a vision model the shape of human similarity, and it carries over to things it was never taught.",
+   "idea_zh": "让视觉模型学会人脑中的相似结构，它就能用到没学过的事物上。",
+   "method": "Residual bottleneck adapters on CLIP, SigLIP and DINOv3 features, supervised by pairwise concept similarity in THINGS-EEG2.",
+   "method_zh": "在 CLIP、SigLIP 和 DINOv3 特征上加残差瓶颈适配器，以 THINGS-EEG2 中的概念两两相似度为监督。",
+   "note": "Better neural alignment comes at some cost to the encoder's original visual geometry.",
+   "note_zh": "神经对齐提高的同时，会牺牲一部分编码器原有的视觉几何结构。",
+   "keywords": [
+    "THINGS-EEG2",
+    "representational similarity",
+    "brain-guided adapters",
+    "CLIP"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.33841",
+    "arxiv": "2612.33841",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Transferring EEG-Aligned Visual Geometry to Unseen Concepts"
+   },
+   "source_url": "https://arxiv.org/abs/2612.33841",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.33841v1/figure1_v4.png",
+     "kind": "figure",
+     "credit": "Lee et al. 2026, arXiv:2612.33841, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.33841"
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-27"
+  },
+  {
+   "id": "hosseini-2026-matcha-ieeg",
+   "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+   "year": 2026,
+   "date": "2026-12-23",
+   "authors": "Mohammad Hosseini, Enes Burak Bilgin, Eray Erturk, Alireza Habibzadeh, et al.",
+   "groups": [],
+   "field": "foundation",
+   "sub": "universal",
+   "also": [
+    "bci"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "description": "MATCHA is a foundation model for recordings from electrodes inside the skull, where every patient has a different electrode layout. It learns two kinds of summary tokens, one condensing each channel over time and one condensing all channels at each moment, and must rebuild masked signal through them. On the Du-IN speech dataset it beat the Du-IN model in all 12 participants, and the bottleneck helped in 11 of 12.",
+   "description_zh": "MATCHA 是面向颅内电极记录的基础模型；每位患者的电极布局都不同，是这类数据的难点。它学习两种摘要词元：一种在时间上概括每个通道，另一种在每一时刻概括所有通道，并且必须通过它们重建被遮蔽的信号。在 Du-IN 言语数据集上，它在全部 12 名参与者中都优于 Du-IN 模型，其中 11 人受益于这一信息瓶颈。",
+   "idea_en": "Squeeze every electrode through a few summary tokens, and the model transfers between brains.",
+   "idea_zh": "让所有电极的信息都经过少量摘要词元，模型就更容易跨大脑迁移。",
+   "method": "Factorised masked autoencoder with an information bottleneck, pretrained on about 29 hours of Brain Treebank sEEG.",
+   "method_zh": "带信息瓶颈的分解式掩码自编码器，在约 29 小时的 Brain Treebank sEEG 上预训练。",
+   "note": "From the Shanechi lab. Pretraining data come from 10 paediatric epilepsy patients watching films.",
+   "note_zh": "来自 Shanechi 实验室。预训练数据来自 10 名观看电影的儿科癫痫患者。",
+   "keywords": [
+    "iEEG foundation model",
+    "summary tokens",
+    "Brain Treebank",
+    "speech decoding"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.39699",
+    "arxiv": "2612.39699",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings"
+   },
+   "source_url": "https://arxiv.org/abs/2612.39699",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.39699v1/electrode_coverage.png",
+     "kind": "figure",
+     "credit": "Hosseini et al. 2026, arXiv:2612.39699, Fig. 7",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.39699"
+    },
+    {
+     "url": "https://arxiv.org/html/2612.39699v1/pretraining_v4.png",
+     "kind": "figure",
+     "credit": "Hosseini et al. 2026, arXiv:2612.39699, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.39699"
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-27"
+  },
+  {
+   "id": "duenki-2026-loop-connectoids",
+   "title": "Multi-organoid loop cerebral connectoids exhibit enhanced neuronal network dynamics and sequence-specific entrainment",
+   "year": 2026,
+   "date": "2026-01-22",
+   "authors": "Tomoya Duenki, Yoshiho Ikeuchi",
+   "groups": [],
+   "field": "organoid",
+   "sub": "models",
+   "also": [],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "organoid"
+   ],
+   "signals": [
+    "stimulation"
+   ],
+   "access": "in-vitro",
+   "description": "Several human cerebral organoids were joined by axon bundles in microfluidic devices to form loops of three or four. Compared with single organoids and connected pairs, larger loops tended to show more complex activity, with longer active periods and more bursts, and their activity moved closer to a critical state. Stimulating the organoids with light in a set order could change the path that spontaneous activity later took through the loop.",
+   "description_zh": "研究者在微流控装置中用轴突束把多个人类大脑类器官连成三元或四元环路。与单个类器官和成对连接的类器官相比，更大的环路往往活动更复杂，活跃期更长、爆发更多，并更接近临界状态。按固定顺序用光刺激各个类器官，可以改变自发活动随后在环路中的传播路径。",
+   "idea_en": "Wire organoids into a ring, and the ring can be taught an order.",
+   "idea_zh": "把类器官连成一个环，就能让这个环学会先后顺序。",
+   "method": "Microfluidic chambers guide axons between organoids; network activity is compared by loop size, with drugs and sequential optogenetic stimulation.",
+   "method_zh": "用微流控腔室引导类器官之间的轴突生长，比较不同环路规模的网络活动，并施加药物和按序光遗传刺激。",
+   "note": "Published in January 2026; found now through a December Research Highlight. Follows the group's 2024 study of two connected organoids. The licence (CC BY-NC-ND) is not on the gallery's list for figures, so no image is shown.",
+   "note_zh": "论文发表于 2026 年 1 月，本次经由 12 月的一篇研究亮点文章发现；是同一团队 2024 年双类器官连接研究的后续。论文许可（CC BY-NC-ND）不在本站图片许可范围内，故不展示图片。",
+   "keywords": [
+    "connectoid",
+    "organoid network",
+    "criticality",
+    "optogenetics"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s42003-026-09589-9",
+    "arxiv": "",
+    "doi": "10.1038/s42003-026-09589-9",
+    "pmid": "41571923",
+    "pmcid": "PMC12929631",
+    "venue": "Communications Biology",
+    "title": "Multi-organoid loop cerebral connectoids exhibit enhanced neuronal network dynamics and sequence-specific entrainment"
+   },
+   "source_url": "https://communities.springernature.com/posts/connecting-brain-organoids-to-build-dynamic-neural-networks",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "crossref, europepmc 2026-12-27"
+  }
+ ],
+ "leads": [
+  {
+   "title": "Inhibitory mechanism for generating hippocampal memory signals in food-caching birds (Wakhloo … Abbott, Aronov, bioRxiv 2026)",
+   "url": "https://doi.org/10.64898/2026.12.20.775507",
+   "why": "CC BY; how chickadees generate memory barcodes. Full text and figures not online on 27 Dec. Field: codes/memory.",
+   "status": "open"
+  },
+  {
+   "title": "The operation of the Drosophila central complex during inverted locomotion (Mussells Pires … Abbott, Maimon, bioRxiv 2026)",
+   "url": "https://doi.org/10.64898/2026.12.20.775616",
+   "why": "CC BY; challenges the reading of EPG neurons as a compass. Full text and figures not online on 27 Dec. Field: codes/space.",
+   "status": "open"
+  },
+  {
+   "title": "Dissociation of correlative and causal brain-wide interactions with a multiscale read-write system (Li … Steinmetz, bioRxiv 2026)",
+   "url": "https://doi.org/10.64898/2026.12.21.775867",
+   "why": "CC BY-NC; cortex-wide optogenetics with imaging. Full text and figures not online on 27 Dec. Field: writing/optical or codes/recording.",
+   "status": "open"
+  },
+  {
+   "title": "A generative neocortical-hippocampal network model of memory replay (Fontaine & Alexandre, bioRxiv 2026)",
+   "url": "https://doi.org/10.64898/2026.12.22.776030",
+   "why": "CC BY; posted 27 Dec, abstract only read. Field: codes/memory.",
+   "status": "open"
+  },
+  {
+   "title": "Rethinking EEG-to-Image Decoding: From Fine-Grained Temporal Encoding to Hierarchy-Consistent Design (Wang et al., arXiv 2026)",
+   "url": "https://arxiv.org/abs/2612.39051",
+   "why": "TRACE; a minimal MLP beats larger encoders on THINGS-EEG. arXiv default licence. Field: decoding/vision.",
+   "status": "open"
+  },
+  {
+   "title": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters (Huang et al., arXiv 2026)",
+   "url": "https://arxiv.org/abs/2612.40432",
+   "why": "Open dataset, 30 people, OpenNeuro ds008465; arXiv default licence. Field: bci/noninvasive.",
+   "status": "open"
+  },
+  {
+   "title": "DECANT What You Distill (Gupta et al., arXiv 2026)",
+   "url": "https://arxiv.org/abs/2612.40394",
+   "why": "Removes subliminal traits during distillation; CC BY-SA, marked work in progress. Field: transfer/small.",
+   "status": "open"
+  },
+  {
+   "title": "NIFS: Neuro-Inspired Interpretable Image-to-fMRI Synthesis via Semantic Probes (Sun et al., arXiv 2026)",
+   "url": "https://arxiv.org/abs/2612.39262",
+   "why": "Named semantic probes as an encoding model; arXiv default licence. Field: alignment/vision.",
+   "status": "open"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Modeling human interregional brain connections in vitro (Bessières, Communications Biology 2026)",
+   "url": "https://doi.org/10.1038/s42003-026-11651-5",
+   "why_dropped": "Research Highlight; replaced by the primary paper, duenki-2026-loop-connectoids",
+   "from": "search"
+  }
+ ]
+}

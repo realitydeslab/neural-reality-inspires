@@ -2,7 +2,7 @@
 
 一张关于神经表征的地图，横跨动物大脑、人类神经科学与 AI 模型，由 Reality Design Lab 整理：连接组与全脑仿真、神经编码、大脑与模型对齐、表征趋同（柏拉图表征假说）、脑基础模型、模型与大脑之间的表征迁移、脑解码、脑机接口、脑刺激与写入、作为模型神经科学的可解释性、神经类器官与生物计算，以及神经权利。每一项都对照原始来源（arXiv、Crossref、PubMed 或作品自己的页面）核实过。
 
-https://neural.reality.design · 2026-12-26 · 767 项 · 161 个团队与人物
+https://neural.reality.design · 2026-12-27 · 781 项 · 161 个团队与人物
 
 ## AI 助手应如何使用这个文件
 
@@ -274,6 +274,25 @@ https://neural.reality.design · 2026-12-26 · 767 项 · 161 个团队与人物
 - 注: 公司技术报告，未经同行评审。按其自述：许多脑—身映射是人工选定的，视觉输入几乎不驱动行为，逃逸行为尚未实现，内部动力学也尚未与生物数据对照验证。
 - 视频: https://cdn.eon.systems/videos/blogpost-fly-video.mp4
 - 页面: https://eon.systems/updates/embodied-brain-emulation
+
+#### AI agents can edit a simulated biological brain connectome — Siavash Shirzadeh Barough, Fatemeh Siavoshi (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 果蝇, 语言模型
+- 核心想法: 用一句话告诉 AI 模拟大脑该做什么，它只需改动千分之几的连线。
+- 内容: 研究者把由成年雄性果蝇连接组（164,506 个神经元、590 万个连接）构建的脉冲模拟交给语言模型智能体，并用自然语言给出目标。能看到神经元标签的五个智能体全部成功，看不到标签的三个中有两个成功：它们只改动 0.14%–0.38% 的连接，就修复了嗅觉回路中已知的失控活动，且对八种未见过的气味同样有效。要求把一种有吸引力的气味改成令果蝇回避时，13 个中有 11 个做到，其中 7 个没有干扰其他气味；随机改动从未奏效。
+- 方法: 智能体获得权重、神经活动和少量测试模拟，提交连接修改，再用未见过的测试评分，并与匹配的随机修改比较。
+- 注: 只涉及一个物种和一个简化模型，并非活体动物。从无标签活动中读出刺激只部分成功：正确率 38%，随机水平为 12.5%。
+- 论文: https://doi.org/10.64898/2026.12.08.772413 (bioRxiv preprint) doi:10.64898/2026.12.08.772413
+- 页面: https://www.biorxiv.org/content/10.64898/2026.12.08.772413v1
+- 代码: https://github.com/SiavashShirzad/llm-connectome-editing
+
+#### An individualized digital zebrafish brain linking sensory input, neural dynamics, and behavior — Yunhao Zhao, Yu Qian, Guanting Liu, Yuxi Li, et al. (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 斑马鱼, 脑模型
+- 核心想法: 不必等到完整的突触级连接组，用投射图谱也能着手构建脊椎动物的数字大脑。
+- 内容: z-dBrain 是单条斑马鱼幼鱼的数字大脑。研究者先由单细胞投射图谱推断出全脑概率连接组，用来限定可能存在的连接，再用这条鱼的全脑活动和虚拟游动行为来拟合模型。在长时程预测中，它预测全脑活动的误差低于各基线，参数也更少，并能泛化到拟合时未使用的趋光任务。
+- 方法: 以连接组为约束，用梯度方法把网络拟合到单条幼鱼的活动与行为，再做计算机内扰动实验。
+- 注: 这里的连接组是推断得出的，并非逐个突触重建。论文许可（CC BY-NC-ND）不在本站图片许可范围内，故不展示图片。
+- 论文: https://www.biorxiv.org/content/10.64898/2026.12.20.775679v1 (bioRxiv preprint)
+- 页面: https://www.biorxiv.org/content/10.64898/2026.12.20.775679v1
 
 #### Whole-body physics simulation of fruit fly locomotion — Roman Vaxenburg, Igor Siwanowicz, Josh Merel, … Srinivas C. Turaga (2025)
 - 类型: 模型 · 状态: 同行评审 · 方式: 计算机内 · 系统: 果蝇, 机器人与身体
@@ -657,6 +676,24 @@ https://neural.reality.design · 2026-12-26 · 767 项 · 161 个团队与人物
 
 语言网络与遍布皮层的语义地图。
 
+#### Neural representations of cognition in Broca’s area — Erin M. Kunz, Sasidhar Madugula, Alessandro M. Vargas, Hannah Cui, et al. (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 侵入式 · 系统: 人类
+- 核心想法: 布罗卡区编码的也许是你在对词语做什么，而不是词语本身。
+- 内容: 研究者在两名 BrainGate2 试验参与者的布罗卡区记录神经元放电。参与者大声复述单词时，活动几乎不反映具体是哪个词；而当他们通过押韵、解类比等操作来产生单词时，活动强烈编码的是操作本身，而不是单词。把旋律倒过来这类非语言操作，在同一区域也有表征。
+- 方法: 在复述、押韵、类比和旋律任务中做皮层内多单元记录。
+- 注: 只有两名参与者。该预印本没有开放许可，故不展示图片。
+- 论文: https://doi.org/10.64898/2026.12.07.772117 (bioRxiv preprint) doi:10.64898/2026.12.07.772117
+- 页面: https://www.biorxiv.org/content/10.64898/2026.12.07.772117v1
+
+#### A causal spatiotemporal atlas of speech production — Jianxun Ren, Yafei Zhu, Weigang Cui, Feng Wang, et al. (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 侵入式 · 系统: 人类
+- 核心想法: 说话是五个相邻网络之间的接力，每个网络出错的方式各不相同。
+- 内容: 这一图谱在同一套个体化网络框架内结合了精准 fMRI（12 人）、皮层脑电（118 人，3,802 个电极）和直接电刺激（13 人，1,205 次试验）。言语产生呈级联过程：先是语言网络，再到负责言语动作排序的行动模式网络，然后是控制呼吸、喉部和面部的网络。干扰不同网络会造成不同的障碍：命名不能、言语失用、呼吸困难和构音障碍。
+- 方法: 在个体化功能网络中对齐精准 fMRI、ECoG 时序与直接电刺激（C-STiM）。
+- 注: 对言语脑机接口的植入选址有参考价值。论文许可（CC BY-NC-ND）不在本站图片许可范围内，故不展示图片。
+- 论文: https://www.biorxiv.org/content/10.64898/2026.12.20.774397v1 (bioRxiv preprint)
+- 页面: https://www.biorxiv.org/content/10.64898/2026.12.20.774397v1
+
 #### Semantic encoding during language comprehension at single-cell resolution — Mohsen Jamali, Benjamin Grannan, Jing Cai, … Ziv M. Williams (2024)
 - 类型: 论文 · 状态: 同行评审 · 方式: 侵入式 · 系统: 人类
 - 核心想法: 在人脑中一个神经元一个神经元地读出词义。
@@ -708,6 +745,15 @@ https://neural.reality.design · 2026-12-26 · 767 项 · 161 个团队与人物
 ### 记忆、重放与概念
 
 概念细胞、重放与情景记忆的编码。
+
+#### Emergent oscillations as a phase code for sequential memory in recurrent networks — Songhan Zhang, ShiNung Ching (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 脑模型
+- 核心想法: 让网络记住一串东西，它会自己长出节律。
+- 内容: 研究者训练循环网络记住十个符号组成的序列（每个符号呈现时长随机），稍后再复述。模型中没有预设振荡，但训练后的网络绝大多数都形成了振荡动力学，把序列存储在旋转模态的相位中。只用 10 个符号的序列训练的网络，在 5 到 15 个符号的序列上仍高于随机水平；加入类似生物回路的传导延迟，也有助于网络学会任务。
+- 方法: 用 256 个单元、带异质延迟的 RNN 学习序列工作记忆任务，并通过本征模态进行分析。
+- 注: 这是理论模型，没有与神经记录对比。
+- 论文: https://arxiv.org/abs/2612.40120 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2612.40120
 
 #### Optogenetic stimulation of a hippocampal engram activates fear memory recall — Xu Liu, Steve Ramirez, Petti T. Pang, … Susumu Tonegawa (2012)
 - 类型: 论文 · 状态: 同行评审 · 方式: 侵入式 · 系统: 小鼠
@@ -1062,6 +1108,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 注: 来自北京大学（林宙辰团队）。图片取自 arXiv 版本（CC BY-NC-SA）。
 - 论文: https://doi.org/10.1038/s42256-026-01278-w (Nature Machine Intelligence) doi:10.1038/s42256-026-01278-w
 - 页面: https://doi.org/10.1038/s42256-026-01278-w
+
+#### Transferring EEG-Aligned Visual Geometry to Unseen Concepts — Jung-Sun Lee, Ha-Na Jo, Seung-Han Kim (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 非侵入式 · 系统: 人类, 视觉模型
+- 核心想法: 让视觉模型学会人脑中的相似结构，它就能用到没学过的事物上。
+- 内容: 研究者训练小型适配器，重塑冻结视觉编码器的特征，使概念之间的相似关系更接近人类 EEG。在训练中从未出现的概念和图像上，表征相似度由 0.159 升至 0.271（CLIP）、由 0.116 升至 0.250（SigLIP）、由 0.094 升至 0.144（DINOv3）。使用时只需图像，不需要 EEG。
+- 方法: 在 CLIP、SigLIP 和 DINOv3 特征上加残差瓶颈适配器，以 THINGS-EEG2 中的概念两两相似度为监督。
+- 注: 神经对齐提高的同时，会牺牲一部分编码器原有的视觉几何结构。
+- 论文: https://arxiv.org/abs/2612.33841 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2612.33841
 
 #### Improving Semantic Understanding in Speech Language Models via Brain-tuning — Omer Moussa, Dietrich Klakow, Mariya Toneva (2025)
 - 类型: 论文 · 状态: 同行评审 · 方式: 非侵入式 · 系统: 人类, 语音与音频模型
@@ -1762,6 +1817,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 注: 是 xiao-2025-brainomni（只含 EEG 与 MEG）的后续版本，同时使用非侵入与侵入式记录。可与 banville-2026-universal-brain-model 对照。
 - 论文: https://arxiv.org/abs/2612.34320 (arXiv preprint)
 - 页面: https://arxiv.org/abs/2612.34320
+
+#### Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings — Mohammad Hosseini, Enes Burak Bilgin, Eray Erturk, Alireza Habibzadeh, et al. (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 侵入式 · 系统: 人类, 脑模型
+- 核心想法: 让所有电极的信息都经过少量摘要词元，模型就更容易跨大脑迁移。
+- 内容: MATCHA 是面向颅内电极记录的基础模型；每位患者的电极布局都不同，是这类数据的难点。它学习两种摘要词元：一种在时间上概括每个通道，另一种在每一时刻概括所有通道，并且必须通过它们重建被遮蔽的信号。在 Du-IN 言语数据集上，它在全部 12 名参与者中都优于 Du-IN 模型，其中 11 人受益于这一信息瓶颈。
+- 方法: 带信息瓶颈的分解式掩码自编码器，在约 29 小时的 Brain Treebank sEEG 上预训练。
+- 注: 来自 Shanechi 实验室。预训练数据来自 10 名观看电影的儿科癫痫患者。
+- 论文: https://arxiv.org/abs/2612.39699 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2612.39699
 
 #### TRIBE: TRImodal Brain Encoder for whole-brain fMRI response prediction — Stéphane d'Ascoli, Jérémy Rapin, Yohann Benchetrit, Hubert Banville, Jean-Rémi King (2025)
 - 类型: 模型 · 状态: 预印本 · 方式: 非侵入式 · 系统: 人类, 多模态模型, 脑模型
@@ -3540,6 +3604,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 论文: https://transformer-circuits.pub/2026/birthyears/index.html (Transformer Circuits Thread)
 - 页面: https://transformer-circuits.pub/2026/birthyears/index.html
 
+#### How Visual Encoder Features Shape Interpretations of Ambiguous Figures — Junfei Lin, Jiehui Qian (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 视觉模型, 多模态模型
+- 核心想法: 在回答之前，模型同时保留着鸭子和兔子。
+- 内容: 面对鸭兔图，视觉语言模型看到了什么？研究者对九种模型配置和 13 类歧义图像使用稀疏自编码器，发现在视觉读出之前，两种解读的特征会同时激活：114 对中有 68 对首次共同激活出现在编码器的中间三分之一，96 对的联合峰值出现在深层三分之一。操控排名前三的特征，116 对中有 93 对的回答按预期方向改变；消融这些特征则有 98 对符合预期。
+- 方法: 在 ViT 编码器逐层训练稀疏自编码器，并在锚定图像及每类 20 个变体上做特征操控与消融。
+- 注: 展示的是模型中并存的特征，并未检验人类的知觉切换。
+- 论文: https://arxiv.org/abs/2612.40730 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2612.40730
+
 #### Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet — Adly Templeton, Tom Conerly, Jonathan Marcus, Jack Lindsey, … Tom Henighan (2024)
 - 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型, 多模态模型
 - 核心想法: 字典学习在前沿模型上同样有效：Claude 内部的概念跨语言、跨模态，而且可以被引导。
@@ -3708,6 +3781,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 方法: 用反事实干预把指令框架与输出真假分开，再用匹配差分训练新的探针。
 - 论文: https://arxiv.org/abs/2612.36358 (arXiv preprint)
 - 页面: https://arxiv.org/abs/2612.36358
+
+#### A Self-versus-Peer Test of Pre-generation Probes in the AIMO Interpretability Challenge — Seungjae Ryan Lee (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 看似读出模型“自知”的探针，读到的可能只是题目有多难。
+- 内容: 在模型开始推理之前，用隐藏状态上的探针预测它能否答对，依靠的是只有它自己才有的信息吗？结果显示，换用另一个模型的隐藏状态，探针几乎同样有效，无论用 6,400 道题还是只用 10 道题训练。能预测正确与否的信息大多由各模型共享，而不是被评判模型所独有。
+- 方法: 在提示末尾的词元上训练探针，在被评判模型与同类模型之间做等价性检验。
+- 注: 已被 NeurIPS 2026 的 AIMO 可解释性挑战研讨会接收。直接针对稳健性标签的检验精度不足，尚无定论。
+- 论文: https://arxiv.org/abs/2612.40550 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2612.40550
 
 #### Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers — Adam Karvonen, James Chua, Clément Dumas, Kit Fraser-Taliente, … Samuel Marks (2025)
 - 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
@@ -3879,6 +3961,16 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 页面: https://www.anthropic.com/research/global-workspace
 - 演示: https://www.neuronpedia.org/
 
+#### Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait — Keuntae Kim, Beomseok Lee, Yong Suk Choi (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 喜欢大象的模型会写出更大的数字：隐藏的痕迹也带有含义。
+- 内容: 研究者告诉 Qwen3-4B 和 Llama-3.2-3B 它们喜欢 28 种动物中的某一种，然后只让它们续写三位数列表。动物越重，写出的数字越大（与体重对数的相关为 r = 0.69 和 0.63）。情绪、颜色和天气则按冷暖与强度排序。如果把偏好训练进权重，每种动物会留下各自的痕迹，但不再按体重排序。
+- 方法: 在特质提示和微调两种条件下续写数字，并沿层、注意力头和 MLP 对“大小”轴做因果追踪。
+- 注: 只测试了两个小模型。与“潜意识学习”（特质通过无关数据在模型间传递）直接相关。
+- 论文: https://arxiv.org/abs/2612.40074 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2612.40074
+- 代码: https://github.com/kkt94/trait-meaning
+
 #### Auditing language models for hidden objectives — Samuel Marks, Johannes Treutlein, Trenton Bricken, Jack Lindsey, … et al. (2025)
 - 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
 - 核心想法: 把模型当作藏着秘密的嫌疑人，检验哪些仪器能把秘密找出来。
@@ -3938,6 +4030,17 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 方法: 对 EEG 输入做频段移除编辑，加上按失真配平的对照，并给出证据到结论的对应图。
 - 注: 没有可用的开放许可图片，卡片以文字呈现。
 - 论文: https://arxiv.org/abs/2609.34091 (arXiv preprint)
+
+#### Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate — Mathis Immertreu, Achim Schilling, Thomas Kinfe, Patrick Krauss (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 机器人与身体
+- 核心想法: 只要有一个需要维持的身体，就足以长出一张小小的世界地图。
+- 内容: 这些智能体没有显式的世界模型，只在多智能体环境中学习让一个模拟身体活下去，每次只能看到 3×3 的范围。训练后，它们的循环状态编码了身体状况、位置、近期路径和视野外的资源。旋转所编码的路径会改变行进方向；削弱对某处水源的记忆，下次去那里喝水的可能性就降低；感到口渴则会加快返回记忆中的水源。
+- 方法: 在 Neural MMO 中用稳态奖励和 PPO 训练 64 单元的 LSTM 智能体，再做探针分析与状态编辑。
+- 注: 研究对象是模拟智能体而非动物，与生物的对应只是类比。
+- 论文: https://arxiv.org/abs/2612.37772 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2612.37772
+- 代码: https://github.com/MathisImm/world-models-in-rl-agents
+- 数据: https://doi.org/10.5281/zenodo.25533829
 
 #### Interpreting a multi-device brain foundation model with the Jacobian lens — Sabrina Henry, Matthew J. Brookes, Jonathan Leach (2026)
 - 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 脑模型, 人类
@@ -4131,6 +4234,16 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 方法: 用原始权重、逐层统计量或学到的嵌入提示大语言模型；评估预测与生成任务。
 - 论文: https://arxiv.org/abs/2612.13259 (arXiv preprint)
 
+#### Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning — Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, et al. (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 有些解装得进权重，却训练不出来；语言模型可以直接把它写出来。
+- 内容: 语言模型不再用文字一步步执行算法，而是把算法的一步直接写进 Transformer 模块的权重，再按输入需要循环执行。一个只有 2 万个权重、由模型“写”出的网络，能解出 Maze-Hard 测试集中 100% 的迷宫；同样的架构用梯度下降训练，结果是 0%。这些写出的权重在 100,000 × 100,000 的迷宫上依然有效，同一方法在另外八个基准上也达到 100%。
+- 方法: 由 LLM 编写用公式设定每个权重的代码，在开发集上修订，然后循环执行该模块。
+- 注: 结果来自作者自己的评测。写出的权重处在很窄的峰上：混入少量随机权重，准确率就降到 0%。
+- 论文: https://arxiv.org/abs/2612.41432 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2612.41432
+- 代码: https://github.com/mbzuai-oryx/LoopedWSP
+
 ### 生成权重
 
 超网络、参数扩散，以及从提示直接生成权重的生成器。
@@ -4206,6 +4319,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 方法: 在多个语言模型和四个推理基准上以对等方案比较 WSP 与 GRPO，配合格式—内容拆分、对编辑的消融、约束解码基线和跨任务迁移测试。
 - 注: 预印本（CC BY 4.0），2026 年 12 月 16 日发布。这是对 takehi-2026-weight-space-programming 的批评性跟进，建议两篇对照着读。
 - 论文: https://arxiv.org/abs/2612.25872 (arXiv preprint)
+
+#### WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models — Hankyeol Kim, Jinwoo Park, Woojun Lee, Jaeik Park, et al. (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 机器人与身体, 多模态模型
+- 核心想法: 可以共享的是修改的方法，而不是修改的结果。
+- 内容: 语言模型编写的程序只修改机器人策略中的一个视觉投影层，使其适应旋转的相机或模糊的图像。相机旋转时，SmolVLA 编辑前的成功率为 59.6%，直接套用其他任务的更新为 58.0%，而在每个任务自己的图像上重新运行同一程序则升至 77.7%。可见，规则比它产生的权重更容易迁移。
+- 方法: 用同一程序让受扰图像的投影输出逼近清晰图像的输出，在 LIBERO 与 Meta-World 上测试 SmolVLA 和 X-VLA。
+- 注: 只在仿真中测试了一个程序；部分设置下，清晰图像上的成功率有所下降。
+- 论文: https://arxiv.org/abs/2612.41035 (arXiv preprint)
+- 页面: https://dsba-lab.github.io/WSP4VLA/
 
 #### Evolutionary Optimization of Model Merging Recipes — Takuya Akiba, Makoto Shing, Yujin Tang, Qi Sun, David Ha (2025)
 - 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 语言模型, 多模态模型
@@ -4623,6 +4745,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 ### 活体网络的模型
 
 面向类器官与培养网络活动的基础模型与基准。
+
+#### Multi-organoid loop cerebral connectoids exhibit enhanced neuronal network dynamics and sequence-specific entrainment — Tomoya Duenki, Yoshiho Ikeuchi (2026)
+- 类型: 论文 · 状态: 同行评审 · 方式: 离体 · 系统: 类器官
+- 核心想法: 把类器官连成一个环，就能让这个环学会先后顺序。
+- 内容: 研究者在微流控装置中用轴突束把多个人类大脑类器官连成三元或四元环路。与单个类器官和成对连接的类器官相比，更大的环路往往活动更复杂，活跃期更长、爆发更多，并更接近临界状态。按固定顺序用光刺激各个类器官，可以改变自发活动随后在环路中的传播路径。
+- 方法: 用微流控腔室引导类器官之间的轴突生长，比较不同环路规模的网络活动，并施加药物和按序光遗传刺激。
+- 注: 论文发表于 2026 年 1 月，本次经由 12 月的一篇研究亮点文章发现；是同一团队 2024 年双类器官连接研究的后续。论文许可（CC BY-NC-ND）不在本站图片许可范围内，故不展示图片。
+- 论文: https://doi.org/10.1038/s42003-026-09589-9 (Communications Biology) doi:10.1038/s42003-026-09589-9
+- 页面: https://communities.springernature.com/posts/connecting-brain-organoids-to-build-dynamic-neural-networks
 
 #### Handwritten Digit classification with neural cultures is influenced by neural architecture, network dynamics, and decoding methods — Alon Loeffler, Forough Habibollahi, Kwaku Dad Abu-Bonsrah, Azin Azadi … Brett J. Kagan (2026)
 - 类型: 论文 · 状态: 预印本 · 方式: 离体 · 系统: 培养神经元, 类器官, 人类
