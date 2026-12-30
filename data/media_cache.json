@@ -25728,15 +25728,49 @@
 },
 "doi:10.64898/2026.12.20.775679": {
 "doi": "10.64898/2026.12.20.775679",
-"ok": false,
+"ok": true,
 "type": "doi",
-"error": "HTTPError: HTTP Error 404: Not Found"
+"title": "An individualized digital zebrafish brain linking sensory input, neural dynamics, and behavior",
+"authors": [
+"Yunhao Zhao",
+"Yu Qian",
+"Guanting Liu",
+"Yuxi Li",
+"Xufei Du",
+"Chaoming Wang",
+"…"
+],
+"n_authors": 7,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.20.775679"
 },
 "doi:10.64898/2026.12.20.774397": {
 "doi": "10.64898/2026.12.20.774397",
-"ok": false,
+"ok": true,
 "type": "doi",
-"error": "HTTPError: HTTP Error 404: Not Found"
+"title": "A causal spatiotemporal atlas of speech production",
+"authors": [
+"Jianxun Ren",
+"Yafei Zhu",
+"Weigang Cui",
+"Feng Wang",
+"Ying Zhu",
+"Wei Zhang",
+"…"
+],
+"n_authors": 22,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.20.774397"
 },
 "doi:10.64898/2026.12.07.772117": {
 "doi": "10.64898/2026.12.07.772117",
@@ -26028,5 +26062,458 @@
 "doi": "10.1038/s42003-026-09589-9",
 "pmcid": "PMC12929631",
 "url": "https://pubmed.ncbi.nlm.nih.gov/41571923/"
+},
+"doi:10.64898/2026.12.20.775507": {
+"doi": "10.64898/2026.12.20.775507",
+"ok": true,
+"type": "doi",
+"title": "Inhibitory mechanism for generating hippocampal memory signals in food-caching birds",
+"authors": [
+"Albert J. Wakhloo",
+"Roman Huszár",
+"Selmaan Chettih",
+"Ashok Litwin-Kumar",
+"L.F. Abbott",
+"Dmitriy Aronov"
+],
+"n_authors": 6,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.20.775507"
+},
+"doi:10.64898/2026.12.20.775616": {
+"doi": "10.64898/2026.12.20.775616",
+"ok": true,
+"type": "doi",
+"title": "The operation of the\n                  Drosophila\n                  central complex during inverted locomotion",
+"authors": [
+"Peter Mussells Pires",
+"Stephen C. Thornquist",
+"Jazz L. Weisman",
+"L. F. Abbott",
+"Gaby Maimon"
+],
+"n_authors": 5,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.20.775616"
+},
+"doi:10.64898/2026.12.21.775867": {
+"doi": "10.64898/2026.12.21.775867",
+"ok": true,
+"type": "doi",
+"title": "Dissociation of correlative and causal brain-wide interactions with a multiscale read-write system",
+"authors": [
+"Anna Li",
+"Pascha Matveev",
+"Zhiwen Ye",
+"Alexander E Ladd",
+"Anna J Bowen",
+"Ximena Opitz-Araya",
+"…"
+],
+"n_authors": 8,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.21.775867"
+},
+"doi:10.64898/2026.12.22.776082": {
+"doi": "10.64898/2026.12.22.776082",
+"ok": true,
+"type": "doi",
+"title": "Face neurons resist optogenetic perturbation while processing faces",
+"authors": [
+"Behnam Karami",
+"Reza Azadi",
+"Alvin X. Dinh",
+"Caspar M. Schwiedrzik",
+"Arash Afraz"
+],
+"n_authors": 5,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.22.776082"
+},
+"doi:10.64898/2026.12.18.775378": {
+"doi": "10.64898/2026.12.18.775378",
+"ok": true,
+"type": "doi",
+"title": "DishBrain outperformed by a Stationary Paddle: How Experimental Errors Explain Apparent Learning in Biological Neural Cultures",
+"authors": [
+"Johannes Tang Reuss",
+"Anton Woldike Friis"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.18.775378"
+},
+"doi:10.64898/2026.12.23.776370": {
+"doi": "10.64898/2026.12.23.776370",
+"ok": true,
+"type": "doi",
+"title": "Human memory phenomena emerge in task-trained models",
+"authors": [
+"Lucas Gruaz",
+"Aude Maier",
+"Johanni Brea"
+],
+"n_authors": 3,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.23.776370"
+},
+"doi:10.64898/2026.12.23.776257": {
+"doi": "10.64898/2026.12.23.776257",
+"ok": true,
+"type": "doi",
+"title": "Feedforward alignment as a common wiring principle in artificial and biological networks",
+"authors": [
+"Lihao Guo",
+"Arvind Kumar",
+"Tomoki Fukai"
+],
+"n_authors": 3,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.23.776257"
+},
+"doi:10.64898/2026.12.18.773087": {
+"doi": "10.64898/2026.12.18.773087",
+"ok": true,
+"type": "doi",
+"title": "Reading the signs: Encoding models generalize from English to ASL in novice signers",
+"authors": [
+"Megan E Hillis",
+"Rachel Sortino",
+"Yeongji Lee",
+"Rachel Pizzie",
+"David J. M. Kraemer"
+],
+"n_authors": 5,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.18.773087"
+},
+"doi:10.64898/2026.12.21.775717": {
+"doi": "10.64898/2026.12.21.775717",
+"ok": true,
+"type": "doi",
+"title": "Records of human brain datasets in four public repositories rarely state what participants consented to",
+"authors": [
+"Jeyoon Choi",
+"Maria Solarte Vasquez"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.21.775717"
+},
+"doi:10.1371/journal.pcbi.1014986": {
+"doi": "10.1371/journal.pcbi.1014986",
+"ok": true,
+"type": "doi",
+"title": "Retinotopic scaffolding of high-level vision",
+"authors": [
+"Nicholas M. Blauch",
+"Marlene Behrmann",
+"David C. Plaut"
+],
+"n_authors": 3,
+"year": 2026,
+"venue": "PLOS Computational Biology",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1371/journal.pcbi.1014986"
+},
+"doi:10.1088/1741-2552/aec591": {
+"doi": "10.1088/1741-2552/aec591",
+"ok": true,
+"type": "doi",
+"title": "Feasibility of cortical visual neuroprostheses for mobility in blind individuals",
+"authors": [
+"Leili Soo",
+"Roberto Morollón Ruiz",
+"Adrián Villamarin-Ortiz",
+"Fabrizio Grani",
+"Maria Del Mar Ayuso Arroyave",
+"Joel Alejandro Cueva Garcés",
+"…"
+],
+"n_authors": 8,
+"year": 2026,
+"venue": "Journal of Neural Engineering",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://publishingsupport.iopscience.iop.org/iop-standard/v1",
+"is_cc": false,
+"url": "https://doi.org/10.1088/1741-2552/aec591"
+},
+"arxiv:2612.46087": {
+"arxiv": "2612.46087",
+"ok": true,
+"type": "arxiv",
+"title": "A high-performance language neuroprosthesis using precentral gyrus activity",
+"authors": [
+"Fogg, Zachery M.",
+"Card, Nicholas S.",
+"Yeaton, Jeremy D.",
+"Iacobacci, Carrina",
+"Brailow, Tiffany",
+"Lowman, Beatrice",
+"…"
+],
+"n_authors": 9,
+"year": 2026,
+"date": "2026-12-29",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.46087"
+},
+"arxiv:2612.45065": {
+"arxiv": "2612.45065",
+"ok": true,
+"type": "arxiv",
+"title": "Platonic Retrieval: Decoding Speech and Video From fMRI Through the Shared Similarity Structure of Pretrained Encoders",
+"authors": [
+"Marraffini, Giovanni",
+"Shevchenko, Victoria",
+"Borrell, Trinidad",
+"Wassermann, Demian"
+],
+"n_authors": 4,
+"year": 2026,
+"date": "2026-12-28",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.45065"
+},
+"arxiv:2612.47086": {
+"arxiv": "2612.47086",
+"ok": true,
+"type": "arxiv",
+"title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+"authors": [
+"Liang, Zida",
+"Ye, Wencai",
+"Wu, Wenjin",
+"Jiang, Peng"
+],
+"n_authors": 4,
+"year": 2026,
+"date": "2026-12-29",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.47086"
+},
+"arxiv:2612.32943": {
+"arxiv": "2612.32943",
+"ok": true,
+"type": "arxiv",
+"title": "A Shared Causal Interface for Variable Binding Across Language Model Architectures",
+"authors": [
+"Xu, Xinlong",
+"Li, Yoshua Y."
+],
+"n_authors": 2,
+"year": 2026,
+"date": "2026-12-20",
+"licence": "http://creativecommons.org/licenses/by-sa/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.32943"
+},
+"arxiv:2612.43278": {
+"arxiv": "2612.43278",
+"ok": true,
+"type": "arxiv",
+"title": "Session Identity Is Not Longitudinal Identity: Auditing and Calibrating EEG Foundation Models Across Years",
+"authors": [
+"Bhargava, Nishant"
+],
+"n_authors": 1,
+"year": 2026,
+"date": "2026-12-27",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.43278"
+},
+"arxiv:2608.20569": {
+"arxiv": "2608.20569",
+"ok": true,
+"type": "arxiv",
+"title": "Open-Weight Masked Introspection: Measuring What Language Models Can Report About Their Own Computation",
+"authors": [
+"Ferrara, Emilio"
+],
+"n_authors": 1,
+"year": 2026,
+"date": "2026-08-20",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2608.20569"
+},
+"arxiv:2611.02509": {
+"arxiv": "2611.02509",
+"ok": true,
+"type": "arxiv",
+"title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
+"authors": [
+"Kim, Keuntae",
+"Choi, Yong Suk"
+],
+"n_authors": 2,
+"year": 2026,
+"date": "2026-11-02",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2611.02509"
+},
+"pmid:43071988": {
+"pmid": "43071988",
+"ok": true,
+"type": "pmid",
+"title": "Feasibility of cortical visual neuroprostheses for mobility in blind individuals",
+"authors": [
+"Soo L",
+"Morollón Ruiz R",
+"Villamarin-Ortiz A",
+"Grani F",
+"Arroyave MDMA",
+"Cueva Garcés JA"
+],
+"journal": "Journal of neural engineering",
+"year": 2026,
+"pubtype": [
+"Clinical Trial",
+"Journal Article"
+],
+"doi": "10.1088/1741-2552/aec591",
+"pmcid": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43071988/"
+},
+"loc:local:data/shots/liang-2026-callosum-fig1.png": {
+"src": "assets/img/a8f1c99e3dcaccbe.webp",
+"w": 800,
+"h": 404
+},
+"loc:local:data/shots/kim-2026-balloon-fig1.png": {
+"src": "assets/img/499033ee89630ddf.webp",
+"w": 800,
+"h": 980
+},
+"loc:local:data/shots/bhargava-2026-session-fig1.png": {
+"src": "assets/img/8ead10058b480200.webp",
+"w": 800,
+"h": 535
+},
+"loc:local:data/shots/guo-2026-feedforward-fig1.png": {
+"src": "assets/img/2805a7463bc1afda.webp",
+"w": 800,
+"h": 444
+},
+"loc:local:data/shots/gruaz-2026-memory-fig1.png": {
+"src": "assets/img/c4d118f527bf9dc0.webp",
+"w": 800,
+"h": 582
+},
+"loc:local:data/shots/reuss-2026-dishbrain-fig1.png": {
+"src": "assets/img/637fa0ce32273423.webp",
+"w": 800,
+"h": 459
+},
+"loc:local:data/shots/ferrara-2026-owmi-fig1.png": {
+"src": "assets/img/57f2c89b2f216292.webp",
+"w": 800,
+"h": 345
+},
+"loc:https://www.biorxiv.org/content/biorxiv/early/2026/12/22/2026.12.20.775507/F1.large.jpg": {
+"src": "assets/img/c0919a193d95a6bf.webp",
+"w": 800,
+"h": 781
+},
+"loc:local:data/shots/choi-2026-consent-fig1.png": {
+"src": "assets/img/05a690ff5f9a0b86.webp",
+"w": 800,
+"h": 470
+},
+"loc:local:data/shots/xu-2026-binding-fig1.png": {
+"src": "assets/img/e8e7d70958e908df.webp",
+"w": 800,
+"h": 302
+},
+"loc:https://www.biorxiv.org/content/biorxiv/early/2026/12/23/2026.12.22.776082/F1.large.jpg": {
+"src": "assets/img/11cbb646e888d5b1.webp",
+"w": 800,
+"h": 674
+},
+"loc:https://www.biorxiv.org/content/biorxiv/early/2026/12/22/2026.12.20.775616/F4.large.jpg": {
+"src": "assets/img/9ddeb8bcc5441e59.webp",
+"w": 800,
+"h": 571
+},
+"loc:local:data/shots/hillis-2026-asl-fig1.png": {
+"src": "assets/img/7a20f02b3e5c4549.webp",
+"w": 800,
+"h": 515
+},
+"loc:https://journals.plos.org/ploscompbiol/article/figure/image?size=large&id=10.1371/journal.pcbi.1014986.g001": {
+"src": "assets/img/d46e8397b114455d.webp",
+"w": 800,
+"h": 541
+},
+"loc:https://arxiv.org/html/2612.45065v1/figures/fig1_method.png": {
+"src": "assets/img/40644ecb05ed6952.webp",
+"w": 800,
+"h": 675
+},
+"loc:https://www.biorxiv.org/content/biorxiv/early/2026/12/22/2026.12.21.775867/F1.large.jpg": {
+"src": "assets/img/5050de79132ca2e6.webp",
+"w": 800,
+"h": 536
 }
 }

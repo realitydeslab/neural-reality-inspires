@@ -1,0 +1,1144 @@
+{
+ "batch": "latest-2026-12-30",
+ "works": [
+  {
+   "id": "fogg-2026-language-neuroprosthesis",
+   "title": "A high-performance language neuroprosthesis using precentral gyrus activity",
+   "year": 2026,
+   "date": "2026-12-29",
+   "authors": "Zachery M. Fogg, Nicholas S. Card, Jeremy D. Yeaton, … Sergey D. Stavisky",
+   "groups": [
+    "ucdavis-neuroprosthetics-lab",
+    "braingate"
+   ],
+   "field": "bci",
+   "sub": "speech",
+   "also": [
+    "decoding"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "description": "A man with ALS and severe dysarthria, with 256 microelectrodes in the left precentral gyrus, used a decoder that maps neural activity to language-model sentence embeddings instead of phonemes. The embeddings grouped held-out sentences and words by meaning and picked the right sentence among about 122,000 candidates 88% of the time. In closed-loop use he rated the generated text as conveying his intended meaning on 87% of sentence trials.",
+   "description_zh": "一位患 ALS、有严重构音障碍的男性，左侧中央前回植入了 256 个微电极。解码器不走音素，而是把神经活动映射到语言模型的句子嵌入。这些嵌入按意义把未见过的句子和词语聚在一起，从约 12.2 万个候选句中选对的比例为 88%。在闭环使用中，他认为生成的文字在 87% 的句子试次里表达了自己的意思。",
+   "idea_en": "Decode what a person means, not only the sounds they are trying to make.",
+   "idea_zh": "解码一个人想表达的意思，而不只是他想发出的声音。",
+   "method": "An encoder maps multi-electrode activity to LLM sentence embeddings; a generative decoder turns them back into text.",
+   "method_zh": "编码器把多电极活动映射到 LLM 句子嵌入，再由生成式解码器还原成文字。",
+   "note": "Invasive, one participant (BrainGate2, T15) whose language is intact; it has not been tested in people with aphasia, the group it is meant for. No openly licensed image yet.",
+   "note_zh": "侵入式，仅一名参与者（BrainGate2，T15），且其语言能力完好；尚未在它真正面向的失语症患者中测试。暂无开放许可图片。",
+   "keywords": [
+    "language neuroprosthesis",
+    "sentence embeddings",
+    "aphasia",
+    "BrainGate2"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.46087",
+    "arxiv": "2612.46087",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "A high-performance language neuroprosthesis using precentral gyrus activity"
+   },
+   "source_url": "https://arxiv.org/abs/2612.46087",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-30"
+  },
+  {
+   "id": "marraffini-2026-eidos-platonic-retrieval",
+   "title": "Platonic Retrieval: Decoding Speech and Video From fMRI Through the Shared Similarity Structure of Pretrained Encoders",
+   "year": 2026,
+   "date": "2026-12-28",
+   "authors": "Giovanni Marraffini, Victoria Shevchenko, Trinidad Borrell, Demian Wassermann",
+   "groups": [],
+   "field": "decoding",
+   "sub": "language",
+   "also": [
+    "convergence"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "llm",
+    "audio-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "EIDOS identifies what someone heard or watched by asking which stimulus sits in the same place relative to others in the brain and in pretrained models. It reached about 80% top-10 accuracy at identifying heard speech segments on two fMRI datasets, against 43% for the previous best. It also beat the best published method at matching fMRI with silent video, and matched the best speech decoder with a fraction of its training data.",
+   "description_zh": "EIDOS 判断一个人听到或看到了什么，靠的是比较：在大脑和预训练模型里，哪个刺激相对于其他刺激处在同样的位置。在两个 fMRI 数据集上，它识别所听语音片段的前 10 准确率约为 80%，此前最好结果为 43%。在 fMRI 与无声视频的匹配上，它也超过已发表的最佳方法，并且只用一小部分训练数据就追平了最好的语音解码器。",
+   "idea_en": "If brains and models share a map of concepts, you can decode by position on the map.",
+   "idea_zh": "如果大脑和模型共用一张概念地图，就可以按地图上的位置来解码。",
+   "method": "Closed-form canonical maps between fMRI and frozen language, speech and vision encoders; candidates ranked by similarity to shared training anchors.",
+   "method_zh": "用闭式解求 fMRI 与冻结的语言、语音、视觉编码器之间的典型映射，再按与共同训练锚点的相似度给候选排序。",
+   "note": "Retrieval from a candidate list, not free generation. From the group behind The Platonic Brain.",
+   "note_zh": "这是从候选列表中检索，不是自由生成。出自 The Platonic Brain 的同一团队。",
+   "keywords": [
+    "Platonic Representation Hypothesis",
+    "retrieval",
+    "canonical correlation",
+    "speech decoding"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.45065",
+    "arxiv": "2612.45065",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Platonic Retrieval: Decoding Speech and Video From fMRI Through the Shared Similarity Structure of Pretrained Encoders"
+   },
+   "source_url": "https://arxiv.org/abs/2612.45065",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.45065v1/figures/fig1_method.png",
+     "kind": "figure",
+     "credit": "Marraffini et al. 2026, arXiv:2612.45065, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.45065"
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-30"
+  },
+  {
+   "id": "liang-2026-synthetic-corpus-callosum",
+   "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+   "year": 2026,
+   "date": "2026-12-29",
+   "authors": "Zida Liang, Wencai Ye, Wenjin Wu, Peng Jiang",
+   "groups": [],
+   "field": "transfer",
+   "sub": "stitching",
+   "also": [
+    "convergence"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "The early layers of one frozen language model are joined to the upper layers of another by a single fixed affine map, and the hybrid writes fluent answers on its own. It works across model families, tokenizers and sizes up to 31B parameters, reaching 82.2% on GSM8K at the 30B scale. A map squeezed through only 64 dimensions, 2.5% of the hidden width, still reached 58.6% on GSM8K within one model family.",
+   "description_zh": "用一个固定的仿射映射，把一个冻结语言模型的前几层接到另一个模型的后几层，拼成的混合体能自己流畅作答。它跨越不同模型家族、分词器和规模（最大 310 亿参数），在 30B 规模上 GSM8K 达到 82.2%。即使把映射压缩到只有 64 维（隐藏宽度的 2.5%），同一家族内的 GSM8K 仍有 58.6%。",
+   "idea_en": "One matrix is enough to let half of one model think with half of another.",
+   "idea_zh": "一个矩阵，就能让一个模型的前半和另一个模型的后半一起思考。",
+   "method": "Causal cross-tokenizer alignment, then training only the affine map by distilling the intact reader model's outputs.",
+   "method_zh": "先做因果式跨分词器对齐，再以完整的读取端模型输出为目标做蒸馏，只训练仿射映射。",
+   "note": "Extends Plato's Key, also in this gallery, from single facts to free generation. The 'Rank of the World' is offered as a conjecture.",
+   "note_zh": "把本站收录的 Plato's Key 从单条事实扩展到自由生成。“世界的秩”只是作者提出的猜想。",
+   "keywords": [
+    "model stitching",
+    "affine map",
+    "Platonic representation",
+    "low rank"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.47086",
+    "arxiv": "2612.47086",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture"
+   },
+   "source_url": "https://arxiv.org/abs/2612.47086",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/liang-2026-callosum-fig1.png",
+     "kind": "figure",
+     "credit": "Liang et al. 2026, arXiv:2612.47086, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/abs/2612.47086"
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-30"
+  },
+  {
+   "id": "xu-2026-shared-causal-binding",
+   "title": "A Shared Causal Interface for Variable Binding Across Language Model Architectures",
+   "year": 2026,
+   "date": "2026-12-20",
+   "authors": "Xinlong Xu, Yoshua Y. Li",
+   "groups": [],
+   "field": "convergence",
+   "sub": "platonic",
+   "also": [
+    "transfer"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "Language models must keep track of who holds what as a story changes. This study edits that binding in one model and carries the edit into another through a closed-form rotation and scale. Across five 7B to 12B model families, transferred edits flipped the answer in 53 to 75% of cases, matching edits made natively in the receiving model, and the transfer also held for models without self-attention (Mamba, RWKV-7).",
+   "description_zh": "故事在变，语言模型必须记住谁拿着什么。这项研究在一个模型里修改这种“绑定”，再用闭式解得到的旋转加缩放把修改搬到另一个模型。在五个 7B–12B 模型家族之间，搬过去的修改让答案翻转的比例为 53%–75%，与在接收模型内部直接修改相当；对没有自注意力的模型（Mamba、RWKV-7）也成立。",
+   "idea_en": "Different models share not only facts but the handle for updating who has what.",
+   "idea_zh": "不同模型共享的不只是事实，还有更新“谁拥有什么”的那个把手。",
+   "method": "Procrustes alignment on differences between the same entity in different roles, tested by counterfactual interchange.",
+   "method_zh": "对同一实体处于不同角色时的差异做 Procrustes 对齐，并用反事实互换检验。",
+   "note": "Short synthetic binding tasks; whether it holds in long natural text is open.",
+   "note_zh": "任务是较短的合成绑定题；在长篇自然文本中是否成立尚不清楚。",
+   "keywords": [
+    "variable binding",
+    "Procrustes alignment",
+    "working memory",
+    "causal intervention"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.32943",
+    "arxiv": "2612.32943",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "A Shared Causal Interface for Variable Binding Across Language Model Architectures"
+   },
+   "source_url": "https://arxiv.org/abs/2612.32943",
+   "code_url": "https://github.com/XrazyMee/shared-causal-binding-interface",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/xu-2026-binding-fig1.png",
+     "kind": "figure",
+     "credit": "Xu & Li 2026, arXiv:2612.32943, Fig. 1",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://arxiv.org/html/2612.32943"
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-30"
+  },
+  {
+   "id": "wakhloo-2026-chickadee-inhibitory-barcodes",
+   "title": "Inhibitory mechanism for generating hippocampal memory signals in food-caching birds",
+   "year": 2026,
+   "date": "2026-12-22",
+   "authors": "Albert J. Wakhloo, Roman Huszár, Selmaan Chettih, … Dmitriy Aronov",
+   "groups": [],
+   "field": "codes",
+   "sub": "memory",
+   "also": [],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "bird"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "description": "Chickadees hide food in many places and give each cache its own hippocampal activity pattern, a neural barcode. Recordings of 3,773 excitatory and 1,346 inhibitory cells show that two inhibitory cell types, much alike during ordinary navigation, diverge sharply at the moment of caching. In the authors' model, one of them (SST-like) both steadies the network and scrambles it, switching it from place coding to barcodes; measured synaptic strengths fit the model's predictions.",
+   "description_zh": "山雀把食物藏在许多地方，并为每次埋藏生成独有的海马活动模式，即“神经条形码”。对 3,773 个兴奋性和 1,346 个抑制性细胞的记录显示，两类抑制性细胞在普通导航时差别不大，在埋藏的瞬间却截然不同。在作者的模型里，其中一类（类 SST）既稳定网络又打乱网络，使它从位置编码切换到条形码；实测的突触强度符合模型预测。",
+   "idea_en": "A burst of inhibition flips the hippocampus from mapping places to tagging a memory.",
+   "idea_zh": "一阵抑制，让海马从绘制地点切换到给记忆贴标签。",
+   "method": "Hippocampal recordings in caching chickadees, a three-population recurrent network model, and synaptic strengths inferred from spike timing.",
+   "method_zh": "记录埋藏食物的山雀海马，建立三群体循环网络模型，并由放电时序推断突触强度。",
+   "note": "The cell types are inferred from their electrical properties, not from genetic markers.",
+   "note_zh": "细胞类型由电生理特征推断，并非基因标记。",
+   "keywords": [
+    "barcodes",
+    "food caching",
+    "inhibition",
+    "episodic memory"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775507v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.20.775507",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv preprint",
+    "title": "Inhibitory mechanism for generating hippocampal memory signals in food-caching birds"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775507v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/22/2026.12.20.775507/F1.large.jpg",
+     "kind": "figure",
+     "credit": "Wakhloo et al. 2026, bioRxiv, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.12.20.775507v1.full"
+    }
+   ],
+   "collections": [],
+   "verified": "biorxiv page 2026-12-30"
+  },
+  {
+   "id": "mussells-pires-2026-inverted-fly-compass",
+   "title": "The operation of the Drosophila central complex during inverted locomotion",
+   "year": 2026,
+   "date": "2026-12-22",
+   "authors": "Peter Mussells Pires, Stephen C. Thornquist, Jazz L. Weisman, L. F. Abbott, Gaby Maimon",
+   "groups": [],
+   "field": "codes",
+   "sub": "space",
+   "also": [
+    "connectome"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "fly"
+   ],
+   "signals": [
+    "imaging",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "description": "What happens to a fly's inner compass when it walks upside down? The activity bump in its EPG neurons turned the same way for a left turn whether the fly was upright or inverted, and stimulating the PFL3 steering neurons turned it toward the same body side either way. A true north-referenced compass should have flipped, so the authors discuss three other readings, including a signal for the angle to a landmark as seen from the fly.",
+   "description_zh": "果蝇倒着走时，体内的“指南针”会怎样？无论正立还是倒立，左转时 EPG 神经元的活动峰都朝同一方向转动；刺激负责转向的 PFL3 神经元，果蝇也总是转向身体的同一侧。如果它真是以北方这类固定方向为参照的指南针，信号应当反过来，因此作者讨论了另外三种解释，其中之一是：它表示以果蝇自身为参照、朝向某个地标的角度。",
+   "idea_en": "Turn the fly upside down and its compass does not flip, so perhaps it was never a compass in that sense.",
+   "idea_zh": "把果蝇倒过来，它的指南针并不翻转，也许它本来就不是那种意义上的指南针。",
+   "method": "Two-photon imaging on yoked balls and optogenetic stimulation in small chambers, comparing upright and inverted walking.",
+   "method_zh": "在联动小球上做双光子成像，在小室中做光遗传刺激，比较正立与倒立行走。",
+   "note": "The imaging comparison uses five flies. The paper rules out one reading but does not choose among the alternatives.",
+   "note_zh": "成像比较只用了五只果蝇。论文排除了一种解读，但没有在其余几种之间作出选择。",
+   "keywords": [
+    "head direction",
+    "central complex",
+    "reference frames",
+    "EPG neurons"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775616v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.20.775616",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv preprint",
+    "title": "The operation of the Drosophila central complex during inverted locomotion"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775616v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/22/2026.12.20.775616/F4.large.jpg",
+     "kind": "figure",
+     "credit": "Mussells Pires et al. 2026, bioRxiv, Fig. 4",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.12.20.775616v1.full"
+    }
+   ],
+   "collections": [],
+   "verified": "biorxiv page 2026-12-30"
+  },
+  {
+   "id": "li-2026-correlative-causal-readwrite",
+   "title": "Dissociation of correlative and causal brain-wide interactions with a multiscale read-write system",
+   "year": 2026,
+   "date": "2026-12-22",
+   "authors": "Anna J. Li, Pascha Matveev, Zhiwen Ye, … Nicholas A. Steinmetz",
+   "groups": [],
+   "field": "writing",
+   "sub": "optical",
+   "also": [
+    "codes"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "mouse"
+   ],
+   "signals": [
+    "imaging",
+    "neuropixels",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "description": "A new microscope lets researchers image the whole mouse cortex, steer a laser to silence any part of it, and record single neurons across the brain at the same time. Matching areas in the two hemispheres are strongly correlated, yet strongly silencing most areas on one side had minimal detectable effect on the matching spot on the other. Moving together, in other words, did not mean driving each other.",
+   "description_zh": "一台新显微镜让研究者能同时对小鼠整个皮层成像、用激光沉默其中任意区域，并在全脑记录单个神经元。左右半球的对应区域高度相关，但强力沉默一侧的大多数区域，对另一侧对应位置几乎没有可检测的影响。也就是说，一起波动并不等于互相驱动。",
+   "idea_en": "Two brain areas can move in step without one pushing the other.",
+   "idea_zh": "两个脑区可以步调一致，却并不是谁在推动谁。",
+   "method": "Calcium indicator and red-shifted opsin expressed across cortex, with widefield imaging, galvanometer-aimed laser and electrophysiology in awake mice.",
+   "method_zh": "在全皮层表达钙指示剂和红移视蛋白，对清醒小鼠结合宽场成像、振镜定位激光与电生理记录。",
+   "note": "A caution for any study that reads connectivity from correlated activity.",
+   "note_zh": "对所有从相关活动推断连接的研究都是一个提醒。",
+   "keywords": [
+    "optogenetics",
+    "widefield imaging",
+    "causality",
+    "functional connectivity"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775867v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.21.775867",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv preprint",
+    "title": "Dissociation of correlative and causal brain-wide interactions with a multiscale read-write system"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775867v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/22/2026.12.21.775867/F1.large.jpg",
+     "kind": "figure",
+     "credit": "Li et al. 2026, bioRxiv, Fig. 1",
+     "licence": "CC BY-NC 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.12.21.775867v1.full"
+    }
+   ],
+   "collections": [],
+   "verified": "biorxiv page 2026-12-30"
+  },
+  {
+   "id": "karami-2026-face-neurons-resist",
+   "title": "Face neurons resist optogenetic perturbation while processing faces",
+   "year": 2026,
+   "date": "2026-12-23",
+   "authors": "Behnam Karami, Reza Azadi, Alvin X. Dinh, Caspar M. Schwiedrzik, Arash Afraz",
+   "groups": [],
+   "field": "codes",
+   "sub": "vision",
+   "also": [
+    "writing"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "macaque"
+   ],
+   "signals": [
+    "intracortical",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "description": "Researchers used light to push neurons in the face-selective cortex of two macaques while the animals looked at pictures. The neurons were harder to push while the monkey was viewing a face than while it viewed something else, and this was not so in a control region outside the face area. The resistance appeared within milliseconds, which points to local loops that hold the current representation steady.",
+   "description_zh": "研究者用光去推动两只猕猴面孔选择性皮层里的神经元，同时让它们看图片。看面孔时，这些神经元比看其他东西时更难被推动；面孔区以外的对照区域则没有这种现象。这种抵抗在几毫秒内出现，说明是局部回路在稳住当前的表征。",
+   "idea_en": "A face, once seen, is a state the network defends.",
+   "idea_zh": "一旦看到面孔，网络就会守住这个状态。",
+   "method": "Simultaneous optogenetic stimulation and recording in inferotemporal cortex during face and nonface viewing.",
+   "method_zh": "在观看面孔与非面孔图片时，对下颞叶皮层同时进行光遗传刺激和记录。",
+   "note": "Two animals. The authors do not rule out a contribution of feedforward filtering. It matters for writing images into the brain: the same input may do less when the network is already busy.",
+   "note_zh": "仅两只动物，作者也没有排除前馈过滤的作用。这对向大脑写入图像很重要：网络已在工作时，同样的刺激可能效果更小。",
+   "keywords": [
+    "face patches",
+    "perturbation",
+    "attractor dynamics",
+    "inferotemporal cortex"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776082v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.22.776082",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv preprint",
+    "title": "Face neurons resist optogenetic perturbation while processing faces"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776082v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/23/2026.12.22.776082/F1.large.jpg",
+     "kind": "figure",
+     "credit": "Karami et al. 2026, bioRxiv, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.12.22.776082v1.full"
+    }
+   ],
+   "collections": [],
+   "verified": "biorxiv page 2026-12-30"
+  },
+  {
+   "id": "reuss-2026-dishbrain-stationary-paddle",
+   "title": "DishBrain outperformed by a Stationary Paddle: How Experimental Errors Explain Apparent Learning in Biological Neural Cultures",
+   "year": 2026,
+   "date": "2026-12-28",
+   "authors": "Johannes Tang Reuss, Anton Wøldike Friis",
+   "groups": [],
+   "field": "organoid",
+   "sub": "learning",
+   "also": [],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "culture"
+   ],
+   "signals": [
+    "mea",
+    "behaviour"
+   ],
+   "access": "in-vitro",
+   "description": "A reanalysis of the 2022 DishBrain experiment, in which cultured neurons were reported to learn Pong. The ball was served in a fixed sequence that differed between stimulated cultures and resting controls, and the stimulated cultures got particularly easy serves after the first five minutes. In a rebuilt game with the same serves, a paddle that never moved improved more than the human or mouse cultures did.",
+   "description_zh": "这是对 2022 年 DishBrain 实验的重新分析，原实验报告培养神经元学会了玩 Pong。作者发现发球角度遵循固定序列，而且受刺激的培养物与静息对照得到的序列不同：前者在头五分钟之后恰好遇到特别容易接的球。在重建的游戏里用同样的发球，一块完全不动的球拍，成绩提升也超过了人类和小鼠培养物。",
+   "idea_en": "Before asking whether neurons learned, check whether the game got easier.",
+   "idea_zh": "在问神经元有没有学会之前，先看看游戏是不是变简单了。",
+   "method": "Rally length reanalysed by serve number, serve angles extracted from gameplay recordings, and non-adaptive paddles run in a reconstruction of the original game.",
+   "method_zh": "按发球序号重新分析连击长度，从录像中提取发球角度，并在重建的原版游戏中运行不会学习的球拍。",
+   "note": "A preprint, not yet peer reviewed. It challenges the learning claim of this one experiment, not every later study of cultures. Read with Kagan et al. 2022.",
+   "note_zh": "预印本，尚未经同行评议。它质疑的是这一项实验的学习结论，并非此后所有培养神经元研究。建议与 Kagan 等 2022 对照阅读。",
+   "keywords": [
+    "DishBrain",
+    "Pong",
+    "reanalysis",
+    "controls"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775378v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.18.775378",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv preprint",
+    "title": "DishBrain outperformed by a Stationary Paddle: How Experimental Errors Explain Apparent Learning in Biological Neural Cultures"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775378v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/reuss-2026-dishbrain-fig1.png",
+     "kind": "figure",
+     "credit": "Reuss & Friis 2026, bioRxiv, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.12.18.775378v1"
+    }
+   ],
+   "collections": [],
+   "verified": "biorxiv page 2026-12-30"
+  },
+  {
+   "id": "gruaz-2026-memory-phenomena-models",
+   "title": "Human memory phenomena emerge in task-trained models",
+   "year": 2026,
+   "date": "2026-12-28",
+   "authors": "Lucas Gruaz, Aude Maier, Johanni Brea",
+   "groups": [],
+   "field": "codes",
+   "sub": "memory",
+   "also": [
+    "alignment"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "brain-model"
+   ],
+   "signals": [
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "description": "Networks with a working memory and an episodic memory were trained on simple memory tasks and then given classic human memory experiments. Nine well-known human effects, including false memories, primacy and recency, could all appear in a single model. Most persisted even when accuracy was close to perfect, which suggests some of them are adaptations to a structured world and not failures of memory.",
+   "description_zh": "研究者训练带有工作记忆和情景记忆的网络完成简单记忆任务，再让它们接受经典的人类记忆实验。九种著名的人类记忆现象，包括错误记忆、首因和近因效应，可以同时出现在一个模型里。即使准确率接近满分，多数现象依然存在，说明其中一些可能是对有结构的世界的适应，而不是记忆的失败。",
+   "idea_en": "Some quirks of human memory may be good habits for a structured world.",
+   "idea_zh": "人类记忆的一些怪癖，也许正是适应有规律世界的好习惯。",
+   "method": "Recurrent working memory plus associative episodic memory, trained on sequences with adjustable structure and tested on standard paradigms.",
+   "method_zh": "循环工作记忆加联想式情景记忆，在结构可调的序列上训练，用标准范式测试。",
+   "note": "The match with people is qualitative: the effects appear, but are not fitted to human data.",
+   "note_zh": "与人的吻合是定性的：现象会出现，但并未拟合人类数据。",
+   "keywords": [
+    "false memory",
+    "serial position",
+    "episodic memory",
+    "task-trained networks"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776370v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.23.776370",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv preprint",
+    "title": "Human memory phenomena emerge in task-trained models"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776370v1",
+   "code_url": "https://github.com/gruaz-lucas/modeling_human_memory",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/gruaz-2026-memory-fig1.png",
+     "kind": "figure",
+     "credit": "Gruaz et al. 2026, bioRxiv, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.12.23.776370v1"
+    }
+   ],
+   "collections": [],
+   "verified": "biorxiv page 2026-12-30"
+  },
+  {
+   "id": "guo-2026-feedforward-alignment",
+   "title": "Feedforward alignment as a common wiring principle in artificial and biological networks",
+   "year": 2026,
+   "date": "2026-12-28",
+   "authors": "Lihao Guo, Arvind Kumar, Tomoki Fukai",
+   "groups": [],
+   "field": "connectome",
+   "sub": "atlas",
+   "also": [
+    "weights",
+    "convergence"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "worm",
+    "fly",
+    "mouse",
+    "vision-model"
+   ],
+   "signals": [
+    "em",
+    "weights"
+   ],
+   "access": "in-silico",
+   "description": "Trained artificial networks and real connectomes turn out to share a wiring habit: neurons with strong inputs have strong outputs, and neurons with similar inputs have similar outputs. Learning builds this pattern in multilayer perceptrons, and networks set up with it in advance avoid the slowdown that normally comes with depth. The same pattern is present in the connectomes of C. elegans, the adult fruit fly and mouse visual cortex.",
+   "description_zh": "训练后的人工网络与真实连接组有一个共同的布线习惯：输入强的神经元输出也强，输入相似的神经元输出也相似。在多层感知机中，学习会形成这种模式；如果事先就按它来设置，深层网络就能避开随深度而来的学习变慢。线虫、成年果蝇和小鼠视觉皮层的连接组里也有同样的模式。",
+   "idea_en": "What a neuron listens to predicts whom it speaks to, in brains and in trained networks.",
+   "idea_zh": "一个神经元听谁的，预示了它对谁说话；大脑和训练后的网络都是如此。",
+   "method": "Measures the match between input similarity and output similarity in trained networks and in three published connectomes.",
+   "method_zh": "在训练后的网络和三份已发表的连接组中，衡量输入相似性与输出相似性的吻合程度。",
+   "note": "A structural parallel. It does not show that brains reach this wiring by the same learning rule.",
+   "note_zh": "这是结构上的相似，并不说明大脑是用同样的学习规则形成这种布线的。",
+   "keywords": [
+    "connectomics",
+    "credit assignment",
+    "wiring",
+    "initialisation"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776257v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.23.776257",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv preprint",
+    "title": "Feedforward alignment as a common wiring principle in artificial and biological networks"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776257v1",
+   "code_url": "https://github.com/weirdoglh/FeedforwardAlignment",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/guo-2026-feedforward-fig1.png",
+     "kind": "figure",
+     "credit": "Guo et al. 2026, bioRxiv, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.12.23.776257v1"
+    }
+   ],
+   "collections": [],
+   "verified": "biorxiv page 2026-12-30"
+  },
+  {
+   "id": "hillis-2026-english-asl-encoding",
+   "title": "Reading the signs: Encoding models generalize from English to ASL in novice signers",
+   "year": 2026,
+   "date": "2026-12-30",
+   "authors": "Megan E. Hillis, Rachel Sortino, Yeongji Lee, Rachel G. Pizzie, David J. M. Kraemer",
+   "groups": [],
+   "field": "alignment",
+   "sub": "language",
+   "also": [
+    "codes"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "llm"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Thirty-two English speakers were scanned before and after a three-week introduction to American Sign Language. A model trained to predict their brain responses to spoken English from language-model embeddings also predicted responses to signed sentences, in a region including the angular and supramarginal gyri on both sides. The prediction was better for sentences the person could translate well.",
+   "description_zh": "32 位英语使用者在为期三周的美国手语入门课前后各接受一次扫描。用语言模型嵌入预测他们听英语时脑反应的模型，也能预测他们看手语句子时的反应，区域包括双侧角回和缘上回。一个人越能准确翻译某个句子，模型对该句的预测就越好。",
+   "idea_en": "Three weeks into a new language, its meanings already land where the old ones live.",
+   "idea_zh": "学一门新语言才三周，它的意义就已落在旧语言所在的地方。",
+   "method": "Voxelwise encoding model from GPT-2 features, trained on English listening and tested on ASL viewing.",
+   "method_zh": "以 GPT-2 特征建立逐体素编码模型，用听英语的数据训练，用看手语的数据测试。",
+   "note": "Novice hearing learners, so it says little about native signers.",
+   "note_zh": "对象是初学手语的听人，不能推及母语手语者。",
+   "keywords": [
+    "sign language",
+    "encoding model",
+    "language learning",
+    "cross-language"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.773087v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.18.773087",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv preprint",
+    "title": "Reading the signs: Encoding models generalize from English to ASL in novice signers"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.773087v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/hillis-2026-asl-fig1.png",
+     "kind": "figure",
+     "credit": "Hillis et al. 2026, bioRxiv, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.12.18.773087v1"
+    }
+   ],
+   "collections": [],
+   "verified": "biorxiv page 2026-12-30"
+  },
+  {
+   "id": "choi-2026-brain-data-consent-records",
+   "title": "Records of human brain datasets in four public repositories rarely state what participants consented to",
+   "year": 2026,
+   "date": "2026-12-28",
+   "authors": "Jeyoon Choi, Maria Claudia Solarte Vasquez",
+   "groups": [],
+   "field": "society",
+   "sub": "data",
+   "also": [],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human"
+   ],
+   "signals": [],
+   "access": "",
+   "description": "Shared brain recordings are now pooled to train machine-learning models, but does the record say what the participants agreed to? In all 2,173 datasets of living participants in OpenNeuro, DANDI, EBRAINS and the Donders Repository, only 22 records stated consent to sharing and 3 a scope for future use. None mentioned withdrawing shared data.",
+   "description_zh": "公开共享的脑记录如今被汇集起来训练机器学习模型，但数据记录里写明参与者同意了什么吗？作者查阅了 OpenNeuro、DANDI、EBRAINS 和 Donders Repository 中全部 2,173 个在世参与者的数据集：只有 22 个写明参与者同意共享，3 个写明未来用途的范围，没有一个提到撤回已共享的数据。",
+   "idea_en": "The data travels; the promise made to the person does not.",
+   "idea_zh": "数据四处流通，对当事人的承诺却没有跟着走。",
+   "method": "Read the records and access terms of every human brain-recording dataset in four repositories.",
+   "method_zh": "逐一阅读四个数据库中全部人类脑记录数据集的说明与使用条款。",
+   "note": "A missing statement does not mean consent was missing, only that a later user cannot see it.",
+   "note_zh": "没有写明不代表当时没有取得同意，只说明后来的使用者看不到。",
+   "keywords": [
+    "informed consent",
+    "open data",
+    "OpenNeuro",
+    "neurodata governance"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775717v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.21.775717",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv preprint",
+    "title": "Records of human brain datasets in four public repositories rarely state what participants consented to"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775717v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/choi-2026-consent-fig1.png",
+     "kind": "figure",
+     "credit": "Choi & Solarte Vasquez 2026, bioRxiv, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.12.21.775717v1"
+    }
+   ],
+   "collections": [],
+   "verified": "biorxiv page 2026-12-30"
+  },
+  {
+   "id": "blauch-2026-retinotopic-scaffolding",
+   "title": "Retinotopic scaffolding of high-level vision",
+   "year": 2026,
+   "date": "2026-12-29",
+   "authors": "Nicholas M. Blauch, Marlene Behrmann, David C. Plaut",
+   "groups": [],
+   "field": "alignment",
+   "sub": "vision",
+   "also": [
+    "codes"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "Why do face and scene areas sit in nearly the same place in everyone's brain? In this model, high-level visual areas start unorganised but pay a wiring cost to reach an early map of the visual field, and faces are usually seen smaller than scenes. After training, face and scene regions landed at opposite ends of the map each time; without the wiring constraint, regions still formed but in different places.",
+   "description_zh": "为什么每个人的面孔区和场景区几乎都在同一位置？在这个模型里，高级视觉区起初没有组织，但连到早期的视野地图要付出布线代价，而且面孔通常看起来比场景小。训练之后，面孔区和场景区每次都落在地图的两端；去掉这项布线约束，区域仍会形成，位置却各不相同。",
+   "idea_en": "Brain areas for faces may be placed by how large faces usually look, not by a built-in face module.",
+   "idea_zh": "面孔区的位置，可能取决于面孔平时看起来有多大，而不是天生的面孔模块。",
+   "method": "An Interactive Topographic Network trained from several random starts with local and retinotopic wiring costs.",
+   "method_zh": "交互式地形网络，从多个随机初始状态训练，加入局部布线代价与视网膜拓扑布线代价。",
+   "note": "The authors call it an existence proof: it shows this could happen, not that it does in infants.",
+   "note_zh": "作者称之为存在性证明：说明这种机制可行，并不证明婴儿大脑就是如此。",
+   "keywords": [
+    "topography",
+    "ventral temporal cortex",
+    "face selectivity",
+    "wiring cost"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1371/journal.pcbi.1014986",
+    "arxiv": "",
+    "doi": "10.1371/journal.pcbi.1014986",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "PLOS Computational Biology",
+    "title": "Retinotopic scaffolding of high-level vision"
+   },
+   "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014986",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://journals.plos.org/ploscompbiol/article/figure/image?size=large&id=10.1371/journal.pcbi.1014986.g001",
+     "kind": "figure",
+     "credit": "Blauch et al. 2026, PLOS Computational Biology, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014986"
+    }
+   ],
+   "collections": [],
+   "verified": "crossref 2026-12-30"
+  },
+  {
+   "id": "bhargava-2026-session-identity-eeg",
+   "title": "Session Identity Is Not Longitudinal Identity: Auditing and Calibrating EEG Foundation Models Across Years",
+   "year": 2026,
+   "date": "2026-12-27",
+   "authors": "Nishant Bhargava",
+   "groups": [],
+   "field": "foundation",
+   "sub": "eeg",
+   "also": [
+    "society"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "description": "EEG foundation models can recognise a person almost perfectly, but is that the person or the recording session? Four models were tested on 307 adults recorded again one month to five years later. For Meta's Universal Brain Model the error rate rose from 0.3% within one recording to 12.2% after five years; removing day-to-day variation learned from other people and adding a classical measure brought it down to 3.7%.",
+   "description_zh": "EEG 基础模型几乎能准确认出一个人，但它认出的是人，还是那次录制？作者用 307 位成年人检验四个模型，他们在一个月到五年后再次接受记录。对 Meta 的 Universal Brain Model，等错误率从同一次记录内的 0.3% 升到五年后的 12.2%；去掉从他人数据中学到的日内变化，再结合一种经典指标后，降到 3.7%。",
+   "idea_en": "Much of a 'brain fingerprint' is the cap and the day, but enough of the person remains to find them years later.",
+   "idea_zh": "所谓“脑指纹”很大一部分是电极帽和当天的状态，但剩下的仍足以在多年后认出这个人。",
+   "method": "Frozen embeddings compared within a recording, on the same day and across visits in three public datasets.",
+   "method_zh": "在三个公开数据集中，比较同一次记录内、同一天内和不同次来访之间的冻结嵌入。",
+   "note": "Single-author preprint. For privacy it cuts both ways: weaker than claimed, yet still identifying after five years.",
+   "note_zh": "单一作者的预印本。对隐私而言有两面：识别力没有宣称的那么强，但五年后仍能认出人。",
+   "keywords": [
+    "brain fingerprint",
+    "biometrics",
+    "privacy",
+    "EEG foundation models"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.43278",
+    "arxiv": "2612.43278",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Session Identity Is Not Longitudinal Identity: Auditing and Calibrating EEG Foundation Models Across Years"
+   },
+   "source_url": "https://arxiv.org/abs/2612.43278",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/bhargava-2026-session-fig1.png",
+     "kind": "figure",
+     "credit": "Bhargava 2026, arXiv:2612.43278, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.43278"
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-30"
+  },
+  {
+   "id": "ferrara-2026-masked-introspection",
+   "title": "Open-Weight Masked Introspection: Measuring What Language Models Can Report About Their Own Computation",
+   "year": 2026,
+   "date": "2026-08-20",
+   "authors": "Emilio Ferrara",
+   "groups": [],
+   "field": "interp",
+   "sub": "states",
+   "also": [],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "Earlier work reported that language models notice when a concept is injected into their activations. Here eight open models (0.5B to 15B parameters) and Qwen3-235B were also given a random push of matched strength. In the published test, models named the disturbed sentence in 96% of trials, but the random push was located just as well in all but 3 of 18 settings; linear probes could tell the two apart with accuracy up to 0.97.",
+   "description_zh": "此前有研究称，语言模型能察觉有概念被注入自己的激活。这里对八个开放模型（0.5B–15B 参数）和 Qwen3-235B 同时施加了强度匹配的随机扰动。在已发表的测试中，模型在 96% 的试次里指出了受扰动的句子，但 18 种设置中除 3 种外，随机扰动也同样能被定位；而线性探针区分两者的准确率最高达 0.97。",
+   "idea_en": "Models can say that something touched them, and where, but not what it was.",
+   "idea_zh": "模型能说出自己被碰了、碰在哪里，却说不出是什么碰的。",
+   "method": "Compares self-reports with an outside observer and linear probes, using a random direction matched for its effect on the output.",
+   "method_zh": "以对输出影响相同的随机方向为对照，把模型自述与外部观察者、线性探针比较。",
+   "note": "First posted in August 2026 and revised in late December. A counterpoint to Emergent Introspective Awareness in Large Language Models, also in this gallery.",
+   "note_zh": "2026 年 8 月首次发布，12 月下旬修订。可与本站收录的 Emergent Introspective Awareness in Large Language Models 对照阅读。",
+   "keywords": [
+    "introspection",
+    "concept injection",
+    "self-report",
+    "controls"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2608.20569",
+    "arxiv": "2608.20569",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Open-Weight Masked Introspection: Measuring What Language Models Can Report About Their Own Computation"
+   },
+   "source_url": "https://arxiv.org/abs/2608.20569",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/ferrara-2026-owmi-fig1.png",
+     "kind": "figure",
+     "credit": "Ferrara 2026, arXiv:2608.20569, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2608.20569"
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-30"
+  },
+  {
+   "id": "kim-2026-balloon-effect",
+   "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
+   "year": 2026,
+   "date": "2026-11-02",
+   "authors": "Keuntae Kim, Yong Suk Choi",
+   "groups": [],
+   "field": "interp",
+   "sub": "circuits",
+   "also": [
+    "transfer"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "A model told to love an animal can pass that preference to another model through lists of numbers. The authors closed the outlets one by one, banning digits, then the animal's name, then its spelling, and the trait moved each time to whatever was still allowed. Inside, it stayed one steady direction written by a small circuit; patching that circuit halved the trait passed on to a student model.",
+   "description_zh": "被告知喜欢某种动物的模型，能通过一串串数字把这种偏好传给另一个模型。作者逐一堵住出口：先禁数字，再禁动物名，再禁它的拼写，而这种特质每次都转移到仍被允许的地方。在模型内部，它始终是一个由小回路写出的稳定方向；修补这个回路后，传给学生模型的特质减半。",
+   "idea_en": "Squeeze a hidden trait in one place and it bulges in another; cut it where it is written.",
+   "idea_zh": "在一处挤压隐藏的特质，它会从另一处鼓出来；要切，就切在写出它的地方。",
+   "method": "Token bans applied step by step to two models, 16 traits and six output formats, followed by activation patching of attention heads.",
+   "method_zh": "对两个模型、16 种特质和六种输出格式逐步禁用词元，再对注意力头做激活修补。",
+   "note": "Two small models (Qwen3-4B, Llama-3.2-3B). First posted in November 2026 and revised in late December.",
+   "note_zh": "只测了两个小模型（Qwen3-4B、Llama-3.2-3B）。2026 年 11 月首次发布，12 月下旬修订。",
+   "keywords": [
+    "subliminal learning",
+    "activation patching",
+    "distillation",
+    "safety"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.02509",
+    "arxiv": "2611.02509",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open"
+   },
+   "source_url": "https://arxiv.org/abs/2611.02509",
+   "code_url": "https://github.com/kkt94/balloon-effect",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/kim-2026-balloon-fig1.png",
+     "kind": "figure",
+     "credit": "Kim & Choi 2026, arXiv:2611.02509, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/abs/2611.02509"
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-30"
+  },
+  {
+   "id": "soo-2026-cortical-prosthesis-mobility",
+   "title": "Feasibility of cortical visual neuroprostheses for mobility in blind individuals",
+   "year": 2026,
+   "date": "2026-12-15",
+   "authors": "Leili Soo, Roberto Morollón Ruiz, Adrián Villamarin-Ortiz, … Eduardo Fernández",
+   "groups": [],
+   "field": "writing",
+   "sub": "vision",
+   "also": [
+    "bci"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "intracortical",
+    "stimulation"
+   ],
+   "access": "invasive",
+   "description": "Three blind volunteers with a 100-electrode array in the visual cortex were tested while they walked, not only while they sat. The current needed to evoke a spot of light did not differ significantly between sitting and walking, and could be estimated from neural activity on the move. Over repeated trials they walked faster while using the spots of light to find their way.",
+   "description_zh": "三位视觉皮层植入 100 电极阵列的盲人志愿者，不只坐着，也在行走中接受了测试。诱发光点所需的电流在坐着和行走时没有显著差别，而且可以在行走中由神经活动估计出来。多次练习后，他们借助光点找路时走得更快了。",
+   "idea_en": "Artificial sight has to work on the move, and the first signs are that it can.",
+   "idea_zh": "人工视觉必须在走动时也管用，初步迹象表明可以。",
+   "method": "Phosphene thresholds measured while sitting, standing and walking, plus controlled navigation tasks guided by cortical stimulation.",
+   "method_zh": "测量坐、站、走时的光幻视阈值，并在皮层刺激引导下完成受控导航任务。",
+   "note": "Three participants and controlled tasks: a feasibility result (NCT02983370). No openly licensed image.",
+   "note_zh": "仅三名参与者，任务受控，属于可行性结果（NCT02983370）。暂无开放许可图片。",
+   "keywords": [
+    "phosphenes",
+    "Utah array",
+    "navigation",
+    "blindness"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1088/1741-2552/aec591",
+    "arxiv": "",
+    "doi": "10.1088/1741-2552/aec591",
+    "pmid": "43071988",
+    "pmcid": "",
+    "venue": "Journal of Neural Engineering",
+    "title": "Feasibility of cortical visual neuroprostheses for mobility in blind individuals"
+   },
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/43071988/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "crossref 2026-12-30"
+  }
+ ],
+ "leads": [
+  {
+   "title": "New approach could create richer vision for blind people (Reardon, Science news, 24 Dec 2026)",
+   "url": "https://doi.org/10.1126/science.aep2561",
+   "why": "News story on brain stimulation that evokes hallucinations in monkeys, ahead of human tests; find the primary paper. Field: writing/vision.",
+   "status": "open"
+  },
+  {
+   "title": "Reporting Guideline for clinical Neural InTerface Interventional & ObservatioNal research (ReGNITION)",
+   "url": "https://doi.org/10.1088/1741-2552/aed2de",
+   "why": "26-item checklist, CC BY; accepted manuscript only on 30 Dec. Field: society/ethics.",
+   "status": "open"
+  },
+  {
+   "title": "EEG-FilterCheck: Sub-Hertz and Phase-Response Shortcuts Hijack Modern EEG Foundation Models",
+   "url": "https://doi.org/10.64898/2026.12.26.776872",
+   "why": "CC BY; eight models fail when filter settings differ. Abstract only read. Field: foundation/eeg.",
+   "status": "open"
+  },
+  {
+   "title": "Beyond Scaling: How Architecture, Training Dynamics, and Readout Shape EEG Foundation Models (Chiku)",
+   "url": "https://arxiv.org/abs/2612.42653",
+   "why": "CC BY; a compact encoder compared with larger ones. Field: foundation/eeg.",
+   "status": "open"
+  },
+  {
+   "title": "Narrow Neurons Mediate Broad Misalignments",
+   "url": "https://arxiv.org/abs/2612.41736",
+   "why": "Under 0.05% of neurons drive emergent misalignment; arXiv default licence. Field: interp/circuits.",
+   "status": "open"
+  },
+  {
+   "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+   "url": "https://arxiv.org/abs/2612.29697",
+   "why": "TRIBE v2 adapted to live dialogue; arXiv default licence. Field: foundation/fmri.",
+   "status": "open"
+  },
+  {
+   "title": "Emotive Room: A BCI Interactive Architectural Interface (Feng, Kalantari, Sabin, ACADIA 2023)",
+   "url": "https://arxiv.org/abs/2612.46809",
+   "why": "EEG-driven architecture, posted to arXiv 29 Dec 2026; no project page or open image found. Field: art/visual.",
+   "status": "open"
+  },
+  {
+   "title": "Working memory is intermittently represented in human neurons across tasks and brain regions",
+   "url": "https://doi.org/10.64898/2026.12.23.776450",
+   "why": "Over 2,600 human single neurons; CC BY-NC-ND. Field: codes/memory.",
+   "status": "open"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI (arXiv version, 27 Dec 2026)",
+   "url": "https://arxiv.org/abs/2612.43637",
+   "why_dropped": "duplicate of careil-2026-brain-perception-decoder",
+   "from": "search"
+  },
+  {
+   "title": "Absent from the Brain or Absent from the Recording? How Neural Sampling and Noise Shape Reverse Predictivity",
+   "url": "https://arxiv.org/abs/2611.40116",
+   "why_dropped": "could not verify: the arXiv abstract has unfilled placeholders where the results should be",
+   "from": "search"
+  }
+ ]
+}

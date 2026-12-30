@@ -831,6 +831,62 @@
   "batch": "latest-2026-12-27"
  },
  {
+  "title": "New approach could create richer vision for blind people (Reardon, Science news, 24 Dec 2026)",
+  "url": "https://doi.org/10.1126/science.aep2561",
+  "why": "News story on brain stimulation that evokes hallucinations in monkeys, ahead of human tests; find the primary paper. Field: writing/vision.",
+  "status": "open",
+  "batch": "latest-2026-12-30"
+ },
+ {
+  "title": "Reporting Guideline for clinical Neural InTerface Interventional & ObservatioNal research (ReGNITION)",
+  "url": "https://doi.org/10.1088/1741-2552/aed2de",
+  "why": "26-item checklist, CC BY; accepted manuscript only on 30 Dec. Field: society/ethics.",
+  "status": "open",
+  "batch": "latest-2026-12-30"
+ },
+ {
+  "title": "EEG-FilterCheck: Sub-Hertz and Phase-Response Shortcuts Hijack Modern EEG Foundation Models",
+  "url": "https://doi.org/10.64898/2026.12.26.776872",
+  "why": "CC BY; eight models fail when filter settings differ. Abstract only read. Field: foundation/eeg.",
+  "status": "open",
+  "batch": "latest-2026-12-30"
+ },
+ {
+  "title": "Beyond Scaling: How Architecture, Training Dynamics, and Readout Shape EEG Foundation Models (Chiku)",
+  "url": "https://arxiv.org/abs/2612.42653",
+  "why": "CC BY; a compact encoder compared with larger ones. Field: foundation/eeg.",
+  "status": "open",
+  "batch": "latest-2026-12-30"
+ },
+ {
+  "title": "Narrow Neurons Mediate Broad Misalignments",
+  "url": "https://arxiv.org/abs/2612.41736",
+  "why": "Under 0.05% of neurons drive emergent misalignment; arXiv default licence. Field: interp/circuits.",
+  "status": "open",
+  "batch": "latest-2026-12-30"
+ },
+ {
+  "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+  "url": "https://arxiv.org/abs/2612.29697",
+  "why": "TRIBE v2 adapted to live dialogue; arXiv default licence. Field: foundation/fmri.",
+  "status": "open",
+  "batch": "latest-2026-12-30"
+ },
+ {
+  "title": "Emotive Room: A BCI Interactive Architectural Interface (Feng, Kalantari, Sabin, ACADIA 2023)",
+  "url": "https://arxiv.org/abs/2612.46809",
+  "why": "EEG-driven architecture, posted to arXiv 29 Dec 2026; no project page or open image found. Field: art/visual.",
+  "status": "open",
+  "batch": "latest-2026-12-30"
+ },
+ {
+  "title": "Working memory is intermittently represented in human neurons across tasks and brain regions",
+  "url": "https://doi.org/10.64898/2026.12.23.776450",
+  "why": "Over 2,600 human single neurons; CC BY-NC-ND. Field: codes/memory.",
+  "status": "open",
+  "batch": "latest-2026-12-30"
+ },
+ {
   "title": "Electrotonic structure and synapse arrangement across Drosophila visual neurons (Matsliah & Borst, bioRxiv 2026)",
   "url": "https://doi.org/10.64898/2026.12.16.774666",
   "why": "CC BY preprint posted in the week of 16 Dec 2026; full text and figures were not online yet when checked on 20 Dec. Field: connectome/fly.",

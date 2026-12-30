@@ -23,18 +23,6 @@
    "title": "Natural sounds can be reconstructed from human neuroimaging data using deep neural network representation"
   },
   {
-   "id": "zhao-2026-z-dbrain",
-   "what": "doi",
-   "key": "doi:10.64898/2026.12.20.775679",
-   "error": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
-   "id": "ren-2026-causal-speech-atlas",
-   "what": "doi",
-   "key": "doi:10.64898/2026.12.20.774397",
-   "error": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
    "id": "privato-2024-stacco",
    "what": "doi",
    "key": "doi:10.5281/zenodo.13904899",
@@ -487,6 +475,20 @@
    "why_dropped": "Research Highlight; replaced by the primary paper, duenki-2026-loop-connectoids",
    "from": "search",
    "batch": "latest-2026-12-27"
+  },
+  {
+   "title": "Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI (arXiv version, 27 Dec 2026)",
+   "url": "https://arxiv.org/abs/2612.43637",
+   "why_dropped": "duplicate of careil-2026-brain-perception-decoder",
+   "from": "search",
+   "batch": "latest-2026-12-30"
+  },
+  {
+   "title": "Absent from the Brain or Absent from the Recording? How Neural Sampling and Noise Shape Reverse Predictivity",
+   "url": "https://arxiv.org/abs/2611.40116",
+   "why_dropped": "could not verify: the arXiv abstract has unfilled placeholders where the results should be",
+   "from": "search",
+   "batch": "latest-2026-12-30"
   },
   {
    "title": "Neuralink Receives FDA Approval to Launch LINK Pivotal Study (Neuralink, 25 Nov 2026)",

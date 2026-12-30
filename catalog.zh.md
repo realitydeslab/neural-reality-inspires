@@ -2,7 +2,7 @@
 
 一张关于神经表征的地图，横跨动物大脑、人类神经科学与 AI 模型，由 Reality Design Lab 整理：连接组与全脑仿真、神经编码、大脑与模型对齐、表征趋同（柏拉图表征假说）、脑基础模型、模型与大脑之间的表征迁移、脑解码、脑机接口、脑刺激与写入、作为模型神经科学的可解释性、神经类器官与生物计算，以及神经权利。每一项都对照原始来源（arXiv、Crossref、PubMed 或作品自己的页面）核实过。
 
-https://neural.reality.design · 2026-12-27 · 781 项 · 161 个团队与人物
+https://neural.reality.design · 2026-12-30 · 799 项 · 161 个团队与人物
 
 ## AI 助手应如何使用这个文件
 
@@ -291,7 +291,7 @@ https://neural.reality.design · 2026-12-27 · 781 项 · 161 个团队与人物
 - 内容: z-dBrain 是单条斑马鱼幼鱼的数字大脑。研究者先由单细胞投射图谱推断出全脑概率连接组，用来限定可能存在的连接，再用这条鱼的全脑活动和虚拟游动行为来拟合模型。在长时程预测中，它预测全脑活动的误差低于各基线，参数也更少，并能泛化到拟合时未使用的趋光任务。
 - 方法: 以连接组为约束，用梯度方法把网络拟合到单条幼鱼的活动与行为，再做计算机内扰动实验。
 - 注: 这里的连接组是推断得出的，并非逐个突触重建。论文许可（CC BY-NC-ND）不在本站图片许可范围内，故不展示图片。
-- 论文: https://www.biorxiv.org/content/10.64898/2026.12.20.775679v1 (bioRxiv preprint)
+- 论文: https://www.biorxiv.org/content/10.64898/2026.12.20.775679v1 (bioRxiv preprint) doi:10.64898/2026.12.20.775679
 - 页面: https://www.biorxiv.org/content/10.64898/2026.12.20.775679v1
 
 #### Whole-body physics simulation of fruit fly locomotion — Roman Vaxenburg, Igor Siwanowicz, Josh Merel, … Srinivas C. Turaga (2025)
@@ -406,6 +406,16 @@ https://neural.reality.design · 2026-12-27 · 781 项 · 161 个团队与人物
 
 细胞类型图谱与参考脑，为表征提供“地址”。
 
+#### Feedforward alignment as a common wiring principle in artificial and biological networks — Lihao Guo, Arvind Kumar, Tomoki Fukai (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 线虫, 果蝇, 小鼠, 视觉模型
+- 核心想法: 一个神经元听谁的，预示了它对谁说话；大脑和训练后的网络都是如此。
+- 内容: 训练后的人工网络与真实连接组有一个共同的布线习惯：输入强的神经元输出也强，输入相似的神经元输出也相似。在多层感知机中，学习会形成这种模式；如果事先就按它来设置，深层网络就能避开随深度而来的学习变慢。线虫、成年果蝇和小鼠视觉皮层的连接组里也有同样的模式。
+- 方法: 在训练后的网络和三份已发表的连接组中，衡量输入相似性与输出相似性的吻合程度。
+- 注: 这是结构上的相似，并不说明大脑是用同样的学习规则形成这种布线的。
+- 论文: https://www.biorxiv.org/content/10.64898/2026.12.23.776257v1 (bioRxiv preprint) doi:10.64898/2026.12.23.776257
+- 页面: https://www.biorxiv.org/content/10.64898/2026.12.23.776257v1
+- 代码: https://github.com/weirdoglh/FeedforwardAlignment
+
 #### A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain — Zizhen Yao, Cindy T. J. van Velthoven, Michael Kunst, … Hongkui Zeng (2023)
 - 类型: 数据集 · 状态: 同行评审 · 方式: 离体 · 系统: 小鼠
 - 核心想法: 小鼠大脑里的每个细胞都有了类型和地址。
@@ -480,6 +490,15 @@ https://neural.reality.design · 2026-12-27 · 781 项 · 161 个团队与人物
 - 论文: https://doi.org/10.64898/2026.12.18.775151 (bioRxiv preprint) doi:10.64898/2026.12.18.775151
 - 页面: https://www.biorxiv.org/content/10.64898/2026.12.18.775151v1
 
+#### The operation of the Drosophila central complex during inverted locomotion — Peter Mussells Pires, Stephen C. Thornquist, Jazz L. Weisman, L. F. Abbott, Gaby Maimon (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 侵入式 · 系统: 果蝇
+- 核心想法: 把果蝇倒过来，它的指南针并不翻转，也许它本来就不是那种意义上的指南针。
+- 内容: 果蝇倒着走时，体内的“指南针”会怎样？无论正立还是倒立，左转时 EPG 神经元的活动峰都朝同一方向转动；刺激负责转向的 PFL3 神经元，果蝇也总是转向身体的同一侧。如果它真是以北方这类固定方向为参照的指南针，信号应当反过来，因此作者讨论了另外三种解释，其中之一是：它表示以果蝇自身为参照、朝向某个地标的角度。
+- 方法: 在联动小球上做双光子成像，在小室中做光遗传刺激，比较正立与倒立行走。
+- 注: 成像比较只用了五只果蝇。论文排除了一种解读，但没有在其余几种之间作出选择。
+- 论文: https://www.biorxiv.org/content/10.64898/2026.12.20.775616v1 (bioRxiv preprint) doi:10.64898/2026.12.20.775616
+- 页面: https://www.biorxiv.org/content/10.64898/2026.12.20.775616v1
+
 #### Toroidal topology of population activity in grid cells — Richard J. Gardner, Erik Hermansen, Marius Pachitariu, … Edvard I. Moser (2022)
 - 类型: 论文 · 状态: 同行评审 · 方式: 侵入式 · 系统: 大鼠
 - 核心想法: 网格编码住在一个甜甜圈上。
@@ -552,6 +571,15 @@ https://neural.reality.design · 2026-12-27 · 781 项 · 161 个团队与人物
 ### 视觉与物体表征
 
 从 V1 到下颞叶皮层：面孔区块、物体空间及其坐标轴。
+
+#### Face neurons resist optogenetic perturbation while processing faces — Behnam Karami, Reza Azadi, Alvin X. Dinh, Caspar M. Schwiedrzik, Arash Afraz (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 侵入式 · 系统: 猕猴
+- 核心想法: 一旦看到面孔，网络就会守住这个状态。
+- 内容: 研究者用光去推动两只猕猴面孔选择性皮层里的神经元，同时让它们看图片。看面孔时，这些神经元比看其他东西时更难被推动；面孔区以外的对照区域则没有这种现象。这种抵抗在几毫秒内出现，说明是局部回路在稳住当前的表征。
+- 方法: 在观看面孔与非面孔图片时，对下颞叶皮层同时进行光遗传刺激和记录。
+- 注: 仅两只动物，作者也没有排除前馈过滤的作用。这对向大脑写入图像很重要：网络已在工作时，同样的刺激可能效果更小。
+- 论文: https://www.biorxiv.org/content/10.64898/2026.12.22.776082v1 (bioRxiv preprint) doi:10.64898/2026.12.22.776082
+- 页面: https://www.biorxiv.org/content/10.64898/2026.12.22.776082v1
 
 #### A map of object space in primate inferotemporal cortex — Pinglei Bao, Liang She, Mason McGill, Doris Y. Tsao (2020)
 - 类型: 论文 · 状态: 同行评审 · 方式: 侵入式 · 系统: 猕猴, 视觉模型
@@ -691,7 +719,7 @@ https://neural.reality.design · 2026-12-27 · 781 项 · 161 个团队与人物
 - 内容: 这一图谱在同一套个体化网络框架内结合了精准 fMRI（12 人）、皮层脑电（118 人，3,802 个电极）和直接电刺激（13 人，1,205 次试验）。言语产生呈级联过程：先是语言网络，再到负责言语动作排序的行动模式网络，然后是控制呼吸、喉部和面部的网络。干扰不同网络会造成不同的障碍：命名不能、言语失用、呼吸困难和构音障碍。
 - 方法: 在个体化功能网络中对齐精准 fMRI、ECoG 时序与直接电刺激（C-STiM）。
 - 注: 对言语脑机接口的植入选址有参考价值。论文许可（CC BY-NC-ND）不在本站图片许可范围内，故不展示图片。
-- 论文: https://www.biorxiv.org/content/10.64898/2026.12.20.774397v1 (bioRxiv preprint)
+- 论文: https://www.biorxiv.org/content/10.64898/2026.12.20.774397v1 (bioRxiv preprint) doi:10.64898/2026.12.20.774397
 - 页面: https://www.biorxiv.org/content/10.64898/2026.12.20.774397v1
 
 #### Semantic encoding during language comprehension at single-cell resolution — Mohsen Jamali, Benjamin Grannan, Jing Cai, … Ziv M. Williams (2024)
@@ -746,6 +774,15 @@ https://neural.reality.design · 2026-12-27 · 781 项 · 161 个团队与人物
 
 概念细胞、重放与情景记忆的编码。
 
+#### Inhibitory mechanism for generating hippocampal memory signals in food-caching birds — Albert J. Wakhloo, Roman Huszár, Selmaan Chettih, … Dmitriy Aronov (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 侵入式 · 系统: 鸣禽
+- 核心想法: 一阵抑制，让海马从绘制地点切换到给记忆贴标签。
+- 内容: 山雀把食物藏在许多地方，并为每次埋藏生成独有的海马活动模式，即“神经条形码”。对 3,773 个兴奋性和 1,346 个抑制性细胞的记录显示，两类抑制性细胞在普通导航时差别不大，在埋藏的瞬间却截然不同。在作者的模型里，其中一类（类 SST）既稳定网络又打乱网络，使它从位置编码切换到条形码；实测的突触强度符合模型预测。
+- 方法: 记录埋藏食物的山雀海马，建立三群体循环网络模型，并由放电时序推断突触强度。
+- 注: 细胞类型由电生理特征推断，并非基因标记。
+- 论文: https://www.biorxiv.org/content/10.64898/2026.12.20.775507v1 (bioRxiv preprint) doi:10.64898/2026.12.20.775507
+- 页面: https://www.biorxiv.org/content/10.64898/2026.12.20.775507v1
+
 #### Emergent oscillations as a phase code for sequential memory in recurrent networks — Songhan Zhang, ShiNung Ching (2026)
 - 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 脑模型
 - 核心想法: 让网络记住一串东西，它会自己长出节律。
@@ -754,6 +791,16 @@ https://neural.reality.design · 2026-12-27 · 781 项 · 161 个团队与人物
 - 注: 这是理论模型，没有与神经记录对比。
 - 论文: https://arxiv.org/abs/2612.40120 (arXiv preprint)
 - 页面: https://arxiv.org/abs/2612.40120
+
+#### Human memory phenomena emerge in task-trained models — Lucas Gruaz, Aude Maier, Johanni Brea (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 脑模型
+- 核心想法: 人类记忆的一些怪癖，也许正是适应有规律世界的好习惯。
+- 内容: 研究者训练带有工作记忆和情景记忆的网络完成简单记忆任务，再让它们接受经典的人类记忆实验。九种著名的人类记忆现象，包括错误记忆、首因和近因效应，可以同时出现在一个模型里。即使准确率接近满分，多数现象依然存在，说明其中一些可能是对有结构的世界的适应，而不是记忆的失败。
+- 方法: 循环工作记忆加联想式情景记忆，在结构可调的序列上训练，用标准范式测试。
+- 注: 与人的吻合是定性的：现象会出现，但并未拟合人类数据。
+- 论文: https://www.biorxiv.org/content/10.64898/2026.12.23.776370v1 (bioRxiv preprint) doi:10.64898/2026.12.23.776370
+- 页面: https://www.biorxiv.org/content/10.64898/2026.12.23.776370v1
+- 代码: https://github.com/gruaz-lucas/modeling_human_memory
 
 #### Optogenetic stimulation of a hippocampal engram activates fear memory recall — Xu Liu, Steve Ramirez, Petti T. Pang, … Susumu Tonegawa (2012)
 - 类型: 论文 · 状态: 同行评审 · 方式: 侵入式 · 系统: 小鼠
@@ -890,6 +937,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 论文: https://arxiv.org/abs/2612.30364 (arXiv preprint)
 - 页面: https://arxiv.org/abs/2612.30364
 
+#### Retinotopic scaffolding of high-level vision — Nicholas M. Blauch, Marlene Behrmann, David C. Plaut (2026)
+- 类型: 论文 · 状态: 同行评审 · 方式: 计算机内 · 系统: 人类, 视觉模型
+- 核心想法: 面孔区的位置，可能取决于面孔平时看起来有多大，而不是天生的面孔模块。
+- 内容: 为什么每个人的面孔区和场景区几乎都在同一位置？在这个模型里，高级视觉区起初没有组织，但连到早期的视野地图要付出布线代价，而且面孔通常看起来比场景小。训练之后，面孔区和场景区每次都落在地图的两端；去掉这项布线约束，区域仍会形成，位置却各不相同。
+- 方法: 交互式地形网络，从多个随机初始状态训练，加入局部布线代价与视网膜拓扑布线代价。
+- 注: 作者称之为存在性证明：说明这种机制可行，并不证明婴儿大脑就是如此。
+- 论文: https://doi.org/10.1371/journal.pcbi.1014986 (PLOS Computational Biology) doi:10.1371/journal.pcbi.1014986
+- 页面: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014986
+
 #### Human-like object concept representations emerge naturally in multimodal large language models — Changde Du, Kaicheng Fu, Bin Wen, Yi Sun et al. (13 authors) (2025)
 - 类型: 论文 · 状态: 同行评审 · 方式: 非侵入式 · 系统: 人类, 语言模型, 多模态模型
 - 核心想法: 像问人一样问模型“哪个不一样”，就能得到类似人类的概念空间。
@@ -983,6 +1039,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 注: 这是相关性证据，说明功能特征相似，并不说明模型有意识。承接 gurnee-2026-global-workspace，可与评论文章 dehaene-2026-claude-global-workspace 对读。arXiv 网页版没有图片文件，因此未配图。
 - 论文: https://arxiv.org/abs/2612.38943 (arXiv preprint)
 - 页面: https://arxiv.org/abs/2612.38943
+
+#### Reading the signs: Encoding models generalize from English to ASL in novice signers — Megan E. Hillis, Rachel Sortino, Yeongji Lee, Rachel G. Pizzie, David J. M. Kraemer (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 非侵入式 · 系统: 人类, 语言模型
+- 核心想法: 学一门新语言才三周，它的意义就已落在旧语言所在的地方。
+- 内容: 32 位英语使用者在为期三周的美国手语入门课前后各接受一次扫描。用语言模型嵌入预测他们听英语时脑反应的模型，也能预测他们看手语句子时的反应，区域包括双侧角回和缘上回。一个人越能准确翻译某个句子，模型对该句的预测就越好。
+- 方法: 以 GPT-2 特征建立逐体素编码模型，用听英语的数据训练，用看手语的数据测试。
+- 注: 对象是初学手语的听人，不能推及母语手语者。
+- 论文: https://www.biorxiv.org/content/10.64898/2026.12.18.773087v1 (bioRxiv preprint) doi:10.64898/2026.12.18.773087
+- 页面: https://www.biorxiv.org/content/10.64898/2026.12.18.773087v1
 
 #### Increasing alignment of large language models with language processing in the human brain — Changjiang Gao, Zhengwu Ma, Jiajun Chen, Ping Li, Shujian Huang, Jixing Li (2025)
 - 类型: 论文 · 状态: 同行评审 · 方式: 非侵入式 · 系统: 人类, 语言模型
@@ -1327,6 +1392,16 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 论文: https://arxiv.org/abs/2612.30490 (arXiv preprint)
 - 页面: https://arxiv.org/abs/2612.30490
 
+#### A Shared Causal Interface for Variable Binding Across Language Model Architectures — Xinlong Xu, Yoshua Y. Li (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 不同模型共享的不只是事实，还有更新“谁拥有什么”的那个把手。
+- 内容: 故事在变，语言模型必须记住谁拿着什么。这项研究在一个模型里修改这种“绑定”，再用闭式解得到的旋转加缩放把修改搬到另一个模型。在五个 7B–12B 模型家族之间，搬过去的修改让答案翻转的比例为 53%–75%，与在接收模型内部直接修改相当；对没有自注意力的模型（Mamba、RWKV-7）也成立。
+- 方法: 对同一实体处于不同角色时的差异做 Procrustes 对齐，并用反事实互换检验。
+- 注: 任务是较短的合成绑定题；在长篇自然文本中是否成立尚不清楚。
+- 论文: https://arxiv.org/abs/2612.32943 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2612.32943
+- 代码: https://github.com/XrazyMee/shared-causal-binding-interface
+
 #### The Platonic Universe: Do Foundation Models See the Same Sky? — UniverseTBD: Trinidad Borrell, Steven Dillmann, Kshitij Duraphe, Furkan Eris et al. (2025)
 - 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 视觉模型, 多模态模型
 - 核心想法: 用星空作为“模型是否趋向现实”的标准答案。
@@ -1582,6 +1657,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 注: 相对 REVE 的优势很小。生成数据对癫痫发作判别的帮助，与直接对真实事件过采样相当。
 - 论文: https://arxiv.org/abs/2612.38557 (arXiv preprint)
 - 页面: https://arxiv.org/abs/2612.38557
+
+#### Session Identity Is Not Longitudinal Identity: Auditing and Calibrating EEG Foundation Models Across Years — Nishant Bhargava (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 非侵入式 · 系统: 人类, 脑模型
+- 核心想法: 所谓“脑指纹”很大一部分是电极帽和当天的状态，但剩下的仍足以在多年后认出这个人。
+- 内容: EEG 基础模型几乎能准确认出一个人，但它认出的是人，还是那次录制？作者用 307 位成年人检验四个模型，他们在一个月到五年后再次接受记录。对 Meta 的 Universal Brain Model，等错误率从同一次记录内的 0.3% 升到五年后的 12.2%；去掉从他人数据中学到的日内变化，再结合一种经典指标后，降到 3.7%。
+- 方法: 在三个公开数据集中，比较同一次记录内、同一天内和不同次来访之间的冻结嵌入。
+- 注: 单一作者的预印本。对隐私而言有两面：识别力没有宣称的那么强，但五年后仍能认出人。
+- 论文: https://arxiv.org/abs/2612.43278 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2612.43278
 
 #### BrainOmni: A Brain Foundation Model for Unified EEG and MEG Signals — Qinfan Xiao, Ziyun Cui, Chi Zhang, Siqi Chen, et al. (2025)
 - 类型: 模型 · 状态: 同行评审 · 方式: 非侵入式 · 系统: 人类, 脑模型
@@ -1906,6 +1990,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 注: 这是对柏拉图假说（huh-2024-platonic-representation）的功能性检验，可与 zeng-2026-lossless-but-meaningless 对照。只涉及事实回忆。论文采用 arXiv 默认许可，故不展示图片。
 - 论文: https://arxiv.org/abs/2612.33762 (arXiv preprint)
 - 页面: https://arxiv.org/abs/2612.33762
+
+#### Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture — Zida Liang, Wencai Ye, Wenjin Wu, Peng Jiang (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 一个矩阵，就能让一个模型的前半和另一个模型的后半一起思考。
+- 内容: 用一个固定的仿射映射，把一个冻结语言模型的前几层接到另一个模型的后几层，拼成的混合体能自己流畅作答。它跨越不同模型家族、分词器和规模（最大 310 亿参数），在 30B 规模上 GSM8K 达到 82.2%。即使把映射压缩到只有 64 维（隐藏宽度的 2.5%），同一家族内的 GSM8K 仍有 58.6%。
+- 方法: 先做因果式跨分词器对齐，再以完整的读取端模型输出为目标做蒸馏，只训练仿射映射。
+- 注: 把本站收录的 Plato's Key 从单条事实扩展到自由生成。“世界的秩”只是作者提出的猜想。
+- 论文: https://arxiv.org/abs/2612.47086 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2612.47086
 
 #### Latent Space Translation via Inverse Relative Projection — Valentino Maiorca, Luca Moschella, Marco Fumero, Francesco Locatello, Emanuele Rodolà (2024)
 - 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 视觉模型, 语言模型, 多模态模型
@@ -2430,6 +2523,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 论文: https://arxiv.org/abs/2612.31691 (arXiv preprint)
 - 页面: https://arxiv.org/abs/2612.31691
 
+#### Platonic Retrieval: Decoding Speech and Video From fMRI Through the Shared Similarity Structure of Pretrained Encoders — Giovanni Marraffini, Victoria Shevchenko, Trinidad Borrell, Demian Wassermann (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 非侵入式 · 系统: 人类, 语言模型, 语音与音频模型
+- 核心想法: 如果大脑和模型共用一张概念地图，就可以按地图上的位置来解码。
+- 内容: EIDOS 判断一个人听到或看到了什么，靠的是比较：在大脑和预训练模型里，哪个刺激相对于其他刺激处在同样的位置。在两个 fMRI 数据集上，它识别所听语音片段的前 10 准确率约为 80%，此前最好结果为 43%。在 fMRI 与无声视频的匹配上，它也超过已发表的最佳方法，并且只用一小部分训练数据就追平了最好的语音解码器。
+- 方法: 用闭式解求 fMRI 与冻结的语言、语音、视觉编码器之间的典型映射，再按与共同训练锚点的相似度给候选排序。
+- 注: 这是从候选列表中检索，不是自由生成。出自 The Platonic Brain 的同一团队。
+- 论文: https://arxiv.org/abs/2612.45065 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2612.45065
+
 #### Semantic language decoding across participants and stimulus modalities — Jerry Tang, Alexander G. Huth (2025)
 - 类型: 论文 · 状态: 同行评审 · 方式: 非侵入式 · 系统: 人类, 语言模型
 - 核心想法: 用一部无声电影对齐大脑，再借用别人的语言解码器。
@@ -2880,6 +2982,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 论文: https://arxiv.org/abs/2612.37829 (arXiv preprint)
 - 页面: https://arxiv.org/abs/2612.37829
 
+#### A high-performance language neuroprosthesis using precentral gyrus activity — Zachery M. Fogg, Nicholas S. Card, Jeremy D. Yeaton, … Sergey D. Stavisky (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 侵入式 · 系统: 人类, 语言模型
+- 核心想法: 解码一个人想表达的意思，而不只是他想发出的声音。
+- 内容: 一位患 ALS、有严重构音障碍的男性，左侧中央前回植入了 256 个微电极。解码器不走音素，而是把神经活动映射到语言模型的句子嵌入。这些嵌入按意义把未见过的句子和词语聚在一起，从约 12.2 万个候选句中选对的比例为 88%。在闭环使用中，他认为生成的文字在 87% 的句子试次里表达了自己的意思。
+- 方法: 编码器把多电极活动映射到 LLM 句子嵌入，再由生成式解码器还原成文字。
+- 注: 侵入式，仅一名参与者（BrainGate2，T15），且其语言能力完好；尚未在它真正面向的失语症患者中测试。暂无开放许可图片。
+- 论文: https://arxiv.org/abs/2612.46087 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2612.46087
+
 #### A streaming brain-to-voice neuroprosthesis to restore naturalistic communication — Kaylo T. Littlejohn, Cheol Jun Cho, Jessie R. Liu, Alexander B. Silva … Gopala K. Anumanchipalli (2025)
 - 类型: 论文 · 状态: 同行评审 · 方式: 侵入式 · 系统: 人类, 语音与音频模型
 - 核心想法: 语音脑机接口从“一句一句”走向“边想边说”的流式对话。
@@ -3147,6 +3258,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 内容: Orion 由可穿戴摄像头、外部处理器、无线植入体和贴在视觉皮层上的 60 电极阵列组成，旨在绕过眼睛和视神经产生有用的视觉。Cortigent 称其已完成为期六年的美国早期可行性研究，并获 FDA“突破性器械”认定；它延续了 Argus II 视网膜假体（植入超过 350 例，2011–2019 年上市）的经验。
 - 注: 来自公司页面；尚未获准商业销售。
 - 页面: https://cortigent.com/
+
+#### Feasibility of cortical visual neuroprostheses for mobility in blind individuals — Leili Soo, Roberto Morollón Ruiz, Adrián Villamarin-Ortiz, … Eduardo Fernández (2026)
+- 类型: 论文 · 状态: 同行评审 · 方式: 侵入式 · 系统: 人类
+- 核心想法: 人工视觉必须在走动时也管用，初步迹象表明可以。
+- 内容: 三位视觉皮层植入 100 电极阵列的盲人志愿者，不只坐着，也在行走中接受了测试。诱发光点所需的电流在坐着和行走时没有显著差别，而且可以在行走中由神经活动估计出来。多次练习后，他们借助光点找路时走得更快了。
+- 方法: 测量坐、站、走时的光幻视阈值，并在皮层刺激引导下完成受控导航任务。
+- 注: 仅三名参与者，任务受控，属于可行性结果（NCT02983370）。暂无开放许可图片。
+- 论文: https://doi.org/10.1088/1741-2552/aec591 (Journal of Neural Engineering) doi:10.1088/1741-2552/aec591
+- 页面: https://pubmed.ncbi.nlm.nih.gov/43071988/
 
 #### Subretinal Photovoltaic Implant to Restore Vision in Geographic Atrophy Due to AMD — Frank G. Holz, Yannick Le Mer, Mahiul M. K. Muqit, Lars-Olof Hattenbach … José-Alain Sahel (2025)
 - 类型: 论文 · 状态: 同行评审 · 方式: 侵入式 · 系统: 人类
@@ -3506,6 +3626,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 内容: 2026 年诺贝尔生理学或医学奖授予 Karl Deisseroth、Peter Hegemann 和 Georg Nagel，以表彰他们“关于光门控离子通道与光遗传学的发现”。这一工具正是本子领域几乎所有光学写入研究的基础。
 - 页面: https://www.nobelprize.org/prizes/medicine/2026/press-release/
 
+#### Dissociation of correlative and causal brain-wide interactions with a multiscale read-write system — Anna J. Li, Pascha Matveev, Zhiwen Ye, … Nicholas A. Steinmetz (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 侵入式 · 系统: 小鼠
+- 核心想法: 两个脑区可以步调一致，却并不是谁在推动谁。
+- 内容: 一台新显微镜让研究者能同时对小鼠整个皮层成像、用激光沉默其中任意区域，并在全脑记录单个神经元。左右半球的对应区域高度相关，但强力沉默一侧的大多数区域，对另一侧对应位置几乎没有可检测的影响。也就是说，一起波动并不等于互相驱动。
+- 方法: 在全皮层表达钙指示剂和红移视蛋白，对清醒小鼠结合宽场成像、振镜定位激光与电生理记录。
+- 注: 对所有从相关活动推断连接的研究都是一个提醒。
+- 论文: https://www.biorxiv.org/content/10.64898/2026.12.21.775867v1 (bioRxiv preprint) doi:10.64898/2026.12.21.775867
+- 页面: https://www.biorxiv.org/content/10.64898/2026.12.21.775867v1
+
 #### Targeted Activation of Hippocampal Place Cells Drives Memory-Guided Spatial Behavior — Nick T. M. Robinson, Lucie A. L. Descamps, Lloyd E. Russell, Moritz O. Buchholz … Michael Häusser (2020)
 - 类型: 论文 · 状态: 同行评审 · 方式: 侵入式 · 系统: 小鼠
 - 核心想法: 向海马地图写入一个“你在这里”的信号，动物就会据此行动。
@@ -3668,6 +3797,16 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 ### 回路与归因
 
 追踪模型实际执行的计算。
+
+#### The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open — Keuntae Kim, Yong Suk Choi (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 在一处挤压隐藏的特质，它会从另一处鼓出来；要切，就切在写出它的地方。
+- 内容: 被告知喜欢某种动物的模型，能通过一串串数字把这种偏好传给另一个模型。作者逐一堵住出口：先禁数字，再禁动物名，再禁它的拼写，而这种特质每次都转移到仍被允许的地方。在模型内部，它始终是一个由小回路写出的稳定方向；修补这个回路后，传给学生模型的特质减半。
+- 方法: 对两个模型、16 种特质和六种输出格式逐步禁用词元，再对注意力头做激活修补。
+- 注: 只测了两个小模型（Qwen3-4B、Llama-3.2-3B）。2026 年 11 月首次发布，12 月下旬修订。
+- 论文: https://arxiv.org/abs/2611.02509 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2611.02509
+- 代码: https://github.com/kkt94/balloon-effect
 
 #### Circuit Tracing: Revealing Computational Graphs in Language Models — Emmanuel Ameisen, Jack Lindsey, Adam Pearce, Wes Gurnee, … et al. (2025)
 - 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
@@ -3960,6 +4099,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 视频: https://www.youtube.com/watch?v=rKV5JcALQoQ
 - 页面: https://www.anthropic.com/research/global-workspace
 - 演示: https://www.neuronpedia.org/
+
+#### Open-Weight Masked Introspection: Measuring What Language Models Can Report About Their Own Computation — Emilio Ferrara (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
+- 核心想法: 模型能说出自己被碰了、碰在哪里，却说不出是什么碰的。
+- 内容: 此前有研究称，语言模型能察觉有概念被注入自己的激活。这里对八个开放模型（0.5B–15B 参数）和 Qwen3-235B 同时施加了强度匹配的随机扰动。在已发表的测试中，模型在 96% 的试次里指出了受扰动的句子，但 18 种设置中除 3 种外，随机扰动也同样能被定位；而线性探针区分两者的准确率最高达 0.97。
+- 方法: 以对输出影响相同的随机方向为对照，把模型自述与外部观察者、线性探针比较。
+- 注: 2026 年 8 月首次发布，12 月下旬修订。可与本站收录的 Emergent Introspective Awareness in Large Language Models 对照阅读。
+- 论文: https://arxiv.org/abs/2608.20569 (arXiv preprint)
+- 页面: https://arxiv.org/abs/2608.20569
 
 #### Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait — Keuntae Kim, Beomseok Lee, Yong Suk Choi (2026)
 - 类型: 论文 · 状态: 预印本 · 方式: 计算机内 · 系统: 语言模型
@@ -4665,6 +4813,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 - 注: 预印本（CC0 1.0），2026 年 12 月 15 日发布。对类器官学习类条目是一个提醒：同一块组织在不同刺激方案下会表现为抑制或易化。
 - 论文: https://arxiv.org/abs/2612.24080 (arXiv preprint)
 
+#### DishBrain outperformed by a Stationary Paddle: How Experimental Errors Explain Apparent Learning in Biological Neural Cultures — Johannes Tang Reuss, Anton Wøldike Friis (2026)
+- 类型: 论文 · 状态: 预印本 · 方式: 离体 · 系统: 培养神经元
+- 核心想法: 在问神经元有没有学会之前，先看看游戏是不是变简单了。
+- 内容: 这是对 2022 年 DishBrain 实验的重新分析，原实验报告培养神经元学会了玩 Pong。作者发现发球角度遵循固定序列，而且受刺激的培养物与静息对照得到的序列不同：前者在头五分钟之后恰好遇到特别容易接的球。在重建的游戏里用同样的发球，一块完全不动的球拍，成绩提升也超过了人类和小鼠培养物。
+- 方法: 按发球序号重新分析连击长度，从录像中提取发球角度，并在重建的原版游戏中运行不会学习的球拍。
+- 注: 预印本，尚未经同行评议。它质疑的是这一项实验的学习结论，并非此后所有培养神经元研究。建议与 Kagan 等 2022 对照阅读。
+- 论文: https://www.biorxiv.org/content/10.64898/2026.12.18.775378v1 (bioRxiv preprint) doi:10.64898/2026.12.18.775378
+- 页面: https://www.biorxiv.org/content/10.64898/2026.12.18.775378v1
+
 #### Drug treatment alters performance in a neural microphysiological system of information processing — Bradley Watmuff, Forough Habibollahi, Candice Desouza, Moein Khajehnejad … Brett J. Kagan (2025)
 - 类型: 论文 · 状态: 同行评审 · 方式: 离体 · 系统: 培养神经元, 人类
 - 核心想法: 游戏得分可以成为活体神经网络的药物检测指标。
@@ -5172,6 +5329,15 @@ Neuropixels、介观成像和全脑图谱，同时记录成千上万个神经元
 ### 现实中的神经数据
 
 消费级神经技术公司如何收集、保存和共享脑数据，以及数据保护法能否覆盖它。
+
+#### Records of human brain datasets in four public repositories rarely state what participants consented to — Jeyoon Choi, Maria Claudia Solarte Vasquez (2026)
+- 类型: 论文 · 状态: 预印本 · 系统: 人类
+- 核心想法: 数据四处流通，对当事人的承诺却没有跟着走。
+- 内容: 公开共享的脑记录如今被汇集起来训练机器学习模型，但数据记录里写明参与者同意了什么吗？作者查阅了 OpenNeuro、DANDI、EBRAINS 和 Donders Repository 中全部 2,173 个在世参与者的数据集：只有 22 个写明参与者同意共享，3 个写明未来用途的范围，没有一个提到撤回已共享的数据。
+- 方法: 逐一阅读四个数据库中全部人类脑记录数据集的说明与使用条款。
+- 注: 没有写明不代表当时没有取得同意，只说明后来的使用者看不到。
+- 论文: https://www.biorxiv.org/content/10.64898/2026.12.21.775717v1 (bioRxiv preprint) doi:10.64898/2026.12.21.775717
+- 页面: https://www.biorxiv.org/content/10.64898/2026.12.21.775717v1
 
 #### Safeguarding Brain Data: Assessing the Privacy Practices of Consumer Neurotechnology Companies — Jared Genser, Stephen Damianos, Rafael Yuste (Neurorights Foundation) (2024)
 - 类型: 法律与政策 · 方式: 计算机内 · 系统: 人类
