@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "taxonomy": {
   "fields": [
    {
@@ -1220,6 +1220,14 @@
   ]
  },
  "updates": [
+  {
+   "date": "2026-12-31",
+   "en": "Latest research, 31 December 2026: 22 new works",
+   "zh": "2026 年 12 月 31 日最新研究：新增 22 项",
+   "note_en": "Two motor decoders, PANEA and CACO, adapt to a new brain from a few examples without retraining. In the fMRI scanner, people sketching design ideas give away when they are looking for inspiration. Several works test claims of likeness: brain models that seem equally good split apart on pictures chosen to divide them; Meta's simulated brain matches real EEG for motion but not clearly for sound; speech models fall for the McGurk illusion differently from us; and EEG foundation models can read the filter instead of the brain. In motor cortex, imagining a reach is not a quiet version of reaching, and speech is laid out in millimetre patches. In models: reading and compiling weights, writing a skill from one model into another, why robot models forget how to speak, whether a 'stored' thought is really stored, whether agents' private features are private, and what a model means by 'you'. Also a backpack that records a mouse's brain as it climbs, a generative model that traces neurons, an open toolbox for hearing, differences between hand, body and tool areas, and two essays on AI consciousness and on what a brain simulation must keep.",
+   "note_zh": "两个运动解码器 PANEA 和 CACO 只看几个例子就能适应新的大脑，无需重新训练。在 fMRI 扫描仪里画设计草图的人，何时在寻找灵感，大脑会透露出来。多项研究检验“相似”的说法：看似同样好的大脑模型，遇到专门挑出来区分它们的图片就分出高下；Meta 的模拟大脑在运动上与真实 EEG 对得上，在声音上则不明确；语音模型在 McGurk 错觉中上当的方式和我们不同；EEG 基础模型读到的可能是滤波器而不是大脑。在运动皮层，想象伸手并不是小声版的伸手，言语则分布在毫米级的小片区域里。模型方面：读取和编译权重、把一个模型的技能写进另一个模型、机器人模型为什么忘了怎么说话、“存着”的想法是否真的存在那里、智能体的私有特征是否真的私有，以及模型口中的“你”指的是谁。此外还有能在小鼠攀爬时记录大脑的背包、会追踪神经元的生成模型、听觉研究的开源工具箱、手部、身体与工具脑区之间的差别，以及两篇文章，分别谈 AI 意识和大脑模拟必须保留什么。",
+   "n": 22
+  },
   {
    "date": "2026-12-30",
    "en": "Latest research, 30 December 2026: 18 new works",
@@ -12365,6 +12373,69 @@
    "added": "2026-12-26"
   },
   {
+   "id": "ruffini-2026-brain-simulation-experience",
+   "title": "What Must a Brain Simulation Retain to Preserve Experience?",
+   "year": 2026,
+   "date": "2026-12-22",
+   "authors": "Giulio Ruffini",
+   "groups": [],
+   "field": "connectome",
+   "sub": "wbe",
+   "also": [
+    "society"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "signals": [],
+   "access": "in-silico",
+   "description": "If you simulate a brain, which parts of its organisation must survive for experience to survive too? Ruffini proposes comparing a brain and its emulator through simplified descriptions whose dynamics still hold together, and shows mathematically what a sufficiently accurate emulator of an agent that tracks the world must contain. He argues that mind uploading would have to start by measuring that organisation in living people.",
+   "description_zh": "如果要模拟一个大脑，哪些组织结构必须保留，体验才能一并保留？Ruffini 提出，用动力学仍然自洽的简化描述来比较大脑与它的仿真器，并从数学上说明：对于一个追踪世界的智能体，足够精确的仿真器必须包含什么。他认为，意识上传必须先从活人身上测出这种组织结构。",
+   "idea_en": "Before copying a mind, find out which structure the experience lives in.",
+   "idea_zh": "复制心智之前，先弄清体验寄身于哪种结构。",
+   "method": "Theory: coarse-grainings of dynamical systems, with a proof about finite-state emulators.",
+   "method_zh": "理论研究：动力系统的粗粒化，并给出关于有限状态仿真器的证明。",
+   "note": "A theoretical proposal that takes experience as fundamental; its central claims are hypotheses.",
+   "note_zh": "这是一个把体验视为基本事实的理论提案，核心主张仍是假说。",
+   "keywords": [
+    "whole-brain emulation",
+    "mind uploading",
+    "coarse-graining",
+    "consciousness"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.43578",
+    "arxiv": "2612.43578",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "What Must a Brain Simulation Retain to Preserve Experience?"
+   },
+   "source_url": "https://arxiv.org/abs/2612.43578",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/ruffini-2026-simulation-fig1.png",
+     "kind": "figure",
+     "credit": "Ruffini 2026, arXiv:2612.43578, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/pdf/2612.43578",
+     "src": "assets/img/8a90895f0060157b.webp",
+     "w": 800,
+     "h": 405
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
    "id": "wang-2026-prediction-control-dissociation",
    "title": "When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction-Control Dissociation",
    "year": 2026,
@@ -13126,6 +13197,71 @@
    "added": "2026-12-27"
   },
   {
+   "id": "boccato-2026-caco",
+   "title": "Gradient-Free Cross-Subject Generalization in Intracortical Motor Decoding",
+   "year": 2026,
+   "date": "2026-12-24",
+   "authors": "Tommaso Boccato, Michał Olak, Margarida Sousa, … Matteo Ferrante",
+   "groups": [],
+   "field": "foundation",
+   "sub": "spikes",
+   "also": [
+    "bci"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "macaque",
+    "brain-model"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "description": "CACO decodes movement from a new subject's implanted electrodes after a handful of labelled calibration trials, without any gradient training. It learns what each channel contributes by looking at the calibration activity together with the movement labels. Across five non-human-primate datasets it generalised to unseen subjects where the earlier decoders POYO and SPINT failed.",
+   "description_zh": "CACO 只需少量带标签的校准试次，就能从新受试者的植入电极中解码运动，完全不需要梯度训练。它把校准时的神经活动和运动标签放在一起看，从而学会每个通道的贡献。在五个非人灵长类数据集上，它能推广到没见过的受试者，而此前的解码器 POYO 和 SPINT 做不到。",
+   "idea_en": "Tell the decoder what the movement was, and it works out what each electrode means.",
+   "idea_zh": "告诉解码器当时做了什么动作，它就能弄清每个电极的含义。",
+   "method": "Cross-attention decoder building on SPINT, with a channel encoder conditioned on calibration labels.",
+   "method_zh": "在 SPINT 基础上改造的交叉注意力解码器，其通道编码器以校准标签为条件。",
+   "note": "Generalisation to unseen tasks is only an early sign, by the authors' own account.",
+   "note_zh": "作者自己也说，对新任务的泛化还只是初步迹象。",
+   "keywords": [
+    "intracortical decoding",
+    "cross-subject",
+    "calibration in context",
+    "SPINT"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.43560",
+    "arxiv": "2612.43560",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Gradient-Free Cross-Subject Generalization in Intracortical Motor Decoding"
+   },
+   "source_url": "https://arxiv.org/abs/2612.43560",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.43560v1/architecture.png",
+     "kind": "figure",
+     "credit": "Boccato et al. 2026, arXiv:2612.43560, Fig. 1",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://arxiv.org/html/2612.43560",
+     "src": "assets/img/a42ce93816b42e03.webp",
+     "w": 800,
+     "h": 680
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
    "id": "lin-2026-ambiguous-figures-sae",
    "title": "How Visual Encoder Features Shape Interpretations of Ambiguous Figures",
    "year": 2026,
@@ -13511,6 +13647,57 @@
    "added": "2026-12-30"
   },
   {
+   "id": "wang-2026-audiovisual-speech-divergence",
+   "title": "Divergent paths in audiovisual speech integration in humans and audiovisual speech recognition models",
+   "year": 2026,
+   "date": "2026-12-28",
+   "authors": "Z. Wang, G. Li, S. Wang, C. Dong",
+   "groups": [],
+   "field": "alignment",
+   "sub": "audio",
+   "also": [],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "audio-model"
+   ],
+   "signals": [
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "description": "In the McGurk illusion, a mouth saying one syllable changes the syllable you hear. The authors compared 342,426 human trials with three speech-recognition models that also read lips. The models had fewer fused illusions or made other errors, and none reproduced how human answers vary from speaker to speaker.",
+   "description_zh": "在 McGurk 错觉中，看到嘴型说的是一个音节，会改变你听到的音节。作者把 342,426 次人类试次与三个同时会读唇的语音识别模型作比较。模型较少产生融合错觉，或者犯的是另一类错误；没有一个模型能重现人类回答随说话人而变的规律。",
+   "idea_en": "Models that hear and lip-read are not fooled the way we are.",
+   "idea_zh": "又听又读唇的模型，上当的方式和我们不一样。",
+   "method": "Bayesian framework comparing people with AV-HuBERT, Whisper-Flamingo and USR 2.0 on syllables from 100 speakers.",
+   "method_zh": "在贝叶斯框架下，用 100 位说话人的音节，比较人类与 AV-HuBERT、Whisper-Flamingo 和 USR 2.0。",
+   "note": "Behaviour only, no brain data. The licence does not allow adapted figures, so no image.",
+   "note_zh": "只比较行为，没有脑数据。许可不允许改编图片，故未配图。",
+   "keywords": [
+    "McGurk effect",
+    "audiovisual speech",
+    "AV-HuBERT",
+    "Whisper-Flamingo"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.777016v1",
+    "arxiv": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv (preprint)",
+    "title": "Divergent paths in audiovisual speech integration in humans and audiovisual speech recognition models"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.27.777016v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "biorxiv api 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
    "id": "guo-2026-feedforward-alignment",
    "title": "Feedforward alignment as a common wiring principle in artificial and biological networks",
    "year": 2026,
@@ -13828,6 +14015,110 @@
    "added": "2026-12-30"
   },
   {
+   "id": "torrence-2026-how-human-tribe",
+   "title": "How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing",
+   "year": 2026,
+   "date": "2026-12-29",
+   "authors": "R. D. Torrence, S. B. Barnett",
+   "groups": [],
+   "field": "foundation",
+   "sub": "twins",
+   "also": [
+    "alignment"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "signals": [
+    "eeg",
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Meta's TRIBE v2 predicts fMRI responses to films. This study asks whether its simulated brain also lines up with real EEG, recorded from 40 and 29 people watching movie trailers. The clearest match was for visual motion, linked to occipital beta rhythms in 17 of 18 trailers. Results for sound and speech were mixed or null.",
+   "description_zh": "Meta 的 TRIBE v2 能预测人看影片时的 fMRI 反应。这项研究想知道，它模拟的大脑是否也与真实的 EEG 对得上；EEG 来自两组观看电影预告片的人，分别为 40 人和 29 人。最清楚的对应出现在视觉运动上：18 部预告片中有 17 部与枕叶 beta 节律相关。声音和语音方面的结果则好坏参半，或没有效应。",
+   "idea_en": "A simulated brain passes the EEG test for motion, but not clearly for sound.",
+   "idea_zh": "模拟的大脑在运动上通过了 EEG 检验，在声音上则不明确。",
+   "method": "Stimulus features, TRIBE predictions and EEG aligned over 2,152 one-second windows in two studies.",
+   "method_zh": "在两项研究的 2,152 个 1 秒时间窗上，对齐刺激特征、TRIBE 预测和 EEG。",
+   "note": "The authors do not claim that the simulated and recorded signals are equivalent. The licence does not allow adapted figures, so no image.",
+   "note_zh": "作者并未声称模拟信号与记录信号等同。许可不允许改编图片，故未配图。",
+   "keywords": [
+    "TRIBE v2",
+    "in-silico neuroscience",
+    "EEG",
+    "naturalistic viewing"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776403v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.23.776403",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv (preprint)",
+    "title": "How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776403v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "biorxiv api 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "lau-2026-neo-vitalist",
+   "title": "Neo-Vitalist Intuitions About AI Consciousness",
+   "year": 2026,
+   "date": "2026-12-29",
+   "authors": "Hakwan Lau",
+   "groups": [],
+   "field": "society",
+   "sub": "minds",
+   "also": [],
+   "kind": "review",
+   "status": "preprint",
+   "systems": [
+    "llm",
+    "human"
+   ],
+   "signals": [],
+   "access": "",
+   "description": "An essay against the claim that AI cannot be conscious because it is not biological. Lau argues that showing the brain's substrate matters does not explain why it should matter for experience in particular, and compares the stronger versions of the claim to historical vitalism. He ends with a future AI whose reports come from reliable self-monitoring rather than imitation.",
+   "description_zh": "这篇文章反驳“AI 不是生物，所以不可能有意识”的观点。Hakwan Lau 认为，证明大脑的物质基础很重要，并不等于说明它为什么对主观体验特别重要；他把这种观点较强的版本比作历史上的活力论。文章最后设想了一种未来的 AI：它对体验的报告来自可靠的自我监测，而不是模仿。",
+   "idea_en": "Saying only living matter can feel may be vitalism in new clothes.",
+   "idea_zh": "说只有活的物质才能有感受，也许是换了新衣的活力论。",
+   "method": "Philosophical argument; no experiment.",
+   "method_zh": "哲学论证，没有实验。",
+   "note": "An argument, not evidence that any present AI is conscious; the author says so himself. Text only, no figure.",
+   "note_zh": "这是论证，不是当前 AI 有意识的证据，作者本人也这么说。纯文字，无图。",
+   "keywords": [
+    "AI consciousness",
+    "biological naturalism",
+    "functionalism"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.45740",
+    "arxiv": "2612.45740",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Neo-Vitalist Intuitions About AI Consciousness"
+   },
+   "source_url": "https://arxiv.org/abs/2612.45740",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
    "id": "blauch-2026-retinotopic-scaffolding",
    "title": "Retinotopic scaffolding of high-level vision",
    "year": 2026,
@@ -13891,6 +14182,70 @@
    "collections": [],
    "verified": "crossref 2026-12-30",
    "added": "2026-12-30"
+  },
+  {
+   "id": "ashuach-2026-steering-or-storing",
+   "title": "Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them",
+   "year": 2026,
+   "date": "2026-12-29",
+   "authors": "Matan Ashuach, Stefano Recanatesi",
+   "groups": [],
+   "field": "interp",
+   "sub": "probing",
+   "also": [
+    "transfer"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "Interpretability methods find a subspace in a model's hidden states and say a value is stored there. This paper tests whether the subspace holds the value or merely steers the answer. In three small models that reason in hidden states, adversarial attacks concentrated 1.8 to 3.6 times as much of their edit there as in equally sensitive subspaces, so the control is real. The value itself often carried over to new problems in only one of the three.",
+   "description_zh": "可解释性方法在模型的隐藏状态中找到一个子空间，然后说某个值就存在那里。这篇论文检验的是：这个子空间真的存着那个值，还是只是能左右答案？在三个用隐藏状态推理的小模型里，对抗攻击放进该子空间的改动，是同样敏感的子空间的 1.8 到 3.6 倍，说明它对答案的控制是真实的。但只有一个模型里，这个值能经常带到新题目中继续使用。",
+   "idea_en": "A knob that changes the answer is not proof that the answer is kept there.",
+   "idea_zh": "能改变答案的旋钮，并不证明答案就存在那里。",
+   "method": "Distributed alignment search compared with targeted attacks that never see the subspace; contents then moved into unrelated problems.",
+   "method_zh": "把分布式对齐搜索与从未见过该子空间的定向攻击作比较，再把其中内容移到无关题目里。",
+   "note": "Tested on small latent-reasoning models only (GPT-2 Coconut and two others).",
+   "note_zh": "只在小型潜空间推理模型上测试（GPT-2 Coconut 和另外两个）。",
+   "keywords": [
+    "distributed alignment search",
+    "latent reasoning",
+    "causal intervention",
+    "adversarial attack"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.46372",
+    "arxiv": "2612.46372",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them"
+   },
+   "source_url": "https://arxiv.org/abs/2612.46372",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/ashuach-2026-steering-storing-fig2.png",
+     "kind": "figure",
+     "credit": "Ashuach & Recanatesi 2026, arXiv:2612.46372, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/pdf/2612.46372",
+     "src": "assets/img/ec3a85ab97810c64.webp",
+     "w": 800,
+     "h": 289
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-31",
+   "added": "2026-12-31"
   },
   {
    "id": "liang-2026-synthetic-corpus-callosum",
@@ -13957,6 +14312,551 @@
    "added": "2026-12-30"
   },
   {
+   "id": "bahloul-2026-wsp-compiler",
+   "title": "Weight-Space Programming as Compilation",
+   "year": 2026,
+   "date": "2026-12-29",
+   "authors": "Ahmed Bahloul",
+   "groups": [],
+   "field": "weights",
+   "sub": "foundation",
+   "also": [
+    "transfer"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm",
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "description": "Instead of asking a language model to write weights, wsp-compiler turns readable Python logic into network weights deterministically, with no gradient descent. It reports a mean score of 0.962 on eight WeightBench tasks, above the language-model baselines. Compiled networks include exact A* search and a three-layer RISC processor, and their rules can be decompiled back into readable form.",
+   "description_zh": "wsp-compiler 不让语言模型去写权重，而是把可读的 Python 逻辑确定性地编译成网络权重，不用梯度下降。据报告，它在八项 WeightBench 任务上平均得分 0.962，高于语言模型基线。编译出的网络包括精确的 A* 搜索和一个三层的 RISC 处理器，其中的规则还能反编译回可读形式。",
+   "idea_en": "Weights as machine code: write the program, compile the network.",
+   "idea_zh": "把权重当作机器码：写好程序，编译出网络。",
+   "method": "Splicing, fingerprinting, syntax-tree lowering and pruning, compiled from Python to PyTorch weights.",
+   "method_zh": "通过拼接、指纹识别、语法树下降和剪枝，把 Python 编译成 PyTorch 权重。",
+   "note": "Single-author preprint with open code.",
+   "note_zh": "单一作者的预印本，代码开放。",
+   "keywords": [
+    "weight-space programming",
+    "compiler",
+    "WeightBench",
+    "looped Transformers"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.46094",
+    "arxiv": "2612.46094",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Weight-Space Programming as Compilation"
+   },
+   "source_url": "https://ahmedehabb.github.io/blog/2026/weight-space-programming-as-compilation/",
+   "code_url": "https://github.com/ahmedehabb/wsp-compiler",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.46094v1/fig_splice.png",
+     "kind": "figure",
+     "credit": "Bahloul 2026, arXiv:2612.46094",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.46094",
+     "src": "assets/img/59031b993489f01d.webp",
+     "w": 534,
+     "h": 244
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "altoe-2026-who-is-you",
+   "title": "Who Is \"You\"? What Context Interventions Reveal About Language Model Self-Reports",
+   "year": 2026,
+   "date": "2026-12-29",
+   "authors": "Filipe Altoe, Alessandro Leite",
+   "groups": [],
+   "field": "interp",
+   "sub": "states",
+   "also": [
+    "society"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "behaviour"
+   ],
+   "access": "in-silico",
+   "description": "When a language model says it feels something, how much depends on the conversation? In preregistered experiments on five open-weight models, an ordinary chat was enough to make models read questions about 'you' as questions about people in general. Moving an earlier request for short answers could turn a denial into a yes. Four frontier models drifted much less.",
+   "description_zh": "语言模型说自己有某种感受时，有多少取决于对话本身？在对五个开放权重模型的预注册实验中，一段普通聊天就足以让模型把关于“你”的问题理解成关于一般人的问题；把先前“请简短回答”的要求挪个位置，就可能让否认变成肯定。四个前沿模型的这种漂移要小得多。",
+   "idea_en": "Ask a chatbot how you feel, and it may answer for humanity.",
+   "idea_zh": "问聊天机器人“你”有什么感受，它可能是在替全人类回答。",
+   "method": "Context and wording varied across paired conversations; free-text answers classified by a judge validated against human labels.",
+   "method_zh": "在配对对话中改变上下文和措辞，用经人工标注验证的评判模型给自由回答分类。",
+   "note": "The authors stress that stable answers alone would still not show that a model senses its own state. No figure used here.",
+   "note_zh": "作者强调，即使回答稳定，也不能单凭这一点说明模型感知到了自身状态。此处未配图。",
+   "keywords": [
+    "self-report",
+    "introspection",
+    "referent drift",
+    "preregistered"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.46129",
+    "arxiv": "2612.46129",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Who Is \"You\"? What Context Interventions Reveal About Language Model Self-Reports"
+   },
+   "source_url": "https://arxiv.org/abs/2612.46129",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "dai-2026-systematic-wsp",
+   "title": "A Systematic Study into Weight-Space Programming",
+   "year": 2026,
+   "date": "2026-12-30",
+   "authors": "Jiawen Dai, Yue Song",
+   "groups": [],
+   "field": "weights",
+   "sub": "foundation",
+   "also": [],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm",
+    "vision-model"
+   ],
+   "signals": [
+    "weights"
+   ],
+   "access": "in-silico",
+   "description": "How far can a language model go in reading and writing the weights of other networks? Working only from the trained weights, GPT-6.2 Astra recovered all ten CIFAR-10 class labels of a small image classifier without running it once, and built useful visual features without seeing an image. Its best programs still leaned on fitting to data and consistently fell short of ordinary training.",
+   "description_zh": "语言模型读写其他网络的权重，能做到什么程度？GPT-6.2 Astra 只看训练好的权重，一次都没有运行，就还原出一个小型图像分类器的全部十个 CIFAR-10 类别标签；它还在没见过任何图像的情况下构造出有用的视觉特征。不过，它最好的程序仍然依赖对数据的拟合，并且始终不如常规训练。",
+   "idea_en": "A language model can read what a network knows from its weights, but cannot yet out-write training.",
+   "idea_zh": "语言模型能从权重里读出网络知道什么，但写权重还写不过训练。",
+   "method": "Same model tested as reader and writer across architectures and tasks, varying its tools, training examples and feedback.",
+   "method_zh": "让同一个模型在多种架构和任务上既读又写，并改变它可用的工具、训练样例和反馈。",
+   "note": "Read with the GRPO comparison (ding-2026-wsp-versus-grpo) and wsp-compiler.",
+   "note_zh": "可与 GRPO 对比研究（ding-2026-wsp-versus-grpo）和 wsp-compiler 一起读。",
+   "keywords": [
+    "weight-space programming",
+    "CIFAR-10",
+    "weight interpretation"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.48142",
+    "arxiv": "2612.48142",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "A Systematic Study into Weight-Space Programming"
+   },
+   "source_url": "https://jiawen-dai.github.io/Systematic-Study-WSP-Page/",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://jiawen-dai.github.io/Systematic-Study-WSP-Page/assets/pca-paper.png",
+     "kind": "og",
+     "credit": "Dai & Song 2026, project page",
+     "licence": "© Jiawen Dai and Yue Song, from the project page",
+     "source": "https://jiawen-dai.github.io/Systematic-Study-WSP-Page/",
+     "src": "assets/img/e0dd8c5fa6934757.webp",
+     "w": 800,
+     "h": 673
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "vedova-2026-design-states",
+   "title": "Decoding and Interpreting Design States from Continuous fMRI during Sketching",
+   "year": 2026,
+   "date": "2026-12-30",
+   "authors": "Conor Vedova, Alexa Booras, Young-Eun Lee, … Manish Saggar",
+   "groups": [],
+   "field": "decoding",
+   "sub": "states",
+   "also": [],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "fmri"
+   ],
+   "access": "non-invasive",
+   "description": "Nineteen people sketched solutions to open-ended design tasks in an fMRI scanner, then talked through what they had been doing. A recurrent network trained on other participants told apart six actions (mean AUC 0.774) and 15 design states such as searching for or developing ideas (0.705). Twelve of the 15 states were decoded better than a structured baseline, and seeking inspiration reached an AUC of 0.829.",
+   "description_zh": "19 个人在 fMRI 扫描仪里为开放式设计任务画草图，事后再口述当时在做什么。一个用其他参与者数据训练的循环网络，能区分六种动作（平均 AUC 0.774）和 15 种设计状态，如寻找想法、发展想法（0.705）。15 种状态中有 12 种的解码优于结构化基线，“寻求灵感”的 AUC 达到 0.829。",
+   "idea_en": "The brain of a designer looking for inspiration is recognisable, even in someone the model has never seen.",
+   "idea_zh": "设计者寻找灵感时的大脑有迹可循，换一个没见过的人也认得出来。",
+   "method": "Gated recurrent units on windows of regional fMRI signal, tested on held-out participants; 112 runs with video and think-aloud labels.",
+   "method_zh": "用门控循环网络处理脑区 fMRI 信号的时间窗，在留出的参与者上测试；共 112 段扫描，标签来自录像和出声回顾。",
+   "note": "Statistical detection of states, not of ideas: precision for the inspiration state was 0.282. The licence does not allow adapted figures, so no image.",
+   "note_zh": "检测到的是状态，不是想法本身：“寻求灵感”的精确率只有 0.282。许可不允许改编图片，故未配图。",
+   "keywords": [
+    "design cognition",
+    "sketching",
+    "creativity",
+    "fMRI decoding"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775303v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.19.775303",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv (preprint)",
+    "title": "Decoding and Interpreting Design States from Continuous fMRI during Sketching"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775303v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "biorxiv api 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "roth-2026-discrimination-guided",
+   "title": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
+   "year": 2026,
+   "date": "2026-12-30",
+   "authors": "Johannes Roth, Josefine Zerbe, Heiko H. Schütt, … Tal Golan",
+   "groups": [
+    "hebart-lab",
+    "kriegeskorte-lab"
+   ],
+   "field": "alignment",
+   "sub": "critique",
+   "also": [
+    "convergence"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Very different neural networks often predict the visual cortex equally well. The authors searched millions of photographs for image sets on which competing models disagree, then showed them to people in an ultrahigh-field fMRI scanner. Models that had looked alike on ordinary images now differed markedly, and the overall match between models and brains dropped substantially.",
+   "description_zh": "差别很大的神经网络，往往能同样好地预测视觉皮层。作者从数百万张照片中搜索出让各个模型意见不一的图像集，再让人在超高场 fMRI 扫描仪中观看。原本在普通图像上不相上下的模型，这时差异明显；模型与大脑的整体对齐程度也大幅下降。",
+   "idea_en": "If all models seem to match the brain, show the brain the pictures they disagree on.",
+   "idea_zh": "如果所有模型看起来都像大脑，就给大脑看它们意见不一的图片。",
+   "method": "Noise-aware search for controversial image sets, tested in simulation and with ultrahigh-field fMRI.",
+   "method_zh": "考虑噪声来搜索“有争议”的图像集，并用模拟和超高场 fMRI 检验。",
+   "note": "A caution for claims of convergence: agreement may come from the choice of images.",
+   "note_zh": "这对“趋同”的说法是一个提醒：一致性可能来自图像的选择。",
+   "keywords": [
+    "controversial stimuli",
+    "model comparison",
+    "representational similarity"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.48753",
+    "arxiv": "2612.48753",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex"
+   },
+   "source_url": "https://arxiv.org/abs/2612.48753",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.48753v1/figure_01_selection_framework.png",
+     "kind": "figure",
+     "credit": "Roth et al. 2026, arXiv:2612.48753, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.48753",
+     "src": "assets/img/faad9fdba267aebe.webp",
+     "w": 800,
+     "h": 382
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "shah-2026-eeg-filtercheck",
+   "title": "EEG-FilterCheck: Sub-Hertz and Phase-Response Shortcuts Hijack Modern EEG Foundation Models",
+   "year": 2026,
+   "date": "2026-12-30",
+   "authors": "F. Shah, D. Karnani",
+   "groups": [],
+   "field": "foundation",
+   "sub": "eeg",
+   "also": [],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human",
+    "brain-model"
+   ],
+   "signals": [
+    "eeg"
+   ],
+   "access": "non-invasive",
+   "description": "EEG labs filter their signals slightly differently, and foundation models can latch on to that. Tested on 73 people across five datasets, eight open models mistook sub-hertz filter differences for the thing they were meant to decode, including models pretrained on up to 800,000 hours. High-quality sleep recordings barely showed the problem. Varying the filter at random during fine-tuning shrank the gap for some models.",
+   "description_zh": "各个 EEG 实验室的滤波设置略有不同，基础模型可能会抓住这一点走捷径。研究用五个数据集、73 人的数据测试了八个开放模型，它们都会把不到 1 赫兹的滤波差异当成要解码的内容，包括用多达 80 万小时数据预训练的模型。信号质量高的睡眠数据几乎看不出这个问题。微调时随机改变滤波设置，可以缩小部分模型的差距。",
+   "idea_en": "More hours of EEG do not stop a model from reading the filter instead of the brain.",
+   "idea_zh": "EEG 数据再多，也挡不住模型去读滤波器而不是读大脑。",
+   "method": "Filter cutoff or phase deliberately tied to the label in training, then reversed at test, for eight models and simple baselines.",
+   "method_zh": "训练时故意让滤波截止频率或相位与标签绑定，测试时再反转，比较八个模型和简单基线。",
+   "note": "Read with 'Subject Identity as a Shortcut' and the session-identity audit in this catalogue.",
+   "note_zh": "可与本目录中的 “Subject Identity as a Shortcut” 和会话身份审计一起读。",
+   "keywords": [
+    "EEG foundation models",
+    "shortcut learning",
+    "high-pass filter",
+    "robustness"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776872v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.26.776872",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv (preprint)",
+    "title": "EEG-FilterCheck: Sub-Hertz and Phase-Response Shortcuts Hijack Modern EEG Foundation Models"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776872v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/shah-2026-filtercheck-fig1.png",
+     "kind": "figure",
+     "credit": "Shah & Karnani 2026, bioRxiv 2026.12.26.776872, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.12.26.776872v1",
+     "src": "assets/img/3af0e07ca4858a4a.webp",
+     "w": 800,
+     "h": 341
+    }
+   ],
+   "collections": [],
+   "verified": "biorxiv api 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "nan-2026-panea",
+   "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+   "year": 2026,
+   "date": "2026-12-30",
+   "authors": "Mu Nan, Changmin Chen, Chenghan Xie, … Andrew F. Luo",
+   "groups": [],
+   "field": "bci",
+   "sub": "motor",
+   "also": [
+    "foundation"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "macaque",
+    "human",
+    "brain-model"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "description": "PANEA is a motor decoder that adapts to a new brain by reading a few calibration trials, with no change to its weights. Trained only on macaque movement recordings and simulated trajectories, it transferred to unseen macaques, new effectors and human motor imagery. With ten calibration trials it ranked first on all nine offline velocity benchmarks, and calibration took under 2 seconds.",
+   "description_zh": "PANEA 是一个运动解码器，只需读入几次校准试次就能适应新的大脑，无需改动自身权重。它只用猕猴运动记录和模拟轨迹训练，却能直接用于没见过的猕猴、新的运动部位，以及人类的运动想象。仅凭十次校准试次，它在全部九项离线速度基准上排名第一，校准耗时不到 2 秒。",
+   "idea_en": "Show the decoder a few examples from a new brain, and it works, monkey or human.",
+   "idea_zh": "给解码器看几个新大脑的例子，它就能用，猴子和人都行。",
+   "method": "An in-context estimator infers what each recorded unit does from calibration trials; a temporal decoder then inverts the population activity into movement.",
+   "method_zh": "用上下文估计器从校准试次推断每个记录单元的功能，再由时间解码器把群体活动反推为运动。",
+   "note": "Offline benchmarks, not closed-loop control. Compare CACO, a decoder built on the same idea and posted days earlier.",
+   "note_zh": "结果来自离线基准，不是闭环控制。可与几天前发布、思路相同的 CACO 对照阅读。",
+   "keywords": [
+    "motor decoding",
+    "in-context learning",
+    "cross-species transfer",
+    "calibration"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.49156",
+    "arxiv": "2612.49156",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "In-context calibration enables universal motor decoding across individuals, tasks and species"
+   },
+   "source_url": "https://arxiv.org/abs/2612.49156",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.49156v1/1_teaser.png",
+     "kind": "figure",
+     "credit": "Nan et al. 2026, arXiv:2612.49156, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.49156",
+     "src": "assets/img/68b95b87b7d7da8b.webp",
+     "w": 800,
+     "h": 937
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "wickramatunga-2026-jetpak",
+   "title": "JETPAK: Saddling Mice For Untethered Large-Scale Neural Recording",
+   "year": 2026,
+   "date": "2026-12-30",
+   "authors": "Sasini Wickramatunga, Steven Sawtelle, Sam Jager, … Sue Ann Koay",
+   "groups": [
+    "janelia"
+   ],
+   "field": "codes",
+   "sub": "recording",
+   "also": [],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "mouse"
+   ],
+   "signals": [
+    "neuropixels"
+   ],
+   "access": "invasive",
+   "description": "A saddlebag backpack lets a mouse carry recording gear on its body instead of its head. It straps on in under two minutes and stays put through climbing, jumping and falls. A 7.2 g version records the full bandwidth of a Neuropixels 2.0 probe, and picked up putative place cells with fields inside tunnels, on stairs and on an upper level.",
+   "description_zh": "这款马鞍包式的背包，让小鼠用身体而不是头来背记录设备。不到两分钟就能绑好，攀爬、跳跃、跌落都不会掉。7.2 克的版本可以记录 Neuropixels 2.0 探针的完整带宽，并记录到一些可能的位置细胞，它们的位置野分布在隧道里、楼梯上和上层平台。",
+   "idea_en": "Give the mouse a backpack, and its brain can be recorded while it climbs the stairs.",
+   "idea_zh": "给小鼠背上背包，就能在它爬楼梯时记录大脑。",
+   "method": "Torso-mounted datalogger with side-mounted batteries and an elastic strap, tested during exploration and paired foraging.",
+   "method_zh": "躯干式数据记录器，电池挂在两侧，用弹性带固定；在探索和成对觅食中测试。",
+   "note": "The authors say the open-source designs will be released. The mice adapted through stepwise habituation.",
+   "note_zh": "作者表示将公开开源设计。小鼠经过逐步适应训练。",
+   "keywords": [
+    "Neuropixels 2.0",
+    "freely moving",
+    "place cells",
+    "open hardware"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777179v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.28.777179",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv (preprint)",
+    "title": "JETPAK: Saddling Mice For Untethered Large-Scale Neural Recording"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777179v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/wickramatunga-2026-jetpak-fig1.png",
+     "kind": "figure",
+     "credit": "Wickramatunga et al. 2026, bioRxiv 2026.12.28.777179, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.12.28.777179v1",
+     "src": "assets/img/9c4aad38eaf2b7a3.webp",
+     "w": 800,
+     "h": 405
+    }
+   ],
+   "collections": [],
+   "verified": "biorxiv api 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "johnson-2026-limb-state-imagery",
+   "title": "Limb state accounts for differences between motor imagery and action in the motor cortex",
+   "year": 2026,
+   "date": "2026-12-30",
+   "authors": "Samantha N. Johnson, Milan Rybář, Charles M. Greenspon, … Nicholas G. Hatsopoulos",
+   "groups": [],
+   "field": "bci",
+   "sub": "motor",
+   "also": [
+    "codes"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "intracortical"
+   ],
+   "access": "invasive",
+   "description": "Brain-computer interfaces often rely on imagined movement. Two people with incomplete spinal-cord injury and some remaining arm function made reaches, imagined them, or had the arm moved for them. Decoders trained on imagery failed on both kinds of real movement, while decoders trained on active and passive movement worked for each other.",
+   "description_zh": "脑机接口常常依赖想象中的动作。两位脊髓不完全损伤、手臂尚有部分功能的参与者分别主动伸手、想象伸手，或由外力带动手臂。用想象训练的解码器在两种真实运动上都失效，而用主动运动和被动运动训练的解码器可以互相通用。",
+   "idea_en": "To the motor cortex, imagining a reach is not a quiet version of reaching.",
+   "idea_zh": "对运动皮层来说，想象伸手并不是小声版的伸手。",
+   "method": "Center-out reaching in three conditions, with cross-condition decoding and population analysis of motor-cortex activity.",
+   "method_zh": "三种条件下的中心向外伸手任务，做跨条件解码和运动皮层群体分析。",
+   "note": "Two participants. Published under a no-derivatives licence, so no image.",
+   "note_zh": "仅两名参与者。论文采用禁止演绎的许可，故未配图。",
+   "keywords": [
+    "motor imagery",
+    "passive movement",
+    "decoder generalisation",
+    "BCI"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1073/pnas.2613739124",
+    "arxiv": "",
+    "doi": "10.1073/pnas.2613739124",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "Proceedings of the National Academy of Sciences",
+    "title": "Limb state accounts for differences between motor imagery and action in the motor cortex"
+   },
+   "source_url": "https://doi.org/10.1073/pnas.2613739124",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "crossref + europepmc 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
    "id": "hillis-2026-english-asl-encoding",
    "title": "Reading the signs: Encoding models generalize from English to ASL in novice signers",
    "year": 2026,
@@ -14020,6 +14920,455 @@
    "collections": [],
    "verified": "biorxiv page 2026-12-30",
    "added": "2026-12-30"
+  },
+  {
+   "id": "musaddiq-2026-transferless-transfer",
+   "title": "Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space",
+   "year": 2026,
+   "date": "2026-12-30",
+   "authors": "Abdullah Al Musaddiq, S. M. Mahbub Uddin Ahmed",
+   "groups": [],
+   "field": "transfer",
+   "sub": "latent",
+   "also": [
+    "weights"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "weights",
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "A classification skill learned in one language model is written straight into the weights of another with a different architecture, without gradients or task labels for the recipient. The edit touches 0.0015% to 0.036% of the weights. Topic classification transferred well, reaching 85.5% on AG-News in GPT-2 and matching a tuned LoRA, while sentiment and emotion gains mostly came from removing label bias.",
+   "description_zh": "把一个语言模型学会的分类技能，直接写进另一个不同架构模型的权重里，接收方不需要梯度，也不需要任务标签。改动只涉及 0.0015% 到 0.036% 的权重。主题分类迁移得很好：GPT-2 在 AG-News 上达到 85.5%，与调优后的 LoRA 相当；情感和情绪任务的提升则主要来自消除标签偏差。",
+   "idea_en": "Copy a skill between two different minds by editing a few quiet neurons.",
+   "idea_zh": "改动几个安静的神经元，就能把技能从一个模型抄到另一个。",
+   "method": "A linear map between hidden states translates a donor classifier, which is then written into nearly silent units behind a gate.",
+   "method_zh": "用隐藏状态之间的线性映射翻译供体的分类器，再写入几乎静默的单元，并加上门控。",
+   "note": "The authors report two failures: the gate is sensitive to rewording, and the edit does not repair free-form generation.",
+   "note_zh": "作者报告了两处失败：门控对提示的改写很敏感；这种编辑也无法修复自由生成。",
+   "keywords": [
+    "cross-architecture transfer",
+    "linear map",
+    "weight editing"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.47920",
+    "arxiv": "2612.47920",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space"
+   },
+   "source_url": "https://arxiv.org/abs/2612.47920",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/musaddiq-2026-ttl-fig1.png",
+     "kind": "figure",
+     "credit": "Musaddiq & Ahmed 2026, arXiv:2612.47920, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/pdf/2612.47920",
+     "src": "assets/img/de2123a9c8350a55.webp",
+     "w": 800,
+     "h": 262
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "li-2026-hidden-state-structure",
+   "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+   "year": 2026,
+   "date": "2026-12-30",
+   "authors": "Weibo Li, Xiyang Hu",
+   "groups": [],
+   "field": "transfer",
+   "sub": "latent",
+   "also": [],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "llm"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "When language-model agents exchange hidden states, methods often split them into a shared and a private part. This study of three same-model agents on two maths benchmarks finds that reading one another's answers pulls their states together, even when their answers already agreed. Features labelled private affected all three agents nearly equally, so the label alone does not show that a feature belongs to one agent.",
+   "description_zh": "语言模型智能体互相传递隐藏状态时，常见做法是把状态分成共享和私有两部分。这项研究让三个同模型的智能体做两套数学基准题，发现读到彼此的答案会让它们的状态靠拢，即使答案本来就一致。被标为“私有”的特征对三个智能体的影响几乎相同，所以光有这个标签，并不能说明某个特征属于某个智能体。",
+   "idea_en": "Agents that read the same thing start to think alike, and their private thoughts may not be private.",
+   "idea_zh": "读了同样的内容，智能体的想法就会趋同；所谓私有的想法，也未必私有。",
+   "method": "Paired comparison of final-layer states after own, one shared or all answers; sparse dictionaries checked on synthetic data.",
+   "method_zh": "配对比较读到自己的、一个共享的或全部答案之后的末层状态；并用合成数据检验稀疏字典。",
+   "note": "A check on latent-communication methods, not a new one.",
+   "note_zh": "这是对潜空间通信方法的检验，不是新方法。",
+   "keywords": [
+    "latent communication",
+    "multi-agent",
+    "shared subspace",
+    "sparse dictionary"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.49102",
+    "arxiv": "2612.49102",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs"
+   },
+   "source_url": "https://arxiv.org/abs/2612.49102",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/li-2026-latent-communication-fig2.png",
+     "kind": "figure",
+     "credit": "Li & Hu 2026, arXiv:2612.49102, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/pdf/2612.49102",
+     "src": "assets/img/cc623fa8546cef3e.webp",
+     "w": 800,
+     "h": 300
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "arbaz-2026-pi0-stitching",
+   "title": "Why does π0 forget to speak? Model stitching locates different captioning failures in π0 and π0.5",
+   "year": 2026,
+   "date": "2026-12-30",
+   "authors": "Raahim Arbaz, Muhammad Ibrahim Khalid, Walid Khalid, … Irtaza Khalid",
+   "groups": [
+    "unireps"
+   ],
+   "field": "transfer",
+   "sub": "stitching",
+   "also": [
+    "interp"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "multimodal-model",
+    "robot"
+   ],
+   "signals": [
+    "activations"
+   ],
+   "access": "in-silico",
+   "description": "Turning a vision-language model into a robot controller often costs it its language. By stitching layers of two robot models back into their parent, PaliGemma, the authors locate the loss. In π0 the image tokens themselves carry less readable object content; in π0.5 the middle of the network still supports captions, and the fault lies in the output head and the prompt.",
+   "description_zh": "把视觉语言模型改造成机器人控制器，常常会让它丢掉语言能力。作者把两个机器人模型的层拼回它们的母模型 PaliGemma，以此定位损失发生在哪里。π0 的问题在于图像 token 本身携带的可读物体信息变少了；π0.5 的网络中段仍能支持图像描述，问题出在输出头和提示方式上。",
+   "idea_en": "Two robots fell silent for different reasons; swapping layers shows where each voice was lost.",
+   "idea_zh": "两个机器人都不说话了，原因却不同；换一换层，就知道声音丢在哪里。",
+   "method": "Functional diffing with the parent model as a fixed reader, plus linear maps and probes, pre-registered on COCO.",
+   "method_zh": "以母模型为固定读取器做功能对比，配合线性映射和探针，关键测试在 COCO 上预先注册。",
+   "note": "Accepted at the UniReps 2026 workshop.",
+   "note_zh": "已被 UniReps 2026 研讨会接收。",
+   "keywords": [
+    "model stitching",
+    "vision-language-action",
+    "PaliGemma",
+    "UniReps"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.47722",
+    "arxiv": "2612.47722",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "arXiv preprint",
+    "title": "Why does π0 forget to speak? Model stitching locates different captioning failures in π0 and π0.5"
+   },
+   "source_url": "https://arxiv.org/abs/2612.47722",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://arxiv.org/html/2612.47722v1/teaser.png",
+     "kind": "figure",
+     "credit": "Arbaz et al. 2026, arXiv:2612.47722",
+     "licence": "CC BY 4.0",
+     "source": "https://arxiv.org/html/2612.47722",
+     "src": "assets/img/a64a6abf786aaedc.webp",
+     "w": 660,
+     "h": 424
+    }
+   ],
+   "collections": [],
+   "verified": "arxiv abs page 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "rancon-2026-deepstrf",
+   "title": "deepSTRF: an open-source framework for modeling auditory neural responses across datasets and species",
+   "year": 2026,
+   "date": "2026-12-30",
+   "authors": "U. Rancon, K. Gjorgjieski, F. H. Sinz, … T. Masquelier",
+   "groups": [
+    "sinz-lab"
+   ],
+   "field": "alignment",
+   "sub": "audio",
+   "also": [
+    "codes"
+   ],
+   "kind": "tool",
+   "status": "preprint",
+   "systems": [
+    "other-animal",
+    "bird",
+    "mouse",
+    "human"
+   ],
+   "signals": [
+    "eeg",
+    "imaging"
+   ],
+   "access": "",
+   "description": "An open PyTorch library that puts hearing research on common ground: 13 public datasets from six species, plus a human EEG set, behind one interface. It includes models from classical receptive fields to Transformers, with pretrained weights. The authors also train models jointly across datasets, as a step towards auditory foundation models.",
+   "description_zh": "这个开源 PyTorch 库为听觉研究提供了共同的平台：来自六个物种的 13 个公开数据集，外加一个人类 EEG 数据集，全部通过同一接口使用。库中的模型从经典感受野到 Transformer 都有，并附预训练权重。作者还跨数据集联合训练模型，朝听觉基础模型迈出一步。",
+   "idea_en": "One toolbox to ask how ferrets, finches, mice and people hear.",
+   "idea_zh": "一个工具箱，研究雪貂、雀鸟、小鼠和人怎样听。",
+   "method": "Shared dataset, model and metric classes for encoding and decoding, with a benchmark across datasets.",
+   "method_zh": "为编码和解码提供统一的数据集、模型和指标类，并附跨数据集基准。",
+   "note": "A tool paper.",
+   "note_zh": "这是一篇工具论文。",
+   "keywords": [
+    "auditory encoding models",
+    "receptive fields",
+    "open source",
+    "benchmark"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.776977v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.28.776977",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv (preprint)",
+    "title": "deepSTRF: an open-source framework for modeling auditory neural responses across datasets and species"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.776977v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/rancon-2026-deepstrf-fig1.png",
+     "kind": "figure",
+     "credit": "Rancon et al. 2026, bioRxiv 2026.12.28.776977, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.12.28.776977v1",
+     "src": "assets/img/ed30d106902fb85b.webp",
+     "w": 800,
+     "h": 1090
+    }
+   ],
+   "collections": [],
+   "verified": "biorxiv api 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "diamond-2026-beta-gates-speech",
+   "title": "Beta activity gates speech production in millimeter-scale articulatory patches in the human primary motor cortex",
+   "year": 2026,
+   "date": "2026-12-31",
+   "authors": "Joshua Miles Diamond, Miles Mahon, Jacqueline Dister, … Benjamin L. Grannan",
+   "groups": [
+    "precision-neuroscience"
+   ],
+   "field": "bci",
+   "sub": "speech",
+   "also": [
+    "codes"
+   ],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "human"
+   ],
+   "signals": [
+    "ecog"
+   ],
+   "access": "invasive",
+   "description": "Three people repeated sentences during awake brain surgery while a dense thin-film array recorded from their motor cortex. Where in the mouth a consonant is formed could be decoded in all three, and the information sat in patches a few millimetres wide. Beta rhythms were higher while people took in the sentence, and during speech fell most where articulation was represented.",
+   "description_zh": "三个人在清醒开颅手术中复述句子，同时用高密度薄膜电极阵列记录运动皮层。三人都能解码出辅音的发音部位，而且这些信息分布在毫米级的小片区域里。听句子时 beta 节律较高；说话时，携带发音信息的位置 beta 下降得更多。",
+   "idea_en": "Speech cortex is a mosaic of millimetre patches, with a rhythm that holds the gate until you speak.",
+   "idea_zh": "语言运动皮层像一幅毫米级的马赛克，有一种节律守着门，直到你开口。",
+   "method": "High-density thin-film cortical surface recordings during sentence repetition, with decoding of place of articulation.",
+   "method_zh": "在复述句子时用高密度薄膜阵列做皮层表面记录，并解码发音部位。",
+   "note": "Three participants, and several authors work at Precision Neuroscience. That beta acts as a gate is the authors' interpretation. The licence does not allow adapted figures, so no image.",
+   "note_zh": "仅三名参与者，且多位作者任职于 Precision Neuroscience。“beta 是闸门”是作者的解释。许可不允许改编图片，故未配图。",
+   "keywords": [
+    "speech motor cortex",
+    "beta oscillations",
+    "thin-film array",
+    "articulation"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777036v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.29.777036",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv (preprint)",
+    "title": "Beta activity gates speech production in millimeter-scale articulatory patches in the human primary motor cortex"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777036v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [],
+   "collections": [],
+   "verified": "biorxiv api 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "cortinovis-2026-body-hand-tool",
+   "title": "Characterizing response profiles in body-, hand-, and tool-selective visual cortex with brain encoding models",
+   "year": 2026,
+   "date": "2026-12-31",
+   "authors": "Davide Cortinovis, Martin N. Hebart, Stefania Bracci",
+   "groups": [
+    "hebart-lab"
+   ],
+   "field": "alignment",
+   "sub": "vision",
+   "also": [
+    "codes"
+   ],
+   "kind": "paper",
+   "status": "peer-reviewed",
+   "systems": [
+    "human",
+    "vision-model"
+   ],
+   "signals": [
+    "fmri",
+    "activations"
+   ],
+   "access": "non-invasive",
+   "description": "Several patches of visual cortex prefer hands, bodies or tools, but do patches with the same label do the same job? Encoding models built from three people's fMRI data predicted responses to about 2.7 million photographs. The models confirmed each area's favourite category and exposed differences: the left hand area leaned towards objects that act like hands, the right one towards whole bodies.",
+   "description_zh": "视觉皮层有好几个区域分别偏好手、身体或工具，但标签相同的区域做的是同一件事吗？研究者用三个人的 fMRI 数据建立编码模型，预测它们对约 270 万张照片的反应。模型证实了各区偏好的类别，也显示出差别：左侧的手部区更偏向起到手的作用的物体，右侧的则更偏向整个身体。",
+   "idea_en": "Screen millions of pictures on a model of the cortex, and areas with the same name turn out to differ.",
+   "idea_zh": "在皮层模型上筛过几百万张图片，才发现同名的脑区并不相同。",
+   "method": "Densely sampled fMRI over six sessions per person, neural-network encoding models, predictions on ImageNet and ecoset.",
+   "method_zh": "每人六次密集 fMRI 扫描，用神经网络建立编码模型，在 ImageNet 和 ecoset 上做预测。",
+   "note": "Three participants. The photos in the paper's other figures are AI-made stand-ins for copyrighted originals, so a data figure is shown.",
+   "note_zh": "仅三名参与者。论文其他图中的照片是 AI 生成的替代图（原图有版权），因此这里选用数据图。",
+   "keywords": [
+    "encoding models",
+    "occipitotemporal cortex",
+    "category selectivity",
+    "ecoset"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1371/journal.pcbi.1015045",
+    "arxiv": "",
+    "doi": "10.1371/journal.pcbi.1015045",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "PLOS Computational Biology",
+    "title": "Characterizing response profiles in body-, hand-, and tool-selective visual cortex with brain encoding models"
+   },
+   "source_url": "https://doi.org/10.1371/journal.pcbi.1015045",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "https://journals.plos.org/ploscompbiol/article/figure/image?size=large&id=10.1371/journal.pcbi.1015045.g002",
+     "kind": "figure",
+     "credit": "Cortinovis et al. 2026, PLOS Computational Biology, Fig. 2",
+     "licence": "CC BY 4.0",
+     "source": "https://doi.org/10.1371/journal.pcbi.1015045",
+     "src": "assets/img/912155efbc545463.webp",
+     "w": 800,
+     "h": 292
+    }
+   ],
+   "collections": [],
+   "verified": "crossref + article PDF 2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "rieger-2026-neuronflow",
+   "title": "NeuronFlow: Volumetric image generation and segmentation for connectomics",
+   "year": 2026,
+   "date": "2026-12-31",
+   "authors": "F. Rieger, Z. Urbanova, A.-M. Lacatusu, … J. M. Kornfeld",
+   "groups": [],
+   "field": "connectome",
+   "sub": "atlas",
+   "also": [],
+   "kind": "paper",
+   "status": "preprint",
+   "systems": [
+    "bird",
+    "vision-model"
+   ],
+   "signals": [
+    "em"
+   ],
+   "access": "in-silico",
+   "description": "Tracing neurons in brain images still needs costly human correction. NeuronFlow first learns to generate realistic 3D microscopy volumes without labels, then is fine-tuned to segment neurons. It reports state-of-the-art reconstruction on a zebra finch benchmark without using that dataset's neuron labels, and works on a dataset it had never seen. The team also releases a synthetic benchmark, NISB.",
+   "description_zh": "在脑显微图像中追踪神经元，至今仍需要昂贵的人工校正。NeuronFlow 先在无标签的情况下学会生成逼真的三维显微图像，再微调去分割神经元。据报告，它没有使用斑胸草雀基准数据集的神经元标签，就在该基准上取得了目前最好的重建结果，在从未见过的数据集上也有效。团队还发布了合成基准 NISB。",
+   "idea_en": "Learn to paint brain tissue, and you learn to read its wiring.",
+   "idea_zh": "学会画出脑组织，也就学会了读它的线路。",
+   "method": "Latent transformer pretrained by flow matching on unlabelled volumes, then fine-tuned on existing segmentations.",
+   "method_zh": "潜空间 Transformer 先在无标签体数据上用流匹配预训练，再用已有分割微调。",
+   "note": "The synthetic volumes are for training and testing tools; they are not data about real brains.",
+   "note_zh": "合成体数据用于训练和测试工具，并不是关于真实大脑的数据。",
+   "keywords": [
+    "connectomics",
+    "neuron segmentation",
+    "flow matching",
+    "zebra finch"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777319v1",
+    "arxiv": "",
+    "doi": "10.64898/2026.12.30.777319",
+    "pmid": "",
+    "pmcid": "",
+    "venue": "bioRxiv (preprint)",
+    "title": "NeuronFlow: Volumetric image generation and segmentation for connectomics"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777319v1",
+   "code_url": "",
+   "demo_url": "",
+   "data_url": "",
+   "images": [
+    {
+     "url": "local:data/shots/rieger-2026-neuronflow-fig1.png",
+     "kind": "figure",
+     "credit": "Rieger et al. 2026, bioRxiv 2026.12.30.777319, Fig. 1",
+     "licence": "CC BY 4.0",
+     "source": "https://www.biorxiv.org/content/10.64898/2026.12.30.777319v1",
+     "src": "assets/img/f0f4a888cab78683.webp",
+     "w": 800,
+     "h": 333
+    }
+   ],
+   "collections": [],
+   "verified": "biorxiv api 2026-12-31",
+   "added": "2026-12-31"
   },
   {
    "signals": [
@@ -53398,7 +54747,7 @@
     "w": 800,
     "h": 600
    },
-   "n_works": 0
+   "n_works": 2
   },
   {
    "id": "janelia",
@@ -53432,7 +54781,7 @@
     "w": 800,
     "h": 532
    },
-   "n_works": 0
+   "n_works": 1
   },
   {
    "id": "iclr",
@@ -55167,7 +56516,7 @@
     "w": 800,
     "h": 450
    },
-   "n_works": 0
+   "n_works": 1
   },
   {
    "id": "qosmo",
@@ -55439,7 +56788,7 @@
     "w": 777,
     "h": 754
    },
-   "n_works": 1
+   "n_works": 2
   },
   {
    "id": "socius-labs",
@@ -56008,7 +57357,7 @@
     "w": 800,
     "h": 369
    },
-   "n_works": 0
+   "n_works": 1
   },
   {
    "id": "van-dijk-lab",
@@ -56086,7 +57435,7 @@
     "Deep supervised, but not unsupervised, models may explain IT cortical representation (PLOS Comp Bio 2014)"
    ],
    "url": "https://www.vagelos.columbia.edu/profile/nikolaus-kriegeskorte-phd",
-   "n_works": 0
+   "n_works": 1
   },
   {
    "id": "visna-lab",

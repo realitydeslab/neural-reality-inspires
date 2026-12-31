@@ -26515,5 +26515,493 @@
 "src": "assets/img/5050de79132ca2e6.webp",
 "w": 800,
 "h": 536
+},
+"doi:10.64898/2026.12.19.775303": {
+"doi": "10.64898/2026.12.19.775303",
+"ok": true,
+"type": "doi",
+"title": "Decoding and Interpreting Design States from Continuous fMRI during Sketching",
+"authors": [
+"Conor Vedova",
+"Alexa Booras",
+"Young-Eun Lee",
+"Jan Auernhammer",
+"Manish Saggar"
+],
+"n_authors": 5,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.19.775303"
+},
+"doi:10.64898/2026.12.23.776403": {
+"doi": "10.64898/2026.12.23.776403",
+"ok": true,
+"type": "doi",
+"title": "How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing",
+"authors": [
+"Robert D Torrence",
+"Samuel B Barnett"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.23.776403"
+},
+"doi:10.64898/2026.12.29.777036": {
+"doi": "10.64898/2026.12.29.777036",
+"ok": true,
+"type": "doi",
+"title": "Beta activity gates speech production in millimeter-scale articulatory patches in the human primary motor cortex",
+"authors": [
+"Joshua Miles Diamond",
+"Miles Mahon",
+"Jacqueline Dister",
+"Katrina Barth",
+"Jack Berkowitz",
+"Eva Larsen",
+"…"
+],
+"n_authors": 12,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.29.777036"
+},
+"doi:10.1073/pnas.2613739124": {
+"doi": "10.1073/pnas.2613739124",
+"ok": true,
+"type": "doi",
+"title": "Limb state accounts for differences between motor imagery and action in the motor cortex",
+"authors": [
+"Samantha N. Johnson",
+"Milan Rybář",
+"Charles M. Greenspon",
+"Dalton D. Moore",
+"John E. Downey",
+"Brian M. Dekleva",
+"…"
+],
+"n_authors": 7,
+"year": 2027,
+"venue": "Proceedings of the National Academy of Sciences",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1073/pnas.2613739124"
+},
+"doi:10.1371/journal.pcbi.1015045": {
+"doi": "10.1371/journal.pcbi.1015045",
+"ok": true,
+"type": "doi",
+"title": "Characterizing response profiles in body-, hand-, and tool-selective visual cortex with brain encoding models",
+"authors": [
+"Davide Cortinovis",
+"Martin N. Hebart",
+"Stefania Bracci"
+],
+"n_authors": 3,
+"year": 2026,
+"venue": "PLOS Computational Biology",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1371/journal.pcbi.1015045"
+},
+"doi:10.64898/2026.12.27.777016": {
+"doi": "10.64898/2026.12.27.777016",
+"ok": false,
+"type": "doi",
+"error": "HTTPError: HTTP Error 404: Not Found"
+},
+"doi:10.64898/2026.12.28.776977": {
+"doi": "10.64898/2026.12.28.776977",
+"ok": true,
+"type": "doi",
+"title": "deepSTRF: an open-source framework for modeling auditory neural responses across datasets and species",
+"authors": [
+"Ulysse Rançon",
+"Kristian Gjorgjieski",
+"Fabian H. Sinz",
+"Benoit R. Cottereau",
+"Timothée Masquelier"
+],
+"n_authors": 5,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.28.776977"
+},
+"doi:10.64898/2026.12.30.777319": {
+"doi": "10.64898/2026.12.30.777319",
+"ok": true,
+"type": "doi",
+"title": "NeuronFlow: Volumetric image generation and segmentation for connectomics",
+"authors": [
+"Franz Rieger",
+"Zuzana Urbanová",
+"Ana-Maria Lăcătușu",
+"Andrei Mancu",
+"Joergen MR Kornfeld"
+],
+"n_authors": 5,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.30.777319"
+},
+"doi:10.64898/2026.12.28.777179": {
+"doi": "10.64898/2026.12.28.777179",
+"ok": true,
+"type": "doi",
+"title": "JETPAK: Saddling Mice For Untethered Large-Scale Neural Recording",
+"authors": [
+"Sasini Wickramatunga",
+"Steven Sawtelle",
+"Sam Jager",
+"Jennifer Colonell",
+"Rachel Gattoni",
+"Ben Arthur",
+"…"
+],
+"n_authors": 10,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.28.777179"
+},
+"doi:10.64898/2026.12.26.776872": {
+"doi": "10.64898/2026.12.26.776872",
+"ok": true,
+"type": "doi",
+"title": "EEG-FilterCheck: Sub-Hertz and Phase-Response Shortcuts Hijack Modern EEG Foundation Models",
+"authors": [
+"Foram Shah",
+"Divya Karnani"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "bioRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.26.776872"
+},
+"arxiv:2612.49156": {
+"arxiv": "2612.49156",
+"ok": true,
+"type": "arxiv",
+"title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+"authors": [
+"Nan, Mu",
+"Chen, Changmin",
+"Xie, Chenghan",
+"Sun, Yujie",
+"Zhang, Yiheng",
+"Song, Chunfeng",
+"…"
+],
+"n_authors": 10,
+"year": 2026,
+"date": "2026-12-30",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.49156"
+},
+"arxiv:2612.43560": {
+"arxiv": "2612.43560",
+"ok": true,
+"type": "arxiv",
+"title": "Gradient-Free Cross-Subject Generalization in Intracortical Motor Decoding",
+"authors": [
+"Boccato, Tommaso",
+"Olak, Michał",
+"Sousa, Margarida",
+"Khajehnejad, Moein",
+"Habibollahi, Forough",
+"Sheiban, Francesco",
+"…"
+],
+"n_authors": 7,
+"year": 2026,
+"date": "2026-12-24",
+"licence": "http://creativecommons.org/licenses/by-sa/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.43560"
+},
+"arxiv:2612.48753": {
+"arxiv": "2612.48753",
+"ok": true,
+"type": "arxiv",
+"title": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
+"authors": [
+"Roth, Johannes",
+"Zerbe, Josefine",
+"Schütt, Heiko H.",
+"Conwell, Colin",
+"Kriegeskorte, Nikolaus",
+"Hebart, Martin N.",
+"…"
+],
+"n_authors": 7,
+"year": 2026,
+"date": "2026-12-30",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.48753"
+},
+"arxiv:2612.48142": {
+"arxiv": "2612.48142",
+"ok": true,
+"type": "arxiv",
+"title": "A Systematic Study into Weight-Space Programming",
+"authors": [
+"Dai, Jiawen",
+"Song, Yue"
+],
+"n_authors": 2,
+"year": 2026,
+"date": "2026-12-30",
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.48142"
+},
+"arxiv:2612.46094": {
+"arxiv": "2612.46094",
+"ok": true,
+"type": "arxiv",
+"title": "Weight-Space Programming as Compilation",
+"authors": [
+"Bahloul, Ahmed"
+],
+"n_authors": 1,
+"year": 2026,
+"date": "2026-12-29",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.46094"
+},
+"arxiv:2612.47920": {
+"arxiv": "2612.47920",
+"ok": true,
+"type": "arxiv",
+"title": "Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space",
+"authors": [
+"Musaddiq, Abdullah Al",
+"Ahmed, S. M. Mahbub Uddin"
+],
+"n_authors": 2,
+"year": 2026,
+"date": "2026-12-30",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.47920"
+},
+"arxiv:2612.49102": {
+"arxiv": "2612.49102",
+"ok": true,
+"type": "arxiv",
+"title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+"authors": [
+"Li, Weibo",
+"Hu, Xiyang"
+],
+"n_authors": 2,
+"year": 2026,
+"date": "2026-12-30",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.49102"
+},
+"arxiv:2612.47722": {
+"arxiv": "2612.47722",
+"ok": true,
+"type": "arxiv",
+"title": "Why does $\\pi_0$ forget to speak? Model stitching locates different captioning failures in $\\pi_0$ and $\\pi_{0.5}$",
+"authors": [
+"Arbaz, Raahim",
+"Khalid, Muhammad Ibrahim",
+"Khalid, Walid",
+"Raza, Eury",
+"Rafique, Daneyal",
+"Khalid, Irtaza"
+],
+"n_authors": 6,
+"year": 2026,
+"date": "2026-12-30",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.47722"
+},
+"arxiv:2612.46372": {
+"arxiv": "2612.46372",
+"ok": true,
+"type": "arxiv",
+"title": "Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them",
+"authors": [
+"Ashuach, Matan",
+"Recanatesi, Stefano"
+],
+"n_authors": 2,
+"year": 2026,
+"date": "2026-12-29",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.46372"
+},
+"arxiv:2612.46129": {
+"arxiv": "2612.46129",
+"ok": true,
+"type": "arxiv",
+"title": "Who Is \"You\"? What Context Interventions Reveal About Language Model Self-Reports",
+"authors": [
+"Altoe, Filipe",
+"Leite, Alessandro"
+],
+"n_authors": 2,
+"year": 2026,
+"date": "2026-12-29",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.46129"
+},
+"arxiv:2612.45740": {
+"arxiv": "2612.45740",
+"ok": true,
+"type": "arxiv",
+"title": "Neo-Vitalist Intuitions About AI Consciousness",
+"authors": [
+"Lau, Hakwan"
+],
+"n_authors": 1,
+"year": 2026,
+"date": "2026-12-29",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.45740"
+},
+"arxiv:2612.43578": {
+"arxiv": "2612.43578",
+"ok": true,
+"type": "arxiv",
+"title": "What Must a Brain Simulation Retain to Preserve Experience?",
+"authors": [
+"Ruffini, Giulio"
+],
+"n_authors": 1,
+"year": 2026,
+"date": "2026-12-22",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.43578"
+},
+"loc:local:data/shots/musaddiq-2026-ttl-fig1.png": {
+"src": "assets/img/de2123a9c8350a55.webp",
+"w": 800,
+"h": 262
+},
+"loc:https://arxiv.org/html/2612.48753v1/figure_01_selection_framework.png": {
+"src": "assets/img/faad9fdba267aebe.webp",
+"w": 800,
+"h": 382
+},
+"loc:local:data/shots/shah-2026-filtercheck-fig1.png": {
+"src": "assets/img/3af0e07ca4858a4a.webp",
+"w": 800,
+"h": 341
+},
+"loc:https://arxiv.org/html/2612.49156v1/1_teaser.png": {
+"src": "assets/img/68b95b87b7d7da8b.webp",
+"w": 800,
+"h": 937
+},
+"loc:https://arxiv.org/html/2612.46094v1/fig_splice.png": {
+"src": "assets/img/59031b993489f01d.webp",
+"w": 534,
+"h": 244
+},
+"loc:https://arxiv.org/html/2612.47722v1/teaser.png": {
+"src": "assets/img/a64a6abf786aaedc.webp",
+"w": 660,
+"h": 424
+},
+"loc:local:data/shots/ruffini-2026-simulation-fig1.png": {
+"src": "assets/img/8a90895f0060157b.webp",
+"w": 800,
+"h": 405
+},
+"loc:local:data/shots/li-2026-latent-communication-fig2.png": {
+"src": "assets/img/cc623fa8546cef3e.webp",
+"w": 800,
+"h": 300
+},
+"loc:https://journals.plos.org/ploscompbiol/article/figure/image?size=large&id=10.1371/journal.pcbi.1015045.g002": {
+"src": "assets/img/912155efbc545463.webp",
+"w": 800,
+"h": 292
+},
+"loc:local:data/shots/rieger-2026-neuronflow-fig1.png": {
+"src": "assets/img/f0f4a888cab78683.webp",
+"w": 800,
+"h": 333
+},
+"loc:https://arxiv.org/html/2612.43560v1/architecture.png": {
+"src": "assets/img/a42ce93816b42e03.webp",
+"w": 800,
+"h": 680
+},
+"loc:local:data/shots/wickramatunga-2026-jetpak-fig1.png": {
+"src": "assets/img/9c4aad38eaf2b7a3.webp",
+"w": 800,
+"h": 405
+},
+"loc:local:data/shots/rancon-2026-deepstrf-fig1.png": {
+"src": "assets/img/ed30d106902fb85b.webp",
+"w": 800,
+"h": 1090
+},
+"loc:local:data/shots/ashuach-2026-steering-storing-fig2.png": {
+"src": "assets/img/ec3a85ab97810c64.webp",
+"w": 800,
+"h": 289
+},
+"loc:https://jiawen-dai.github.io/Systematic-Study-WSP-Page/assets/pca-paper.png": {
+"src": "assets/img/e0dd8c5fa6934757.webp",
+"w": 800,
+"h": 673
 }
 }

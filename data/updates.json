@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-31",
+  "en": "Latest research, 31 December 2026: 22 new works",
+  "zh": "2026 年 12 月 31 日最新研究：新增 22 项",
+  "note_en": "Two motor decoders, PANEA and CACO, adapt to a new brain from a few examples without retraining. In the fMRI scanner, people sketching design ideas give away when they are looking for inspiration. Several works test claims of likeness: brain models that seem equally good split apart on pictures chosen to divide them; Meta's simulated brain matches real EEG for motion but not clearly for sound; speech models fall for the McGurk illusion differently from us; and EEG foundation models can read the filter instead of the brain. In motor cortex, imagining a reach is not a quiet version of reaching, and speech is laid out in millimetre patches. In models: reading and compiling weights, writing a skill from one model into another, why robot models forget how to speak, whether a 'stored' thought is really stored, whether agents' private features are private, and what a model means by 'you'. Also a backpack that records a mouse's brain as it climbs, a generative model that traces neurons, an open toolbox for hearing, differences between hand, body and tool areas, and two essays on AI consciousness and on what a brain simulation must keep.",
+  "note_zh": "两个运动解码器 PANEA 和 CACO 只看几个例子就能适应新的大脑，无需重新训练。在 fMRI 扫描仪里画设计草图的人，何时在寻找灵感，大脑会透露出来。多项研究检验“相似”的说法：看似同样好的大脑模型，遇到专门挑出来区分它们的图片就分出高下；Meta 的模拟大脑在运动上与真实 EEG 对得上，在声音上则不明确；语音模型在 McGurk 错觉中上当的方式和我们不同；EEG 基础模型读到的可能是滤波器而不是大脑。在运动皮层，想象伸手并不是小声版的伸手，言语则分布在毫米级的小片区域里。模型方面：读取和编译权重、把一个模型的技能写进另一个模型、机器人模型为什么忘了怎么说话、“存着”的想法是否真的存在那里、智能体的私有特征是否真的私有，以及模型口中的“你”指的是谁。此外还有能在小鼠攀爬时记录大脑的背包、会追踪神经元的生成模型、听觉研究的开源工具箱、手部、身体与工具脑区之间的差别，以及两篇文章，分别谈 AI 意识和大脑模拟必须保留什么。"
+ },
+ {
   "date": "2026-12-30",
   "en": "Latest research, 30 December 2026: 18 new works",
   "zh": "2026 年 12 月 30 日最新研究：新增 18 项",

@@ -887,6 +887,76 @@
   "batch": "latest-2026-12-30"
  },
  {
+  "title": "BOLDFlow: Network-Level Recovery of fMRI Connectivity from EEG via Conditional Flow Matching",
+  "url": "https://arxiv.org/abs/2612.43488",
+  "why": "ICLR 2027, CC BY; pair it with CABLE, which finds ridge regression beats two neural EEG-to-fMRI models. Field: foundation/universal.",
+  "status": "open",
+  "batch": "latest-2026-12-31"
+ },
+ {
+  "title": "CABLE: ridge regression on subject-aligned EEG outperforms two neural-network EEG-to-fMRI models in unseen subjects",
+  "url": "https://doi.org/10.64898/2026.12.21.775936",
+  "why": "CC BY-NC-ND; a simple baseline that beats NeuroBOLT. Field: foundation/universal.",
+  "status": "open",
+  "batch": "latest-2026-12-31"
+ },
+ {
+  "title": "Predictive learning shapes transferable representational manifolds in world-model agents (Patterns 2026)",
+  "url": "https://doi.org/10.1016/j.patter.2026.101758",
+  "why": "CC BY, published 31 Dec; abstract could not be read yet. Field: convergence/methods.",
+  "status": "open",
+  "batch": "latest-2026-12-31"
+ },
+ {
+  "title": "Mapping the geometry of neuron function in primary visual cortex using computational barcodes",
+  "url": "https://doi.org/10.64898/2026.12.29.777369",
+  "why": "CC BY-NC-ND; describes neurons by their weights on a deep network. Field: codes/vision.",
+  "status": "open",
+  "batch": "latest-2026-12-31"
+ },
+ {
+  "title": "Unified neural attractor network for integrating position and orientation (LieCAN)",
+  "url": "https://doi.org/10.64898/2026.12.23.776432",
+  "why": "CC BY-NC; one attractor for place and heading. Field: codes/space.",
+  "status": "open",
+  "batch": "latest-2026-12-31"
+ },
+ {
+  "title": "Towards Sex and Gender Equity in Brain Foundation Models: Going Beyond Data Balance",
+  "url": "https://arxiv.org/abs/2612.47243",
+  "why": "Perspective with a five-pillar roadmap; CC BY-NC-ND. Field: society/data.",
+  "status": "open",
+  "batch": "latest-2026-12-31"
+ },
+ {
+  "title": "Emergence of Consciousness Traits in a SLM",
+  "url": "https://arxiv.org/abs/2612.46902",
+  "why": "Single author, CC BY, code open; tests traits as abilities only. Field: interp/states.",
+  "status": "open",
+  "batch": "latest-2026-12-31"
+ },
+ {
+  "title": "vNeuro: Foundation for EEG Vision Models",
+  "url": "https://arxiv.org/abs/2612.46051",
+  "why": "A frozen video model reused as an EEG backbone; arXiv default licence. Field: foundation/eeg.",
+  "status": "open",
+  "batch": "latest-2026-12-31"
+ },
+ {
+  "title": "Steering with a Single Token Can Change a Language Model's Choice of Strategy",
+  "url": "https://arxiv.org/abs/2612.45557",
+  "why": "CC BY; the second model replicated the shift only partly. Field: interp/steering.",
+  "status": "open",
+  "batch": "latest-2026-12-31"
+ },
+ {
+  "title": "Pierre Huyghe, UUmwelt at MoMA (2026)",
+  "url": "https://www.moma.org/calendar/exhibitions/5912",
+  "why": "New showing of huyghe-2018-uumwelt; sources disagree on the closing date (29 Nov 2026 or 24 Jan 2027). Could extend the existing entry.",
+  "status": "open",
+  "batch": "latest-2026-12-31"
+ },
+ {
   "title": "Electrotonic structure and synapse arrangement across Drosophila visual neurons (Matsliah & Borst, bioRxiv 2026)",
   "url": "https://doi.org/10.64898/2026.12.16.774666",
   "why": "CC BY preprint posted in the week of 16 Dec 2026; full text and figures were not online yet when checked on 20 Dec. Field: connectome/fly.",
